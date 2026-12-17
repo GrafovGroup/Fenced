@@ -1,0 +1,2416 @@
+{
+  "url": "https://fenced.ca/fences/bois",
+  "path": "/fences/bois",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/bois/index.html",
+  "originalSHA256": "7a99ffa28c99eec9bb48e2962f38249cdb4025e836ffcf2091a76997e5ca0bf5",
+  "seo": {
+    "title": "Wood Fence | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Pressure-treated pine, cedar, spruce. Board-on-board, dog-ear, lattice, horizontal. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Wood Fence | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Pressure-treated pine, cedar, spruce. Board-on-board, dog-ear, lattice, horizontal. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/wood"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Wood Fence | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Pressure-treated pine, cedar, spruce. Board-on-board, dog-ear, lattice, horizontal. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/wood",
+      "https://fenced.ca/fences/wood"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/wood",
+      "fr-CA": "https://fenced.ca/fr/clotures/bois",
+      "x-default": "https://fenced.ca/fences/wood"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/wood"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/wood"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/wood"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/bois"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/wood"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Wood Fence. Privacy with patina.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Coatings & finishes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Western red cedar",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pressure-treated pine",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ipe / hardwood",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Spruce / SPF",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Wood Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does 10 metres of wood fence cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "10 metres (about 33 linear feet) of wood fence in Canada in 2026 typically runs $800-1,800 supply and $1,400-3,500 installed, depending on height, lumber choice, and finish. Pressure-treated 6-ft board fence: $25-40/ft supply (~$830-1,320 for 33 ft), $40-60/ft installed (~$1,320-1,980 turnkey). Cedar 6-ft board fence: $30-50/ft supply, $50-75/ft installed (~$1,650-2,475 turnkey). 4-ft cedar picket: $20-35/ft supply, $30-50/ft installed (~$1,000-1,650 turnkey). For 10 m you'll need 6-7 posts at 1.8 m centres plus a terminal post. Add a walk gate at $300-700 supply. Cost variables: post depth (1.2-2.4 m by frost line), lumber market (cedar prices spiked in 2022-2024, settling in 2026), and labour rates (GTA/Vancouver higher than secondary centres). Always get itemized quotes — at 10 m, gate hardware and post depth swing the total more than lumber grade.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the cheapest kind of wood for a fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cheapest wood for a fence in Canada in 2026: pressure-treated southern yellow pine or SPF (spruce-pine-fir) at $25-40 per linear foot supply for a 6-ft board fence. Pressure-treated lumber is the budget standard because it's mass-produced, kiln-treated to ground-contact rating (UC4A for posts), and rot-resistant in damp soil. Trade-offs: PT lumber is heavier than cedar, has a green/yellow tint that ages to weathered grey, sometimes has visible knots, and contains copper-based preservatives that can corrode unprotected aluminum (use plastic isolators if mixing materials). Next cheapest: rough-sawn local cedar from a mill (often cheaper than retail dimensioned cedar at $25-35/ft), white pine ($20-35/ft, but shorter service life than PT or cedar — 12-18 years), and Douglas fir in BC ($30-45/ft). Cedar and redwood are premium woods; the cost difference shrinks if you buy direct from a mill. Skip untreated pine for posts — it rots in 3-5 years in contact with soil.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does 300 feet of wood fencing cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "300 linear feet of wood fence in Canada in 2026 typically runs $7,500-15,000 supply and $13,000-25,000 installed, scaled directly from per-foot pricing. Pressure-treated 6-ft board: $7,500-12,000 supply, $12,000-18,000 installed. Cedar 6-ft board: $9,000-15,000 supply, $15,000-22,500 installed. Cedar 4-ft picket: $6,000-10,500 supply, $9,000-15,000 installed. For 300 ft you'll need roughly 50 posts at 1.8 m centres plus 4-6 terminal posts and 1-3 gates. At 300 ft, freight becomes a meaningful line item — sourcing lumber within 100 km of the jobsite saves $200-800 vs cross-country shipping. Bulk-buying lumber directly from a regional mill instead of big-box retail can save 10-20% on materials at this scope. Get quotes with itemized line items: lumber, hardware, gates, freight, install labour, post concrete, disposal.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the average cost of a 6-foot wood fence in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Average cost of a 6-foot wood fence in Canada in 2026 is $40-65 per linear foot installed turnkey, with pressure-treated lumber at the low end and clear cedar at the high. Supply-only averages: PT board fence $25-40/ft, cedar board $30-50/ft, cedar tongue-and-groove or board-on-board $40-60/ft. Installed averages add $15-25/ft for labour, concrete, and hardware. A typical residential backyard of 150 linear feet at the median rate (PT board, $50/ft installed) lands around $7,500 turnkey. Five factors push above average: clear or rough-sawn premium cedar, board-on-board or shadow-box pattern (more lumber than standard board), GTA / Vancouver / Calgary urban labour, sloped or rocky terrain, and multiple gates. Five push below: pressure-treated lumber, standard butt-joint board pattern, secondary-market labour, flat terrain on bearing soil, and DIY install with supplied materials.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the cheapest fence I can install on a budget?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cheapest fence by ascending budget: 1) Welded-wire utility mesh on driven T-posts — $4-10/ft supply, DIY in a weekend, lasts 8-15 years. 2) Galvanized chain-link 4-ft residential — $12-20/ft supply, $25-40/ft installed, the volume budget fence in Canada. 3) Cedar split-rail 2-rail — $8-15/ft supply, $20-35/ft installed, visual marker only. 4) Pressure-treated wood picket 4-ft — $15-25/ft supply, $25-40/ft installed. 5) Pressure-treated wood board 6-ft — $25-40/ft supply, $40-60/ft installed. The cheapest job depends on what the fence has to do: pure visual marker = split-rail, pet containment = chain-link, privacy = PT board. Skip chasing the absolute cheapest material if it doesn't meet your actual requirement — you'll replace it within 5 years. For DIY savings, source lumber direct from a mill and rent post-hole tools rather than buying them; that closes 15-25% of the gap to installed pricing.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Does Fenced.ca supply fences across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Wood Fence",
+          "description": "Pressure-treated pine, western red cedar, and spruce. Board-on-board, dog-ear, lattice-top, horizontal modern, shadowbox. Pre-stained or unfinished.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "privacy",
+          "url": "https://fenced.ca/fences/wood"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Wood Fence",
+          "description": "Pressure-treated pine, western red cedar, and spruce. Board-on-board, dog-ear, lattice-top, horizontal modern, shadowbox. Pre-stained or unfinished.",
+          "category": "privacy",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/wood",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Wood Fence — Supply",
+              "url": "https://fenced.ca/fences/wood/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Wood Fence — Installation",
+              "url": "https://fenced.ca/fences/wood/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Wood Fence",
+              "item": "https://fenced.ca/fences/wood",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Wood Fence"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Fences · privacy"
+        ],
+        [
+          "h1",
+          "Wood Fence. Privacy with patina."
+        ],
+        [
+          "p",
+          "Pressure-treated pine, western red cedar, and spruce. Board-on-board, dog-ear, lattice-top, horizontal modern, shadowbox. Pre-stained or unfinished."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Coatings & finishes"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Western red cedar is the premium choice — 25–35 year service life with no rot resistance treatment; pressure-treated pine offers similar privacy at lower cost."
+        ],
+        [
+          "li",
+          "Profiles include board-on-board (most opaque), dog-ear (classic), shadowbox (alternating for airflow), horizontal modern, and lattice-top."
+        ],
+        [
+          "li",
+          "Pre-stained boards in 12+ colours from our Toronto and Montreal facilities save 20–30% vs job-site staining."
+        ],
+        [
+          "li",
+          "6′ is the residential standard; 8′ adds privacy and noise attenuation; 4′ for front-yard decorative or pool-side (subject to local pool code)."
+        ],
+        [
+          "p",
+          "Wood remains the dominant Canadian privacy fence — the warmth, the patina, the way it fits the suburban and rural landscape. Fenced.ca supplies three species: western red cedar (premium; naturally rot-resistant and dimensionally stable), pressure-treated pine (cost-effective; 12–18 year service life depending on grade and finish), and white spruce (budget; 8–12 years, best with annual stain). Boards arrive in standard 5/8″ × 5-1/2″ × 6′ or 8′ format with optional pre-staining at our facilities — pick your colour from the 12-swatch deck and we apply two factory coats before shipment."
+        ],
+        [
+          "p",
+          "Profiles: board-on-board for maximum opacity and wind tolerance; dog-ear for classic suburban aesthetic; shadowbox for airflow and matched appearance from both sides (good neighbour fence); horizontal modern with concealed fasteners for contemporary builds; lattice-top to soften 6′ height. Cap rails and post caps in matching species."
+        ],
+        [
+          "p",
+          "Posts: 4×4 PT pine or cedar at 8′ centres for residential 6′; 6×6 for 8′ height or wind-exposed sites. Posts must be set below frost depth (see city page) on a 4″ gravel base with concrete to grade. Optional metal post sleeves (Postmaster) extend post life to match the fabric."
+        ],
+        [
+          "p",
+          "Wood species selection: Western red cedar (clear or knotty) lasts 20–30 years untreated and resists rot naturally — preferred for horizontal modern and board-on-board privacy fences in coastal BC and Quebec residential. Pressure-treated SPF (spruce-pine-fir) is the cost leader at $4–6 per linear foot supply, rated for 40-year ground contact when properly drained."
+        ],
+        [
+          "p",
+          "Construction styles: Board-on-board overlaps boards on alternating sides for full privacy and wind dispersion. Dog-ear pickets are the budget Ontario suburban standard. Horizontal modern slat fences (3.5\" board, 0.5\" reveal) suit Vancouver and Montreal urban infill. Shadowbox gives both sides a finished face — common for shared property lines."
+        ],
+        [
+          "p",
+          "Finishing: Pre-stained boards add $2–4 per linear foot but cut on-site labour by 3 hours per 100 LF. Common Canadian stains: semi-transparent grey, natural cedar, dark walnut. Stain refresh recommended every 4–6 years."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Wood fence installed pricing: PT pine board-on-board runs $35–55 LF, cedar dog-ear at $45–70 LF, horizontal modern cedar slat at $70–110 LF, and stained premium cedar shadowbox at $90–140 LF. Lumber lead time 24–48 hours in major metros; 5–7 days for custom heights or premium clear-grade cedar. Quote returned in 24 hours with itemized material + labour breakdown. CCDC contracts accepted for $100k+ projects."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "privacy"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "finishes",
+      "blocks": [
+        [
+          "h2",
+          "Coatings & finishes"
+        ],
+        [
+          "p",
+          "WRC"
+        ],
+        [
+          "h3",
+          "Western red cedar"
+        ],
+        [
+          "p",
+          "Naturally rot-resistant. Silvers gracefully without staining. Premium pick."
+        ],
+        [
+          "p",
+          "ACQ"
+        ],
+        [
+          "h3",
+          "Pressure-treated pine"
+        ],
+        [
+          "p",
+          "Workhorse choice. Green-tinted out of the kiln, weathers to grey."
+        ],
+        [
+          "p",
+          "IPE"
+        ],
+        [
+          "h3",
+          "Ipe / hardwood"
+        ],
+        [
+          "p",
+          "Tropical hardwood. 40+ year lifespan, resists fire and insects."
+        ],
+        [
+          "p",
+          "SPF"
+        ],
+        [
+          "h3",
+          "Spruce / SPF"
+        ],
+        [
+          "p",
+          "Budget option. Requires annual stain to last past 10 years."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How wood fence stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "residential privacy"
+        ],
+        [
+          "span",
+          "backyard"
+        ],
+        [
+          "span",
+          "garden perimeter"
+        ],
+        [
+          "span",
+          "pool surround (non-QC)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Wood Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "How much does 10 metres of wood fence cost?+"
+        ],
+        [
+          "p",
+          "10 metres (about 33 linear feet) of wood fence in Canada in 2026 typically runs $800-1,800 supply and $1,400-3,500 installed, depending on height, lumber choice, and finish. Pressure-treated 6-ft board fence: $25-40/ft supply (~$830-1,320 for 33 ft), $40-60/ft installed (~$1,320-1,980 turnkey). Cedar 6-ft board fence: $30-50/ft supply, $50-75/ft installed (~$1,650-2,475 turnkey). 4-ft cedar picket: $20-35/ft supply, $30-50/ft installed (~$1,000-1,650 turnkey). For 10 m you'll need 6-7 posts at 1.8 m centres plus a terminal post. Add a walk gate at $300-700 supply. Cost variables: post depth (1.2-2.4 m by frost line), lumber market (cedar prices spiked in 2022-2024, settling in 2026), and labour rates (GTA/Vancouver higher than secondary centres). Always get itemized quotes — at 10 m, gate hardware and post depth swing the total more than lumber grade."
+        ],
+        [
+          "summary",
+          "What is the cheapest kind of wood for a fence?+"
+        ],
+        [
+          "p",
+          "Cheapest wood for a fence in Canada in 2026: pressure-treated southern yellow pine or SPF (spruce-pine-fir) at $25-40 per linear foot supply for a 6-ft board fence. Pressure-treated lumber is the budget standard because it's mass-produced, kiln-treated to ground-contact rating (UC4A for posts), and rot-resistant in damp soil. Trade-offs: PT lumber is heavier than cedar, has a green/yellow tint that ages to weathered grey, sometimes has visible knots, and contains copper-based preservatives that can corrode unprotected aluminum (use plastic isolators if mixing materials). Next cheapest: rough-sawn local cedar from a mill (often cheaper than retail dimensioned cedar at $25-35/ft), white pine ($20-35/ft, but shorter service life than PT or cedar — 12-18 years), and Douglas fir in BC ($30-45/ft). Cedar and redwood are premium woods; the cost difference shrinks if you buy direct from a mill. Skip untreated pine for posts — it rots in 3-5 years in contact with soil."
+        ],
+        [
+          "summary",
+          "How much does 300 feet of wood fencing cost?+"
+        ],
+        [
+          "p",
+          "300 linear feet of wood fence in Canada in 2026 typically runs $7,500-15,000 supply and $13,000-25,000 installed, scaled directly from per-foot pricing. Pressure-treated 6-ft board: $7,500-12,000 supply, $12,000-18,000 installed. Cedar 6-ft board: $9,000-15,000 supply, $15,000-22,500 installed. Cedar 4-ft picket: $6,000-10,500 supply, $9,000-15,000 installed. For 300 ft you'll need roughly 50 posts at 1.8 m centres plus 4-6 terminal posts and 1-3 gates. At 300 ft, freight becomes a meaningful line item — sourcing lumber within 100 km of the jobsite saves $200-800 vs cross-country shipping. Bulk-buying lumber directly from a regional mill instead of big-box retail can save 10-20% on materials at this scope. Get quotes with itemized line items: lumber, hardware, gates, freight, install labour, post concrete, disposal."
+        ],
+        [
+          "summary",
+          "What is the average cost of a 6-foot wood fence in Canada?+"
+        ],
+        [
+          "p",
+          "Average cost of a 6-foot wood fence in Canada in 2026 is $40-65 per linear foot installed turnkey, with pressure-treated lumber at the low end and clear cedar at the high. Supply-only averages: PT board fence $25-40/ft, cedar board $30-50/ft, cedar tongue-and-groove or board-on-board $40-60/ft. Installed averages add $15-25/ft for labour, concrete, and hardware. A typical residential backyard of 150 linear feet at the median rate (PT board, $50/ft installed) lands around $7,500 turnkey. Five factors push above average: clear or rough-sawn premium cedar, board-on-board or shadow-box pattern (more lumber than standard board), GTA / Vancouver / Calgary urban labour, sloped or rocky terrain, and multiple gates. Five push below: pressure-treated lumber, standard butt-joint board pattern, secondary-market labour, flat terrain on bearing soil, and DIY install with supplied materials."
+        ],
+        [
+          "summary",
+          "What is the cheapest fence I can install on a budget?+"
+        ],
+        [
+          "p",
+          "Cheapest fence by ascending budget: 1) Welded-wire utility mesh on driven T-posts — $4-10/ft supply, DIY in a weekend, lasts 8-15 years. 2) Galvanized chain-link 4-ft residential — $12-20/ft supply, $25-40/ft installed, the volume budget fence in Canada. 3) Cedar split-rail 2-rail — $8-15/ft supply, $20-35/ft installed, visual marker only. 4) Pressure-treated wood picket 4-ft — $15-25/ft supply, $25-40/ft installed. 5) Pressure-treated wood board 6-ft — $25-40/ft supply, $40-60/ft installed. The cheapest job depends on what the fence has to do: pure visual marker = split-rail, pet containment = chain-link, privacy = PT board. Skip chasing the absolute cheapest material if it doesn't meet your actual requirement — you'll replace it within 5 years. For DIY savings, source lumber direct from a mill and rent post-hole tools rather than buying them; that closes 15-25% of the gap to installed pricing."
+        ],
+        [
+          "summary",
+          "Does Fenced.ca supply fences across all of Canada?+"
+        ],
+        [
+          "p",
+          "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote wood fence →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Wood Fence"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Hospitality & Resorts"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Fence Cost Estimator for Canada"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/wood",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/wood",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#finishes",
+      "text": "Coatings & finishes"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood/supply",
+      "text": "Supply Panels, rolls, pallets. Wood Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote wood fence →"
+    },
+    {
+      "area": "main",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "main",
+      "href": "/industries/hospitality",
+      "text": "Hospitality & Resorts"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "Fence Cost Estimator for Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Wood Fence — supply, rental and installation by Fenced.ca across Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Wood Fence — supply, rental and installation by Fenced.ca across Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "privacy"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does 10 metres of wood fence cost?",
+      "answer": "10 metres (about 33 linear feet) of wood fence in Canada in 2026 typically runs $800-1,800 supply and $1,400-3,500 installed, depending on height, lumber choice, and finish. Pressure-treated 6-ft board fence: $25-40/ft supply (~$830-1,320 for 33 ft), $40-60/ft installed (~$1,320-1,980 turnkey). Cedar 6-ft board fence: $30-50/ft supply, $50-75/ft installed (~$1,650-2,475 turnkey). 4-ft cedar picket: $20-35/ft supply, $30-50/ft installed (~$1,000-1,650 turnkey). For 10 m you'll need 6-7 posts at 1.8 m centres plus a terminal post. Add a walk gate at $300-700 supply. Cost variables: post depth (1.2-2.4 m by frost line), lumber market (cedar prices spiked in 2022-2024, settling in 2026), and labour rates (GTA/Vancouver higher than secondary centres). Always get itemized quotes — at 10 m, gate hardware and post depth swing the total more than lumber grade.",
+      "expanded": true
+    },
+    {
+      "question": "What is the cheapest kind of wood for a fence?",
+      "answer": "Cheapest wood for a fence in Canada in 2026: pressure-treated southern yellow pine or SPF (spruce-pine-fir) at $25-40 per linear foot supply for a 6-ft board fence. Pressure-treated lumber is the budget standard because it's mass-produced, kiln-treated to ground-contact rating (UC4A for posts), and rot-resistant in damp soil. Trade-offs: PT lumber is heavier than cedar, has a green/yellow tint that ages to weathered grey, sometimes has visible knots, and contains copper-based preservatives that can corrode unprotected aluminum (use plastic isolators if mixing materials). Next cheapest: rough-sawn local cedar from a mill (often cheaper than retail dimensioned cedar at $25-35/ft), white pine ($20-35/ft, but shorter service life than PT or cedar — 12-18 years), and Douglas fir in BC ($30-45/ft). Cedar and redwood are premium woods; the cost difference shrinks if you buy direct from a mill. Skip untreated pine for posts — it rots in 3-5 years in contact with soil.",
+      "expanded": false
+    },
+    {
+      "question": "How much does 300 feet of wood fencing cost?",
+      "answer": "300 linear feet of wood fence in Canada in 2026 typically runs $7,500-15,000 supply and $13,000-25,000 installed, scaled directly from per-foot pricing. Pressure-treated 6-ft board: $7,500-12,000 supply, $12,000-18,000 installed. Cedar 6-ft board: $9,000-15,000 supply, $15,000-22,500 installed. Cedar 4-ft picket: $6,000-10,500 supply, $9,000-15,000 installed. For 300 ft you'll need roughly 50 posts at 1.8 m centres plus 4-6 terminal posts and 1-3 gates. At 300 ft, freight becomes a meaningful line item — sourcing lumber within 100 km of the jobsite saves $200-800 vs cross-country shipping. Bulk-buying lumber directly from a regional mill instead of big-box retail can save 10-20% on materials at this scope. Get quotes with itemized line items: lumber, hardware, gates, freight, install labour, post concrete, disposal.",
+      "expanded": false
+    },
+    {
+      "question": "What is the average cost of a 6-foot wood fence in Canada?",
+      "answer": "Average cost of a 6-foot wood fence in Canada in 2026 is $40-65 per linear foot installed turnkey, with pressure-treated lumber at the low end and clear cedar at the high. Supply-only averages: PT board fence $25-40/ft, cedar board $30-50/ft, cedar tongue-and-groove or board-on-board $40-60/ft. Installed averages add $15-25/ft for labour, concrete, and hardware. A typical residential backyard of 150 linear feet at the median rate (PT board, $50/ft installed) lands around $7,500 turnkey. Five factors push above average: clear or rough-sawn premium cedar, board-on-board or shadow-box pattern (more lumber than standard board), GTA / Vancouver / Calgary urban labour, sloped or rocky terrain, and multiple gates. Five push below: pressure-treated lumber, standard butt-joint board pattern, secondary-market labour, flat terrain on bearing soil, and DIY install with supplied materials.",
+      "expanded": false
+    },
+    {
+      "question": "What is the cheapest fence I can install on a budget?",
+      "answer": "Cheapest fence by ascending budget: 1) Welded-wire utility mesh on driven T-posts — $4-10/ft supply, DIY in a weekend, lasts 8-15 years. 2) Galvanized chain-link 4-ft residential — $12-20/ft supply, $25-40/ft installed, the volume budget fence in Canada. 3) Cedar split-rail 2-rail — $8-15/ft supply, $20-35/ft installed, visual marker only. 4) Pressure-treated wood picket 4-ft — $15-25/ft supply, $25-40/ft installed. 5) Pressure-treated wood board 6-ft — $25-40/ft supply, $40-60/ft installed. The cheapest job depends on what the fence has to do: pure visual marker = split-rail, pet containment = chain-link, privacy = PT board. Skip chasing the absolute cheapest material if it doesn't meet your actual requirement — you'll replace it within 5 years. For DIY savings, source lumber direct from a mill and rent post-hole tools rather than buying them; that closes 15-25% of the gap to installed pricing.",
+      "expanded": false
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "How much does 10 metres of wood fence cost?",
+      "answer": "10 metres (about 33 linear feet) of wood fence in Canada in 2026 typically runs $800-1,800 supply and $1,400-3,500 installed, depending on height, lumber choice, and finish. Pressure-treated 6-ft board fence: $25-40/ft supply (~$830-1,320 for 33 ft), $40-60/ft installed (~$1,320-1,980 turnkey). Cedar 6-ft board fence: $30-50/ft supply, $50-75/ft installed (~$1,650-2,475 turnkey). 4-ft cedar picket: $20-35/ft supply, $30-50/ft installed (~$1,000-1,650 turnkey). For 10 m you'll need 6-7 posts at 1.8 m centres plus a terminal post. Add a walk gate at $300-700 supply. Cost variables: post depth (1.2-2.4 m by frost line), lumber market (cedar prices spiked in 2022-2024, settling in 2026), and labour rates (GTA/Vancouver higher than secondary centres). Always get itemized quotes — at 10 m, gate hardware and post depth swing the total more than lumber grade."
+    },
+    {
+      "question": "What is the cheapest kind of wood for a fence?",
+      "answer": "Cheapest wood for a fence in Canada in 2026: pressure-treated southern yellow pine or SPF (spruce-pine-fir) at $25-40 per linear foot supply for a 6-ft board fence. Pressure-treated lumber is the budget standard because it's mass-produced, kiln-treated to ground-contact rating (UC4A for posts), and rot-resistant in damp soil. Trade-offs: PT lumber is heavier than cedar, has a green/yellow tint that ages to weathered grey, sometimes has visible knots, and contains copper-based preservatives that can corrode unprotected aluminum (use plastic isolators if mixing materials). Next cheapest: rough-sawn local cedar from a mill (often cheaper than retail dimensioned cedar at $25-35/ft), white pine ($20-35/ft, but shorter service life than PT or cedar — 12-18 years), and Douglas fir in BC ($30-45/ft). Cedar and redwood are premium woods; the cost difference shrinks if you buy direct from a mill. Skip untreated pine for posts — it rots in 3-5 years in contact with soil."
+    },
+    {
+      "question": "How much does 300 feet of wood fencing cost?",
+      "answer": "300 linear feet of wood fence in Canada in 2026 typically runs $7,500-15,000 supply and $13,000-25,000 installed, scaled directly from per-foot pricing. Pressure-treated 6-ft board: $7,500-12,000 supply, $12,000-18,000 installed. Cedar 6-ft board: $9,000-15,000 supply, $15,000-22,500 installed. Cedar 4-ft picket: $6,000-10,500 supply, $9,000-15,000 installed. For 300 ft you'll need roughly 50 posts at 1.8 m centres plus 4-6 terminal posts and 1-3 gates. At 300 ft, freight becomes a meaningful line item — sourcing lumber within 100 km of the jobsite saves $200-800 vs cross-country shipping. Bulk-buying lumber directly from a regional mill instead of big-box retail can save 10-20% on materials at this scope. Get quotes with itemized line items: lumber, hardware, gates, freight, install labour, post concrete, disposal."
+    },
+    {
+      "question": "What is the average cost of a 6-foot wood fence in Canada?",
+      "answer": "Average cost of a 6-foot wood fence in Canada in 2026 is $40-65 per linear foot installed turnkey, with pressure-treated lumber at the low end and clear cedar at the high. Supply-only averages: PT board fence $25-40/ft, cedar board $30-50/ft, cedar tongue-and-groove or board-on-board $40-60/ft. Installed averages add $15-25/ft for labour, concrete, and hardware. A typical residential backyard of 150 linear feet at the median rate (PT board, $50/ft installed) lands around $7,500 turnkey. Five factors push above average: clear or rough-sawn premium cedar, board-on-board or shadow-box pattern (more lumber than standard board), GTA / Vancouver / Calgary urban labour, sloped or rocky terrain, and multiple gates. Five push below: pressure-treated lumber, standard butt-joint board pattern, secondary-market labour, flat terrain on bearing soil, and DIY install with supplied materials."
+    },
+    {
+      "question": "What is the cheapest fence I can install on a budget?",
+      "answer": "Cheapest fence by ascending budget: 1) Welded-wire utility mesh on driven T-posts — $4-10/ft supply, DIY in a weekend, lasts 8-15 years. 2) Galvanized chain-link 4-ft residential — $12-20/ft supply, $25-40/ft installed, the volume budget fence in Canada. 3) Cedar split-rail 2-rail — $8-15/ft supply, $20-35/ft installed, visual marker only. 4) Pressure-treated wood picket 4-ft — $15-25/ft supply, $25-40/ft installed. 5) Pressure-treated wood board 6-ft — $25-40/ft supply, $40-60/ft installed. The cheapest job depends on what the fence has to do: pure visual marker = split-rail, pet containment = chain-link, privacy = PT board. Skip chasing the absolute cheapest material if it doesn't meet your actual requirement — you'll replace it within 5 years. For DIY savings, source lumber direct from a mill and rent post-hole tools rather than buying them; that closes 15-25% of the gap to installed pricing."
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

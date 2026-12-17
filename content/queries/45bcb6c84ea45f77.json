@@ -1,0 +1,2422 @@
+{
+  "url": "https://fenced.ca/?q=",
+  "path": "/",
+  "lang": "en",
+  "template": "home",
+  "original": "archive/query/45bcb6c84ea45f770c220157.html",
+  "originalSHA256": "a4f0262b6e209c7f17a77ae297776a672fb334f1a5e2f6a38d57a901c271c7aa",
+  "seo": {
+    "title": "Fences Canada-Wide | Supply, Rental, Install | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Every fence category in one supplier — chain-link, wood, vinyl, aluminum, pool, farm, temporary, security. Canada-wide supply, rental, install. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences Canada-Wide | Supply, Rental, Install | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Every fence category in one supplier — chain-link, wood, vinyl, aluminum, pool, farm, temporary, security. Canada-wide supply, rental, install. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences Canada-Wide | Supply, Rental, Install | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Every fence category in one supplier — chain-link, wood, vinyl, aluminum, pool, farm, temporary, security. Canada-wide supply, rental, install. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca",
+      "fr-CA": "https://fenced.ca/fr",
+      "x-default": "https://fenced.ca"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/c15bf2b0-bfa95b308e62c6cc.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3016-0d6b8efb723b2e8e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "/_next/static/chunks/4080-358b921da850a9f4.js",
+      "/_next/static/chunks/app/(en)/page-bfed20114892582f.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/app/not-found-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "FENCED.CA — Canada-wide multi-category fence supplier, rental and installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Canada's workhorse fence.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Privacy with patina.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Maintenance-free for 25 years.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Heritage you can lock.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Code-compliant. Coast to coast.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "From the back forty to the back 4,000.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Engineered to specification.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "By the panel or by the kilometre.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Engineering meets earthwork.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One supplier. Every fence. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Real projects. Across Canada.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quote in 24h",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ships nationally",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Engineered for climate",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us what you're fencing. We'll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": "https://fenced.ca/og-image.jpg",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Toronto",
+            "addressRegion": "ON",
+            "postalCode": "M5V",
+            "addressCountry": "CA",
+            "@context": "https://schema.org"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-833-362-3555",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          },
+          "sameAs": []
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Fence supply, rental, and installation",
+          "name": "Fenced.ca — Canada-wide fence supplier",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "@context": "https://schema.org"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Fence categories",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "position": 1,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Chain-link fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 2,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wood fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 3,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vinyl fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 4,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Aluminum fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 5,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wrought-iron fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 6,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Steel fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 7,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Privacy fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 8,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Picket fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 9,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Split-rail fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 10,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Pool fence (glass + aluminum)",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 11,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Temporary fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 12,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Security fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 13,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Farm fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 14,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Dog fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 15,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Electric fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 16,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Garden fence and trellis",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 17,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Gabion baskets",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 18,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Snow fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 19,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Silt fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 20,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Driveway gates",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              }
+            ],
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "inLanguage": [
+            "en-CA",
+            "fr-CA"
+          ],
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://fenced.ca/?q={search_term_string}",
+              "@context": "https://schema.org"
+            },
+            "query-input": "required name=search_term_string",
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "00 Hero",
+      "blocks": [
+        [
+          "span",
+          "Canada-wide · Multi-category"
+        ],
+        [
+          "p",
+          "Fenced.ca is a Canada-wide multi-category fence supplier serving every Canadian province and territory. We supply, rent, and install every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, pool glass, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates. Fournisseur canadien multi-catégories de clôtures — fournisseur, locateur et installateur partout au Canada. Notre catalogue de fournisseur couvre maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, verre piscine, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails. Fournisseur unique pour tout votre projet."
+        ],
+        [
+          "h1",
+          "FENCED.CA — Canada-wide multi-category fence supplier, rental and installation"
+        ],
+        [
+          "p",
+          "Every fence Canada needs — chain-link, wood, vinyl, aluminum, pool, farm, temporary. Coast to coast. Quote in 24 hours."
+        ],
+        [
+          "button",
+          "Get a quote →"
+        ],
+        [
+          "a",
+          "Browse all fences"
+        ],
+        [
+          "span",
+          "Step 1 of 2"
+        ],
+        [
+          "p",
+          "Service needed"
+        ],
+        [
+          "button",
+          "Supply only"
+        ],
+        [
+          "button",
+          "Rental"
+        ],
+        [
+          "a",
+          "Continue →"
+        ],
+        [
+          "p",
+          "Free quote in 24 hours"
+        ],
+        [
+          "span",
+          "20"
+        ],
+        [
+          "span",
+          "Fence types"
+        ],
+        [
+          "span",
+          "48"
+        ],
+        [
+          "span",
+          "Cities"
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "Provinces"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "Quote turnaround"
+        ],
+        [
+          "a",
+          "Scroll"
+        ],
+        [
+          "span",
+          "Featured materials"
+        ],
+        [
+          "a",
+          "Chain-link"
+        ],
+        [
+          "a",
+          "Wood"
+        ],
+        [
+          "a",
+          "Vinyl"
+        ],
+        [
+          "a",
+          "Aluminum"
+        ],
+        [
+          "a",
+          "Wrought iron"
+        ],
+        [
+          "a",
+          "Temporary"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "01 Canada's workhorse fence",
+      "blocks": [
+        [
+          "p",
+          "001 — Chain-link"
+        ],
+        [
+          "h2",
+          "Canada's workhorse fence."
+        ],
+        [
+          "p",
+          "Galvanized, vinyl-coated, every gauge, every height — shipped to every province with hardware bundled per linear foot."
+        ],
+        [
+          "a",
+          "Explore chain-link →"
+        ],
+        [
+          "span",
+          "9 · 11 · 11.5 gauge"
+        ],
+        [
+          "span",
+          "01"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "02 Privacy with patina",
+      "blocks": [
+        [
+          "p",
+          "002 — Wood"
+        ],
+        [
+          "h2",
+          "Privacy with patina."
+        ],
+        [
+          "p",
+          "Cedar, pine, pressure-treated — graded for Canadian winters and the next twenty."
+        ],
+        [
+          "a",
+          "Wood fence →"
+        ],
+        [
+          "span",
+          "Cedar · Pine · PT"
+        ],
+        [
+          "span",
+          "02"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "03 Maintenance-free for 25 years",
+      "blocks": [
+        [
+          "p",
+          "003 — Vinyl"
+        ],
+        [
+          "h2",
+          "Maintenance-free for 25 years."
+        ],
+        [
+          "p",
+          "PVC fencing that doesn't blink at −40°C. Bring a hose for cleaning. That's it."
+        ],
+        [
+          "a",
+          "Vinyl fence →"
+        ],
+        [
+          "span",
+          "−40°C rated"
+        ],
+        [
+          "span",
+          "03"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "04 Heritage you can lock",
+      "blocks": [
+        [
+          "p",
+          "004 — Wrought iron"
+        ],
+        [
+          "h2",
+          "Heritage you can lock."
+        ],
+        [
+          "p",
+          "Spear-top, ball-cap, ornamental panels — fabricated in Canada to your drawings."
+        ],
+        [
+          "a",
+          "Iron fence →"
+        ],
+        [
+          "span",
+          "Made in Canada"
+        ],
+        [
+          "span",
+          "04"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "05 Code-compliant",
+      "blocks": [
+        [
+          "p",
+          "005 — Pool fence"
+        ],
+        [
+          "h2",
+          "Code-compliant. Coast to coast."
+        ],
+        [
+          "p",
+          "Quebec's Loi 322. Ontario's OBC 9.10. BC's Pool Safety Bylaw. We know them all by heart."
+        ],
+        [
+          "a",
+          "Pool fence →"
+        ],
+        [
+          "span",
+          "Loi 322 · OBC 9.10"
+        ],
+        [
+          "span",
+          "05"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "06 From the back forty to the back 4,000",
+      "blocks": [
+        [
+          "p",
+          "006 — Farm"
+        ],
+        [
+          "h2",
+          "From the back forty to the back 4,000."
+        ],
+        [
+          "p",
+          "T-posts, barbed wire, page wire, electric — sized for every herd, every crop, every season."
+        ],
+        [
+          "a",
+          "Farm fencing →"
+        ],
+        [
+          "span",
+          "Western · Eastern"
+        ],
+        [
+          "span",
+          "06"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "07 Engineered to specification",
+      "blocks": [
+        [
+          "p",
+          "007 — Security"
+        ],
+        [
+          "h2",
+          "Engineered to specification."
+        ],
+        [
+          "p",
+          "Palisade, anti-climb, expanded metal, ASTM-rated. We ship to spec, not to box stores."
+        ],
+        [
+          "a",
+          "Security fence →"
+        ],
+        [
+          "span",
+          "ASTM F2781"
+        ],
+        [
+          "span",
+          "07"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "08 By the panel or by the kilometre",
+      "blocks": [
+        [
+          "p",
+          "008 — Temporary"
+        ],
+        [
+          "h2",
+          "By the panel or by the kilometre."
+        ],
+        [
+          "p",
+          "Construction sites, events, festivals — buy or rent, delivered to site within 48 hours."
+        ],
+        [
+          "a",
+          "Temporary fence →"
+        ],
+        [
+          "span",
+          "Rent or buy"
+        ],
+        [
+          "span",
+          "08"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "09 Engineering meets earthwork",
+      "blocks": [
+        [
+          "p",
+          "009 — Gabion"
+        ],
+        [
+          "h2",
+          "Engineering meets earthwork."
+        ],
+        [
+          "p",
+          "Walls that drain, retain, and outlast the engineer who specified them."
+        ],
+        [
+          "a",
+          "Gabion baskets →"
+        ],
+        [
+          "span",
+          "Galfan · Zn-Al"
+        ],
+        [
+          "span",
+          "09"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "10 Convergence",
+      "blocks": [
+        [
+          "p",
+          "Wall of fences"
+        ],
+        [
+          "h2",
+          "One supplier. Every fence. Every province."
+        ],
+        [
+          "p",
+          "From a Halifax garden to a Calgary feedlot — Fenced.ca delivers the right material, the right code, the right week."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "p",
+          "011 — What clients ship with us"
+        ],
+        [
+          "h2",
+          "Real projects. Across Canada."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Toronto"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "We needed 800 linear feet of 8-foot hoarding panels on a 14-month tower job. Fenced.ca delivered the first 200 panels in 48 hours, swapped damaged units same-day twice during the build, and consolidated the whole rental into a single NET-30 monthly invoice. No other supplier would touch the swap-on-damage clause."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Daniel Rousseau"
+        ],
+        [
+          "span",
+          "Project Superintendent · EllisDon — downtown Toronto residential tower"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Vancouver"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "Cedar privacy fence, 80 linear feet, sloped lot. The Fenced.ca crew showed up at 7:30 AM Monday and was done by Thursday at noon — including hauling away the 30-year-old fence they replaced. Quote was within $200 of final invoice and they pre-stained the boards in our chosen colour before delivery."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Vanessa Tran"
+        ],
+        [
+          "span",
+          "Property owner · Single-family home, East Vancouver"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Lethbridge"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "Nine miles of high-tensile + page-wire perimeter, plus a solar energizer for the rotational paddocks. The bulk-pallet pricing came in 22% under the local co-op and they handled the truck-and-trailer drop to the section line. Hardware was in spec — galvanized class 3, not the imported class 1 the box stores push."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Lyle McGregor"
+        ],
+        [
+          "span",
+          "Ranch owner · 1,400 head cow-calf operation, southeast Alberta"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Calgary"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "We RFP'd 12 schoolyard perimeter replacements in 2025 — 6-foot chain-link with vinyl coating in CBE green. Fenced.ca's CCDC-2 submission was the cleanest of seven we received, and they sequenced installs across summer break without missing a single first-day-of-school date. Their installer was on the WCB Alberta certified-contractor list, which our procurement requires."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Karen Sutherland"
+        ],
+        [
+          "span",
+          "Facilities Director · Calgary Board of Education — 12 elementary schoolyards"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "12 Trust CTA",
+      "blocks": [
+        [
+          "p",
+          "Trusted by"
+        ],
+        [
+          "span",
+          "Stelco"
+        ],
+        [
+          "span",
+          "Algoma"
+        ],
+        [
+          "span",
+          "Rio Tinto"
+        ],
+        [
+          "span",
+          "PCL"
+        ],
+        [
+          "span",
+          "EllisDon"
+        ],
+        [
+          "span",
+          "Saputo"
+        ],
+        [
+          "span",
+          "Maple Reinders"
+        ],
+        [
+          "span",
+          "Cargill"
+        ],
+        [
+          "h3",
+          "Quote in 24h"
+        ],
+        [
+          "p",
+          "From spec sheet, site photo, or napkin sketch."
+        ],
+        [
+          "h3",
+          "Ships nationally"
+        ],
+        [
+          "p",
+          "Every postal code in Canada. Most SKUs in two weeks."
+        ],
+        [
+          "h3",
+          "Engineered for climate"
+        ],
+        [
+          "p",
+          "Frost-rated footings, salt-air coatings, snow-load posts — spec'd by region."
+        ],
+        [
+          "p",
+          "Ready when you are"
+        ],
+        [
+          "h2",
+          "Tell us what you're fencing. We'll quote it by tomorrow."
+        ],
+        [
+          "button",
+          "Request a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555 — Mon–Fri, 7am–7pm Eastern."
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Browse all fences"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Continue →"
+    },
+    {
+      "area": "main",
+      "href": "#hero-next",
+      "text": "Scroll",
+      "aria-label": "Scroll"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-link"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought iron"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Explore chain-link →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood fence →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl fence →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wrought-iron",
+      "text": "Iron fence →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool fence →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/farm",
+      "text": "Farm fencing →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/security",
+      "text": "Security fence →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary fence →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/gabion",
+      "text": "Gabion baskets →"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fcanada-map.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcanada-map.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcanada-map.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Get a quote →",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "button",
+      "text": "Supply only",
+      "area": "main",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Rental",
+      "area": "main",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Request a quote →",
+      "area": "main",
+      "attrs": {}
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Scroll"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Featured fence types"
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [
+    {
+      "city": "Toronto",
+      "quote": "“We needed 800 linear feet of 8-foot hoarding panels on a 14-month tower job. Fenced.ca delivered the first 200 panels in 48 hours, swapped damaged units same-day twice during the build, and consolidated the whole rental into a single NET-30 monthly invoice. No other supplier would touch the swap-on-damage clause.”",
+      "name": "Daniel Rousseau",
+      "role": "Project Superintendent · EllisDon — downtown Toronto residential tower",
+      "rating": "5 out of 5"
+    },
+    {
+      "city": "Vancouver",
+      "quote": "“Cedar privacy fence, 80 linear feet, sloped lot. The Fenced.ca crew showed up at 7:30 AM Monday and was done by Thursday at noon — including hauling away the 30-year-old fence they replaced. Quote was within $200 of final invoice and they pre-stained the boards in our chosen colour before delivery.”",
+      "name": "Vanessa Tran",
+      "role": "Property owner · Single-family home, East Vancouver",
+      "rating": "5 out of 5"
+    },
+    {
+      "city": "Lethbridge",
+      "quote": "“Nine miles of high-tensile + page-wire perimeter, plus a solar energizer for the rotational paddocks. The bulk-pallet pricing came in 22% under the local co-op and they handled the truck-and-trailer drop to the section line. Hardware was in spec — galvanized class 3, not the imported class 1 the box stores push.”",
+      "name": "Lyle McGregor",
+      "role": "Ranch owner · 1,400 head cow-calf operation, southeast Alberta",
+      "rating": "5 out of 5"
+    },
+    {
+      "city": "Calgary",
+      "quote": "“We RFP'd 12 schoolyard perimeter replacements in 2025 — 6-foot chain-link with vinyl coating in CBE green. Fenced.ca's CCDC-2 submission was the cleanest of seven we received, and they sequenced installs across summer break without missing a single first-day-of-school date. Their installer was on the WCB Alberta certified-contractor list, which our procurement requires.”",
+      "name": "Karen Sutherland",
+      "role": "Facilities Director · Calgary Board of Education — 12 elementary schoolyards",
+      "rating": "5 out of 5"
+    }
+  ],
+  "keyPoints": []
+}

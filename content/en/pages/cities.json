@@ -1,0 +1,2308 @@
+{
+  "url": "https://fenced.ca/cities",
+  "path": "/cities",
+  "lang": "en",
+  "template": "city-directory",
+  "original": "site/cities/index.html",
+  "originalSHA256": "f772318e91e89b4ba2e7cde4179734dae97c53e76164663e0c381019ce7aed9e",
+  "seo": {
+    "title": "Cities — Fenced.ca serves 48 Canadian cities",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence supply, rental and installation in 48 Canadian cities across 10 provinces. Frost-rated engineering, pool-fence compliance, 24-hour quote."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Cities — Fenced.ca serves 48 Canadian cities"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence supply, rental and installation in 48 Canadian cities across 10 provinces. Frost-rated engineering, pool-fence compliance, 24-hour quote."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/cities"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Cities — Fenced.ca serves 48 Canadian cities"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence supply, rental and installation in 48 Canadian cities across 10 provinces. Frost-rated engineering, pool-fence compliance, 24-hour quote."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/cities"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/cities",
+      "fr-CA": "https://fenced.ca/fr/villes",
+      "x-default": "https://fenced.ca/cities"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/cities"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/cities"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/villes"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/cities"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/cities/page-f307d0bdd58480fb.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Forty-eight cities. Ten provinces.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "TorontoON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "OttawaON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "MississaugaON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BramptonON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "HamiltonON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LondonON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "KitchenerON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WindsorON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "OshawaON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SudburyON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Thunder BayON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CambridgeON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BarrieON",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "MontrealQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec CityQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LavalQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "GatineauQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LongueuilQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SherbrookeQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Trois-RivièresQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SaguenayQC",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "VancouverBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SurreyBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BurnabyBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "VictoriaBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "KelownaBC",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Alberta",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CalgaryAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "EdmontonAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Red DeerAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LethbridgeAB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SaskatoonSK",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "ReginaSK",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prince AlbertSK",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WinnipegMB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BrandonMB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "ThompsonMB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Nova Scotia",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "HalifaxNS",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SydneyNS",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "TruroNS",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "MonctonNB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Saint JohnNB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "FrederictonNB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Newfoundland and Labrador",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "St. John'sNL",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Corner BrookNL",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Prince Edward Island",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CharlottetownPE",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Yukon",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WhitehorseYT",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Northwest Territories",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "YellowknifeNT",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Nunavut",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "IqaluitNU",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Cities",
+              "item": "https://fenced.ca/cities",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Cities"
+        ],
+        [
+          "h1",
+          "Forty-eight cities. Ten provinces."
+        ],
+        [
+          "p",
+          "Frost-rated post footings, climate-graded finishes, provincial pool-fence compliance — every city page carries the local engineering signal."
+        ],
+        [
+          "p",
+          "★ 48 cities"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Ontario"
+        ],
+        [
+          "h3",
+          "TorontoON"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 2794k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "OttawaON"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 1017k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "MississaugaON"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 718k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "BramptonON"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 656k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "HamiltonON"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 569k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "LondonON"
+        ],
+        [
+          "p",
+          "Frost depth 130 cm · pop. 422k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "KitchenerON"
+        ],
+        [
+          "p",
+          "Frost depth 130 cm · pop. 257k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "WindsorON"
+        ],
+        [
+          "p",
+          "Frost depth 100 cm · pop. 230k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "OshawaON"
+        ],
+        [
+          "p",
+          "Frost depth 130 cm · pop. 175k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "SudburyON"
+        ],
+        [
+          "p",
+          "Frost depth 180 cm · pop. 166k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Thunder BayON"
+        ],
+        [
+          "p",
+          "Frost depth 210 cm · pop. 109k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "CambridgeON"
+        ],
+        [
+          "p",
+          "Frost depth 130 cm · pop. 138k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "BarrieON"
+        ],
+        [
+          "p",
+          "Frost depth 140 cm · pop. 150k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Quebec"
+        ],
+        [
+          "h3",
+          "MontrealQC"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 1763k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Quebec CityQC"
+        ],
+        [
+          "p",
+          "Frost depth 160 cm · pop. 549k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "LavalQC"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 438k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "GatineauQC"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 291k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "LongueuilQC"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 254k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "SherbrookeQC"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 173k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Trois-RivièresQC"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 139k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "SaguenayQC"
+        ],
+        [
+          "p",
+          "Frost depth 180 cm · pop. 146k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "British Columbia"
+        ],
+        [
+          "h3",
+          "VancouverBC"
+        ],
+        [
+          "p",
+          "Frost depth 45 cm · pop. 662k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "SurreyBC"
+        ],
+        [
+          "p",
+          "Frost depth 45 cm · pop. 568k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "BurnabyBC"
+        ],
+        [
+          "p",
+          "Frost depth 45 cm · pop. 249k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "VictoriaBC"
+        ],
+        [
+          "p",
+          "Frost depth 30 cm · pop. 92k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "KelownaBC"
+        ],
+        [
+          "p",
+          "Frost depth 90 cm · pop. 145k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Alberta"
+        ],
+        [
+          "h3",
+          "CalgaryAB"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 1307k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "EdmontonAB"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 1011k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Red DeerAB"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 101k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "LethbridgeAB"
+        ],
+        [
+          "p",
+          "Frost depth 210 cm · pop. 98k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Saskatchewan"
+        ],
+        [
+          "h3",
+          "SaskatoonSK"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 266k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "ReginaSK"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 226k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Prince AlbertSK"
+        ],
+        [
+          "p",
+          "Frost depth 270 cm · pop. 38k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Manitoba"
+        ],
+        [
+          "h3",
+          "WinnipegMB"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 750k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "BrandonMB"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 51k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "ThompsonMB"
+        ],
+        [
+          "p",
+          "Frost depth 350 cm · pop. 13k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Nova Scotia"
+        ],
+        [
+          "h3",
+          "HalifaxNS"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 440k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "SydneyNS"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 30k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "TruroNS"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 13k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "New Brunswick"
+        ],
+        [
+          "h3",
+          "MonctonNB"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 79k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Saint JohnNB"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 70k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "FrederictonNB"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 63k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Newfoundland and Labrador"
+        ],
+        [
+          "h3",
+          "St. John'sNL"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 111k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Corner BrookNL"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 19k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Prince Edward Island"
+        ],
+        [
+          "h3",
+          "CharlottetownPE"
+        ],
+        [
+          "p",
+          "Frost depth 120 cm · pop. 39k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Yukon"
+        ],
+        [
+          "h3",
+          "WhitehorseYT"
+        ],
+        [
+          "p",
+          "Frost depth 300 cm · pop. 28k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Northwest Territories"
+        ],
+        [
+          "h3",
+          "YellowknifeNT"
+        ],
+        [
+          "p",
+          "Frost depth 450 cm · pop. 20k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h2",
+          "Nunavut"
+        ],
+        [
+          "h3",
+          "IqaluitNU"
+        ],
+        [
+          "p",
+          "Frost depth 600 cm · pop. 7k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON Frost depth 120 cm · pop. 2794k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON Frost depth 150 cm · pop. 1017k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON Frost depth 120 cm · pop. 718k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON Frost depth 120 cm · pop. 656k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON Frost depth 120 cm · pop. 569k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON Frost depth 130 cm · pop. 422k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/kitchener",
+      "text": "KitchenerON Frost depth 130 cm · pop. 257k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/windsor",
+      "text": "WindsorON Frost depth 100 cm · pop. 230k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/oshawa",
+      "text": "OshawaON Frost depth 130 cm · pop. 175k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/sudbury",
+      "text": "SudburyON Frost depth 180 cm · pop. 166k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/thunder-bay",
+      "text": "Thunder BayON Frost depth 210 cm · pop. 109k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/cambridge-on",
+      "text": "CambridgeON Frost depth 130 cm · pop. 138k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/barrie",
+      "text": "BarrieON Frost depth 140 cm · pop. 150k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/montreal",
+      "text": "MontrealQC Frost depth 150 cm · pop. 1763k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/quebec-city",
+      "text": "Quebec CityQC Frost depth 160 cm · pop. 549k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/laval",
+      "text": "LavalQC Frost depth 150 cm · pop. 438k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/gatineau",
+      "text": "GatineauQC Frost depth 150 cm · pop. 291k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/longueuil",
+      "text": "LongueuilQC Frost depth 150 cm · pop. 254k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/sherbrooke",
+      "text": "SherbrookeQC Frost depth 150 cm · pop. 173k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/trois-rivieres",
+      "text": "Trois-RivièresQC Frost depth 150 cm · pop. 139k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/saguenay",
+      "text": "SaguenayQC Frost depth 180 cm · pop. 146k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/vancouver",
+      "text": "VancouverBC Frost depth 45 cm · pop. 662k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/surrey",
+      "text": "SurreyBC Frost depth 45 cm · pop. 568k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/burnaby",
+      "text": "BurnabyBC Frost depth 45 cm · pop. 249k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/victoria",
+      "text": "VictoriaBC Frost depth 30 cm · pop. 92k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/kelowna",
+      "text": "KelownaBC Frost depth 90 cm · pop. 145k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/calgary",
+      "text": "CalgaryAB Frost depth 240 cm · pop. 1307k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/edmonton",
+      "text": "EdmontonAB Frost depth 240 cm · pop. 1011k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/red-deer",
+      "text": "Red DeerAB Frost depth 240 cm · pop. 101k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/lethbridge",
+      "text": "LethbridgeAB Frost depth 210 cm · pop. 98k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/saskatoon",
+      "text": "SaskatoonSK Frost depth 240 cm · pop. 266k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/regina",
+      "text": "ReginaSK Frost depth 240 cm · pop. 226k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/prince-albert",
+      "text": "Prince AlbertSK Frost depth 270 cm · pop. 38k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/winnipeg",
+      "text": "WinnipegMB Frost depth 240 cm · pop. 750k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brandon",
+      "text": "BrandonMB Frost depth 240 cm · pop. 51k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/thompson",
+      "text": "ThompsonMB Frost depth 350 cm · pop. 13k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/halifax",
+      "text": "HalifaxNS Frost depth 120 cm · pop. 440k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/sydney-ns",
+      "text": "SydneyNS Frost depth 120 cm · pop. 30k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/truro",
+      "text": "TruroNS Frost depth 120 cm · pop. 13k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/moncton",
+      "text": "MonctonNB Frost depth 150 cm · pop. 79k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/saint-john",
+      "text": "Saint JohnNB Frost depth 150 cm · pop. 70k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/fredericton",
+      "text": "FrederictonNB Frost depth 150 cm · pop. 63k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/st-johns",
+      "text": "St. John'sNL Frost depth 120 cm · pop. 111k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/corner-brook",
+      "text": "Corner BrookNL Frost depth 150 cm · pop. 19k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/charlottetown",
+      "text": "CharlottetownPE Frost depth 120 cm · pop. 39k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/whitehorse",
+      "text": "WhitehorseYT Frost depth 300 cm · pop. 28k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/yellowknife",
+      "text": "YellowknifeNT Frost depth 450 cm · pop. 20k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/iqaluit",
+      "text": "IqaluitNU Frost depth 600 cm · pop. 7k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

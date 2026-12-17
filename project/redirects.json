@@ -1,0 +1,1991 @@
+{
+  "trailingSlash": 308,
+  "paths": {
+    "/about/": [
+      308,
+      "/about"
+    ],
+    "/blog/": [
+      308,
+      "/blog"
+    ],
+    "/blog/best-fence-canadian-winter/": [
+      308,
+      "/blog/best-fence-canadian-winter"
+    ],
+    "/blog/cattle-fence-spec-canadian-ranch/": [
+      308,
+      "/blog/cattle-fence-spec-canadian-ranch"
+    ],
+    "/blog/chain-link-class-1-vs-2c-galvanized/": [
+      308,
+      "/blog/chain-link-class-1-vs-2c-galvanized"
+    ],
+    "/blog/cout-cloture-canada-2026/": [
+      308,
+      "/blog/cout-cloture-canada-2026"
+    ],
+    "/blog/exigences-permis-cloture-villes-canadiennes/": [
+      308,
+      "/blog/exigences-permis-cloture-villes-canadiennes"
+    ],
+    "/blog/fence-cost-canada-2026/": [
+      308,
+      "/blog/fence-cost-canada-2026"
+    ],
+    "/blog/fence-permit-requirements-canadian-cities/": [
+      308,
+      "/blog/fence-permit-requirements-canadian-cities"
+    ],
+    "/blog/frost-depth-fence-post-installation-canada/": [
+      308,
+      "/blog/frost-depth-fence-post-installation-canada"
+    ],
+    "/blog/gabion-retaining-wall-engineering-canada/": [
+      308,
+      "/blog/gabion-retaining-wall-engineering-canada"
+    ],
+    "/blog/guide-reglement-cloture-piscine-quebec-2025/": [
+      308,
+      "/blog/guide-reglement-cloture-piscine-quebec-2025"
+    ],
+    "/blog/ingenierie-mur-soutenement-gabion-canada/": [
+      308,
+      "/blog/ingenierie-mur-soutenement-gabion-canada"
+    ],
+    "/blog/location-vs-achat-cloture-temporaire-canada/": [
+      308,
+      "/blog/location-vs-achat-cloture-temporaire-canada"
+    ],
+    "/blog/maille-chaine-classe-1-vs-2c-galvanise/": [
+      308,
+      "/blog/maille-chaine-classe-1-vs-2c-galvanise"
+    ],
+    "/blog/meilleure-cloture-hiver-canadien/": [
+      308,
+      "/blog/meilleure-cloture-hiver-canadien"
+    ],
+    "/blog/profondeur-gel-installation-poteau-cloture-canada/": [
+      308,
+      "/blog/profondeur-gel-installation-poteau-cloture-canada"
+    ],
+    "/blog/quebec-pool-fence-regulation-2025-guide/": [
+      308,
+      "/blog/quebec-pool-fence-regulation-2025-guide"
+    ],
+    "/blog/specification-cloture-bovine-ranch-canadien/": [
+      308,
+      "/blog/specification-cloture-bovine-ranch-canadien"
+    ],
+    "/blog/temporary-fence-rental-vs-buy-canada/": [
+      308,
+      "/blog/temporary-fence-rental-vs-buy-canada"
+    ],
+    "/by-province/": [
+      308,
+      "/by-province"
+    ],
+    "/by-province/alberta/": [
+      308,
+      "/by-province/alberta"
+    ],
+    "/by-province/british-columbia/": [
+      308,
+      "/by-province/british-columbia"
+    ],
+    "/by-province/manitoba/": [
+      308,
+      "/by-province/manitoba"
+    ],
+    "/by-province/new-brunswick/": [
+      308,
+      "/by-province/new-brunswick"
+    ],
+    "/by-province/newfoundland-and-labrador/": [
+      308,
+      "/by-province/newfoundland-and-labrador"
+    ],
+    "/by-province/northwest-territories/": [
+      308,
+      "/by-province/northwest-territories"
+    ],
+    "/by-province/nova-scotia/": [
+      308,
+      "/by-province/nova-scotia"
+    ],
+    "/by-province/nunavut/": [
+      308,
+      "/by-province/nunavut"
+    ],
+    "/by-province/ontario/": [
+      308,
+      "/by-province/ontario"
+    ],
+    "/by-province/prince-edward-island/": [
+      308,
+      "/by-province/prince-edward-island"
+    ],
+    "/by-province/quebec/": [
+      308,
+      "/by-province/quebec"
+    ],
+    "/by-province/saskatchewan/": [
+      308,
+      "/by-province/saskatchewan"
+    ],
+    "/by-province/yukon/": [
+      308,
+      "/by-province/yukon"
+    ],
+    "/calgary/chain-link-fence/": [
+      308,
+      "/calgary/chain-link-fence"
+    ],
+    "/calgary/vinyl-fence/": [
+      308,
+      "/calgary/vinyl-fence"
+    ],
+    "/cities/": [
+      308,
+      "/cities"
+    ],
+    "/cities/barrie/": [
+      308,
+      "/cities/barrie"
+    ],
+    "/cities/brampton/": [
+      308,
+      "/cities/brampton"
+    ],
+    "/cities/brandon/": [
+      308,
+      "/cities/brandon"
+    ],
+    "/cities/burnaby/": [
+      308,
+      "/cities/burnaby"
+    ],
+    "/cities/calgary/": [
+      308,
+      "/cities/calgary"
+    ],
+    "/cities/cambridge-on/": [
+      308,
+      "/cities/cambridge-on"
+    ],
+    "/cities/charlottetown/": [
+      308,
+      "/cities/charlottetown"
+    ],
+    "/cities/corner-brook/": [
+      308,
+      "/cities/corner-brook"
+    ],
+    "/cities/edmonton/": [
+      308,
+      "/cities/edmonton"
+    ],
+    "/cities/fredericton/": [
+      308,
+      "/cities/fredericton"
+    ],
+    "/cities/gatineau/": [
+      308,
+      "/cities/gatineau"
+    ],
+    "/cities/halifax/": [
+      308,
+      "/cities/halifax"
+    ],
+    "/cities/hamilton/": [
+      308,
+      "/cities/hamilton"
+    ],
+    "/cities/iqaluit/": [
+      308,
+      "/cities/iqaluit"
+    ],
+    "/cities/kelowna/": [
+      308,
+      "/cities/kelowna"
+    ],
+    "/cities/kitchener/": [
+      308,
+      "/cities/kitchener"
+    ],
+    "/cities/laval/": [
+      308,
+      "/cities/laval"
+    ],
+    "/cities/lethbridge/": [
+      308,
+      "/cities/lethbridge"
+    ],
+    "/cities/london/": [
+      308,
+      "/cities/london"
+    ],
+    "/cities/longueuil/": [
+      308,
+      "/cities/longueuil"
+    ],
+    "/cities/mississauga/": [
+      308,
+      "/cities/mississauga"
+    ],
+    "/cities/moncton/": [
+      308,
+      "/cities/moncton"
+    ],
+    "/cities/montreal/": [
+      308,
+      "/cities/montreal"
+    ],
+    "/cities/oshawa/": [
+      308,
+      "/cities/oshawa"
+    ],
+    "/cities/ottawa/": [
+      308,
+      "/cities/ottawa"
+    ],
+    "/cities/prince-albert/": [
+      308,
+      "/cities/prince-albert"
+    ],
+    "/cities/quebec-city/": [
+      308,
+      "/cities/quebec-city"
+    ],
+    "/cities/red-deer/": [
+      308,
+      "/cities/red-deer"
+    ],
+    "/cities/regina/": [
+      308,
+      "/cities/regina"
+    ],
+    "/cities/saguenay/": [
+      308,
+      "/cities/saguenay"
+    ],
+    "/cities/saint-john/": [
+      308,
+      "/cities/saint-john"
+    ],
+    "/cities/saskatoon/": [
+      308,
+      "/cities/saskatoon"
+    ],
+    "/cities/sherbrooke/": [
+      308,
+      "/cities/sherbrooke"
+    ],
+    "/cities/st-johns/": [
+      308,
+      "/cities/st-johns"
+    ],
+    "/cities/sudbury/": [
+      308,
+      "/cities/sudbury"
+    ],
+    "/cities/surrey/": [
+      308,
+      "/cities/surrey"
+    ],
+    "/cities/sydney-ns/": [
+      308,
+      "/cities/sydney-ns"
+    ],
+    "/cities/thompson/": [
+      308,
+      "/cities/thompson"
+    ],
+    "/cities/thunder-bay/": [
+      308,
+      "/cities/thunder-bay"
+    ],
+    "/cities/toronto/": [
+      308,
+      "/cities/toronto"
+    ],
+    "/cities/trois-rivieres/": [
+      308,
+      "/cities/trois-rivieres"
+    ],
+    "/cities/truro/": [
+      308,
+      "/cities/truro"
+    ],
+    "/cities/vancouver/": [
+      308,
+      "/cities/vancouver"
+    ],
+    "/cities/victoria/": [
+      308,
+      "/cities/victoria"
+    ],
+    "/cities/whitehorse/": [
+      308,
+      "/cities/whitehorse"
+    ],
+    "/cities/windsor/": [
+      308,
+      "/cities/windsor"
+    ],
+    "/cities/winnipeg/": [
+      308,
+      "/cities/winnipeg"
+    ],
+    "/cities/yellowknife/": [
+      308,
+      "/cities/yellowknife"
+    ],
+    "/contact/": [
+      308,
+      "/contact"
+    ],
+    "/edmonton/chain-link-fence/": [
+      308,
+      "/edmonton/chain-link-fence"
+    ],
+    "/edmonton/vinyl-fence/": [
+      308,
+      "/edmonton/vinyl-fence"
+    ],
+    "/faq/": [
+      308,
+      "/faq"
+    ],
+    "/fences/": [
+      308,
+      "/fences"
+    ],
+    "/fences/acier/": [
+      308,
+      "/fences/acier"
+    ],
+    "/fences/acier/installation/": [
+      308,
+      "/fences/acier/installation"
+    ],
+    "/fences/acier/supply/": [
+      308,
+      "/fences/acier/supply"
+    ],
+    "/fences/agricole/": [
+      308,
+      "/fences/agricole"
+    ],
+    "/fences/agricole/installation/": [
+      308,
+      "/fences/agricole/installation"
+    ],
+    "/fences/agricole/supply/": [
+      308,
+      "/fences/agricole/supply"
+    ],
+    "/fences/aluminium/": [
+      308,
+      "/fences/aluminium"
+    ],
+    "/fences/aluminium/installation/": [
+      308,
+      "/fences/aluminium/installation"
+    ],
+    "/fences/aluminium/supply/": [
+      308,
+      "/fences/aluminium/supply"
+    ],
+    "/fences/aluminum/": [
+      308,
+      "/fences/aluminum"
+    ],
+    "/fences/aluminum/installation/": [
+      308,
+      "/fences/aluminum/installation"
+    ],
+    "/fences/aluminum/supply/": [
+      308,
+      "/fences/aluminum/supply"
+    ],
+    "/fences/bois/": [
+      308,
+      "/fences/bois"
+    ],
+    "/fences/bois/installation/": [
+      308,
+      "/fences/bois/installation"
+    ],
+    "/fences/bois/supply/": [
+      308,
+      "/fences/bois/supply"
+    ],
+    "/fences/chain-link/": [
+      308,
+      "/fences/chain-link"
+    ],
+    "/fences/chain-link/installation/": [
+      308,
+      "/fences/chain-link/installation"
+    ],
+    "/fences/chain-link/rental/": [
+      308,
+      "/fences/chain-link/rental"
+    ],
+    "/fences/chain-link/supply/": [
+      308,
+      "/fences/chain-link/supply"
+    ],
+    "/fences/chien/": [
+      308,
+      "/fences/chien"
+    ],
+    "/fences/chien/installation/": [
+      308,
+      "/fences/chien/installation"
+    ],
+    "/fences/chien/supply/": [
+      308,
+      "/fences/chien/supply"
+    ],
+    "/fences/dog/": [
+      308,
+      "/fences/dog"
+    ],
+    "/fences/dog/installation/": [
+      308,
+      "/fences/dog/installation"
+    ],
+    "/fences/dog/supply/": [
+      308,
+      "/fences/dog/supply"
+    ],
+    "/fences/driveway-gates/": [
+      308,
+      "/fences/driveway-gates"
+    ],
+    "/fences/driveway-gates/installation/": [
+      308,
+      "/fences/driveway-gates/installation"
+    ],
+    "/fences/driveway-gates/supply/": [
+      308,
+      "/fences/driveway-gates/supply"
+    ],
+    "/fences/electric/": [
+      308,
+      "/fences/electric"
+    ],
+    "/fences/electric/installation/": [
+      308,
+      "/fences/electric/installation"
+    ],
+    "/fences/electric/supply/": [
+      308,
+      "/fences/electric/supply"
+    ],
+    "/fences/electrique/": [
+      308,
+      "/fences/electrique"
+    ],
+    "/fences/electrique/installation/": [
+      308,
+      "/fences/electrique/installation"
+    ],
+    "/fences/electrique/supply/": [
+      308,
+      "/fences/electrique/supply"
+    ],
+    "/fences/farm/": [
+      308,
+      "/fences/farm"
+    ],
+    "/fences/farm/installation/": [
+      308,
+      "/fences/farm/installation"
+    ],
+    "/fences/farm/supply/": [
+      308,
+      "/fences/farm/supply"
+    ],
+    "/fences/fer-forge/": [
+      308,
+      "/fences/fer-forge"
+    ],
+    "/fences/fer-forge/installation/": [
+      308,
+      "/fences/fer-forge/installation"
+    ],
+    "/fences/fer-forge/supply/": [
+      308,
+      "/fences/fer-forge/supply"
+    ],
+    "/fences/gabion/": [
+      308,
+      "/fences/gabion"
+    ],
+    "/fences/gabion/installation/": [
+      308,
+      "/fences/gabion/installation"
+    ],
+    "/fences/gabion/supply/": [
+      308,
+      "/fences/gabion/supply"
+    ],
+    "/fences/garden/": [
+      308,
+      "/fences/garden"
+    ],
+    "/fences/garden/supply/": [
+      308,
+      "/fences/garden/supply"
+    ],
+    "/fences/intimite/": [
+      308,
+      "/fences/intimite"
+    ],
+    "/fences/intimite/installation/": [
+      308,
+      "/fences/intimite/installation"
+    ],
+    "/fences/intimite/supply/": [
+      308,
+      "/fences/intimite/supply"
+    ],
+    "/fences/jardin/": [
+      308,
+      "/fences/jardin"
+    ],
+    "/fences/jardin/supply/": [
+      308,
+      "/fences/jardin/supply"
+    ],
+    "/fences/maille-de-chaine/": [
+      308,
+      "/fences/maille-de-chaine"
+    ],
+    "/fences/maille-de-chaine/installation/": [
+      308,
+      "/fences/maille-de-chaine/installation"
+    ],
+    "/fences/maille-de-chaine/rental/": [
+      308,
+      "/fences/maille-de-chaine/rental"
+    ],
+    "/fences/maille-de-chaine/supply/": [
+      308,
+      "/fences/maille-de-chaine/supply"
+    ],
+    "/fences/neige/": [
+      308,
+      "/fences/neige"
+    ],
+    "/fences/neige/supply/": [
+      308,
+      "/fences/neige/supply"
+    ],
+    "/fences/perches-fendues/": [
+      308,
+      "/fences/perches-fendues"
+    ],
+    "/fences/perches-fendues/installation/": [
+      308,
+      "/fences/perches-fendues/installation"
+    ],
+    "/fences/perches-fendues/supply/": [
+      308,
+      "/fences/perches-fendues/supply"
+    ],
+    "/fences/picket/": [
+      308,
+      "/fences/picket"
+    ],
+    "/fences/picket/installation/": [
+      308,
+      "/fences/picket/installation"
+    ],
+    "/fences/picket/supply/": [
+      308,
+      "/fences/picket/supply"
+    ],
+    "/fences/piquet/": [
+      308,
+      "/fences/piquet"
+    ],
+    "/fences/piquet/installation/": [
+      308,
+      "/fences/piquet/installation"
+    ],
+    "/fences/piquet/supply/": [
+      308,
+      "/fences/piquet/supply"
+    ],
+    "/fences/piscine/": [
+      308,
+      "/fences/piscine"
+    ],
+    "/fences/piscine/installation/": [
+      308,
+      "/fences/piscine/installation"
+    ],
+    "/fences/piscine/supply/": [
+      308,
+      "/fences/piscine/supply"
+    ],
+    "/fences/pool-glass/": [
+      308,
+      "/fences/pool-glass"
+    ],
+    "/fences/pool-glass/installation/": [
+      308,
+      "/fences/pool-glass/installation"
+    ],
+    "/fences/pool-glass/supply/": [
+      308,
+      "/fences/pool-glass/supply"
+    ],
+    "/fences/portails-entree/": [
+      308,
+      "/fences/portails-entree"
+    ],
+    "/fences/portails-entree/installation/": [
+      308,
+      "/fences/portails-entree/installation"
+    ],
+    "/fences/portails-entree/supply/": [
+      308,
+      "/fences/portails-entree/supply"
+    ],
+    "/fences/privacy/": [
+      308,
+      "/fences/privacy"
+    ],
+    "/fences/privacy/installation/": [
+      308,
+      "/fences/privacy/installation"
+    ],
+    "/fences/privacy/supply/": [
+      308,
+      "/fences/privacy/supply"
+    ],
+    "/fences/securite/": [
+      308,
+      "/fences/securite"
+    ],
+    "/fences/securite/installation/": [
+      308,
+      "/fences/securite/installation"
+    ],
+    "/fences/securite/supply/": [
+      308,
+      "/fences/securite/supply"
+    ],
+    "/fences/security/": [
+      308,
+      "/fences/security"
+    ],
+    "/fences/security/installation/": [
+      308,
+      "/fences/security/installation"
+    ],
+    "/fences/security/supply/": [
+      308,
+      "/fences/security/supply"
+    ],
+    "/fences/silt/": [
+      308,
+      "/fences/silt"
+    ],
+    "/fences/silt/installation/": [
+      308,
+      "/fences/silt/installation"
+    ],
+    "/fences/silt/supply/": [
+      308,
+      "/fences/silt/supply"
+    ],
+    "/fences/snow/": [
+      308,
+      "/fences/snow"
+    ],
+    "/fences/snow/supply/": [
+      308,
+      "/fences/snow/supply"
+    ],
+    "/fences/split-rail/": [
+      308,
+      "/fences/split-rail"
+    ],
+    "/fences/split-rail/installation/": [
+      308,
+      "/fences/split-rail/installation"
+    ],
+    "/fences/split-rail/supply/": [
+      308,
+      "/fences/split-rail/supply"
+    ],
+    "/fences/steel/": [
+      308,
+      "/fences/steel"
+    ],
+    "/fences/steel/installation/": [
+      308,
+      "/fences/steel/installation"
+    ],
+    "/fences/steel/supply/": [
+      308,
+      "/fences/steel/supply"
+    ],
+    "/fences/temporaire/": [
+      308,
+      "/fences/temporaire"
+    ],
+    "/fences/temporaire/installation/": [
+      308,
+      "/fences/temporaire/installation"
+    ],
+    "/fences/temporaire/rental/": [
+      308,
+      "/fences/temporaire/rental"
+    ],
+    "/fences/temporaire/supply/": [
+      308,
+      "/fences/temporaire/supply"
+    ],
+    "/fences/temporary/": [
+      308,
+      "/fences/temporary"
+    ],
+    "/fences/temporary/installation/": [
+      308,
+      "/fences/temporary/installation"
+    ],
+    "/fences/temporary/rental/": [
+      308,
+      "/fences/temporary/rental"
+    ],
+    "/fences/temporary/supply/": [
+      308,
+      "/fences/temporary/supply"
+    ],
+    "/fences/vinyl/": [
+      308,
+      "/fences/vinyl"
+    ],
+    "/fences/vinyl/installation/": [
+      308,
+      "/fences/vinyl/installation"
+    ],
+    "/fences/vinyl/supply/": [
+      308,
+      "/fences/vinyl/supply"
+    ],
+    "/fences/vinyle/": [
+      308,
+      "/fences/vinyle"
+    ],
+    "/fences/vinyle/installation/": [
+      308,
+      "/fences/vinyle/installation"
+    ],
+    "/fences/vinyle/supply/": [
+      308,
+      "/fences/vinyle/supply"
+    ],
+    "/fences/wood/": [
+      308,
+      "/fences/wood"
+    ],
+    "/fences/wood/installation/": [
+      308,
+      "/fences/wood/installation"
+    ],
+    "/fences/wood/supply/": [
+      308,
+      "/fences/wood/supply"
+    ],
+    "/fences/wrought-iron/": [
+      308,
+      "/fences/wrought-iron"
+    ],
+    "/fences/wrought-iron/installation/": [
+      308,
+      "/fences/wrought-iron/installation"
+    ],
+    "/fences/wrought-iron/supply/": [
+      308,
+      "/fences/wrought-iron/supply"
+    ],
+    "/fr/": [
+      308,
+      "/fr"
+    ],
+    "/fr/a-propos/": [
+      308,
+      "/fr/a-propos"
+    ],
+    "/fr/blogue/": [
+      308,
+      "/fr/blogue"
+    ],
+    "/fr/blogue/best-fence-canadian-winter/": [
+      308,
+      "/fr/blogue/best-fence-canadian-winter"
+    ],
+    "/fr/blogue/cattle-fence-spec-canadian-ranch/": [
+      308,
+      "/fr/blogue/cattle-fence-spec-canadian-ranch"
+    ],
+    "/fr/blogue/chain-link-class-1-vs-2c-galvanized/": [
+      308,
+      "/fr/blogue/chain-link-class-1-vs-2c-galvanized"
+    ],
+    "/fr/blogue/cout-cloture-canada-2026/": [
+      308,
+      "/fr/blogue/cout-cloture-canada-2026"
+    ],
+    "/fr/blogue/exigences-permis-cloture-villes-canadiennes/": [
+      308,
+      "/fr/blogue/exigences-permis-cloture-villes-canadiennes"
+    ],
+    "/fr/blogue/fence-cost-canada-2026/": [
+      308,
+      "/fr/blogue/fence-cost-canada-2026"
+    ],
+    "/fr/blogue/fence-permit-requirements-canadian-cities/": [
+      308,
+      "/fr/blogue/fence-permit-requirements-canadian-cities"
+    ],
+    "/fr/blogue/frost-depth-fence-post-installation-canada/": [
+      308,
+      "/fr/blogue/frost-depth-fence-post-installation-canada"
+    ],
+    "/fr/blogue/gabion-retaining-wall-engineering-canada/": [
+      308,
+      "/fr/blogue/gabion-retaining-wall-engineering-canada"
+    ],
+    "/fr/blogue/guide-reglement-cloture-piscine-quebec-2025/": [
+      308,
+      "/fr/blogue/guide-reglement-cloture-piscine-quebec-2025"
+    ],
+    "/fr/blogue/ingenierie-mur-soutenement-gabion-canada/": [
+      308,
+      "/fr/blogue/ingenierie-mur-soutenement-gabion-canada"
+    ],
+    "/fr/blogue/location-vs-achat-cloture-temporaire-canada/": [
+      308,
+      "/fr/blogue/location-vs-achat-cloture-temporaire-canada"
+    ],
+    "/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise/": [
+      308,
+      "/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise"
+    ],
+    "/fr/blogue/meilleure-cloture-hiver-canadien/": [
+      308,
+      "/fr/blogue/meilleure-cloture-hiver-canadien"
+    ],
+    "/fr/blogue/profondeur-gel-installation-poteau-cloture-canada/": [
+      308,
+      "/fr/blogue/profondeur-gel-installation-poteau-cloture-canada"
+    ],
+    "/fr/blogue/quebec-pool-fence-regulation-2025-guide/": [
+      308,
+      "/fr/blogue/quebec-pool-fence-regulation-2025-guide"
+    ],
+    "/fr/blogue/specification-cloture-bovine-ranch-canadien/": [
+      308,
+      "/fr/blogue/specification-cloture-bovine-ranch-canadien"
+    ],
+    "/fr/blogue/temporary-fence-rental-vs-buy-canada/": [
+      308,
+      "/fr/blogue/temporary-fence-rental-vs-buy-canada"
+    ],
+    "/fr/calgary/cloture-maille-de-chaine/": [
+      308,
+      "/fr/calgary/cloture-maille-de-chaine"
+    ],
+    "/fr/calgary/cloture-vinyle/": [
+      308,
+      "/fr/calgary/cloture-vinyle"
+    ],
+    "/fr/clotures/": [
+      308,
+      "/fr/clotures"
+    ],
+    "/fr/clotures/acier/": [
+      308,
+      "/fr/clotures/acier"
+    ],
+    "/fr/clotures/acier/installation/": [
+      308,
+      "/fr/clotures/acier/installation"
+    ],
+    "/fr/clotures/acier/supply/": [
+      308,
+      "/fr/clotures/acier/supply"
+    ],
+    "/fr/clotures/agricole/": [
+      308,
+      "/fr/clotures/agricole"
+    ],
+    "/fr/clotures/agricole/installation/": [
+      308,
+      "/fr/clotures/agricole/installation"
+    ],
+    "/fr/clotures/agricole/supply/": [
+      308,
+      "/fr/clotures/agricole/supply"
+    ],
+    "/fr/clotures/aluminium/": [
+      308,
+      "/fr/clotures/aluminium"
+    ],
+    "/fr/clotures/aluminium/installation/": [
+      308,
+      "/fr/clotures/aluminium/installation"
+    ],
+    "/fr/clotures/aluminium/supply/": [
+      308,
+      "/fr/clotures/aluminium/supply"
+    ],
+    "/fr/clotures/aluminum/": [
+      308,
+      "/fr/clotures/aluminum"
+    ],
+    "/fr/clotures/aluminum/installation/": [
+      308,
+      "/fr/clotures/aluminum/installation"
+    ],
+    "/fr/clotures/aluminum/supply/": [
+      308,
+      "/fr/clotures/aluminum/supply"
+    ],
+    "/fr/clotures/bois/": [
+      308,
+      "/fr/clotures/bois"
+    ],
+    "/fr/clotures/bois/installation/": [
+      308,
+      "/fr/clotures/bois/installation"
+    ],
+    "/fr/clotures/bois/supply/": [
+      308,
+      "/fr/clotures/bois/supply"
+    ],
+    "/fr/clotures/chain-link/": [
+      308,
+      "/fr/clotures/chain-link"
+    ],
+    "/fr/clotures/chain-link/installation/": [
+      308,
+      "/fr/clotures/chain-link/installation"
+    ],
+    "/fr/clotures/chain-link/rental/": [
+      308,
+      "/fr/clotures/chain-link/rental"
+    ],
+    "/fr/clotures/chain-link/supply/": [
+      308,
+      "/fr/clotures/chain-link/supply"
+    ],
+    "/fr/clotures/chien/": [
+      308,
+      "/fr/clotures/chien"
+    ],
+    "/fr/clotures/chien/installation/": [
+      308,
+      "/fr/clotures/chien/installation"
+    ],
+    "/fr/clotures/chien/supply/": [
+      308,
+      "/fr/clotures/chien/supply"
+    ],
+    "/fr/clotures/dog/": [
+      308,
+      "/fr/clotures/dog"
+    ],
+    "/fr/clotures/dog/installation/": [
+      308,
+      "/fr/clotures/dog/installation"
+    ],
+    "/fr/clotures/dog/supply/": [
+      308,
+      "/fr/clotures/dog/supply"
+    ],
+    "/fr/clotures/driveway-gates/": [
+      308,
+      "/fr/clotures/driveway-gates"
+    ],
+    "/fr/clotures/driveway-gates/installation/": [
+      308,
+      "/fr/clotures/driveway-gates/installation"
+    ],
+    "/fr/clotures/driveway-gates/supply/": [
+      308,
+      "/fr/clotures/driveway-gates/supply"
+    ],
+    "/fr/clotures/electric/": [
+      308,
+      "/fr/clotures/electric"
+    ],
+    "/fr/clotures/electric/installation/": [
+      308,
+      "/fr/clotures/electric/installation"
+    ],
+    "/fr/clotures/electric/supply/": [
+      308,
+      "/fr/clotures/electric/supply"
+    ],
+    "/fr/clotures/electrique/": [
+      308,
+      "/fr/clotures/electrique"
+    ],
+    "/fr/clotures/electrique/installation/": [
+      308,
+      "/fr/clotures/electrique/installation"
+    ],
+    "/fr/clotures/electrique/supply/": [
+      308,
+      "/fr/clotures/electrique/supply"
+    ],
+    "/fr/clotures/farm/": [
+      308,
+      "/fr/clotures/farm"
+    ],
+    "/fr/clotures/farm/installation/": [
+      308,
+      "/fr/clotures/farm/installation"
+    ],
+    "/fr/clotures/farm/supply/": [
+      308,
+      "/fr/clotures/farm/supply"
+    ],
+    "/fr/clotures/fer-forge/": [
+      308,
+      "/fr/clotures/fer-forge"
+    ],
+    "/fr/clotures/fer-forge/installation/": [
+      308,
+      "/fr/clotures/fer-forge/installation"
+    ],
+    "/fr/clotures/fer-forge/supply/": [
+      308,
+      "/fr/clotures/fer-forge/supply"
+    ],
+    "/fr/clotures/gabion/": [
+      308,
+      "/fr/clotures/gabion"
+    ],
+    "/fr/clotures/gabion/installation/": [
+      308,
+      "/fr/clotures/gabion/installation"
+    ],
+    "/fr/clotures/gabion/supply/": [
+      308,
+      "/fr/clotures/gabion/supply"
+    ],
+    "/fr/clotures/garden/": [
+      308,
+      "/fr/clotures/garden"
+    ],
+    "/fr/clotures/garden/supply/": [
+      308,
+      "/fr/clotures/garden/supply"
+    ],
+    "/fr/clotures/intimite/": [
+      308,
+      "/fr/clotures/intimite"
+    ],
+    "/fr/clotures/intimite/installation/": [
+      308,
+      "/fr/clotures/intimite/installation"
+    ],
+    "/fr/clotures/intimite/supply/": [
+      308,
+      "/fr/clotures/intimite/supply"
+    ],
+    "/fr/clotures/jardin/": [
+      308,
+      "/fr/clotures/jardin"
+    ],
+    "/fr/clotures/jardin/supply/": [
+      308,
+      "/fr/clotures/jardin/supply"
+    ],
+    "/fr/clotures/maille-de-chaine/": [
+      308,
+      "/fr/clotures/maille-de-chaine"
+    ],
+    "/fr/clotures/maille-de-chaine/installation/": [
+      308,
+      "/fr/clotures/maille-de-chaine/installation"
+    ],
+    "/fr/clotures/maille-de-chaine/rental/": [
+      308,
+      "/fr/clotures/maille-de-chaine/rental"
+    ],
+    "/fr/clotures/maille-de-chaine/supply/": [
+      308,
+      "/fr/clotures/maille-de-chaine/supply"
+    ],
+    "/fr/clotures/neige/": [
+      308,
+      "/fr/clotures/neige"
+    ],
+    "/fr/clotures/neige/supply/": [
+      308,
+      "/fr/clotures/neige/supply"
+    ],
+    "/fr/clotures/perches-fendues/": [
+      308,
+      "/fr/clotures/perches-fendues"
+    ],
+    "/fr/clotures/perches-fendues/installation/": [
+      308,
+      "/fr/clotures/perches-fendues/installation"
+    ],
+    "/fr/clotures/perches-fendues/supply/": [
+      308,
+      "/fr/clotures/perches-fendues/supply"
+    ],
+    "/fr/clotures/picket/": [
+      308,
+      "/fr/clotures/picket"
+    ],
+    "/fr/clotures/picket/installation/": [
+      308,
+      "/fr/clotures/picket/installation"
+    ],
+    "/fr/clotures/picket/supply/": [
+      308,
+      "/fr/clotures/picket/supply"
+    ],
+    "/fr/clotures/piquet/": [
+      308,
+      "/fr/clotures/piquet"
+    ],
+    "/fr/clotures/piquet/installation/": [
+      308,
+      "/fr/clotures/piquet/installation"
+    ],
+    "/fr/clotures/piquet/supply/": [
+      308,
+      "/fr/clotures/piquet/supply"
+    ],
+    "/fr/clotures/piscine/": [
+      308,
+      "/fr/clotures/piscine"
+    ],
+    "/fr/clotures/piscine/installation/": [
+      308,
+      "/fr/clotures/piscine/installation"
+    ],
+    "/fr/clotures/piscine/supply/": [
+      308,
+      "/fr/clotures/piscine/supply"
+    ],
+    "/fr/clotures/pool-glass/": [
+      308,
+      "/fr/clotures/pool-glass"
+    ],
+    "/fr/clotures/pool-glass/installation/": [
+      308,
+      "/fr/clotures/pool-glass/installation"
+    ],
+    "/fr/clotures/pool-glass/supply/": [
+      308,
+      "/fr/clotures/pool-glass/supply"
+    ],
+    "/fr/clotures/portails-entree/": [
+      308,
+      "/fr/clotures/portails-entree"
+    ],
+    "/fr/clotures/portails-entree/installation/": [
+      308,
+      "/fr/clotures/portails-entree/installation"
+    ],
+    "/fr/clotures/portails-entree/supply/": [
+      308,
+      "/fr/clotures/portails-entree/supply"
+    ],
+    "/fr/clotures/privacy/": [
+      308,
+      "/fr/clotures/privacy"
+    ],
+    "/fr/clotures/privacy/installation/": [
+      308,
+      "/fr/clotures/privacy/installation"
+    ],
+    "/fr/clotures/privacy/supply/": [
+      308,
+      "/fr/clotures/privacy/supply"
+    ],
+    "/fr/clotures/securite/": [
+      308,
+      "/fr/clotures/securite"
+    ],
+    "/fr/clotures/securite/installation/": [
+      308,
+      "/fr/clotures/securite/installation"
+    ],
+    "/fr/clotures/securite/supply/": [
+      308,
+      "/fr/clotures/securite/supply"
+    ],
+    "/fr/clotures/security/": [
+      308,
+      "/fr/clotures/security"
+    ],
+    "/fr/clotures/security/installation/": [
+      308,
+      "/fr/clotures/security/installation"
+    ],
+    "/fr/clotures/security/supply/": [
+      308,
+      "/fr/clotures/security/supply"
+    ],
+    "/fr/clotures/silt/": [
+      308,
+      "/fr/clotures/silt"
+    ],
+    "/fr/clotures/silt/installation/": [
+      308,
+      "/fr/clotures/silt/installation"
+    ],
+    "/fr/clotures/silt/supply/": [
+      308,
+      "/fr/clotures/silt/supply"
+    ],
+    "/fr/clotures/snow/": [
+      308,
+      "/fr/clotures/snow"
+    ],
+    "/fr/clotures/snow/supply/": [
+      308,
+      "/fr/clotures/snow/supply"
+    ],
+    "/fr/clotures/split-rail/": [
+      308,
+      "/fr/clotures/split-rail"
+    ],
+    "/fr/clotures/split-rail/installation/": [
+      308,
+      "/fr/clotures/split-rail/installation"
+    ],
+    "/fr/clotures/split-rail/supply/": [
+      308,
+      "/fr/clotures/split-rail/supply"
+    ],
+    "/fr/clotures/steel/": [
+      308,
+      "/fr/clotures/steel"
+    ],
+    "/fr/clotures/steel/installation/": [
+      308,
+      "/fr/clotures/steel/installation"
+    ],
+    "/fr/clotures/steel/supply/": [
+      308,
+      "/fr/clotures/steel/supply"
+    ],
+    "/fr/clotures/temporaire/": [
+      308,
+      "/fr/clotures/temporaire"
+    ],
+    "/fr/clotures/temporaire/installation/": [
+      308,
+      "/fr/clotures/temporaire/installation"
+    ],
+    "/fr/clotures/temporaire/rental/": [
+      308,
+      "/fr/clotures/temporaire/rental"
+    ],
+    "/fr/clotures/temporaire/supply/": [
+      308,
+      "/fr/clotures/temporaire/supply"
+    ],
+    "/fr/clotures/temporary/": [
+      308,
+      "/fr/clotures/temporary"
+    ],
+    "/fr/clotures/temporary/installation/": [
+      308,
+      "/fr/clotures/temporary/installation"
+    ],
+    "/fr/clotures/temporary/rental/": [
+      308,
+      "/fr/clotures/temporary/rental"
+    ],
+    "/fr/clotures/temporary/supply/": [
+      308,
+      "/fr/clotures/temporary/supply"
+    ],
+    "/fr/clotures/vinyl/": [
+      308,
+      "/fr/clotures/vinyl"
+    ],
+    "/fr/clotures/vinyl/installation/": [
+      308,
+      "/fr/clotures/vinyl/installation"
+    ],
+    "/fr/clotures/vinyl/supply/": [
+      308,
+      "/fr/clotures/vinyl/supply"
+    ],
+    "/fr/clotures/vinyle/": [
+      308,
+      "/fr/clotures/vinyle"
+    ],
+    "/fr/clotures/vinyle/installation/": [
+      308,
+      "/fr/clotures/vinyle/installation"
+    ],
+    "/fr/clotures/vinyle/supply/": [
+      308,
+      "/fr/clotures/vinyle/supply"
+    ],
+    "/fr/clotures/wood/": [
+      308,
+      "/fr/clotures/wood"
+    ],
+    "/fr/clotures/wood/installation/": [
+      308,
+      "/fr/clotures/wood/installation"
+    ],
+    "/fr/clotures/wood/supply/": [
+      308,
+      "/fr/clotures/wood/supply"
+    ],
+    "/fr/clotures/wrought-iron/": [
+      308,
+      "/fr/clotures/wrought-iron"
+    ],
+    "/fr/clotures/wrought-iron/installation/": [
+      308,
+      "/fr/clotures/wrought-iron/installation"
+    ],
+    "/fr/clotures/wrought-iron/supply/": [
+      308,
+      "/fr/clotures/wrought-iron/supply"
+    ],
+    "/fr/conditions/": [
+      308,
+      "/fr/conditions"
+    ],
+    "/fr/confidentialite/": [
+      308,
+      "/fr/confidentialite"
+    ],
+    "/fr/conseils/": [
+      308,
+      "/fr/conseils"
+    ],
+    "/fr/conseils/cloture-frost-canada/": [
+      308,
+      "/fr/conseils/cloture-frost-canada"
+    ],
+    "/fr/conseils/cloture-piscine-hors-terre/": [
+      308,
+      "/fr/conseils/cloture-piscine-hors-terre"
+    ],
+    "/fr/conseils/estimateur-cout-cloture-canada/": [
+      308,
+      "/fr/conseils/estimateur-cout-cloture-canada"
+    ],
+    "/fr/conseils/garde-corps-aluminium/": [
+      308,
+      "/fr/conseils/garde-corps-aluminium"
+    ],
+    "/fr/conseils/lattes-intimite-pour-maille-de-chaine/": [
+      308,
+      "/fr/conseils/lattes-intimite-pour-maille-de-chaine"
+    ],
+    "/fr/conseils/location-cloture-temporaire-canada/": [
+      308,
+      "/fr/conseils/location-cloture-temporaire-canada"
+    ],
+    "/fr/conseils/panneaux-de-cloture/": [
+      308,
+      "/fr/conseils/panneaux-de-cloture"
+    ],
+    "/fr/conseils/planches-de-cloture/": [
+      308,
+      "/fr/conseils/planches-de-cloture"
+    ],
+    "/fr/conseils/portails-de-cour-automatiques/": [
+      308,
+      "/fr/conseils/portails-de-cour-automatiques"
+    ],
+    "/fr/conseils/prix-cloture-maille-de-chaine/": [
+      308,
+      "/fr/conseils/prix-cloture-maille-de-chaine"
+    ],
+    "/fr/conseils/reglementations-cloture-piscine-canada/": [
+      308,
+      "/fr/conseils/reglementations-cloture-piscine-canada"
+    ],
+    "/fr/conseils/reparation-poteau-cloture/": [
+      308,
+      "/fr/conseils/reparation-poteau-cloture"
+    ],
+    "/fr/edmonton/cloture-maille-de-chaine/": [
+      308,
+      "/fr/edmonton/cloture-maille-de-chaine"
+    ],
+    "/fr/edmonton/cloture-vinyle/": [
+      308,
+      "/fr/edmonton/cloture-vinyle"
+    ],
+    "/fr/faq/": [
+      308,
+      "/fr/faq"
+    ],
+    "/fr/hamilton/cloture-vinyle/": [
+      308,
+      "/fr/hamilton/cloture-vinyle"
+    ],
+    "/fr/location/": [
+      308,
+      "/fr/location"
+    ],
+    "/fr/mississauga/cloture-vinyle/": [
+      308,
+      "/fr/mississauga/cloture-vinyle"
+    ],
+    "/fr/nous-joindre/": [
+      308,
+      "/fr/nous-joindre"
+    ],
+    "/fr/ottawa/cloture-vinyle/": [
+      308,
+      "/fr/ottawa/cloture-vinyle"
+    ],
+    "/fr/par-province/": [
+      308,
+      "/fr/par-province"
+    ],
+    "/fr/par-province/alberta/": [
+      308,
+      "/fr/par-province/alberta"
+    ],
+    "/fr/par-province/british-columbia/": [
+      308,
+      "/fr/par-province/british-columbia"
+    ],
+    "/fr/par-province/manitoba/": [
+      308,
+      "/fr/par-province/manitoba"
+    ],
+    "/fr/par-province/new-brunswick/": [
+      308,
+      "/fr/par-province/new-brunswick"
+    ],
+    "/fr/par-province/newfoundland-and-labrador/": [
+      308,
+      "/fr/par-province/newfoundland-and-labrador"
+    ],
+    "/fr/par-province/northwest-territories/": [
+      308,
+      "/fr/par-province/northwest-territories"
+    ],
+    "/fr/par-province/nova-scotia/": [
+      308,
+      "/fr/par-province/nova-scotia"
+    ],
+    "/fr/par-province/nunavut/": [
+      308,
+      "/fr/par-province/nunavut"
+    ],
+    "/fr/par-province/ontario/": [
+      308,
+      "/fr/par-province/ontario"
+    ],
+    "/fr/par-province/prince-edward-island/": [
+      308,
+      "/fr/par-province/prince-edward-island"
+    ],
+    "/fr/par-province/quebec/": [
+      308,
+      "/fr/par-province/quebec"
+    ],
+    "/fr/par-province/saskatchewan/": [
+      308,
+      "/fr/par-province/saskatchewan"
+    ],
+    "/fr/par-province/yukon/": [
+      308,
+      "/fr/par-province/yukon"
+    ],
+    "/fr/regina/cloture-maille-de-chaine/": [
+      308,
+      "/fr/regina/cloture-maille-de-chaine"
+    ],
+    "/fr/regina/cloture-vinyle/": [
+      308,
+      "/fr/regina/cloture-vinyle"
+    ],
+    "/fr/saskatoon/cloture-vinyle/": [
+      308,
+      "/fr/saskatoon/cloture-vinyle"
+    ],
+    "/fr/secteurs/": [
+      308,
+      "/fr/secteurs"
+    ],
+    "/fr/secteurs/agricole/": [
+      308,
+      "/fr/secteurs/agricole"
+    ],
+    "/fr/secteurs/agricultural/": [
+      308,
+      "/fr/secteurs/agricultural"
+    ],
+    "/fr/secteurs/commercial/": [
+      308,
+      "/fr/secteurs/commercial"
+    ],
+    "/fr/secteurs/education/": [
+      308,
+      "/fr/secteurs/education"
+    ],
+    "/fr/secteurs/evenements-chantiers/": [
+      308,
+      "/fr/secteurs/evenements-chantiers"
+    ],
+    "/fr/secteurs/event-construction-ops/": [
+      308,
+      "/fr/secteurs/event-construction-ops"
+    ],
+    "/fr/secteurs/hospitality/": [
+      308,
+      "/fr/secteurs/hospitality"
+    ],
+    "/fr/secteurs/hotellerie/": [
+      308,
+      "/fr/secteurs/hotellerie"
+    ],
+    "/fr/secteurs/municipal/": [
+      308,
+      "/fr/secteurs/municipal"
+    ],
+    "/fr/secteurs/pool-owner-qc/": [
+      308,
+      "/fr/secteurs/pool-owner-qc"
+    ],
+    "/fr/secteurs/proprietaire-piscine-qc/": [
+      308,
+      "/fr/secteurs/proprietaire-piscine-qc"
+    ],
+    "/fr/secteurs/residential/": [
+      308,
+      "/fr/secteurs/residential"
+    ],
+    "/fr/secteurs/residentiel/": [
+      308,
+      "/fr/secteurs/residentiel"
+    ],
+    "/fr/soumission/": [
+      308,
+      "/fr/soumission"
+    ],
+    "/fr/surrey/panneaux-de-cloture/": [
+      308,
+      "/fr/surrey/panneaux-de-cloture"
+    ],
+    "/fr/vancouver/panneaux-de-cloture/": [
+      308,
+      "/fr/vancouver/panneaux-de-cloture"
+    ],
+    "/fr/victoria/panneaux-de-cloture/": [
+      308,
+      "/fr/victoria/panneaux-de-cloture"
+    ],
+    "/fr/villes/": [
+      308,
+      "/fr/villes"
+    ],
+    "/fr/villes/barrie/": [
+      308,
+      "/fr/villes/barrie"
+    ],
+    "/fr/villes/brampton/": [
+      308,
+      "/fr/villes/brampton"
+    ],
+    "/fr/villes/brandon/": [
+      308,
+      "/fr/villes/brandon"
+    ],
+    "/fr/villes/burnaby/": [
+      308,
+      "/fr/villes/burnaby"
+    ],
+    "/fr/villes/calgary/": [
+      308,
+      "/fr/villes/calgary"
+    ],
+    "/fr/villes/cambridge-on/": [
+      308,
+      "/fr/villes/cambridge-on"
+    ],
+    "/fr/villes/charlottetown/": [
+      308,
+      "/fr/villes/charlottetown"
+    ],
+    "/fr/villes/corner-brook/": [
+      308,
+      "/fr/villes/corner-brook"
+    ],
+    "/fr/villes/edmonton/": [
+      308,
+      "/fr/villes/edmonton"
+    ],
+    "/fr/villes/fredericton/": [
+      308,
+      "/fr/villes/fredericton"
+    ],
+    "/fr/villes/gatineau/": [
+      308,
+      "/fr/villes/gatineau"
+    ],
+    "/fr/villes/halifax/": [
+      308,
+      "/fr/villes/halifax"
+    ],
+    "/fr/villes/hamilton/": [
+      308,
+      "/fr/villes/hamilton"
+    ],
+    "/fr/villes/iqaluit/": [
+      308,
+      "/fr/villes/iqaluit"
+    ],
+    "/fr/villes/kelowna/": [
+      308,
+      "/fr/villes/kelowna"
+    ],
+    "/fr/villes/kitchener/": [
+      308,
+      "/fr/villes/kitchener"
+    ],
+    "/fr/villes/laval/": [
+      308,
+      "/fr/villes/laval"
+    ],
+    "/fr/villes/lethbridge/": [
+      308,
+      "/fr/villes/lethbridge"
+    ],
+    "/fr/villes/london/": [
+      308,
+      "/fr/villes/london"
+    ],
+    "/fr/villes/longueuil/": [
+      308,
+      "/fr/villes/longueuil"
+    ],
+    "/fr/villes/mississauga/": [
+      308,
+      "/fr/villes/mississauga"
+    ],
+    "/fr/villes/moncton/": [
+      308,
+      "/fr/villes/moncton"
+    ],
+    "/fr/villes/montreal/": [
+      308,
+      "/fr/villes/montreal"
+    ],
+    "/fr/villes/oshawa/": [
+      308,
+      "/fr/villes/oshawa"
+    ],
+    "/fr/villes/ottawa/": [
+      308,
+      "/fr/villes/ottawa"
+    ],
+    "/fr/villes/prince-albert/": [
+      308,
+      "/fr/villes/prince-albert"
+    ],
+    "/fr/villes/quebec-city/": [
+      308,
+      "/fr/villes/quebec-city"
+    ],
+    "/fr/villes/red-deer/": [
+      308,
+      "/fr/villes/red-deer"
+    ],
+    "/fr/villes/regina/": [
+      308,
+      "/fr/villes/regina"
+    ],
+    "/fr/villes/saguenay/": [
+      308,
+      "/fr/villes/saguenay"
+    ],
+    "/fr/villes/saint-john/": [
+      308,
+      "/fr/villes/saint-john"
+    ],
+    "/fr/villes/saskatoon/": [
+      308,
+      "/fr/villes/saskatoon"
+    ],
+    "/fr/villes/sherbrooke/": [
+      308,
+      "/fr/villes/sherbrooke"
+    ],
+    "/fr/villes/st-johns/": [
+      308,
+      "/fr/villes/st-johns"
+    ],
+    "/fr/villes/sudbury/": [
+      308,
+      "/fr/villes/sudbury"
+    ],
+    "/fr/villes/surrey/": [
+      308,
+      "/fr/villes/surrey"
+    ],
+    "/fr/villes/sydney-ns/": [
+      308,
+      "/fr/villes/sydney-ns"
+    ],
+    "/fr/villes/thompson/": [
+      308,
+      "/fr/villes/thompson"
+    ],
+    "/fr/villes/thunder-bay/": [
+      308,
+      "/fr/villes/thunder-bay"
+    ],
+    "/fr/villes/toronto/": [
+      308,
+      "/fr/villes/toronto"
+    ],
+    "/fr/villes/trois-rivieres/": [
+      308,
+      "/fr/villes/trois-rivieres"
+    ],
+    "/fr/villes/truro/": [
+      308,
+      "/fr/villes/truro"
+    ],
+    "/fr/villes/vancouver/": [
+      308,
+      "/fr/villes/vancouver"
+    ],
+    "/fr/villes/victoria/": [
+      308,
+      "/fr/villes/victoria"
+    ],
+    "/fr/villes/whitehorse/": [
+      308,
+      "/fr/villes/whitehorse"
+    ],
+    "/fr/villes/windsor/": [
+      308,
+      "/fr/villes/windsor"
+    ],
+    "/fr/villes/winnipeg/": [
+      308,
+      "/fr/villes/winnipeg"
+    ],
+    "/fr/villes/yellowknife/": [
+      308,
+      "/fr/villes/yellowknife"
+    ],
+    "/fr/winnipeg/cloture-maille-de-chaine/": [
+      308,
+      "/fr/winnipeg/cloture-maille-de-chaine"
+    ],
+    "/guides/": [
+      308,
+      "/guides"
+    ],
+    "/guides/above-ground-pool-fence/": [
+      308,
+      "/guides/above-ground-pool-fence"
+    ],
+    "/guides/aluminum-deck-railing/": [
+      308,
+      "/guides/aluminum-deck-railing"
+    ],
+    "/guides/automatic-driveway-gates/": [
+      308,
+      "/guides/automatic-driveway-gates"
+    ],
+    "/guides/chain-link-fence-cost/": [
+      308,
+      "/guides/chain-link-fence-cost"
+    ],
+    "/guides/fence-boards/": [
+      308,
+      "/guides/fence-boards"
+    ],
+    "/guides/fence-cost-estimator-canada/": [
+      308,
+      "/guides/fence-cost-estimator-canada"
+    ],
+    "/guides/fence-panels/": [
+      308,
+      "/guides/fence-panels"
+    ],
+    "/guides/fence-post-repair/": [
+      308,
+      "/guides/fence-post-repair"
+    ],
+    "/guides/frost-fence-canada/": [
+      308,
+      "/guides/frost-fence-canada"
+    ],
+    "/guides/pool-fence-regulations-canada/": [
+      308,
+      "/guides/pool-fence-regulations-canada"
+    ],
+    "/guides/privacy-slats-for-chain-link/": [
+      308,
+      "/guides/privacy-slats-for-chain-link"
+    ],
+    "/guides/temporary-fence-rental-canada/": [
+      308,
+      "/guides/temporary-fence-rental-canada"
+    ],
+    "/hamilton/vinyl-fence/": [
+      308,
+      "/hamilton/vinyl-fence"
+    ],
+    "/industries/": [
+      308,
+      "/industries"
+    ],
+    "/industries/agricole/": [
+      308,
+      "/industries/agricole"
+    ],
+    "/industries/agricultural/": [
+      308,
+      "/industries/agricultural"
+    ],
+    "/industries/commercial/": [
+      308,
+      "/industries/commercial"
+    ],
+    "/industries/education/": [
+      308,
+      "/industries/education"
+    ],
+    "/industries/evenements-chantiers/": [
+      308,
+      "/industries/evenements-chantiers"
+    ],
+    "/industries/event-construction-ops/": [
+      308,
+      "/industries/event-construction-ops"
+    ],
+    "/industries/hospitality/": [
+      308,
+      "/industries/hospitality"
+    ],
+    "/industries/hotellerie/": [
+      308,
+      "/industries/hotellerie"
+    ],
+    "/industries/municipal/": [
+      308,
+      "/industries/municipal"
+    ],
+    "/industries/pool-owner-qc/": [
+      308,
+      "/industries/pool-owner-qc"
+    ],
+    "/industries/proprietaire-piscine-qc/": [
+      308,
+      "/industries/proprietaire-piscine-qc"
+    ],
+    "/industries/residential/": [
+      308,
+      "/industries/residential"
+    ],
+    "/industries/residentiel/": [
+      308,
+      "/industries/residentiel"
+    ],
+    "/mississauga/vinyl-fence/": [
+      308,
+      "/mississauga/vinyl-fence"
+    ],
+    "/ottawa/vinyl-fence/": [
+      308,
+      "/ottawa/vinyl-fence"
+    ],
+    "/privacy/": [
+      308,
+      "/privacy"
+    ],
+    "/quote/": [
+      308,
+      "/quote"
+    ],
+    "/regina/chain-link-fence/": [
+      308,
+      "/regina/chain-link-fence"
+    ],
+    "/regina/vinyl-fence/": [
+      308,
+      "/regina/vinyl-fence"
+    ],
+    "/rental/": [
+      308,
+      "/rental"
+    ],
+    "/saskatoon/vinyl-fence/": [
+      308,
+      "/saskatoon/vinyl-fence"
+    ],
+    "/surrey/fence-panels/": [
+      308,
+      "/surrey/fence-panels"
+    ],
+    "/terms/": [
+      308,
+      "/terms"
+    ],
+    "/vancouver/fence-panels/": [
+      308,
+      "/vancouver/fence-panels"
+    ],
+    "/victoria/fence-panels/": [
+      308,
+      "/victoria/fence-panels"
+    ],
+    "/winnipeg/chain-link-fence/": [
+      308,
+      "/winnipeg/chain-link-fence"
+    ]
+  },
+  "hosts": {
+    "http://fenced.ca/": [
+      301,
+      "https://fenced.ca/"
+    ],
+    "http://www.fenced.ca/": [
+      301,
+      "https://www.fenced.ca/"
+    ],
+    "https://www.fenced.ca/": [
+      301,
+      "https://fenced.ca/"
+    ],
+    "https://www.fenced.ca/fences/temporary": [
+      301,
+      "https://fenced.ca/fences/temporary"
+    ],
+    "https://www.fenced.ca/fr": [
+      301,
+      "https://fenced.ca/fr"
+    ]
+  }
+}

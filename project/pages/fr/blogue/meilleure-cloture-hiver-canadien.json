@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/blogue",
+      "link_2": "Blogue",
+      "label_2": "·",
+      "label_3": "Meilleure clôture pour l'hiver canadien : 5 matériaux"
+    },
+    "city-hero": {
+      "alt_1": "Meilleure clôture pour l'hiver canadien : 5 matériaux — Fenced.ca fournisseur canadien de clôtures",
+      "srcSet_1": "/responsive/cities/yellowknife-640-q75.webp 640w, /responsive/cities/yellowknife-750-q75.webp 750w, /responsive/cities/yellowknife-828-q75.webp 828w, /responsive/cities/yellowknife-1080-q75.webp 1080w, /responsive/cities/yellowknife-1200-q75.webp 1200w, /responsive/cities/yellowknife-1920-q75.webp 1920w, /responsive/cities/yellowknife-2048-q75.webp 2048w, /responsive/cities/yellowknife-3840-q75.webp 3840w",
+      "src_1": "/responsive/cities/yellowknife-3840-q75.webp",
+      "label_1": "buyer-guide",
+      "h1_1": "Meilleure clôture pour l'hiver canadien : 5 matériaux",
+      "paragraph_1": "Quel matériau de clôture résiste mieux à −40 °C de l'hiver canadien? Vinyle, aluminium, bois, maille de chaîne, et acier — chacun a ses faiblesses hivernales. Le vinyle peut devenir cassant sous −25 °C sans grade stabilisé UV. Le bois gonfle et gauchit au gel-dégel. La maille galvanisée est le choix économique le plus solide. Voir aussi : [parcourir tous les matériaux](/fr/clotures), [guide installation gel](/fr/conseils/cloture-frost-canada), [demander un devis](/fr/soumission)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Meilleure clôture pour l'hiver canadien : 5 matériaux",
+        "description": "Quel matériau de clôture résiste mieux à −40 °C de l'hiver canadien? Vinyle, aluminium, bois, maille de chaîne, et acier — chacun a ses faiblesses hivernales. Le vinyle peut devenir cassant sous −25 °C sans grade stabilisé UV. Le bois gonfle et gauchit au gel-dégel. La maille galvanisée est le choix",
+        "url": "https://fenced.ca/fr/blogue/meilleure-cloture-hiver-canadien",
+        "datePublished": "2026-04-25",
+        "dateModified": "2026-04-25",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/blogue/meilleure-cloture-hiver-canadien",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/cities/yellowknife.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blogue",
+            "item": "https://fenced.ca/fr/blogue",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Meilleure clôture pour l'hiver canadien : 5 matériaux",
+            "item": "https://fenced.ca/fr/blogue/meilleure-cloture-hiver-canadien",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quel matériau de clôture dure le plus longtemps en hiver canadien?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le vinyle et l'aluminium sont à égalité pour la durée de vie la plus longue avec entretien minimal — les deux sont cotés pour fonctionnement à -40 °C, les deux ne sont pas affectés par le sel ou les cycles de gel-dégel. Le fer forgé est durable mais nécessite un re-revêtement périodique. Le bois en hiver dépend de l'essence : cèdre 15–25 ans, traité 10–20, pin 5–10.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "La maille de chaîne survit-elle aux hivers canadiens?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — la maille de chaîne Classe 2C galvanisée est conçue pour le froid et l'exposition au sel. Le treillis lui-même n'est pas affecté par le gel-dégel; le facteur limitant est généralement le rail inférieur et le fil de tension, qui peuvent rouiller si l'eau s'accumule. Spécifiez Classe 2C avec revêtement vinyle en zone côtière ou exposée au sel.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le pire choix pour le climat canadien?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le bambou et le bois résineux non traité. Les deux sont dimensionnés pour climats modérés et défaillent en 3–5 ans en zones 4 et plus froides à cause des fissures de gel-dégel et de l'infiltration d'humidité. Les panneaux de clôture composite sous-performent aussi leur cote de fibre-bois en hivers canadiens et devraient être évités sauf si explicitement cotés pour climat froid.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,1479 @@
+{
+  "url": "https://fenced.ca/fr/blogue/fence-permit-requirements-canadian-cities",
+  "path": "/fr/blogue/fence-permit-requirements-canadian-cities",
+  "lang": "fr",
+  "template": "article",
+  "original": "site/fr/blogue/fence-permit-requirements-canadian-cities/index.html",
+  "originalSHA256": "5b07ad3d9daf8e2cef1d4ab156875fa336813d028e528c7d0d6b6144da6cd252",
+  "seo": {
+    "title": "Exigences permis clôture villes canadiennes : par ville",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Exigences de permis de clôture par ville canadienne — Toronto, Montréal, Vancouver, Calgary, Ottawa, Edmonton, plus 18 autres. Les clôtures de cour avant sont typiquement plafonnées à 1,0-1,2 m, la cour arrière à 1,8-2,4 m. Les districts patrimoniaux de Toronto, du Plateau et de Strathcona ont une révision additionnelle. Voir aussi : parcourir les pages villes, demander un devis, autres guides."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Exigences permis clôture villes canadiennes : par ville"
+      },
+      {
+        "property": "og:description",
+        "content": "Exigences de permis de clôture par ville canadienne — Toronto, Montréal, Vancouver, Calgary, Ottawa, Edmonton, plus 18 autres. Les clôtures de cour avant sont typiquement plafonnées à 1,0-1,2 m, la cour arrière à 1,8-2,4 m. Les districts patrimoniaux de Toronto, du Plateau et de Strathcona ont une révision additionnelle. Voir aussi : parcourir les pages villes, demander un devis, autres guides."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Exigences permis clôture villes canadiennes : par ville"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Exigences de permis de clôture par ville canadienne — Toronto, Montréal, Vancouver, Calgary, Ottawa, Edmonton, plus 18 autres. Les clôtures de cour avant sont typiquement plafonnées à 1,0-1,2 m, la cour arrière à 1,8-2,4 m. Les districts patrimoniaux de Toronto, du Plateau et de Strathcona ont une révision additionnelle. Voir aussi : parcourir les pages villes, demander un devis, autres guides."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+      "en-CA": "https://fenced.ca/blog/fence-permit-requirements-canadian-cities",
+      "x-default": "https://fenced.ca/blog/fence-permit-requirements-canadian-cities"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75 3840w",
+        "imagesizes": "100vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/blog/fence-permit-requirements-canadian-cities"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/blog/fence-permit-requirements-canadian-cities"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/blogue/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Exigences permis clôture villes canadiennes : par ville",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Guides connexes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Règlement piscine Québec 2025 : guide de conformité",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Coût clôture Canada 2026 : par pied linéaire, par matériau",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Exigences permis clôture villes canadiennes : par ville",
+          "description": "Exigences de permis de clôture par ville canadienne — Toronto, Montréal, Vancouver, Calgary, Ottawa, Edmonton, plus 18 autres. Les clôtures de cour avant sont typiquement plafonnées à 1,0-1,2 m, la cour arrière à 1,8-2,4 m. Les districts patrimoniaux de Toronto, du Plateau et de Strathcona ont une r",
+          "url": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+          "datePublished": "2026-04-20",
+          "dateModified": "2026-04-20",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/images/products/wrought-iron.webp",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blogue",
+              "item": "https://fenced.ca/fr/blogue",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Exigences permis clôture villes canadiennes : par ville",
+              "item": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Faut-il un permis pour construire une clôture au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ça dépend de la ville et de la hauteur. La plupart des municipalités exemptent les clôtures résidentielles sous 1,2 m en cour avant et 1,8–2,0 m en cours latérales/arrière. Les permis sont typiquement requis pour : clôtures de piscine (exigence provinciale), clôture commerciale, dépassement de hauteur, clôtures de lot d'angle (règles de visibilité), et propriétés en district patrimonial.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quel est le coût typique d'un permis de clôture?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La plupart des villes canadiennes facturent 50–200 $ pour un permis résidentiel, 200–600 $ pour commercial. Toronto : 100 $ résidentiel, 200 $+ commercial. Vancouver : 79 $ résidentiel. Montréal : 50–110 $ selon l'arrondissement. Calgary : 115 $ minimum. Vérifiez toujours le département municipal des permis pour les taux actuels.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Que se passe-t-il si je construis sans permis?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La plupart des villes émettent des ordres d'arrêt de travaux, peuvent exiger la démolition/reconstruction au code, et imposent des pénalités (1,5–3× le coût original du permis). Pour les infractions de clôture piscine, des amendes quotidiennes et la responsabilité de divulgation au vendeur s'appliquent. Le permis réactif (demande après construction) coûte plus et offre moins de flexibilité que le permis en amont.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Blogue·"
+        ],
+        [
+          "span",
+          "Exigences permis clôture villes canadiennes : par ville"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero  has-image",
+      "blocks": [
+        [
+          "span",
+          "regulation-guide"
+        ],
+        [
+          "h1",
+          "Exigences permis clôture villes canadiennes : par ville"
+        ],
+        [
+          "p",
+          "Exigences de permis de clôture par ville canadienne — Toronto, Montréal, Vancouver, Calgary, Ottawa, Edmonton, plus 18 autres. Les clôtures de cour avant sont typiquement plafonnées à 1,0-1,2 m, la cour arrière à 1,8-2,4 m. Les districts patrimoniaux de Toronto, du Plateau et de Strathcona ont une révision additionnelle. Voir aussi : [parcourir les pages villes](/fr/villes), [demander un devis](/fr/soumission), [autres guides](/fr/conseils)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "— 460 mots"
+        ],
+        [
+          "p",
+          "Points clés"
+        ],
+        [
+          "li",
+          "La plupart des municipalités canadiennes exigent un permis pour les clôtures au-dessus de 1,8 m (6 pi) dans la cour arrière et 0,9 m (3 pi) dans la cour avant."
+        ],
+        [
+          "li",
+          "Les frais varient de 80 $ à 400 $ par projet selon la juridiction et la complexité."
+        ],
+        [
+          "li",
+          "Les clôtures de piscine sont réglementées séparément — voir guide Loi 322 Québec ou code piscine provincial."
+        ],
+        [
+          "li",
+          "Les retraits depuis la ligne de propriété varient de 0 à 600 mm selon la municipalité."
+        ],
+        [
+          "p",
+          "Toronto et le GTA (Mississauga, Brampton, Vaughan, Markham) : permis exigé au-dessus de 2,0 m. Frais 200–350 $. Retrait 0 mm depuis la ligne de propriété. Avis de 7 jours au voisin requis pour clôtures séparant deux propriétés résidentielles."
+        ],
+        [
+          "p",
+          "Montréal et le Grand Montréal : permis exigé au-dessus de 2,0 m en arrière, 1,2 m en avant. Frais 100–250 $. Loi 322 du Québec s'applique à toute piscine ≥600 mm de profondeur. Documentation bilingue obligatoire."
+        ],
+        [
+          "p",
+          "Calgary et Edmonton : permis exigé au-dessus de 2,0 m dans cour arrière, 1,2 m en avant. Frais 80–180 $. Retraits depuis ligne de propriété : 150 mm sauf entente avec voisin."
+        ],
+        [
+          "p",
+          "Vancouver et Burnaby : permis exigé au-dessus de 1,8 m. Frais 150–300 $. Restrictions de vue dans certains quartiers (visibilité au coin de rue) — Vancouver West Side et North Vancouver particulièrement strictes."
+        ],
+        [
+          "p",
+          "Ottawa : permis exigé au-dessus de 2,1 m en arrière, 1,0 m en avant. Frais 150–250 $. Inspection finale incluse dans les frais. Différences entre l'ancienne ville d'Ottawa et les anciennes municipalités fusionnées."
+        ],
+        [
+          "p",
+          "Quebec City : permis exigé au-dessus de 2,0 m. Frais 75–150 $. Restrictions patrimoniales strictes dans le Vieux-Québec — toute clôture visible depuis la rue exige approbation de la Commission de la capitale nationale du Québec."
+        ],
+        [
+          "p",
+          "Halifax : permis exigé au-dessus de 2,0 m. Frais 100–200 $. Restrictions de hauteur supplémentaires en zones inondables et de conservation côtière."
+        ],
+        [
+          "p",
+          "St. John's : permis exigé au-dessus de 1,8 m. Frais 90–180 $. Considérations de vents forts — l'inspecteur peut exiger ancrage de poteaux renforcé pour clôtures pleines >1,5 m."
+        ],
+        [
+          "p",
+          "Régina et Saskatoon : permis exigé au-dessus de 2,0 m. Frais 100–200 $. Considérations d'urgence — accès aux conduites d'eau et services publics."
+        ],
+        [
+          "p",
+          "Vérification standard avant installation : (1) Confirmer la hauteur maximale dans votre zone, (2) vérifier les retraits depuis la ligne de propriété, (3) localiser les services souterrains via Click Before You Dig (1-800-474-6886), (4) obtenir l'approbation écrite du voisin si fence partagée, (5) appliquer le permis avant de commander les matériaux. Fenced.ca gère le processus de permis pour la plupart des projets résidentiels et tous les projets commerciaux."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Faut-il un permis pour construire une clôture au Canada?+"
+        ],
+        [
+          "div",
+          "Ça dépend de la ville et de la hauteur. La plupart des municipalités exemptent les clôtures résidentielles sous 1,2 m en cour avant et 1,8–2,0 m en cours latérales/arrière. Les permis sont typiquement requis pour : clôtures de piscine (exigence provinciale), clôture commerciale, dépassement de hauteur, clôtures de lot d'angle (règles de visibilité), et propriétés en district patrimonial."
+        ],
+        [
+          "summary",
+          "Quel est le coût typique d'un permis de clôture?+"
+        ],
+        [
+          "div",
+          "La plupart des villes canadiennes facturent 50–200 $ pour un permis résidentiel, 200–600 $ pour commercial. Toronto : 100 $ résidentiel, 200 $+ commercial. Vancouver : 79 $ résidentiel. Montréal : 50–110 $ selon l'arrondissement. Calgary : 115 $ minimum. Vérifiez toujours le département municipal des permis pour les taux actuels."
+        ],
+        [
+          "summary",
+          "Que se passe-t-il si je construis sans permis?+"
+        ],
+        [
+          "div",
+          "La plupart des villes émettent des ordres d'arrêt de travaux, peuvent exiger la démolition/reconstruction au code, et imposent des pénalités (1,5–3× le coût original du permis). Pour les infractions de clôture piscine, des amendes quotidiennes et la responsabilité de divulgation au vendeur s'appliquent. Le permis réactif (demande après construction) coûte plus et offre moins de flexibilité que le permis en amont."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Guides connexes"
+        ],
+        [
+          "h3",
+          "Règlement piscine Québec 2025 : guide de conformité"
+        ],
+        [
+          "p",
+          "Guide complet du Règlement piscine 2025 du Québec : 1,2 m de hauteur min mesurée à l'extérieur, portail auto-fermant auto-verrouillant, aucune surface escaladable à 1 m, espacement piquets ≤100 mm. S'applique à toute piscine résidentielle ≥60 cm de profondeur. Fenêtre de conformité 60 jours. Voir aussi : [règlements piscine pancanadiens](/fr/conseils/reglementations-cloture-piscine-canada), [demander un devis](/fr/soumission), [parcourir clôture piscine](/fr/clotures/verre-piscine)."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Coût clôture Canada 2026 : par pied linéaire, par matériau"
+        ],
+        [
+          "p",
+          "Coût des clôtures canadiennes 4,50 $/pi (treillis agricole) à 240 $/pi (verre piscine sans cadre), installé. Le prix au pied linéaire est plus précis que par panneau car portails, poteaux d'extrémité, fondations sous le gel et démolition d'une clôture existante ne sont pas tarifés au panneau. Voir aussi : [parcourir toutes les catégories](/fr/clotures), [demander un devis](/fr/soumission), [autres guides](/fr/conseils)."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec"
+        ],
+        [
+          "p",
+          "Classe 1 (1,2 oz/pi² zinc) vs Classe 2C (2,0 oz/pi²) maille de chaîne galvanisée : durée de vie 10-15 vs 25-40 ans, délais de corrosion différents, exigences commerciales différentes. La Classe 2C est le standard commercial canadien; la Classe 1 est acceptable seulement en périmètre résidentiel. Voir aussi : [aperçu maille de chaîne](/fr/clotures/maille-de-chaine), [demander un devis](/fr/soumission), [prix maille de chaîne](/fr/conseils/prix-cloture-maille-de-chaine)."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog/exigences-permis-cloture-villes-canadiennes",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog/exigences-permis-cloture-villes-canadiennes",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue/guide-reglement-cloture-piscine-quebec-2025",
+      "text": "Règlement piscine Québec 2025 : guide de conformité Guide complet du Règlement piscine 2025 du Québec : 1,2 m de hauteur min mesurée à l'extérieur, portail auto-fermant auto-verrouillant, aucune surface escaladable à 1 m, espacement piquets ≤100 mm. S'applique à toute piscine résidentielle ≥60 cm de profondeur. Fenêtre de conformité 60 jours. Voir aussi : [règlements piscine pancanadiens](/fr/conseils/reglementations-cloture-piscine-canada), [demander un devis](/fr/soumission), [parcourir clôture piscine](/fr/clotures/verre-piscine). →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue/cout-cloture-canada-2026",
+      "text": "Coût clôture Canada 2026 : par pied linéaire, par matériau Coût des clôtures canadiennes 4,50 $/pi (treillis agricole) à 240 $/pi (verre piscine sans cadre), installé. Le prix au pied linéaire est plus précis que par panneau car portails, poteaux d'extrémité, fondations sous le gel et démolition d'une clôture existante ne sont pas tarifés au panneau. Voir aussi : [parcourir toutes les catégories](/fr/clotures), [demander un devis](/fr/soumission), [autres guides](/fr/conseils). →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise",
+      "text": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec Classe 1 (1,2 oz/pi² zinc) vs Classe 2C (2,0 oz/pi²) maille de chaîne galvanisée : durée de vie 10-15 vs 25-40 ans, délais de corrosion différents, exigences commerciales différentes. La Classe 2C est le standard commercial canadien; la Classe 1 est acceptable seulement en périmètre résidentiel. Voir aussi : [aperçu maille de chaîne](/fr/clotures/maille-de-chaine), [demander un devis](/fr/soumission), [prix maille de chaîne](/fr/conseils/prix-cloture-maille-de-chaine). →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Exigences permis clôture villes canadiennes : par ville — Fenced.ca fournisseur canadien de clôtures",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;z-index:0",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Exigences permis clôture villes canadiennes : par ville — Fenced.ca fournisseur canadien de clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Faut-il un permis pour construire une clôture au Canada?",
+      "answer": "Ça dépend de la ville et de la hauteur. La plupart des municipalités exemptent les clôtures résidentielles sous 1,2 m en cour avant et 1,8–2,0 m en cours latérales/arrière. Les permis sont typiquement requis pour : clôtures de piscine (exigence provinciale), clôture commerciale, dépassement de hauteur, clôtures de lot d'angle (règles de visibilité), et propriétés en district patrimonial.",
+      "expanded": false
+    },
+    {
+      "question": "Quel est le coût typique d'un permis de clôture?",
+      "answer": "La plupart des villes canadiennes facturent 50–200 $ pour un permis résidentiel, 200–600 $ pour commercial. Toronto : 100 $ résidentiel, 200 $+ commercial. Vancouver : 79 $ résidentiel. Montréal : 50–110 $ selon l'arrondissement. Calgary : 115 $ minimum. Vérifiez toujours le département municipal des permis pour les taux actuels.",
+      "expanded": false
+    },
+    {
+      "question": "Que se passe-t-il si je construis sans permis?",
+      "answer": "La plupart des villes émettent des ordres d'arrêt de travaux, peuvent exiger la démolition/reconstruction au code, et imposent des pénalités (1,5–3× le coût original du permis). Pour les infractions de clôture piscine, des amendes quotidiennes et la responsabilité de divulgation au vendeur s'appliquent. Le permis réactif (demande après construction) coûte plus et offre moins de flexibilité que le permis en amont.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Faut-il un permis pour construire une clôture au Canada?",
+      "answer": "Ça dépend de la ville et de la hauteur. La plupart des municipalités exemptent les clôtures résidentielles sous 1,2 m en cour avant et 1,8–2,0 m en cours latérales/arrière. Les permis sont typiquement requis pour : clôtures de piscine (exigence provinciale), clôture commerciale, dépassement de hauteur, clôtures de lot d'angle (règles de visibilité), et propriétés en district patrimonial."
+    },
+    {
+      "question": "Quel est le coût typique d'un permis de clôture?",
+      "answer": "La plupart des villes canadiennes facturent 50–200 $ pour un permis résidentiel, 200–600 $ pour commercial. Toronto : 100 $ résidentiel, 200 $+ commercial. Vancouver : 79 $ résidentiel. Montréal : 50–110 $ selon l'arrondissement. Calgary : 115 $ minimum. Vérifiez toujours le département municipal des permis pour les taux actuels."
+    },
+    {
+      "question": "Que se passe-t-il si je construis sans permis?",
+      "answer": "La plupart des villes émettent des ordres d'arrêt de travaux, peuvent exiger la démolition/reconstruction au code, et imposent des pénalités (1,5–3× le coût original du permis). Pour les infractions de clôture piscine, des amendes quotidiennes et la responsabilité de divulgation au vendeur s'appliquent. Le permis réactif (demande après construction) coûte plus et offre moins de flexibilité que le permis en amont."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

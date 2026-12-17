@@ -1,0 +1,2430 @@
+{
+  "url": "https://fenced.ca/fences/aluminium",
+  "path": "/fences/aluminium",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/aluminium/index.html",
+  "originalSHA256": "8b88d9f35a58b9d4e7b413e5054c1709b53ef38aaf3439ee2a67ce48380ad910",
+  "seo": {
+    "title": "Aluminum Fence | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Powder-coated aluminum 3'–6'. Black, bronze, white. Ornamental, pool-code, commercial. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Aluminum Fence | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Powder-coated aluminum 3'–6'. Black, bronze, white. Ornamental, pool-code, commercial. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/aluminum"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Aluminum Fence | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Powder-coated aluminum 3'–6'. Black, bronze, white. Ornamental, pool-code, commercial. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/aluminum",
+      "https://fenced.ca/fences/aluminum"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/aluminum",
+      "fr-CA": "https://fenced.ca/fr/clotures/aluminium",
+      "x-default": "https://fenced.ca/fences/aluminum"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/aluminum"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/aluminum"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/aluminum"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/aluminium"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/aluminum"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Aluminum Fence. Ornamental, no rust.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Coatings & finishes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matte black",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Bronze",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "White",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Sand / beige",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Aluminum Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does it cost to install an aluminum fence, for example 4 feet tall and 350 linear feet with two gates?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An aluminum fence in that scope — 350 linear feet of 4-foot residential-grade aluminum picket with two walk gates — typically runs $11,000 to $22,000 turnkey in Canada in 2026. Supply-only on the same scope is roughly $6,000 to $11,000. Cost breaks down as: panels at $35 to $70 per linear foot supply, posts at $45 to $90 each (frost-line dependent), walk gates at $400 to $900 each, hardware and freight 8-12% of materials, installation labour at $10 to $40 per linear foot. The two biggest variables are tier (residential vs. commercial AAMA 2604 finish) and post depth — a Calgary install with a 5-foot frost line will cost more in posts and concrete than a Toronto install on the same dimensions. We quote itemized: panels, posts, gates, hardware, freight, and install as separate lines so you see exactly what changes if you adjust scope.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How long does an aluminum fence last?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Powder-coated aluminum fence has a service life of 30 to 50 years in Canadian climates with minimal maintenance — that's the longest of any fenced material we supply outside of solid wrought-iron-on-steel. Aluminum doesn't rust (the metal forms a self-protecting oxide layer), doesn't rot, and the AAMA 2604 powder-coat finish carries a 10-year warranty against fade and chalk and typically performs for 20-25 years before any touch-up. Aluminum deck railing — same alloy, same finish system — lasts the same range. The wear items are the hinges, latches, and gate hardware on operable gates, which we recommend lubricating annually. Coastal installations (Halifax, Vancouver Island, St. John's) and road-salt-heavy roadsides may see finish chalking sooner; spec marine-grade aluminum (6005-T5 or 6063-T6 with chromate primer) for those sites.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Is aluminum fence cheaper than wood?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aluminum fence is typically 20-50% more expensive than wood at install, but cheaper across a 25-year horizon because wood needs re-staining every 3-5 years and panel replacement at year 15-20. Supply-only: pressure-treated wood board fence is $20 to $40 per linear foot, cedar board $30 to $50, aluminum picket $35 to $70. Over 25 years a $30/ft cedar fence costs roughly $30 build + $15 in stain cycles + $20 in replacement = $65/ft total. A $50/ft aluminum fence over the same 25 years is $50 + maybe $2 in hinge service = $52/ft. The aluminum break-even varies by climate — drier prairies stretch wood life, coastal Atlantic and high-precipitation BC shorten it. Choose wood for warmth and screening, aluminum for low-maintenance and a tighter long-run budget.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Is aluminum fencing a good option for Canadian homes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aluminum is one of the best fence choices for Canadian residential properties when you need ornamental appearance, low maintenance, and long service life — but it isn't a privacy material. Pros: doesn't rust through freeze-thaw, no rot, doesn't warp, powder-coat survives road salt and UV, 30-50 year service life, gates align without seasonal shimming, and the picket profile suits both heritage and modern homes. Cons: not a privacy screen (you see through it), softer than steel so a vehicle impact will dent panels, premium upfront cost vs. wood or chain-link, and dark powder-coat shades show abrasion. Strong use cases: pool enclosures (compliant with Quebec 2025 and Ontario PSWA 2015), front-yard ornamental, ravine-edge property lines, and any site where you want the fence to disappear into the landscape. Pair with privacy hedge if you need screening too.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What are the disadvantages of an aluminum fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The main disadvantages of aluminum fence are: no privacy (you see straight through the picket spacing — typically 4 inches), mechanical softness compared with steel or wrought-iron (a vehicle bump or lawn-tractor impact will dent rather than bounce), higher upfront cost than wood or chain-link, finish abrasion shows more on darker shades, and aluminum doesn't block sound. Limitations to know: it isn't suitable as a security fence by itself for high-risk sites — palisade steel or anti-climb mesh is the right call there — and the residential-grade alloys can deflect if pushed by snow load piled against a long unbraced run. The trade-off is that aluminum solves the durability and maintenance problems that wood and wrought-iron struggle with, so the choice depends on what you're optimizing for: aluminum for low-maintenance ornamental, steel for security, wood or vinyl for privacy.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Is aluminum good for deck railing in cold climates?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — aluminum is one of the top three deck-railing materials for Canadian decks, alongside powder-coated steel and glass-with-aluminum-post systems. It handles -40°C to +35°C without dimensional movement, doesn't ice-fuse like wood, the powder coat resists chloride from ice melt, and it meets the OBC, NBC, and BC Building Code 42-inch rail height and 100-mm baluster spacing requirements out of the box. Limits: avoid mounting aluminum railing directly to PT wood — the alkaline copper preservative in PT will corrode aluminum over time; use plastic or nylon isolators at the fastener interface. For commercial decks (multi-residential balconies, restaurant patios) spec AAMA 2604 powder-coat and 6005-T5 alloy at minimum; for snow-loaded mountain or Atlantic decks confirm post spacing with the manufacturer engineering tables.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Aluminum Fence",
+          "description": "Powder-coated aluminum in 3', 4', 5', 6'. Black, bronze, white. Ornamental, pool-code (self-closing gates), commercial. Rust-proof, low-maintenance.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "ornamental",
+          "url": "https://fenced.ca/fences/aluminum"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Aluminum Fence",
+          "description": "Powder-coated aluminum in 3', 4', 5', 6'. Black, bronze, white. Ornamental, pool-code (self-closing gates), commercial. Rust-proof, low-maintenance.",
+          "category": "ornamental",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/aluminum",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Aluminum Fence — Supply",
+              "url": "https://fenced.ca/fences/aluminum/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Aluminum Fence — Installation",
+              "url": "https://fenced.ca/fences/aluminum/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Aluminum Fence",
+              "item": "https://fenced.ca/fences/aluminum",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Aluminum Fence"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Fences · ornamental"
+        ],
+        [
+          "h1",
+          "Aluminum Fence. Ornamental, no rust."
+        ],
+        [
+          "p",
+          "Powder-coated aluminum in 3', 4', 5', 6'. Black, bronze, white. Ornamental, pool-code (self-closing gates), commercial. Rust-proof, low-maintenance."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Coatings & finishes"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Powder-coated aluminum is rust-proof, low-maintenance, and the second-most-popular Canadian pool-fence material after frameless glass."
+        ],
+        [
+          "li",
+          "Standard heights 3′, 4′, 5′, 6′; standard colours black, bronze, white with custom available on volume orders."
+        ],
+        [
+          "li",
+          "Pool-rated profiles include self-closing, self-latching gate hardware compliant with Quebec's 2025 regulation, Ontario pool-enclosure bylaws, and the BC Building Code."
+        ],
+        [
+          "li",
+          "Available in residential ornamental, pool-code, and commercial industrial-grade profiles."
+        ],
+        [
+          "p",
+          "Aluminum is the rust-proof ornamental. The Canadian climate — salt spray on the coasts, de-icing chemicals inland — punishes painted steel and wrought-iron in coastal and urban applications. Aluminum doesn't oxidize in any meaningful way, the powder-coat finish chemically bonds to the metal, and the material is light enough that a 6′ × 8′ panel weighs roughly 50% of the equivalent steel section. Fenced.ca supplies aluminum in three grades: residential ornamental (lighter pickets, decorative top profiles like spear or ball-cap), pool-code (matching pool-enclosure regulations with 4″-max picket spacing and 1.5 m self-latching gate hardware), and commercial industrial (heavier extrusions, anti-climb spear-tops, suited to industrial perimeter and CPTED applications)."
+        ],
+        [
+          "p",
+          "Installation: posts are pre-routed at the factory to accept rail tabs (Stryker or similar fastening system). Posts set in concrete to frost depth as with other materials. Gates use commercial-grade self-closing hinges (Magna-Latch or Tru-Close) and require careful hinge-to-post alignment for self-closing performance."
+        ],
+        [
+          "p",
+          "Pool-code compliance: Quebec's Règlement sur la sécurité des piscines résidentielles (2025 update) mandates 1.2 m enclosure height with no climbable surface within 1 m and self-closing self-latching gates. Our aluminum pool-code profile is supplied with engineering documentation referencing the regulation for inspector handoff."
+        ],
+        [
+          "p",
+          "Aluminum vs wrought iron: Aluminum gives the ornamental look of wrought iron at 40–50% lower weight and zero corrosion — no rust ever, even at coastal properties. Black powder-coated aluminum is the dominant finish (also bronze and white). Picket spacing standard 100 mm for code-compliant pool fence (Quebec Loi 322, OBC 9.10)."
+        ],
+        [
+          "p",
+          "Pool fence specifics: Self-closing self-latching gates with 180° opening and 1.5 m latch height out of toddler reach. Aluminum + glass pool combos pair structural posts with 12 mm tempered glass infill panels for unobstructed water sightlines."
+        ],
+        [
+          "p",
+          "Style families: Spear top (traditional), flat top (modern), ball cap (decorative), and ring + spear (high-end estate). Heights from 0.9 m garden to 2.4 m security. Posts pre-routed for rail-and-picket assembly — 2-bolt connections per rail for wind-load shear resistance."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Aluminum fence installed pricing: 4-foot ornamental at $45–75 LF, 6-foot privacy slat at $80–130 LF, pool fence code-compliant at $50–85 LF, commercial 2.4 m at $90–160 LF. Black powder-coat is standard; bronze and white add 10–15%. 3–5 week lead time for stocked sizes; custom heights or colours add 4–6 weeks. 20-year structural warranty, 15-year finish warranty."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "ornamental"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "finishes",
+      "blocks": [
+        [
+          "h2",
+          "Coatings & finishes"
+        ],
+        [
+          "p",
+          "BLK-MT"
+        ],
+        [
+          "h3",
+          "Matte black"
+        ],
+        [
+          "p",
+          "Default architectural finish. Powder-coated for UV stability."
+        ],
+        [
+          "p",
+          "BRZ"
+        ],
+        [
+          "h3",
+          "Bronze"
+        ],
+        [
+          "p",
+          "Warm metallic. Common for upscale residential and golf courses."
+        ],
+        [
+          "p",
+          "WHT"
+        ],
+        [
+          "h3",
+          "White"
+        ],
+        [
+          "p",
+          "Bright finish for pool perimeters and coastal installations."
+        ],
+        [
+          "p",
+          "SND"
+        ],
+        [
+          "h3",
+          "Sand / beige"
+        ],
+        [
+          "p",
+          "Neutral earth tone. Pairs with stucco and natural stone."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How aluminum fence stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "pool enclosure"
+        ],
+        [
+          "span",
+          "ornamental residential"
+        ],
+        [
+          "span",
+          "Commercial perimeter"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Aluminum Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "How much does it cost to install an aluminum fence, for example 4 feet tall and 350 linear feet with two gates?+"
+        ],
+        [
+          "p",
+          "An aluminum fence in that scope — 350 linear feet of 4-foot residential-grade aluminum picket with two walk gates — typically runs $11,000 to $22,000 turnkey in Canada in 2026. Supply-only on the same scope is roughly $6,000 to $11,000. Cost breaks down as: panels at $35 to $70 per linear foot supply, posts at $45 to $90 each (frost-line dependent), walk gates at $400 to $900 each, hardware and freight 8-12% of materials, installation labour at $10 to $40 per linear foot. The two biggest variables are tier (residential vs. commercial AAMA 2604 finish) and post depth — a Calgary install with a 5-foot frost line will cost more in posts and concrete than a Toronto install on the same dimensions. We quote itemized: panels, posts, gates, hardware, freight, and install as separate lines so you see exactly what changes if you adjust scope."
+        ],
+        [
+          "summary",
+          "How long does an aluminum fence last?+"
+        ],
+        [
+          "p",
+          "Powder-coated aluminum fence has a service life of 30 to 50 years in Canadian climates with minimal maintenance — that's the longest of any fenced material we supply outside of solid wrought-iron-on-steel. Aluminum doesn't rust (the metal forms a self-protecting oxide layer), doesn't rot, and the AAMA 2604 powder-coat finish carries a 10-year warranty against fade and chalk and typically performs for 20-25 years before any touch-up. Aluminum deck railing — same alloy, same finish system — lasts the same range. The wear items are the hinges, latches, and gate hardware on operable gates, which we recommend lubricating annually. Coastal installations (Halifax, Vancouver Island, St. John's) and road-salt-heavy roadsides may see finish chalking sooner; spec marine-grade aluminum (6005-T5 or 6063-T6 with chromate primer) for those sites."
+        ],
+        [
+          "summary",
+          "Is aluminum fence cheaper than wood?+"
+        ],
+        [
+          "p",
+          "Aluminum fence is typically 20-50% more expensive than wood at install, but cheaper across a 25-year horizon because wood needs re-staining every 3-5 years and panel replacement at year 15-20. Supply-only: pressure-treated wood board fence is $20 to $40 per linear foot, cedar board $30 to $50, aluminum picket $35 to $70. Over 25 years a $30/ft cedar fence costs roughly $30 build + $15 in stain cycles + $20 in replacement = $65/ft total. A $50/ft aluminum fence over the same 25 years is $50 + maybe $2 in hinge service = $52/ft. The aluminum break-even varies by climate — drier prairies stretch wood life, coastal Atlantic and high-precipitation BC shorten it. Choose wood for warmth and screening, aluminum for low-maintenance and a tighter long-run budget."
+        ],
+        [
+          "summary",
+          "Is aluminum fencing a good option for Canadian homes?+"
+        ],
+        [
+          "p",
+          "Aluminum is one of the best fence choices for Canadian residential properties when you need ornamental appearance, low maintenance, and long service life — but it isn't a privacy material. Pros: doesn't rust through freeze-thaw, no rot, doesn't warp, powder-coat survives road salt and UV, 30-50 year service life, gates align without seasonal shimming, and the picket profile suits both heritage and modern homes. Cons: not a privacy screen (you see through it), softer than steel so a vehicle impact will dent panels, premium upfront cost vs. wood or chain-link, and dark powder-coat shades show abrasion. Strong use cases: pool enclosures (compliant with Quebec 2025 and Ontario PSWA 2015), front-yard ornamental, ravine-edge property lines, and any site where you want the fence to disappear into the landscape. Pair with privacy hedge if you need screening too."
+        ],
+        [
+          "summary",
+          "What are the disadvantages of an aluminum fence?+"
+        ],
+        [
+          "p",
+          "The main disadvantages of aluminum fence are: no privacy (you see straight through the picket spacing — typically 4 inches), mechanical softness compared with steel or wrought-iron (a vehicle bump or lawn-tractor impact will dent rather than bounce), higher upfront cost than wood or chain-link, finish abrasion shows more on darker shades, and aluminum doesn't block sound. Limitations to know: it isn't suitable as a security fence by itself for high-risk sites — palisade steel or anti-climb mesh is the right call there — and the residential-grade alloys can deflect if pushed by snow load piled against a long unbraced run. The trade-off is that aluminum solves the durability and maintenance problems that wood and wrought-iron struggle with, so the choice depends on what you're optimizing for: aluminum for low-maintenance ornamental, steel for security, wood or vinyl for privacy."
+        ],
+        [
+          "summary",
+          "Is aluminum good for deck railing in cold climates?+"
+        ],
+        [
+          "p",
+          "Yes — aluminum is one of the top three deck-railing materials for Canadian decks, alongside powder-coated steel and glass-with-aluminum-post systems. It handles -40°C to +35°C without dimensional movement, doesn't ice-fuse like wood, the powder coat resists chloride from ice melt, and it meets the OBC, NBC, and BC Building Code 42-inch rail height and 100-mm baluster spacing requirements out of the box. Limits: avoid mounting aluminum railing directly to PT wood — the alkaline copper preservative in PT will corrode aluminum over time; use plastic or nylon isolators at the fastener interface. For commercial decks (multi-residential balconies, restaurant patios) spec AAMA 2604 powder-coat and 6005-T5 alloy at minimum; for snow-loaded mountain or Atlantic decks confirm post spacing with the manufacturer engineering tables."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote aluminum fence →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Aluminum Fence"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Aluminum Deck Railing in Canada"
+        ],
+        [
+          "li",
+          "Automatic Driveway Gates in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminum",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminum",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#finishes",
+      "text": "Coatings & finishes"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum/supply",
+      "text": "Supply Panels, rolls, pallets. Aluminum Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote aluminum fence →"
+    },
+    {
+      "area": "main",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "main",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "main",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "main",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/aluminum-deck-railing",
+      "text": "Aluminum Deck Railing in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/automatic-driveway-gates",
+      "text": "Automatic Driveway Gates in Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Aluminum Fence — supply, rental and installation by Fenced.ca across Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Aluminum Fence — supply, rental and installation by Fenced.ca across Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "ornamental"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does it cost to install an aluminum fence, for example 4 feet tall and 350 linear feet with two gates?",
+      "answer": "An aluminum fence in that scope — 350 linear feet of 4-foot residential-grade aluminum picket with two walk gates — typically runs $11,000 to $22,000 turnkey in Canada in 2026. Supply-only on the same scope is roughly $6,000 to $11,000. Cost breaks down as: panels at $35 to $70 per linear foot supply, posts at $45 to $90 each (frost-line dependent), walk gates at $400 to $900 each, hardware and freight 8-12% of materials, installation labour at $10 to $40 per linear foot. The two biggest variables are tier (residential vs. commercial AAMA 2604 finish) and post depth — a Calgary install with a 5-foot frost line will cost more in posts and concrete than a Toronto install on the same dimensions. We quote itemized: panels, posts, gates, hardware, freight, and install as separate lines so you see exactly what changes if you adjust scope.",
+      "expanded": true
+    },
+    {
+      "question": "How long does an aluminum fence last?",
+      "answer": "Powder-coated aluminum fence has a service life of 30 to 50 years in Canadian climates with minimal maintenance — that's the longest of any fenced material we supply outside of solid wrought-iron-on-steel. Aluminum doesn't rust (the metal forms a self-protecting oxide layer), doesn't rot, and the AAMA 2604 powder-coat finish carries a 10-year warranty against fade and chalk and typically performs for 20-25 years before any touch-up. Aluminum deck railing — same alloy, same finish system — lasts the same range. The wear items are the hinges, latches, and gate hardware on operable gates, which we recommend lubricating annually. Coastal installations (Halifax, Vancouver Island, St. John's) and road-salt-heavy roadsides may see finish chalking sooner; spec marine-grade aluminum (6005-T5 or 6063-T6 with chromate primer) for those sites.",
+      "expanded": false
+    },
+    {
+      "question": "Is aluminum fence cheaper than wood?",
+      "answer": "Aluminum fence is typically 20-50% more expensive than wood at install, but cheaper across a 25-year horizon because wood needs re-staining every 3-5 years and panel replacement at year 15-20. Supply-only: pressure-treated wood board fence is $20 to $40 per linear foot, cedar board $30 to $50, aluminum picket $35 to $70. Over 25 years a $30/ft cedar fence costs roughly $30 build + $15 in stain cycles + $20 in replacement = $65/ft total. A $50/ft aluminum fence over the same 25 years is $50 + maybe $2 in hinge service = $52/ft. The aluminum break-even varies by climate — drier prairies stretch wood life, coastal Atlantic and high-precipitation BC shorten it. Choose wood for warmth and screening, aluminum for low-maintenance and a tighter long-run budget.",
+      "expanded": false
+    },
+    {
+      "question": "Is aluminum fencing a good option for Canadian homes?",
+      "answer": "Aluminum is one of the best fence choices for Canadian residential properties when you need ornamental appearance, low maintenance, and long service life — but it isn't a privacy material. Pros: doesn't rust through freeze-thaw, no rot, doesn't warp, powder-coat survives road salt and UV, 30-50 year service life, gates align without seasonal shimming, and the picket profile suits both heritage and modern homes. Cons: not a privacy screen (you see through it), softer than steel so a vehicle impact will dent panels, premium upfront cost vs. wood or chain-link, and dark powder-coat shades show abrasion. Strong use cases: pool enclosures (compliant with Quebec 2025 and Ontario PSWA 2015), front-yard ornamental, ravine-edge property lines, and any site where you want the fence to disappear into the landscape. Pair with privacy hedge if you need screening too.",
+      "expanded": false
+    },
+    {
+      "question": "What are the disadvantages of an aluminum fence?",
+      "answer": "The main disadvantages of aluminum fence are: no privacy (you see straight through the picket spacing — typically 4 inches), mechanical softness compared with steel or wrought-iron (a vehicle bump or lawn-tractor impact will dent rather than bounce), higher upfront cost than wood or chain-link, finish abrasion shows more on darker shades, and aluminum doesn't block sound. Limitations to know: it isn't suitable as a security fence by itself for high-risk sites — palisade steel or anti-climb mesh is the right call there — and the residential-grade alloys can deflect if pushed by snow load piled against a long unbraced run. The trade-off is that aluminum solves the durability and maintenance problems that wood and wrought-iron struggle with, so the choice depends on what you're optimizing for: aluminum for low-maintenance ornamental, steel for security, wood or vinyl for privacy.",
+      "expanded": false
+    },
+    {
+      "question": "Is aluminum good for deck railing in cold climates?",
+      "answer": "Yes — aluminum is one of the top three deck-railing materials for Canadian decks, alongside powder-coated steel and glass-with-aluminum-post systems. It handles -40°C to +35°C without dimensional movement, doesn't ice-fuse like wood, the powder coat resists chloride from ice melt, and it meets the OBC, NBC, and BC Building Code 42-inch rail height and 100-mm baluster spacing requirements out of the box. Limits: avoid mounting aluminum railing directly to PT wood — the alkaline copper preservative in PT will corrode aluminum over time; use plastic or nylon isolators at the fastener interface. For commercial decks (multi-residential balconies, restaurant patios) spec AAMA 2604 powder-coat and 6005-T5 alloy at minimum; for snow-loaded mountain or Atlantic decks confirm post spacing with the manufacturer engineering tables.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "How much does it cost to install an aluminum fence, for example 4 feet tall and 350 linear feet with two gates?",
+      "answer": "An aluminum fence in that scope — 350 linear feet of 4-foot residential-grade aluminum picket with two walk gates — typically runs $11,000 to $22,000 turnkey in Canada in 2026. Supply-only on the same scope is roughly $6,000 to $11,000. Cost breaks down as: panels at $35 to $70 per linear foot supply, posts at $45 to $90 each (frost-line dependent), walk gates at $400 to $900 each, hardware and freight 8-12% of materials, installation labour at $10 to $40 per linear foot. The two biggest variables are tier (residential vs. commercial AAMA 2604 finish) and post depth — a Calgary install with a 5-foot frost line will cost more in posts and concrete than a Toronto install on the same dimensions. We quote itemized: panels, posts, gates, hardware, freight, and install as separate lines so you see exactly what changes if you adjust scope."
+    },
+    {
+      "question": "How long does an aluminum fence last?",
+      "answer": "Powder-coated aluminum fence has a service life of 30 to 50 years in Canadian climates with minimal maintenance — that's the longest of any fenced material we supply outside of solid wrought-iron-on-steel. Aluminum doesn't rust (the metal forms a self-protecting oxide layer), doesn't rot, and the AAMA 2604 powder-coat finish carries a 10-year warranty against fade and chalk and typically performs for 20-25 years before any touch-up. Aluminum deck railing — same alloy, same finish system — lasts the same range. The wear items are the hinges, latches, and gate hardware on operable gates, which we recommend lubricating annually. Coastal installations (Halifax, Vancouver Island, St. John's) and road-salt-heavy roadsides may see finish chalking sooner; spec marine-grade aluminum (6005-T5 or 6063-T6 with chromate primer) for those sites."
+    },
+    {
+      "question": "Is aluminum fence cheaper than wood?",
+      "answer": "Aluminum fence is typically 20-50% more expensive than wood at install, but cheaper across a 25-year horizon because wood needs re-staining every 3-5 years and panel replacement at year 15-20. Supply-only: pressure-treated wood board fence is $20 to $40 per linear foot, cedar board $30 to $50, aluminum picket $35 to $70. Over 25 years a $30/ft cedar fence costs roughly $30 build + $15 in stain cycles + $20 in replacement = $65/ft total. A $50/ft aluminum fence over the same 25 years is $50 + maybe $2 in hinge service = $52/ft. The aluminum break-even varies by climate — drier prairies stretch wood life, coastal Atlantic and high-precipitation BC shorten it. Choose wood for warmth and screening, aluminum for low-maintenance and a tighter long-run budget."
+    },
+    {
+      "question": "Is aluminum fencing a good option for Canadian homes?",
+      "answer": "Aluminum is one of the best fence choices for Canadian residential properties when you need ornamental appearance, low maintenance, and long service life — but it isn't a privacy material. Pros: doesn't rust through freeze-thaw, no rot, doesn't warp, powder-coat survives road salt and UV, 30-50 year service life, gates align without seasonal shimming, and the picket profile suits both heritage and modern homes. Cons: not a privacy screen (you see through it), softer than steel so a vehicle impact will dent panels, premium upfront cost vs. wood or chain-link, and dark powder-coat shades show abrasion. Strong use cases: pool enclosures (compliant with Quebec 2025 and Ontario PSWA 2015), front-yard ornamental, ravine-edge property lines, and any site where you want the fence to disappear into the landscape. Pair with privacy hedge if you need screening too."
+    },
+    {
+      "question": "What are the disadvantages of an aluminum fence?",
+      "answer": "The main disadvantages of aluminum fence are: no privacy (you see straight through the picket spacing — typically 4 inches), mechanical softness compared with steel or wrought-iron (a vehicle bump or lawn-tractor impact will dent rather than bounce), higher upfront cost than wood or chain-link, finish abrasion shows more on darker shades, and aluminum doesn't block sound. Limitations to know: it isn't suitable as a security fence by itself for high-risk sites — palisade steel or anti-climb mesh is the right call there — and the residential-grade alloys can deflect if pushed by snow load piled against a long unbraced run. The trade-off is that aluminum solves the durability and maintenance problems that wood and wrought-iron struggle with, so the choice depends on what you're optimizing for: aluminum for low-maintenance ornamental, steel for security, wood or vinyl for privacy."
+    },
+    {
+      "question": "Is aluminum good for deck railing in cold climates?",
+      "answer": "Yes — aluminum is one of the top three deck-railing materials for Canadian decks, alongside powder-coated steel and glass-with-aluminum-post systems. It handles -40°C to +35°C without dimensional movement, doesn't ice-fuse like wood, the powder coat resists chloride from ice melt, and it meets the OBC, NBC, and BC Building Code 42-inch rail height and 100-mm baluster spacing requirements out of the box. Limits: avoid mounting aluminum railing directly to PT wood — the alkaline copper preservative in PT will corrode aluminum over time; use plastic or nylon isolators at the fastener interface. For commercial decks (multi-residential balconies, restaurant patios) spec AAMA 2604 powder-coat and 6005-T5 alloy at minimum; for snow-loaded mountain or Atlantic decks confirm post spacing with the manufacturer engineering tables."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

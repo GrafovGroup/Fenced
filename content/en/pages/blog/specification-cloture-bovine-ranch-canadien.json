@@ -1,0 +1,1487 @@
+{
+  "url": "https://fenced.ca/blog/specification-cloture-bovine-ranch-canadien",
+  "path": "/blog/specification-cloture-bovine-ranch-canadien",
+  "lang": "en",
+  "template": "article",
+  "original": "site/blog/specification-cloture-bovine-ranch-canadien/index.html",
+  "originalSHA256": "76e77596ec8ce66ce4f0f5830e1be4e8df979d2ac6d1f52544490bf213c4aff3",
+  "seo": {
+    "title": "Cattle fence spec for Canadian ranches: 4 wire systems",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Cattle fence specification for Canadian cow-calf, feedlot, and dairy operations. Woven wire (page wire) for permanent perimeter, barbed for cross-fencing, high-tensile electric for rotational grazing, board fence for handling pens. Class 3 galvanizing is the agricultural standard — Class 1 corrodes in pasture conditions inside 5-7 years. Post spacing 8-12 feet on permanent runs; corner bracing every 660 ft of straight run. Related: browse farm fence, start a quote, more buying guides."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Cattle fence spec for Canadian ranches: 4 wire systems"
+      },
+      {
+        "property": "og:description",
+        "content": "Cattle fence specification for Canadian cow-calf, feedlot, and dairy operations. Woven wire (page wire) for permanent perimeter, barbed for cross-fencing, high-tensile electric for rotational grazing, board fence for handling pens. Class 3 galvanizing is the agricultural standard — Class 1 corrodes in pasture conditions inside 5-7 years. Post spacing 8-12 feet on permanent runs; corner bracing every 660 ft of straight run. Related: browse farm fence, start a quote, more buying guides."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Cattle fence spec for Canadian ranches: 4 wire systems"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Cattle fence specification for Canadian cow-calf, feedlot, and dairy operations. Woven wire (page wire) for permanent perimeter, barbed for cross-fencing, high-tensile electric for rotational grazing, board fence for handling pens. Class 3 galvanizing is the agricultural standard — Class 1 corrodes in pasture conditions inside 5-7 years. Post spacing 8-12 feet on permanent runs; corner bracing every 660 ft of straight run. Related: browse farm fence, start a quote, more buying guides."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+      "fr-CA": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+      "x-default": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75 3840w",
+        "imagesizes": "100vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/blog/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Cattle fence spec for Canadian ranches: 4 wire systems",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Application drives the spec",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Class 3 galvanizing is the agricultural standard",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Post spacing and corner bracing",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Volume freight economics",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Chain-link Class 1 vs Class 2C galvanized: spec guide",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fence cost in Canada 2026: per linear foot, every material",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec 2025 pool fence regulation: compliance guide",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Cattle fence spec for Canadian ranches: 4 wire systems",
+          "description": "Cattle fence specification for Canadian cow-calf, feedlot, and dairy operations. Woven wire (page wire) for permanent perimeter, barbed for cross-fencing, high-tensile electric for rotational grazing, board fence for handling pens. Class 3 galvanizing is the agricultural standard — Class 1 corrodes ",
+          "url": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+          "datePublished": "2026-04-15",
+          "dateModified": "2026-04-15",
+          "inLanguage": "en-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/images/products/farm.webp",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://fenced.ca/blog",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Cattle fence spec for Canadian ranches: 4 wire systems",
+              "item": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What's the most common cattle fence in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "4-strand barbed wire on T-posts at 16 ft centres is still the cost baseline for perimeter pasture. Modern operations increasingly switch to 6-strand high-tensile smooth wire energized to 4–6 J, which has comparable hold-pressure at lower long-term cost and less injury risk to livestock.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Is Class 1 galvanizing enough for ranch fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No — Class 1 (0.30 oz/ft² zinc) is residential-grade and shows rust within 5–8 years in livestock-contact conditions. Class 3 (0.80 oz/ft² minimum) is the agricultural standard, with 20+ years of service life under ranch conditions. Confirm Class 3 via mill-test certificate, not seller claim.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What's the right post spacing for cattle fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "16-ft (4.9 m) centres for standard cattle on flat pasture; 12-ft (3.7 m) for high-density feedlots or sloped sites. Corner and end bracing is critical regardless of spacing: H-brace (two posts plus horizontal rail and diagonal tension wire) is the universal Canadian standard.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Blog·"
+        ],
+        [
+          "span",
+          "Cattle fence spec for Canadian ranches: 4 wire systems"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero  has-image",
+      "blocks": [
+        [
+          "span",
+          "agricultural-guide"
+        ],
+        [
+          "h1",
+          "Cattle fence spec for Canadian ranches: 4 wire systems"
+        ],
+        [
+          "p",
+          "Cattle fence specification for Canadian cow-calf, feedlot, and dairy operations. Woven wire (page wire) for permanent perimeter, barbed for cross-fencing, high-tensile electric for rotational grazing, board fence for handling pens. Class 3 galvanizing is the agricultural standard — Class 1 corrodes in pasture conditions inside 5-7 years. Post spacing 8-12 feet on permanent runs; corner bracing every 660 ft of straight run. Related: [browse farm fence](/fences/farm), [start a quote](/quote), [more buying guides](/guides)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Application drives spec: cow-calf, feedlot, dairy, rotational pasture each need different fence."
+        ],
+        [
+          "li",
+          "Class 3 galvanized (0.80 oz/ft²) is the agricultural standard — 3× the coating of residential Class 1."
+        ],
+        [
+          "li",
+          "Woven wire (page wire) Class 3 is the residential cattle standard; high-tensile smooth wire 12.5-ga Class 3 is the modern energized perimeter."
+        ],
+        [
+          "li",
+          "Volume pricing: pallet vs full-truckload economics make a real difference at ranch scale."
+        ],
+        [
+          "h2",
+          "Application drives the spec"
+        ],
+        [
+          "p",
+          "Cattle fence spec depends on application. Cow-calf operations on extensive range — 4-strand barbed wire on T-posts at 16′ centres is still the cost baseline; 6-strand high-tensile smooth wire energized to 4–6 J is the modern alternative with comparable hold-pressure at lower long-term cost. Feedlots with high cattle density and constant pen pressure — woven wire (page wire 1047-6-12.5 or similar) with steel pipe top rail at 4–6′ height; corner panels often combination woven-wire-plus-cable for impact tolerance. Dairy with twice-daily handling and tight lanes — pipe-rail or cable-rail with rubber-pad treadmill flooring at gates; less about containment and more about animal flow. Rotational pasture — permanent perimeter (woven wire or high-tensile) plus portable electric interior fence (poly-wire on reel-and-stake) for daily-move strip grazing."
+        ],
+        [
+          "h2",
+          "Class 3 galvanizing is the agricultural standard"
+        ],
+        [
+          "p",
+          "Class 3 galvanizing is the agricultural standard zinc spec — 0.80 oz/ft² minimum coating weight, roughly 3× residential Class 1. Service life 20+ years with ground-contact and livestock-rub conditions. Confirm with the mill-test certificate; cheap imported wire is often Class 1 sold as agricultural."
+        ],
+        [
+          "h2",
+          "Post spacing and corner bracing"
+        ],
+        [
+          "p",
+          "Post spacing: T-posts at 16′ centres for standard cattle, 12′ for high-pressure feedlot or sloped sites. Corner and end bracing critical — H-brace (two posts with a horizontal rail and diagonal tension wire) is the universal standard; deadman anchors (buried cross-tie) work in soft soil; cable bracing for high-tensile."
+        ],
+        [
+          "h2",
+          "Volume freight economics"
+        ],
+        [
+          "p",
+          "Volume economics: a full-truckload (typically 22 pallets) of woven wire ships at roughly 50% the freight rate per LF of an LTL pallet order. For a 5,000+ LF perimeter project, freight savings on a full-truckload order frequently cover 80–100% of the volume discount on the wire itself."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "What's the most common cattle fence in Canada?+"
+        ],
+        [
+          "div",
+          "4-strand barbed wire on T-posts at 16 ft centres is still the cost baseline for perimeter pasture. Modern operations increasingly switch to 6-strand high-tensile smooth wire energized to 4–6 J, which has comparable hold-pressure at lower long-term cost and less injury risk to livestock."
+        ],
+        [
+          "summary",
+          "Is Class 1 galvanizing enough for ranch fence?+"
+        ],
+        [
+          "div",
+          "No — Class 1 (0.30 oz/ft² zinc) is residential-grade and shows rust within 5–8 years in livestock-contact conditions. Class 3 (0.80 oz/ft² minimum) is the agricultural standard, with 20+ years of service life under ranch conditions. Confirm Class 3 via mill-test certificate, not seller claim."
+        ],
+        [
+          "summary",
+          "What's the right post spacing for cattle fence?+"
+        ],
+        [
+          "div",
+          "16-ft (4.9 m) centres for standard cattle on flat pasture; 12-ft (3.7 m) for high-density feedlots or sloped sites. Corner and end bracing is critical regardless of spacing: H-brace (two posts plus horizontal rail and diagonal tension wire) is the universal Canadian standard."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Related guides"
+        ],
+        [
+          "h3",
+          "Chain-link Class 1 vs Class 2C galvanized: spec guide"
+        ],
+        [
+          "p",
+          "Class 1 (1.2 oz/ft² zinc) vs Class 2C (2.0 oz/ft²) galvanized chain-link: 10-15 year vs 25-40 year service life, different rust-onset timelines, different commercial-spec requirements. Class 2C is the Canadian commercial standard; Class 1 is acceptable on residential perimeter only. Verify the coating class with mill-test certificate at delivery, especially on commercial-spec bids and pool-fence runs. Related: [chain-link fence overview](/fences/chain-link), [start a quote](/quote), [chain-link fence cost](/guides/chain-link-fence-cost)."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Fence cost in Canada 2026: per linear foot, every material"
+        ],
+        [
+          "p",
+          "Canadian fence cost ranges $4.50/ft (farm woven-wire) to $240/ft (frameless glass pool), installed. Per-linear-foot pricing is more honest than per-panel because gates, end-posts, footings to frost depth, and existing-fence removal aren't panel-priced. Regional variation matters — Atlantic salt-spray, prairie frost, BC mild climate, and Quebec pool regulation all shift pricing. Related: [browse all fence categories](/fences), [start a quote](/quote), [more buying guides](/guides)."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Quebec 2025 pool fence regulation: compliance guide"
+        ],
+        [
+          "p",
+          "Complete guide to Quebec's 2025 pool fence regulation: 1.2 m minimum height measured outside, self-closing self-latching gate, no climbable surface within 1 m, picket spacing ≤100 mm. Applies to every residential pool ≥60 cm depth. Compliance window is 60 days from installation. Frameless glass and aluminum picket are the compliant material defaults. Related: [pool fence regulations across Canada](/guides/pool-fence-regulations-canada), [start a quote](/quote), [browse pool fence](/fences/pool-glass)."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue/cattle-fence-spec-canadian-ranch",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue/cattle-fence-spec-canadian-ranch",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "main",
+      "href": "/blog/chain-link-class-1-vs-2c-galvanized",
+      "text": "Chain-link Class 1 vs Class 2C galvanized: spec guide Class 1 (1.2 oz/ft² zinc) vs Class 2C (2.0 oz/ft²) galvanized chain-link: 10-15 year vs 25-40 year service life, different rust-onset timelines, different commercial-spec requirements. Class 2C is the Canadian commercial standard; Class 1 is acceptable on residential perimeter only. Verify the coating class with mill-test certificate at delivery, especially on commercial-spec bids and pool-fence runs. Related: [chain-link fence overview](/fences/chain-link), [start a quote](/quote), [chain-link fence cost](/guides/chain-link-fence-cost). →"
+    },
+    {
+      "area": "main",
+      "href": "/blog/fence-cost-canada-2026",
+      "text": "Fence cost in Canada 2026: per linear foot, every material Canadian fence cost ranges $4.50/ft (farm woven-wire) to $240/ft (frameless glass pool), installed. Per-linear-foot pricing is more honest than per-panel because gates, end-posts, footings to frost depth, and existing-fence removal aren't panel-priced. Regional variation matters — Atlantic salt-spray, prairie frost, BC mild climate, and Quebec pool regulation all shift pricing. Related: [browse all fence categories](/fences), [start a quote](/quote), [more buying guides](/guides). →"
+    },
+    {
+      "area": "main",
+      "href": "/blog/quebec-pool-fence-regulation-2025-guide",
+      "text": "Quebec 2025 pool fence regulation: compliance guide Complete guide to Quebec's 2025 pool fence regulation: 1.2 m minimum height measured outside, self-closing self-latching gate, no climbable surface within 1 m, picket spacing ≤100 mm. Applies to every residential pool ≥60 cm depth. Compliance window is 60 days from installation. Frameless glass and aluminum picket are the compliant material defaults. Related: [pool fence regulations across Canada](/guides/pool-fence-regulations-canada), [start a quote](/quote), [browse pool fence](/fences/pool-glass). →"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Cattle fence spec for Canadian ranches: 4 wire systems — Fenced.ca Canada-wide fence supplier",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;z-index:0",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Cattle fence spec for Canadian ranches: 4 wire systems — Fenced.ca Canada-wide fence supplier"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "What's the most common cattle fence in Canada?",
+      "answer": "4-strand barbed wire on T-posts at 16 ft centres is still the cost baseline for perimeter pasture. Modern operations increasingly switch to 6-strand high-tensile smooth wire energized to 4–6 J, which has comparable hold-pressure at lower long-term cost and less injury risk to livestock.",
+      "expanded": false
+    },
+    {
+      "question": "Is Class 1 galvanizing enough for ranch fence?",
+      "answer": "No — Class 1 (0.30 oz/ft² zinc) is residential-grade and shows rust within 5–8 years in livestock-contact conditions. Class 3 (0.80 oz/ft² minimum) is the agricultural standard, with 20+ years of service life under ranch conditions. Confirm Class 3 via mill-test certificate, not seller claim.",
+      "expanded": false
+    },
+    {
+      "question": "What's the right post spacing for cattle fence?",
+      "answer": "16-ft (4.9 m) centres for standard cattle on flat pasture; 12-ft (3.7 m) for high-density feedlots or sloped sites. Corner and end bracing is critical regardless of spacing: H-brace (two posts plus horizontal rail and diagonal tension wire) is the universal Canadian standard.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What's the most common cattle fence in Canada?",
+      "answer": "4-strand barbed wire on T-posts at 16 ft centres is still the cost baseline for perimeter pasture. Modern operations increasingly switch to 6-strand high-tensile smooth wire energized to 4–6 J, which has comparable hold-pressure at lower long-term cost and less injury risk to livestock."
+    },
+    {
+      "question": "Is Class 1 galvanizing enough for ranch fence?",
+      "answer": "No — Class 1 (0.30 oz/ft² zinc) is residential-grade and shows rust within 5–8 years in livestock-contact conditions. Class 3 (0.80 oz/ft² minimum) is the agricultural standard, with 20+ years of service life under ranch conditions. Confirm Class 3 via mill-test certificate, not seller claim."
+    },
+    {
+      "question": "What's the right post spacing for cattle fence?",
+      "answer": "16-ft (4.9 m) centres for standard cattle on flat pasture; 12-ft (3.7 m) for high-density feedlots or sloped sites. Corner and end bracing is critical regardless of spacing: H-brace (two posts plus horizontal rail and diagonal tension wire) is the universal Canadian standard."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

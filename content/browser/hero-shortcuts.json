@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "chain-link",
+    "slugFr": "maille-de-chaine",
+    "en": "Chain-link",
+    "fr": "Maille de chaîne"
+  },
+  {
+    "slug": "wood",
+    "slugFr": "bois",
+    "en": "Wood",
+    "fr": "Bois"
+  },
+  {
+    "slug": "vinyl",
+    "slugFr": "vinyle",
+    "en": "Vinyl",
+    "fr": "Vinyle"
+  },
+  {
+    "slug": "aluminum",
+    "slugFr": "aluminium",
+    "en": "Aluminum",
+    "fr": "Aluminium"
+  },
+  {
+    "slug": "wrought-iron",
+    "slugFr": "fer-forge",
+    "en": "Wrought iron",
+    "fr": "Fer forgé"
+  },
+  {
+    "slug": "temporary",
+    "slugFr": "temporaire",
+    "en": "Temporary",
+    "fr": "Temporaire"
+  }
+]

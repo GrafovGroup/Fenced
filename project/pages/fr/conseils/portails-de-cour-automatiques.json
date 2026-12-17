@@ -1,0 +1,152 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/conseils",
+      "link_2": "Conseils",
+      "label_2": "·",
+      "label_3": "Portails de cour automatiques au Canada"
+    },
+    "hero": {
+      "label_1": "Guide",
+      "h1_1": "Portails de cour automatiques au Canada",
+      "paragraph_1": "Guide complet sur driveway gate pour propriétaires et entrepreneurs au Canada."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Combien coûte l'installation d'un ouvre-portail automatique?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'installation d'un ouvre-portail automatique sur un portail existant au Canada en 2026 coûte 1 800 $ à 6 500 $ clé en main, selon le type de portail, l'alimentation et les accessoires. Opérateur battant simple (la majorité des cas résidentiels) : 1 800 $ à 3 500 $. Opérateur battant double : 2 800 $ à 5 000 $. Opérateur coulissant : 3 500 $ à 6 500 $ (le rail et le chariot ajoutent du travail). Ajoutez 400 $ à 1 200 $ pour accessoires : clavier, télécommande, interphone, photo-cellules de sécurité (exigées UL 325 et CSA), boucle d'asservissement. L'alimentation 120 V est moins chère que le solaire si un circuit est à moins de 15 m.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Combien coûte l'automatisation d'un portail de cour existant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'automatisation d'un portail manuel existant au Canada en 2026 coûte typiquement 2 200 $ à 5 500 $ — incluant opérateur, contrôles, capteurs de sécurité, électricité et main-d'œuvre, en supposant que le portail, les charnières et les poteaux supportent l'opérateur. Coût caché : le portail lui-même, souvent pas conçu pour les cycles d'automatisation. Comptez 500 $ à 1 500 $ pour renforcer charnières et poteaux. Alimentation : 120 V à moins de 15 m = option économique; nouveau circuit du panneau = 400-1 000 $; solaire = 300-800 $ + batterie. Clavier et télécommande : 400-800 $.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je installer un portail de cour moi-même?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'installation DIY d'un portail manuel battant sur sol plat est réaliste avec deux aides et un week-end. Points critiques : poteaux sous la ligne de gel (1,2-2,4 m selon la ville) avec semelles de béton évasées, contreventement diagonal du portail allant du coin charnière inférieur au coin loquet supérieur (l'inverse est une erreur fréquente), dégagement au sol pour la neige (10-15 cm sud du Canada, 20-25 cm plus au nord). Pas DIY : l'automatisation. Les opérateurs doivent être installés selon UL 325 et CSA. Le branchement 120 V exige un électricien licencié dans chaque province.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Est-il moins cher de construire un portail de cour ou d'en acheter un préfabriqué?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Acheter un portail préfabriqué est moins cher que d'en construire un sur mesure dans 80 % des cas résidentiels. Un portail simple aluminium ou acier de 3,6 m en préfabriqué coûte 800 $ à 2 500 $ en fourniture; un double de 4,8 m coûte 1 400 $ à 4 500 $. Le même portail construit sur mesure — cadre en tube d'acier soudé, apprêté, peint, avec piquets et quincaillerie — revient à 2 000 $ à 6 000 $ en matériaux et atelier avant la main-d'œuvre du soudeur. Sur mesure gagne pour patrimoine, portées très larges (plus de 6 m) et portails ranch en bois.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le meilleur système d'automatisation de portail de cour?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Aucun système unique n'est le meilleur — le choix dépend du type de portail, du nombre de cycles quotidiens et des fonctions voulues. Familles d'opérateurs leaders au Canada en 2026 : LiftMaster/Chamberlain (CSA, réseau de revendeurs solide, résidentiel et commercial léger), FAAC (italien, hydraulique et électromécanique haut de gamme), Nice (italien, large gamme, bonne intégration domotique), BFT (italien, commercial lourd et communautés fermées). Tous respectent UL 325 / CSA quand installés avec photo-cellules. Demandez un devis itémisé à Fenced.ca pour le détail au pied linéaire selon votre adresse et le matériau choisi.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Combien coûte la construction d'un portail de cour sur mesure?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Construction sur mesure d'un portail de cour en fourniture : 1 200 $ à 3 500 $ pour un simple de 3,6 m en tube d'acier piquet, 2 200 $ à 5 500 $ pour un double de 4,8 m, 3 000 $ à 8 000 $ en fer forgé ornemental. Matériaux : cadre tube 2×2 ou 2×3 = 200-500 $, piquets ou panneau = 300-1 500 $, charnières et loquet = 200-600 $, apprêt et thermolaquage = 300-800 $, plus 8-16 h d'atelier de soudure à 80-130 $/h. Poteaux 400-1 200 $ chacun, sous gel, en semelles béton. Pour la majorité, le préfabriqué bat le sur mesure côté prix.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Conseils",
+            "item": "https://fenced.ca/fr/conseils",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Portails de cour automatiques au Canada",
+            "item": "https://fenced.ca/fr/conseils/portails-de-cour-automatiques",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Portails de cour automatiques au Canada",
+        "description": "Les portails de cour automatiques combinent un portail battant, coulissant ou en porte-à-faux avec un opérateur motorisé et des commandes de sécurité. Cette page couvre le choix du type de portail, la marque et le dimensionnement de l'opérateur, les exigences de code (UL 325 / CSA) et le coût d'inst",
+        "url": "https://fenced.ca/fr/conseils/portails-de-cour-automatiques",
+        "datePublished": "2026-01-01",
+        "dateModified": "2026-01-01",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/conseils/portails-de-cour-automatiques",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

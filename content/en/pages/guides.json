@@ -1,0 +1,1558 @@
+{
+  "url": "https://fenced.ca/guides",
+  "path": "/guides",
+  "lang": "en",
+  "template": "guide-directory",
+  "original": "site/guides/index.html",
+  "originalSHA256": "51002fc32cf9d80ad5078bd8dbd8e79e7d4bc8769f75f60734b265fbbe841d7d",
+  "seo": {
+    "title": "Fence buying guides — Cost, code & how-to (Canada)",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Per-foot pricing, pool code, post repair, and material guides for fence buyers across Canada. Bilingual, frost-line-aware, updated for 2026."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fence buying guides — Cost, code & how-to (Canada)"
+      },
+      {
+        "property": "og:description",
+        "content": "Per-foot pricing, pool code, post repair, and material guides for fence buyers across Canada. Bilingual, frost-line-aware, updated for 2026."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/guides"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fence buying guides — Cost, code & how-to (Canada)"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Per-foot pricing, pool code, post repair, and material guides for fence buyers across Canada. Bilingual, frost-line-aware, updated for 2026."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/guides"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/guides",
+      "fr-CA": "https://fenced.ca/fr/conseils",
+      "x-default": "https://fenced.ca/guides"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/guides"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/guides/page-1a7cb8534f18fafe.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fence buying guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What these guides cover",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How to use them",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Chain-Link Fence Cost in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pool Fence Regulations in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Privacy Slats for Chain-Link Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fence Post Repair in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Aluminum Deck Railing in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Automatic Driveway Gates in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Above-Ground Pool Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Frost Fence in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Temporary Fence Rental in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fence Cost Estimator for Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fence Panels in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fence Boards in Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Fence buying guides",
+          "url": "https://fenced.ca/guides",
+          "description": "Per-foot pricing, code, post repair, and material guides for fence buyers across Canada — frost-line aware, updated for 2026.",
+          "inLanguage": "en-CA",
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Chain-Link Fence Cost in Canada — Per-Foot Pricing",
+                "url": "https://fenced.ca/guides/chain-link-fence-cost",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Pool Fence Regulations Canada — Provincial Rules",
+                "url": "https://fenced.ca/guides/pool-fence-regulations-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Privacy slats for chain-link fence — retrofit guide",
+                "url": "https://fenced.ca/guides/privacy-slats-for-chain-link",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Fence Post Repair Canada — Leaning, Rotted, Heaved",
+                "url": "https://fenced.ca/guides/fence-post-repair",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Aluminum Deck Railing Canada — Powder-Coated",
+                "url": "https://fenced.ca/guides/aluminum-deck-railing",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Automatic driveway gates Canada — swing, slide, cantilever",
+                "url": "https://fenced.ca/guides/automatic-driveway-gates",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Above-ground pool fence Canada — deck or ground mount",
+                "url": "https://fenced.ca/guides/above-ground-pool-fence",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Frost Fence in Canada — What It Is and Where to Buy",
+                "url": "https://fenced.ca/guides/frost-fence-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Temporary fence rental Canada — site, event, crowd-control",
+                "url": "https://fenced.ca/guides/temporary-fence-rental-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Fence cost estimator Canada 2026 — by material and length",
+                "url": "https://fenced.ca/guides/fence-cost-estimator-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "name": "Fence Panels Canada — Wood, Vinyl, Metal & Composite",
+                "url": "https://fenced.ca/guides/fence-panels",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "name": "Fence Boards Canada — Cedar, Pressure-Treated, Composite",
+                "url": "https://fenced.ca/guides/fence-boards",
+                "@context": "https://schema.org"
+              }
+            ],
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://fenced.ca/guides",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Guides"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Knowledge base"
+        ],
+        [
+          "h1",
+          "Fence buying guides"
+        ],
+        [
+          "p",
+          "Per-foot pricing, code compliance, install how-to, and category-specific guides — written for Canadian climates, frost lines, and provincial regulations."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Buying a fence in Canada is a different problem at every step. Pricing is per linear foot, not per panel — and varies by material, by province, by frost line, and by whether you supply the material or pay an installer to do everything. Code compliance is fragmented: Quebec’s Loi 322 sets pool barriers; Ontario’s OBC 9.10 overlays municipal by-laws; British Columbia mixes Pool Safety Bylaw with strata regulations; Alberta and the Prairies inherit federal Class 3 galvanizing requirements for agricultural perimeter. The guides below collect what we tell buyers on the phone every week."
+        ],
+        [
+          "span",
+          "Scope"
+        ],
+        [
+          "h2",
+          "What these guides cover"
+        ],
+        [
+          "li",
+          "Pricing — per-foot ranges by material, supply vs install split, regional labour variance, and what’s NOT included in a linear-foot quote (gates, slope, removal, footings)."
+        ],
+        [
+          "li",
+          "Code & compliance — pool-fence regulations by province, municipal permit thresholds, when stamped engineering is required for gabion or retaining walls."
+        ],
+        [
+          "li",
+          "Climate & durability — Class 1 vs Class 2C vs Class 3 galvanizing, frost-depth post foundations, freeze-thaw cycle ratings, salt and UV exposure."
+        ],
+        [
+          "li",
+          "Buyer how-to — retrofitting privacy slats onto an existing chain-link, deck-mount vs ground-mount pool fence, automatic driveway gate selection, fence post repair without replacement."
+        ],
+        [
+          "span",
+          "Usage"
+        ],
+        [
+          "h2",
+          "How to use them"
+        ],
+        [
+          "p",
+          "Each guide is bilingual (English + French) and reflects 2026 Canadian market rates, current provincial regulations, and the climate data we use ourselves when speccing fence for a quote — frost depth, average snowfall, building season, and ground-line salt exposure. If a guide says “per linear foot”, the dollar figure is real; if it says “stamped engineering required”, that’s the jurisdictional reality, not legal padding. When you’re ready, the quote formcollects the same information our estimators ask for, and we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "p",
+          "Looking for short answers instead of full guides? The FAQ covers the top-twenty buyer questions we receive across all materials, and the blogpublishes longer-form analysis (cost comparisons, durability studies, regional case data)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "commercial · 880 / mo"
+        ],
+        [
+          "h3",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "p",
+          "Chain-link fence cost in Canada in 2026 ranges from $15 to $35 per linear foot supply-only and $25 to $60 per linear foot installed turnkey,…"
+        ],
+        [
+          "span",
+          "commercial · 2,900 / mo"
+        ],
+        [
+          "h3",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "p",
+          "Every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around pools, and the…"
+        ],
+        [
+          "span",
+          "transactional · 1,900 / mo"
+        ],
+        [
+          "h3",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "p",
+          "Privacy slats turn an existing chain-link fence into a 75-90% visual screen at $4 to $10 per linear foot supply — a fraction of replacing th…"
+        ],
+        [
+          "span",
+          "commercial · 1,900 / mo"
+        ],
+        [
+          "h3",
+          "Fence Post Repair in Canada"
+        ],
+        [
+          "p",
+          "Fence post repair fixes the three most common Canadian fence failures: rotted wood posts at grade line, leaning posts from frost heave, and …"
+        ],
+        [
+          "span",
+          "transactional · 3,600 / mo"
+        ],
+        [
+          "h3",
+          "Aluminum Deck Railing in Canada"
+        ],
+        [
+          "p",
+          "Aluminum deck railing is one of the top three deck-railing materials for Canadian decks, alongside powder-coated steel and glass-with-alumin…"
+        ],
+        [
+          "span",
+          "transactional · 1,600 / mo"
+        ],
+        [
+          "h3",
+          "Automatic Driveway Gates in Canada"
+        ],
+        [
+          "p",
+          "Automatic driveway gates combine a swing, slide, or cantilever gate with a powered operator and safety controls. This page covers gate type …"
+        ],
+        [
+          "span",
+          "transactional · 1,600 / mo"
+        ],
+        [
+          "h3",
+          "Above-Ground Pool Fence"
+        ],
+        [
+          "p",
+          "Above-ground pool fence requirements changed across Canada with Quebec's 2025 pool safety regulation update and ongoing municipal bylaw chan…"
+        ],
+        [
+          "span",
+          "transactional · 2,900 / mo"
+        ],
+        [
+          "h3",
+          "Frost Fence in Canada"
+        ],
+        [
+          "p",
+          "\"Frost\" in Canadian fence retail refers to the long-running Frost brand of chain-link fence and related residential fencing products — histo…"
+        ],
+        [
+          "span",
+          "transactional · 720 / mo"
+        ],
+        [
+          "h3",
+          "Temporary Fence Rental in Canada"
+        ],
+        [
+          "p",
+          "Temporary fence rental covers four main use cases in Canada: construction site perimeter, special-event crowd control, pedestrian work-zone …"
+        ],
+        [
+          "span",
+          "commercial · 1,300 / mo"
+        ],
+        [
+          "h3",
+          "Fence Cost Estimator for Canada"
+        ],
+        [
+          "p",
+          "Fence cost in Canada in 2026 depends on five variables: material, length, height, gates, and labour market. This page gives the per-foot ran…"
+        ],
+        [
+          "span",
+          "transactional · 6,600 / mo"
+        ],
+        [
+          "h3",
+          "Fence Panels in Canada"
+        ],
+        [
+          "p",
+          "Pre-assembled fence panels ship in 6'×6' or 6'×8' sections that drop into post brackets — typically 4× faster to install than building board…"
+        ],
+        [
+          "span",
+          "transactional · 3,600 / mo"
+        ],
+        [
+          "h3",
+          "Fence Boards in Canada"
+        ],
+        [
+          "p",
+          "Fence boards are the basic unit of stick-built wood fences — 1×6 or 5/4×6 boards 5-8 ft long, nailed or screwed vertically (or horizontally …"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "quote form"
+    },
+    {
+      "area": "main",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "main",
+      "href": "/blog",
+      "text": "blog"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "commercial · 880 / mo Chain-Link Fence Cost in Canada Chain-link fence cost in Canada in 2026 ranges from $15 to $35 per linear foot supply-only and $25 to $60 per linear foot installed turnkey,…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "commercial · 2,900 / mo Pool Fence Regulations in Canada Every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around pools, and the…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "transactional · 1,900 / mo Privacy Slats for Chain-Link Fence Privacy slats turn an existing chain-link fence into a 75-90% visual screen at $4 to $10 per linear foot supply — a fraction of replacing th…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "commercial · 1,900 / mo Fence Post Repair in Canada Fence post repair fixes the three most common Canadian fence failures: rotted wood posts at grade line, leaning posts from frost heave, and …"
+    },
+    {
+      "area": "main",
+      "href": "/guides/aluminum-deck-railing",
+      "text": "transactional · 3,600 / mo Aluminum Deck Railing in Canada Aluminum deck railing is one of the top three deck-railing materials for Canadian decks, alongside powder-coated steel and glass-with-alumin…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/automatic-driveway-gates",
+      "text": "transactional · 1,600 / mo Automatic Driveway Gates in Canada Automatic driveway gates combine a swing, slide, or cantilever gate with a powered operator and safety controls. This page covers gate type …"
+    },
+    {
+      "area": "main",
+      "href": "/guides/above-ground-pool-fence",
+      "text": "transactional · 1,600 / mo Above-Ground Pool Fence Above-ground pool fence requirements changed across Canada with Quebec's 2025 pool safety regulation update and ongoing municipal bylaw chan…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/frost-fence-canada",
+      "text": "transactional · 2,900 / mo Frost Fence in Canada \"Frost\" in Canadian fence retail refers to the long-running Frost brand of chain-link fence and related residential fencing products — histo…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/temporary-fence-rental-canada",
+      "text": "transactional · 720 / mo Temporary Fence Rental in Canada Temporary fence rental covers four main use cases in Canada: construction site perimeter, special-event crowd control, pedestrian work-zone …"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "commercial · 1,300 / mo Fence Cost Estimator for Canada Fence cost in Canada in 2026 depends on five variables: material, length, height, gates, and labour market. This page gives the per-foot ran…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-panels",
+      "text": "transactional · 6,600 / mo Fence Panels in Canada Pre-assembled fence panels ship in 6'×6' or 6'×8' sections that drop into post brackets — typically 4× faster to install than building board…"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-boards",
+      "text": "transactional · 3,600 / mo Fence Boards in Canada Fence boards are the basic unit of stick-built wood fences — 1×6 or 5/4×6 boards 5-8 ft long, nailed or screwed vertically (or horizontally …"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

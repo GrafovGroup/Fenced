@@ -1,0 +1,52 @@
+{
+  "urls": 2839,
+  "flight": 503,
+  "responses": 3342,
+  "bytes": 170022402,
+  "kinds": {
+    "redirect": 496,
+    "asset": 1413,
+    "page": 492,
+    "error": 424,
+    "query": 11,
+    "discovery": 3
+  },
+  "status": {
+    "301": 5,
+    "200": 1919,
+    "404": 424,
+    "308": 491
+  },
+  "asset_types": {
+    "application/javascript": 65,
+    "image/webp": 1309,
+    "text/css": 7,
+    "image/svg+xml": 2,
+    "application/manifest+json": 1,
+    "image/jpeg": 1,
+    "font/woff2": 28
+  },
+  "languages": {
+    "en": 246,
+    "fr": 246
+  },
+  "assets": 1413,
+  "unique_assets": 1217,
+  "images": 1312,
+  "unique_images": 1156,
+  "original_webp": 77,
+  "variants": 1232,
+  "html_variants": 672,
+  "unique_variant_bytes": 1077,
+  "external": 32,
+  "rsc_chunks": 54,
+  "fonts": 28,
+  "font_names": {
+    "Archivo Narrow": 3,
+    "IBM Plex Mono": 6,
+    "IBM Plex Mono Medium": 6,
+    "IBM Plex Mono SemiBold": 6,
+    "Inter": 7
+  },
+  "maps": 1349
+}

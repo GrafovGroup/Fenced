@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "label_3": "Wrought-Iron Fence"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the average cost of a wrought-iron fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wrought-iron fence cost in Canada in 2026 averages $50-120 per linear foot supply and $80-180 per linear foot installed turnkey. By tier: residential ornamental tubular steel (often sold as \"wrought-iron-style\") $35-65/ft supply, true forged wrought-iron / custom architectural $80-180/ft supply, heavy commercial palisade with forged elements $100-220/ft. \"Wrought-iron\" in modern usage typically means powder-coated tubular steel formed in the wrought-iron silhouette — true hand-forged wrought iron is largely a heritage and high-end residential category at $150-400/ft. A 100-foot residential decorative run with one walk gate at the average runs $10,000-18,000 turnkey. Cost variables: panel height (4-ft, 5-ft, 6-ft, 8-ft), spear-top and finial detail, custom pattern work, post-and-base detail (surface-mount vs. core-drill vs. set-in-concrete), and powder-coat colour / finish quality.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Can I install a wrought-iron fence myself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DIY-installing a wrought-iron / tubular-steel fence is realistic for an experienced DIYer with two helpers, but harder than vinyl or chain-link. Critical points: panels are heavy (50-120 lbs each for a 6-ft × 6-ft panel), posts must be precisely plumb because tubular-steel panels have rigid pre-set bracket spacing (off by 1 inch and the panel won't bolt up), post depth must be below frost line with concrete bell footing (1.2-2.4 m by city), and gate posts need an oversized footing or core-drilled steel sleeve to take the operating load. Time: 100 ft of decorative panel runs 2-3 weekends for two people. Tools beyond standard: rotary hammer or auger for posts, panel jack or scaffold to hold panels during install, levels and string-line, anti-corrosion touch-up paint. What's not DIY: anything automated (operator install requires CSA-certified electrical), heritage forged work, and any commercial install with structural engineering requirements.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Is a wrought-iron fence cheaper than a wood fence over the long term?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wrought-iron costs 50-150% more than wood at install but is roughly comparable or cheaper over 30 years because wood requires periodic re-stain, board replacement, and full rebuild around year 20-25 while iron lasts 30-50+ years with only touch-up paint. Comparison at 100 ft over 30 years: cedar board fence at $40/ft installed = $4,000 build + $1,500 in stain cycles (4-6 times) + $1,800 mid-life board replacement + $4,000 rebuild at year 25 = ~$11,300 total, less salvage value. Tubular-steel \"wrought-iron-style\" fence at $80/ft installed = $8,000 build + $200-500 in touch-up paint over 30 years + maybe a gate hinge service = ~$8,500-9,000 total. True hand-forged wrought-iron is more expensive on every horizon and is bought for the heritage / aesthetic, not the budget math. Wrought-iron also wins on resale value — it reads as a permanent house upgrade where a wood fence reads as maintenance.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What are the disadvantages of a wrought-iron fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Disadvantages of wrought-iron / tubular-steel fence: 1) No privacy — open picket pattern means clear sightlines through; not a privacy fence. 2) Higher upfront cost than vinyl, wood, or chain-link — $50-120/ft supply vs. $25-50 for the others. 3) Heavier panels — install is harder DIY, freight costs more. 4) Rust risk if powder-coat fails — scratches and chips need touch-up paint or the steel oxidizes underneath; coastal and road-salt environments accelerate this. 5) Replacement panel cost — if a panel is damaged by a vehicle or tree fall, replacement is $300-1,500 per panel installed, much higher than a wood section. 6) Sound transmission — open metal doesn't block sound, unlike solid privacy fence. 7) Pattern lock-in — once you commit to a specific picket spacing and finial style, matching repairs in 15 years requires specifying the original manufacturer's profile. Wrought-iron wins on durability and aesthetics, loses on privacy and cost.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Why is true wrought iron not used as widely anymore?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "True hand-forged wrought iron — the material historically used for fences, gates, railings, and ornamental work through the 19th century — is rarely used today because: 1) Production economics — wrought iron is a labour-intensive metallurgical process (iron heated in a forge, hammered to expel slag, formed at the anvil) that doesn't scale; mild steel and tubular steel are factory-produced at a fraction of the cost. 2) The original Old World wrought-iron suppliers shut down in the early 20th century; most modern \"wrought iron\" sold today is welded mild steel formed in the wrought-iron silhouette. 3) Powder-coat finishes on tubular steel give similar long-term durability to wrought iron without the cost. 4) Wrought iron is technically softer than mild steel — its corrosion resistance is good but its tensile strength is lower. True hand-forged wrought iron survives in heritage restoration, sculptural work, and high-end residential where the look and material authenticity are the point.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Can you still buy true wrought iron in Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — true hand-forged wrought iron is still available in Canada, but as a specialty product. Heritage-trade blacksmiths and architectural metalworkers produce hand-forged wrought-iron fence panels, gates, and railings on commission for restoration projects, high-end custom homes, and sculpture. Typical sources: independent blacksmiths in Quebec (clustered around Old Quebec and Eastern Townships), heritage restoration shops in Ontario (Toronto, Kingston, Niagara), and a small number of architectural ironworks across the country. Pricing is project-based and runs $150-400+ per linear foot installed for hand-forged work versus $50-120 for tubular-steel \"wrought-iron-style.\" Lead times are 8-20 weeks. For most residential and commercial projects, the practical answer is tubular steel powder-coated to match a wrought-iron pattern — virtually all of what's sold under the name \"wrought iron\" in Canadian fence retail today is in fact welded mild-steel tubular.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Wrought-Iron Fence",
+        "description": "True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "ornamental",
+        "url": "https://fenced.ca/fences/wrought-iron"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Wrought-Iron Fence",
+        "description": "True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern.",
+        "category": "ornamental",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fences/wrought-iron",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Wrought-Iron Fence — Supply",
+            "url": "https://fenced.ca/fences/wrought-iron/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Wrought-Iron Fence — Installation",
+            "url": "https://fenced.ca/fences/wrought-iron/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fences",
+            "item": "https://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Wrought-Iron Fence",
+            "item": "https://fenced.ca/fences/wrought-iron",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

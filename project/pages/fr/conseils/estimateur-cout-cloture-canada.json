@@ -1,0 +1,112 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/conseils",
+      "link_2": "Conseils",
+      "label_2": "·",
+      "label_3": "Estimateur de coût de clôture pour le Canada"
+    },
+    "hero": {
+      "label_1": "Guide",
+      "h1_1": "Estimateur de coût de clôture pour le Canada",
+      "paragraph_1": "Guide complet sur fence cost canada pour propriétaires et entrepreneurs au Canada."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Conseils",
+            "item": "https://fenced.ca/fr/conseils",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Estimateur de coût de clôture pour le Canada",
+            "item": "https://fenced.ca/fr/conseils/estimateur-cout-cloture-canada",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Estimateur de coût de clôture pour le Canada",
+        "description": "Le coût d'une clôture au Canada en 2026 dépend de cinq variables : matériau, longueur, hauteur, portails et marché de la main-d'œuvre. Cette page donne les fourchettes au pied pour chaque matériau que nous fournissons afin d'estimer avant l'appel. Prix au pied par matériau (clé en main installé) Mai",
+        "url": "https://fenced.ca/fr/conseils/estimateur-cout-cloture-canada",
+        "datePublished": "2026-01-01",
+        "dateModified": "2026-01-01",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/conseils/estimateur-cout-cloture-canada",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

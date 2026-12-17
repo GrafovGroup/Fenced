@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "label_3": "Silt Fence"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does a silt fence actually work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A silt fence is a temporary sediment-control barrier — geotextile fabric stretched between driven wooden or steel stakes — that filters runoff water during construction. The fabric is permeable to water but blocks suspended soil particles, so stormwater flowing across a disturbed site passes through the fabric while sediment accumulates on the upslope side. Standard residential silt fence is 36-inch black or grey polypropylene woven geotextile on 2x2 wood stakes at 6-ft spacing; commercial/highway specifications use heavier 48-inch fabric on steel T-posts with wire backing. Critical install details: bottom 6 inches buried in a J-trench upslope to prevent undermining, fabric stapled or wired to the upslope face of stakes (so water pressure pushes fabric into the stake, not pulls it off), and entrenched along contour lines, not straight downhill. Silt fence works for sheet flow on slopes under 5% — concentrated flow rips it out.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "When should I use a silt fence on a construction site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use a silt fence whenever a construction site disturbs soil within sheet-flow distance of a drainage feature: storm sewer inlets, ditches, streams, lakes, wetlands, or a neighbouring downhill property. Most Canadian municipal bylaws and Ontario / Quebec / BC environmental regulations require silt-fence on any site over a threshold disturbed area (commonly 1,000 to 5,000 sq m), and on any site discharging to a Schedule 1 / Schedule 2 watercourse regardless of size. Install along the downslope perimeter of the disturbed area, following contour lines. Don't use silt fence for: concentrated flow paths (use straw wattles, rock check dams, or sediment basins), slopes over 10% (sheet flow can't be assumed), or in lieu of inlet protection at storm drains (use bag-style inlet protection). Maintain by removing accumulated sediment when it reaches 1/3 the height of the fabric.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Will water actually pass through a silt fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — a properly installed silt fence is designed for water to pass through the woven geotextile while sediment is retained. Flow rate through standard residential silt fence fabric is typically 10-25 gallons per minute per square foot when clean, dropping as sediment cakes the upslope face. That's why silt fence works: it slows runoff enough to drop the sediment without ponding water permanently against the fabric. If water builds up significantly behind the fence, it means: 1) sediment has caked the fabric and it needs maintenance (scrape or replace), 2) flow concentration exceeded sheet-flow capacity (you need a different BMP), or 3) the fabric was hung without trench burial so water is finding the bottom. Heavy-duty fabrics rated for higher flow exist (woven monofilament vs. nonwoven, different aperture sizes). Silt fence is not a dam — if you need ponding for settlement, use a sediment trap or basin.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Does Fenced.ca supply fences across all of Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between supply, rental, and installation through Fenced.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a fence cost in Canada in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Silt Fence",
+        "description": "Geotextile silt fence for erosion and sediment control on construction sites. 36\" standard height, wire-backed heavy-duty. SWPPP / ECP compliance.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "site-services",
+        "url": "https://fenced.ca/fences/silt"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Silt Fence",
+        "description": "Geotextile silt fence for erosion and sediment control on construction sites. 36\" standard height, wire-backed heavy-duty. SWPPP / ECP compliance.",
+        "category": "site-services",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fences/silt",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Silt Fence — Supply",
+            "url": "https://fenced.ca/fences/silt/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Silt Fence — Installation",
+            "url": "https://fenced.ca/fences/silt/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fences",
+            "item": "https://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Silt Fence",
+            "item": "https://fenced.ca/fences/silt",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

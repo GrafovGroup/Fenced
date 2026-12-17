@@ -1,0 +1,1479 @@
+{
+  "url": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+  "path": "/fr/blogue/specification-cloture-bovine-ranch-canadien",
+  "lang": "fr",
+  "template": "article",
+  "original": "site/fr/blogue/specification-cloture-bovine-ranch-canadien/index.html",
+  "originalSHA256": "630dc8ab08c4012ddc62be5156ea389315c3e841f5a2dbb76d92128bf3d754e1",
+  "seo": {
+    "title": "Spécification clôture bovine ranch canadien : 4 systèmes",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Spécification de clôture pour bovin au Canada : opérations vache-veau, parc d'engraissement, laitier. Treillis (page wire) pour périmètre permanent, barbelé pour cloisonnement, haute tension électrique pour pâturage rotationnel, planches pour parcs de manutention. La Classe 3 de galvanisation est le standard agricole — la Classe 1 se corrode dans les conditions de pâturage en 5-7 ans. Voir aussi : parcourir clôture agricole, demander un devis, autres guides."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Spécification clôture bovine ranch canadien : 4 systèmes"
+      },
+      {
+        "property": "og:description",
+        "content": "Spécification de clôture pour bovin au Canada : opérations vache-veau, parc d'engraissement, laitier. Treillis (page wire) pour périmètre permanent, barbelé pour cloisonnement, haute tension électrique pour pâturage rotationnel, planches pour parcs de manutention. La Classe 3 de galvanisation est le standard agricole — la Classe 1 se corrode dans les conditions de pâturage en 5-7 ans. Voir aussi : parcourir clôture agricole, demander un devis, autres guides."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Spécification clôture bovine ranch canadien : 4 systèmes"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Spécification de clôture pour bovin au Canada : opérations vache-veau, parc d'engraissement, laitier. Treillis (page wire) pour périmètre permanent, barbelé pour cloisonnement, haute tension électrique pour pâturage rotationnel, planches pour parcs de manutention. La Classe 3 de galvanisation est le standard agricole — la Classe 1 se corrode dans les conditions de pâturage en 5-7 ans. Voir aussi : parcourir clôture agricole, demander un devis, autres guides."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+      "en-CA": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+      "x-default": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75 3840w",
+        "imagesizes": "100vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/blogue/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Spécification clôture bovine ranch canadien : 4 systèmes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Guides connexes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Coût clôture Canada 2026 : par pied linéaire, par matériau",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Règlement piscine Québec 2025 : guide de conformité",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Spécification clôture bovine ranch canadien : 4 systèmes",
+          "description": "Spécification de clôture pour bovin au Canada : opérations vache-veau, parc d'engraissement, laitier. Treillis (page wire) pour périmètre permanent, barbelé pour cloisonnement, haute tension électrique pour pâturage rotationnel, planches pour parcs de manutention. La Classe 3 de galvanisation est le",
+          "url": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+          "datePublished": "2026-04-15",
+          "dateModified": "2026-04-15",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/images/products/farm.webp",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blogue",
+              "item": "https://fenced.ca/fr/blogue",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Spécification clôture bovine ranch canadien : 4 systèmes",
+              "item": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quelle est la clôture à bovins la plus commune au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le fil barbelé 4 brins sur poteaux T à 4,9 m de centre est encore la base de coût pour le périmètre de pâturage. Les exploitations modernes passent de plus en plus au fil lisse haute-tension 6 brins énergisé à 4–6 J, qui a une pression de retenue comparable à coût long terme inférieur et moins de risque de blessure pour le bétail.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "La galvanisation Classe 1 suffit-elle pour clôture de ranch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non — la Classe 1 (0,30 oz/pi² de zinc) est de grade résidentiel et montre de la rouille en 5–8 ans en conditions de contact bétail. La Classe 3 (0,80 oz/pi² minimum) est le standard agricole, avec 20+ ans de durée de vie en conditions de ranch. Confirmez Classe 3 via certificat de fabricant, pas allégation de vendeur.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quel est l'espacement correct des poteaux?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Centres de 4,9 m pour bétail standard sur pâturage plat; 3,7 m pour parcs d'engraissement haute densité ou sites en pente. Le contreventement de coin et de bout est critique peu importe l'espacement : l'H-brace (deux poteaux plus rail horizontal et fil de tension diagonal) est le standard universel canadien.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Blogue·"
+        ],
+        [
+          "span",
+          "Spécification clôture bovine ranch canadien : 4 systèmes"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero  has-image",
+      "blocks": [
+        [
+          "span",
+          "agricultural-guide"
+        ],
+        [
+          "h1",
+          "Spécification clôture bovine ranch canadien : 4 systèmes"
+        ],
+        [
+          "p",
+          "Spécification de clôture pour bovin au Canada : opérations vache-veau, parc d'engraissement, laitier. Treillis (page wire) pour périmètre permanent, barbelé pour cloisonnement, haute tension électrique pour pâturage rotationnel, planches pour parcs de manutention. La Classe 3 de galvanisation est le standard agricole — la Classe 1 se corrode dans les conditions de pâturage en 5-7 ans. Voir aussi : [parcourir clôture agricole](/fr/clotures/agricole), [demander un devis](/fr/soumission), [autres guides](/fr/conseils)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "— 440 mots"
+        ],
+        [
+          "p",
+          "Points clés"
+        ],
+        [
+          "li",
+          "Fil tissé page wire 1,2 m est le standard pour bétail au pâturage — 6–10 $/pi installé."
+        ],
+        [
+          "li",
+          "Fil barbelé 3 brins est le minimum coût pour limites de pâturage — 3–6 $/pi installé."
+        ],
+        [
+          "li",
+          "Fil lisse haute tension électrique est le meilleur pour bovins en pâturage tournant — 5–9 $/pi installé."
+        ],
+        [
+          "li",
+          "Pas de fil barbelé pour chevaux — risque d'empêtrement avec blessures graves."
+        ],
+        [
+          "p",
+          "Les ranchs canadiens spécifient les clôtures selon le type de bétail, l'objectif de confinement (périmètre, pâturage tournant, zone de manutention), et le terrain."
+        ],
+        [
+          "p",
+          "Bovins de boucherie : fil barbelé 3 brins (1,2 m) pour périmètre. Poteaux en cèdre ou acier T galvanisé tous les 4–5 m. Coins renforcés à H-brace ou diagonal. Coût installé : 3–6 $/pi sur terrain plat."
+        ],
+        [
+          "p",
+          "Bovins laitiers : exigences plus strictes — clôtures non-blessantes près des installations de traite. Page wire 1,2 m ou fil lisse haute tension électrique. Coût installé : 6–10 $/pi."
+        ],
+        [
+          "p",
+          "Chevaux : clôture en planches 4 lisses (1,4 m) est le standard de sécurité — pas de fil qui peut empêtrer. Cèdre ou pin traité. Coût installé : 25–45 $/pi. Alternative économique : fil lisse haute tension électrique multi-brins (jamais barbelé)."
+        ],
+        [
+          "p",
+          "Moutons et chèvres : page wire 1,2 m avec mesh gradué — plus petit en bas (60 mm pour agneaux/chevreaux), plus grand en haut (100 mm). Anti-coyote exige mesh enterré 300 mm + embout électrique. Coût installé : 6–10 $/pi."
+        ],
+        [
+          "p",
+          "Porcs en plein air : fil tissé robuste ou multifil électrique. Les porcs creusent et exigent base enterrée ou tranchée bétonnée à la ligne de clôture. Portails à double verrouillage. Coût installé : 8–14 $/pi."
+        ],
+        [
+          "p",
+          "Pâturage tournant (haute densité) : fil lisse haute tension électrique 5–7 brins sur isolateurs. Chargeurs 5–15 joules (Gallagher, Premier 1, Stafix). Coût installé : 5–9 $/pi (lignes principales), moins pour subdivisions internes."
+        ],
+        [
+          "p",
+          "Zones de manutention (corral, parc à veaux) : clôture en planches 4 lisses ou rails métalliques robustes. Hauteur minimum 1,5 m. Portails larges (3–4 m) pour passage d'équipement et bétail."
+        ],
+        [
+          "p",
+          "Mise à la terre électrique : critique — 3 × tiges de mise à la terre 2,4 m galvanisées espacées 3 m, connectées avec fil isolé 10 AWG. Mise à la terre insuffisante = cause #1 des plaintes de choc faible. Inspecter et serrer les connexions annuellement."
+        ],
+        [
+          "p",
+          "Régions principales de bétail au Canada : Alberta (bovins), Saskatchewan (céréales/bovins), Manitoba (mixte), Ontario du sud (laitiers/chevaux), Québec (laitiers/mixte), Maritimes (laitiers/mouton). Fenced.ca expédie depuis entrepôts régionaux avec livraison sous 48–72 heures aux zones agricoles principales."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Quelle est la clôture à bovins la plus commune au Canada?+"
+        ],
+        [
+          "div",
+          "Le fil barbelé 4 brins sur poteaux T à 4,9 m de centre est encore la base de coût pour le périmètre de pâturage. Les exploitations modernes passent de plus en plus au fil lisse haute-tension 6 brins énergisé à 4–6 J, qui a une pression de retenue comparable à coût long terme inférieur et moins de risque de blessure pour le bétail."
+        ],
+        [
+          "summary",
+          "La galvanisation Classe 1 suffit-elle pour clôture de ranch?+"
+        ],
+        [
+          "div",
+          "Non — la Classe 1 (0,30 oz/pi² de zinc) est de grade résidentiel et montre de la rouille en 5–8 ans en conditions de contact bétail. La Classe 3 (0,80 oz/pi² minimum) est le standard agricole, avec 20+ ans de durée de vie en conditions de ranch. Confirmez Classe 3 via certificat de fabricant, pas allégation de vendeur."
+        ],
+        [
+          "summary",
+          "Quel est l'espacement correct des poteaux?+"
+        ],
+        [
+          "div",
+          "Centres de 4,9 m pour bétail standard sur pâturage plat; 3,7 m pour parcs d'engraissement haute densité ou sites en pente. Le contreventement de coin et de bout est critique peu importe l'espacement : l'H-brace (deux poteaux plus rail horizontal et fil de tension diagonal) est le standard universel canadien."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Guides connexes"
+        ],
+        [
+          "h3",
+          "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec"
+        ],
+        [
+          "p",
+          "Classe 1 (1,2 oz/pi² zinc) vs Classe 2C (2,0 oz/pi²) maille de chaîne galvanisée : durée de vie 10-15 vs 25-40 ans, délais de corrosion différents, exigences commerciales différentes. La Classe 2C est le standard commercial canadien; la Classe 1 est acceptable seulement en périmètre résidentiel. Voir aussi : [aperçu maille de chaîne](/fr/clotures/maille-de-chaine), [demander un devis](/fr/soumission), [prix maille de chaîne](/fr/conseils/prix-cloture-maille-de-chaine)."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Coût clôture Canada 2026 : par pied linéaire, par matériau"
+        ],
+        [
+          "p",
+          "Coût des clôtures canadiennes 4,50 $/pi (treillis agricole) à 240 $/pi (verre piscine sans cadre), installé. Le prix au pied linéaire est plus précis que par panneau car portails, poteaux d'extrémité, fondations sous le gel et démolition d'une clôture existante ne sont pas tarifés au panneau. Voir aussi : [parcourir toutes les catégories](/fr/clotures), [demander un devis](/fr/soumission), [autres guides](/fr/conseils)."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Règlement piscine Québec 2025 : guide de conformité"
+        ],
+        [
+          "p",
+          "Guide complet du Règlement piscine 2025 du Québec : 1,2 m de hauteur min mesurée à l'extérieur, portail auto-fermant auto-verrouillant, aucune surface escaladable à 1 m, espacement piquets ≤100 mm. S'applique à toute piscine résidentielle ≥60 cm de profondeur. Fenêtre de conformité 60 jours. Voir aussi : [règlements piscine pancanadiens](/fr/conseils/reglementations-cloture-piscine-canada), [demander un devis](/fr/soumission), [parcourir clôture piscine](/fr/clotures/verre-piscine)."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog/specification-cloture-bovine-ranch-canadien",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog/specification-cloture-bovine-ranch-canadien",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise",
+      "text": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec Classe 1 (1,2 oz/pi² zinc) vs Classe 2C (2,0 oz/pi²) maille de chaîne galvanisée : durée de vie 10-15 vs 25-40 ans, délais de corrosion différents, exigences commerciales différentes. La Classe 2C est le standard commercial canadien; la Classe 1 est acceptable seulement en périmètre résidentiel. Voir aussi : [aperçu maille de chaîne](/fr/clotures/maille-de-chaine), [demander un devis](/fr/soumission), [prix maille de chaîne](/fr/conseils/prix-cloture-maille-de-chaine). →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue/cout-cloture-canada-2026",
+      "text": "Coût clôture Canada 2026 : par pied linéaire, par matériau Coût des clôtures canadiennes 4,50 $/pi (treillis agricole) à 240 $/pi (verre piscine sans cadre), installé. Le prix au pied linéaire est plus précis que par panneau car portails, poteaux d'extrémité, fondations sous le gel et démolition d'une clôture existante ne sont pas tarifés au panneau. Voir aussi : [parcourir toutes les catégories](/fr/clotures), [demander un devis](/fr/soumission), [autres guides](/fr/conseils). →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue/guide-reglement-cloture-piscine-quebec-2025",
+      "text": "Règlement piscine Québec 2025 : guide de conformité Guide complet du Règlement piscine 2025 du Québec : 1,2 m de hauteur min mesurée à l'extérieur, portail auto-fermant auto-verrouillant, aucune surface escaladable à 1 m, espacement piquets ≤100 mm. S'applique à toute piscine résidentielle ≥60 cm de profondeur. Fenêtre de conformité 60 jours. Voir aussi : [règlements piscine pancanadiens](/fr/conseils/reglementations-cloture-piscine-canada), [demander un devis](/fr/soumission), [parcourir clôture piscine](/fr/clotures/verre-piscine). →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Spécification clôture bovine ranch canadien : 4 systèmes — Fenced.ca fournisseur canadien de clôtures",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;z-index:0",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Spécification clôture bovine ranch canadien : 4 systèmes — Fenced.ca fournisseur canadien de clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quelle est la clôture à bovins la plus commune au Canada?",
+      "answer": "Le fil barbelé 4 brins sur poteaux T à 4,9 m de centre est encore la base de coût pour le périmètre de pâturage. Les exploitations modernes passent de plus en plus au fil lisse haute-tension 6 brins énergisé à 4–6 J, qui a une pression de retenue comparable à coût long terme inférieur et moins de risque de blessure pour le bétail.",
+      "expanded": false
+    },
+    {
+      "question": "La galvanisation Classe 1 suffit-elle pour clôture de ranch?",
+      "answer": "Non — la Classe 1 (0,30 oz/pi² de zinc) est de grade résidentiel et montre de la rouille en 5–8 ans en conditions de contact bétail. La Classe 3 (0,80 oz/pi² minimum) est le standard agricole, avec 20+ ans de durée de vie en conditions de ranch. Confirmez Classe 3 via certificat de fabricant, pas allégation de vendeur.",
+      "expanded": false
+    },
+    {
+      "question": "Quel est l'espacement correct des poteaux?",
+      "answer": "Centres de 4,9 m pour bétail standard sur pâturage plat; 3,7 m pour parcs d'engraissement haute densité ou sites en pente. Le contreventement de coin et de bout est critique peu importe l'espacement : l'H-brace (deux poteaux plus rail horizontal et fil de tension diagonal) est le standard universel canadien.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Quelle est la clôture à bovins la plus commune au Canada?",
+      "answer": "Le fil barbelé 4 brins sur poteaux T à 4,9 m de centre est encore la base de coût pour le périmètre de pâturage. Les exploitations modernes passent de plus en plus au fil lisse haute-tension 6 brins énergisé à 4–6 J, qui a une pression de retenue comparable à coût long terme inférieur et moins de risque de blessure pour le bétail."
+    },
+    {
+      "question": "La galvanisation Classe 1 suffit-elle pour clôture de ranch?",
+      "answer": "Non — la Classe 1 (0,30 oz/pi² de zinc) est de grade résidentiel et montre de la rouille en 5–8 ans en conditions de contact bétail. La Classe 3 (0,80 oz/pi² minimum) est le standard agricole, avec 20+ ans de durée de vie en conditions de ranch. Confirmez Classe 3 via certificat de fabricant, pas allégation de vendeur."
+    },
+    {
+      "question": "Quel est l'espacement correct des poteaux?",
+      "answer": "Centres de 4,9 m pour bétail standard sur pâturage plat; 3,7 m pour parcs d'engraissement haute densité ou sites en pente. Le contreventement de coin et de bout est critique peu importe l'espacement : l'H-brace (deux poteaux plus rail horizontal et fil de tension diagonal) est le standard universel canadien."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

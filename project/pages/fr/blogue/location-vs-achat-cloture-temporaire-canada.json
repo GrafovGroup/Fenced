@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/blogue",
+      "link_2": "Blogue",
+      "label_2": "·",
+      "label_3": "Location vs achat clôture temporaire Canada : seuil"
+    },
+    "city-hero": {
+      "alt_1": "Location vs achat clôture temporaire Canada : seuil — Fenced.ca fournisseur canadien de clôtures",
+      "srcSet_1": "/responsive/products/temporary-640-q75.webp 640w, /responsive/products/temporary-750-q75.webp 750w, /responsive/products/temporary-828-q75.webp 828w, /responsive/products/temporary-1080-q75.webp 1080w, /responsive/products/temporary-1200-q75.webp 1200w, /responsive/products/temporary-1920-q75.webp 1920w, /responsive/products/temporary-2048-q75.webp 2048w, /responsive/products/temporary-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/temporary-3840-q75.webp",
+      "label_1": "buyer-guide",
+      "h1_1": "Location vs achat clôture temporaire Canada : seuil",
+      "paragraph_1": "Analyse du seuil de rentabilité : louer ou acheter des panneaux temporaires pour travaux continus. Paliers de location : 1 semaine / 1 mois / 3+ mois. L'économie bascule vers l'achat après environ 14-18 mois d'usage continu par panneau, selon les coûts de fret et de stockage. Voir aussi : [guide location clôture temporaire](/fr/conseils/location-cloture-temporaire-canada), [parcourir clôtures temporaires](/fr/clotures/temporaire), [demander un devis](/fr/soumission)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Location vs achat clôture temporaire Canada : seuil",
+        "description": "Analyse du seuil de rentabilité : louer ou acheter des panneaux temporaires pour travaux continus. Paliers de location : 1 semaine / 1 mois / 3+ mois. L'économie bascule vers l'achat après environ 14-18 mois d'usage continu par panneau, selon les coûts de fret et de stockage. Voir aussi : guide loca",
+        "url": "https://fenced.ca/fr/blogue/location-vs-achat-cloture-temporaire-canada",
+        "datePublished": "2026-05-02",
+        "dateModified": "2026-05-02",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/blogue/location-vs-achat-cloture-temporaire-canada",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/temporary.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blogue",
+            "item": "https://fenced.ca/fr/blogue",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Location vs achat clôture temporaire Canada : seuil",
+            "item": "https://fenced.ca/fr/blogue/location-vs-achat-cloture-temporaire-canada",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quand louer vs acheter une clôture temporaire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La location est moins chère pour les projets sous 12 mois, le travail mono-site, ou quand le stockage entre usages est coûteux. L'achat se justifie avec ≥3 chantiers actifs simultanément, 5+ ans d'usage récurrent prévu, et capacité de stockage/transport. Le seuil de rentabilité est typiquement 14–18 mois d'usage continu.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le coût de location d'une clôture temporaire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les panneaux maille de chaîne standard (1,8 m × 3 m) coûtent 1,20–2,40 $/panneau/semaine dans la plupart des villes canadiennes, avec 80–160 $ livraison et reprise. Les barrières contrôle-foule : 4–8 $/panneau/semaine. Les contrats longue durée (3+ mois) réduisent typiquement les taux hebdomadaires de 30–40 %.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Y a-t-il des exigences de permis pour clôture temporaire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui dans la plupart des villes — la clôture de chantier temporaire nécessite un permis de palissade (Toronto, Vancouver, Montréal le requièrent). La clôture d'événement sur propriété publique nécessite un permis additionnel. La clôture temporaire sur propriété privée pour moins de 30 jours ne nécessite typiquement pas de permis, mais vérifiez auprès de la municipalité.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

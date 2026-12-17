@@ -1,0 +1,2498 @@
+{
+  "url": "https://fenced.ca/fences/chain-link",
+  "path": "/fences/chain-link",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/chain-link/index.html",
+  "originalSHA256": "0de0c05ccf34043f8ff0e77af084a50c35ec3c6cf953eb646d3ba33b8580ea5c",
+  "seo": {
+    "title": "Chain-Link Fence | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Galvanized and vinyl-coated chain-link in every gauge and height. Black, green, brown. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Chain-Link Fence | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Galvanized and vinyl-coated chain-link in every gauge and height. Black, green, brown. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/chain-link"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Chain-Link Fence | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Galvanized and vinyl-coated chain-link in every gauge and height. Black, green, brown. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/chain-link",
+      "https://fenced.ca/fences/chain-link"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/chain-link",
+      "fr-CA": "https://fenced.ca/fr/clotures/maille-de-chaine",
+      "x-default": "https://fenced.ca/fences/chain-link"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/chain-link"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/chain-link"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/chain-link"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/maille-de-chaine"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/chain-link"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Chain-Link Fence. Canada's workhorse fence.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Coatings & finishes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Galvanized",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Black vinyl",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Green vinyl",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Brown vinyl",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Rental",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Chain-Link Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the difference between Class 1 and Class 2C galvanized chain-link?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Class 1 and Class 2C refer to the zinc coating weight on galvanized chain-link mesh under ASTM A392. Class 1 carries 1.2 oz of zinc per square foot of wire surface — the residential / light-commercial standard, expected service life 15-25 years in most Canadian climates. Class 2C carries 2.0 oz/sq ft — the industrial / heavy-commercial standard, service life 35-50 years. Class 2C is recommended for coastal installs (Halifax, Vancouver, St. John's), industrial yards with chemical exposure, road-salt-heavy sites, and any project with a 25-year warranty target. The price delta supply-only is typically 15-25%; the freight, posts, gates, and labour are identical, so the lifecycle ROI on Class 2C is strong for any install you expect to last beyond 20 years. We stock both at all our Canada-wide network.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does 1,000 feet of chain-link fence cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "1,000 linear feet of chain-link fence in Canada in 2026 typically runs $15,000 to $35,000 supply-only and $25,000 to $60,000 turnkey, depending on height, wire gauge, and finish. A 4-foot residential Class 1 galvanized run at 11.5-gauge falls at the low end (~$15-22 per foot supply). A 6-foot commercial Class 2C run at 9-gauge with top rail, tension wire, and barbed-wire extension arms falls at the high end (~$30-35/ft supply). Add 60-100% for installed pricing depending on city, frost line, and gate count. For 1,000 feet you'll need roughly 100 line posts (10 ft spacing), 8-12 terminal posts (corners + ends + gate posts), and 3-6 gates depending on site access. Get an itemized quote — at this scope, freight and gate choice change the total more than a $1/ft mesh difference.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Are privacy slats worth it on a chain-link fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Privacy slats turn an existing chain-link fence into a 75-90% visual screen at roughly $4 to $10 per linear foot supply — a fraction of replacing the fence with a solid privacy panel. They're worth it when: you already have a structurally sound chain-link run, you need screening fast, and you're not in a high-wind site. They're not worth it when the chain-link is rusted at the bottom rail (slats hide that — they don't fix it), when wind exposure is severe (slats turn a permeable fence into a sail and can pull posts), or when you want a true privacy fence — slats still show some visibility through gaps and they fade in 5-8 years of UV. Best slats: aluminum or HDPE in 8-12 ft drop-in lockable styles; vinyl tube slats for the highest screening (90%+) but most wind load.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How do I turn my chain-link fence into a privacy fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Three practical paths to convert chain-link to privacy, in increasing cost: 1) Insert privacy slats — vertical aluminum or HDPE strips that lock into the mesh diamonds, gives 75-90% screening at $4 to $10 per linear foot supply, install in a weekend on existing fence. 2) Add a privacy screen fabric or windscreen — vinyl-coated polyester or HDPE mesh in green/black/tan, zip-tied to the fence frame, 85-95% screen at $2 to $5 per linear foot but degrades in UV at 5-7 years. 3) Build a new privacy fence inside or outside the chain-link line — wood, vinyl, or composite — using the chain-link as the legal property fence and the new fence as the screen at $30 to $70 per linear foot. Choice depends on budget, wind exposure, and how permanent the privacy needs to be.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How do you add privacy slats to a chain-link fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Installing privacy slats is a one-day DIY job for a typical residential run. Step 1: measure fence height and order vertical slats sized 6 inches taller than the fence (you'll trim or fold the top). Step 2: starting from a terminal post, feed slats diagonally through the chain-link diamonds — most slats are designed to slide through alternating diamonds top to bottom. Step 3: secure the lockable channel or bottom locking strip across the bottom rail; this prevents slats walking up in wind. Step 4: trim tops with tin snips and cap any sharp edges. Tools: tape measure, tin snips, cordless drill if you need to attach a locking channel. For a 100-foot fence allow 4-6 hours for one person, 2-3 for two. Don't insert slats on a windy day — partial coverage flaps and walks.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What are alternatives to chain-link privacy slats?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Alternatives to drop-in privacy slats for chain-link: 1) Windscreen / privacy fabric — vinyl-coated polyester mesh in 6'-12' rolls, zip-ties to the frame, 85-95% screening, $2-5/ft supply, lasts 5-7 years. 2) Bamboo or reed rolls — natural look, $3-8/ft, lasts 3-5 years, best on sheltered sides. 3) Climbing plants on a wire trellis — slow but free at year 3+, English ivy or Boston ivy in zone 5+, Virginia creeper in zone 3+. 4) A second fence inside the chain-link line — wood, vinyl, or composite — the chain-link stays as legal boundary and security, the new fence does screening. 5) Hedge — cedar or yew, plant 24 inches off the fence so roots don't crowd posts, full screen in 4-6 years. Each trades budget, install speed, longevity, and look.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Chain-Link Fence",
+          "description": "Galvanized and vinyl-coated chain-link in 3', 4', 5', 6', 8', 10', 12'. 9 to 11.5 gauge. Class 1 / Class 2C / vinyl colours black, green, brown.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "perimeter",
+          "url": "https://fenced.ca/fences/chain-link"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Chain-Link Fence",
+          "description": "Galvanized and vinyl-coated chain-link in 3', 4', 5', 6', 8', 10', 12'. 9 to 11.5 gauge. Class 1 / Class 2C / vinyl colours black, green, brown.",
+          "category": "perimeter",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/chain-link",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Chain-Link Fence — Supply",
+              "url": "https://fenced.ca/fences/chain-link/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Chain-Link Fence — Rental",
+              "url": "https://fenced.ca/fences/chain-link/rental",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Chain-Link Fence — Installation",
+              "url": "https://fenced.ca/fences/chain-link/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Chain-Link Fence",
+              "item": "https://fenced.ca/fences/chain-link",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Chain-Link Fence"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Fences · perimeter"
+        ],
+        [
+          "h1",
+          "Chain-Link Fence. Canada's workhorse fence."
+        ],
+        [
+          "p",
+          "Galvanized and vinyl-coated chain-link in 3', 4', 5', 6', 8', 10', 12'. 9 to 11.5 gauge. Class 1 / Class 2C / vinyl colours black, green, brown."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Coatings & finishes"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Galvanized Class 2C chain-link (2.0 oz/ft² zinc) is the Canadian commercial standard — 25–40 year service life vs Class 1's 10–15 years."
+        ],
+        [
+          "li",
+          "Stocked in 9, 11, 11.5 gauge, heights 3′ to 12′, vinyl-coated black / green / brown in addition to galvanized."
+        ],
+        [
+          "li",
+          "Posts must be set below frost depth — 90 to 180 cm depending on region; see your city page for local depth."
+        ],
+        [
+          "li",
+          "Used for residential perimeters, commercial yards, school grounds, tennis courts, industrial sites, and temporary construction enclosures."
+        ],
+        [
+          "p",
+          "Chain-link is Canada's workhorse perimeter fence. The diamond-mesh weave with top-rail and tension wire is structurally efficient — strong against lateral loads, transparent enough to retain sightlines, and the cheapest installed linear foot in our 20-category catalog. Fenced.ca stocks galvanized (Class 1 for short-life and rental applications, Class 2C for permanent commercial installs) and vinyl-coated in black, dark green, and brown. Heights start at 3′ for residential yard and dog-run, run through the 6′ commercial standard, and reach 8′ to 12′ for school grounds, industrial yards, and high-security perimeters."
+        ],
+        [
+          "p",
+          "Gauge selection follows use: 9 gauge (heavier wire) for commercial; 11 gauge for general residential; 11.5 gauge for cost-sensitive temporary. Mesh sizes are typically 2″ for residential and 1-3/4″ for school and ball-field where smaller mesh prevents foothold climbing. Top rail is 1-5/8″ to 2″ galvanized tube. Posts run 1-5/8″ line, 2-3/8″ end/corner/gate for residential, and 3″ schedule-40 line + 4″ end on commercial 8′ work."
+        ],
+        [
+          "p",
+          "Engineering: posts must be set below frost depth — see your city page. Concrete footings are 8″–12″ diameter, with the post pre-set on a 4″ gravel drainage base. Tension wire and brace bands prevent sag between line posts at 8′–10′ centres. Fenced.ca supplies the wire by the roll or full-pallet, mill-test-certified, with all accessories (rail-end caps, brace bands, tension bars, gate hardware) in single-source bundles."
+        ],
+        [
+          "p",
+          "Installation notes: Posts are set in concrete footings 1.2 m deep in most Ontario, Quebec, and Maritime markets — deeper in the Prairies and northern BC where frost penetrates 1.5–2.4 m. Top rails are 1¼-inch galvanized SS40 with drive-fit caps. Mesh is hog-ringed every 600 mm on the tension band, then tensioned with a come-along to manufacturer torque specs."
+        ],
+        [
+          "p",
+          "Regional variants: Coastal BC uses PVC-coated black mesh for salt-air protection (Class 2C galvanized base + PVC top coat = 30-year service). Alberta oilfield perimeters use 9-gauge mesh with barbed-wire toppers. Quebec municipal grounds standardize on forest-green PVC to blend with parks. Atlantic Canada specs Class 2C for the harshest salt corrosion."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Supply-only chain-link runs $15–25 per linear foot for 1.8 m residential vinyl-coated, $25–40 LF for 2.4 m commercial Class 1 galvanized, and $40–65 LF for 3.6 m security-grade with privacy slats. Installed adds $25–35 LF depending on terrain and post depth. Quotes returned in 24 hours for residential, 48 hours for commercial CCDC-2 tenders. In-stock SKUs ship next-day from our Toronto, Montreal, Calgary, and Vancouver dispatch hub; custom heights or vinyl colours take 5–10 business days."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "perimeter"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Rental · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "finishes",
+      "blocks": [
+        [
+          "h2",
+          "Coatings & finishes"
+        ],
+        [
+          "p",
+          "GAW · GBW"
+        ],
+        [
+          "h3",
+          "Galvanized"
+        ],
+        [
+          "p",
+          "Zinc coating applied before or after weaving. Standard for industrial use."
+        ],
+        [
+          "p",
+          "PVC-BL"
+        ],
+        [
+          "h3",
+          "Black vinyl"
+        ],
+        [
+          "p",
+          "1.5oz vinyl over galvanized core. Disappears into landscaping."
+        ],
+        [
+          "p",
+          "PVC-GR"
+        ],
+        [
+          "h3",
+          "Green vinyl"
+        ],
+        [
+          "p",
+          "Most popular for residential. Pairs with cedar, hedge, and lawn."
+        ],
+        [
+          "p",
+          "PVC-BR"
+        ],
+        [
+          "h3",
+          "Brown vinyl"
+        ],
+        [
+          "p",
+          "Warm-tone alternative for wooded properties."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How chain-link fence stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "Residential perimeter"
+        ],
+        [
+          "span",
+          "Commercial perimeter"
+        ],
+        [
+          "span",
+          "School yards"
+        ],
+        [
+          "span",
+          "Industrial yards"
+        ],
+        [
+          "span",
+          "Tennis courts"
+        ],
+        [
+          "span",
+          "Construction sites"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Chain-Link Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Rental"
+        ],
+        [
+          "p",
+          "Daily, weekly, multi-month tiers for temporary deployments. 48-72 hour delivery in major metros."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "What is the difference between Class 1 and Class 2C galvanized chain-link?+"
+        ],
+        [
+          "p",
+          "Class 1 and Class 2C refer to the zinc coating weight on galvanized chain-link mesh under ASTM A392. Class 1 carries 1.2 oz of zinc per square foot of wire surface — the residential / light-commercial standard, expected service life 15-25 years in most Canadian climates. Class 2C carries 2.0 oz/sq ft — the industrial / heavy-commercial standard, service life 35-50 years. Class 2C is recommended for coastal installs (Halifax, Vancouver, St. John's), industrial yards with chemical exposure, road-salt-heavy sites, and any project with a 25-year warranty target. The price delta supply-only is typically 15-25%; the freight, posts, gates, and labour are identical, so the lifecycle ROI on Class 2C is strong for any install you expect to last beyond 20 years. We stock both at all our Canada-wide network."
+        ],
+        [
+          "summary",
+          "How much does 1,000 feet of chain-link fence cost?+"
+        ],
+        [
+          "p",
+          "1,000 linear feet of chain-link fence in Canada in 2026 typically runs $15,000 to $35,000 supply-only and $25,000 to $60,000 turnkey, depending on height, wire gauge, and finish. A 4-foot residential Class 1 galvanized run at 11.5-gauge falls at the low end (~$15-22 per foot supply). A 6-foot commercial Class 2C run at 9-gauge with top rail, tension wire, and barbed-wire extension arms falls at the high end (~$30-35/ft supply). Add 60-100% for installed pricing depending on city, frost line, and gate count. For 1,000 feet you'll need roughly 100 line posts (10 ft spacing), 8-12 terminal posts (corners + ends + gate posts), and 3-6 gates depending on site access. Get an itemized quote — at this scope, freight and gate choice change the total more than a $1/ft mesh difference."
+        ],
+        [
+          "summary",
+          "Are privacy slats worth it on a chain-link fence?+"
+        ],
+        [
+          "p",
+          "Privacy slats turn an existing chain-link fence into a 75-90% visual screen at roughly $4 to $10 per linear foot supply — a fraction of replacing the fence with a solid privacy panel. They're worth it when: you already have a structurally sound chain-link run, you need screening fast, and you're not in a high-wind site. They're not worth it when the chain-link is rusted at the bottom rail (slats hide that — they don't fix it), when wind exposure is severe (slats turn a permeable fence into a sail and can pull posts), or when you want a true privacy fence — slats still show some visibility through gaps and they fade in 5-8 years of UV. Best slats: aluminum or HDPE in 8-12 ft drop-in lockable styles; vinyl tube slats for the highest screening (90%+) but most wind load."
+        ],
+        [
+          "summary",
+          "How do I turn my chain-link fence into a privacy fence?+"
+        ],
+        [
+          "p",
+          "Three practical paths to convert chain-link to privacy, in increasing cost: 1) Insert privacy slats — vertical aluminum or HDPE strips that lock into the mesh diamonds, gives 75-90% screening at $4 to $10 per linear foot supply, install in a weekend on existing fence. 2) Add a privacy screen fabric or windscreen — vinyl-coated polyester or HDPE mesh in green/black/tan, zip-tied to the fence frame, 85-95% screen at $2 to $5 per linear foot but degrades in UV at 5-7 years. 3) Build a new privacy fence inside or outside the chain-link line — wood, vinyl, or composite — using the chain-link as the legal property fence and the new fence as the screen at $30 to $70 per linear foot. Choice depends on budget, wind exposure, and how permanent the privacy needs to be."
+        ],
+        [
+          "summary",
+          "How do you add privacy slats to a chain-link fence?+"
+        ],
+        [
+          "p",
+          "Installing privacy slats is a one-day DIY job for a typical residential run. Step 1: measure fence height and order vertical slats sized 6 inches taller than the fence (you'll trim or fold the top). Step 2: starting from a terminal post, feed slats diagonally through the chain-link diamonds — most slats are designed to slide through alternating diamonds top to bottom. Step 3: secure the lockable channel or bottom locking strip across the bottom rail; this prevents slats walking up in wind. Step 4: trim tops with tin snips and cap any sharp edges. Tools: tape measure, tin snips, cordless drill if you need to attach a locking channel. For a 100-foot fence allow 4-6 hours for one person, 2-3 for two. Don't insert slats on a windy day — partial coverage flaps and walks."
+        ],
+        [
+          "summary",
+          "What are alternatives to chain-link privacy slats?+"
+        ],
+        [
+          "p",
+          "Alternatives to drop-in privacy slats for chain-link: 1) Windscreen / privacy fabric — vinyl-coated polyester mesh in 6'-12' rolls, zip-ties to the frame, 85-95% screening, $2-5/ft supply, lasts 5-7 years. 2) Bamboo or reed rolls — natural look, $3-8/ft, lasts 3-5 years, best on sheltered sides. 3) Climbing plants on a wire trellis — slow but free at year 3+, English ivy or Boston ivy in zone 5+, Virginia creeper in zone 3+. 4) A second fence inside the chain-link line — wood, vinyl, or composite — the chain-link stays as legal boundary and security, the new fence does screening. 5) Hedge — cedar or yew, plant 24 inches off the fence so roots don't crowd posts, full screen in 4-6 years. Each trades budget, install speed, longevity, and look."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote chain-link fence →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Education & Campus"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Frost Fence in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Cost Estimator for Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/chain-link",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/chain-link",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#finishes",
+      "text": "Coatings & finishes"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link/supply",
+      "text": "Supply Panels, rolls, pallets. Chain-Link Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link/rental",
+      "text": "Rental Daily, weekly, multi-month tiers for temporary deployments. 48-72 hour delivery in major metros."
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote chain-link fence →"
+    },
+    {
+      "area": "main",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "main",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "main",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "main",
+      "href": "/industries/education",
+      "text": "Education & Campus"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/frost-fence-canada",
+      "text": "Frost Fence in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "Fence Cost Estimator for Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Chain-Link Fence — supply, rental and installation by Fenced.ca across Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Chain-Link Fence — supply, rental and installation by Fenced.ca across Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "perimeter"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Rental · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between Class 1 and Class 2C galvanized chain-link?",
+      "answer": "Class 1 and Class 2C refer to the zinc coating weight on galvanized chain-link mesh under ASTM A392. Class 1 carries 1.2 oz of zinc per square foot of wire surface — the residential / light-commercial standard, expected service life 15-25 years in most Canadian climates. Class 2C carries 2.0 oz/sq ft — the industrial / heavy-commercial standard, service life 35-50 years. Class 2C is recommended for coastal installs (Halifax, Vancouver, St. John's), industrial yards with chemical exposure, road-salt-heavy sites, and any project with a 25-year warranty target. The price delta supply-only is typically 15-25%; the freight, posts, gates, and labour are identical, so the lifecycle ROI on Class 2C is strong for any install you expect to last beyond 20 years. We stock both at all our Canada-wide network.",
+      "expanded": true
+    },
+    {
+      "question": "How much does 1,000 feet of chain-link fence cost?",
+      "answer": "1,000 linear feet of chain-link fence in Canada in 2026 typically runs $15,000 to $35,000 supply-only and $25,000 to $60,000 turnkey, depending on height, wire gauge, and finish. A 4-foot residential Class 1 galvanized run at 11.5-gauge falls at the low end (~$15-22 per foot supply). A 6-foot commercial Class 2C run at 9-gauge with top rail, tension wire, and barbed-wire extension arms falls at the high end (~$30-35/ft supply). Add 60-100% for installed pricing depending on city, frost line, and gate count. For 1,000 feet you'll need roughly 100 line posts (10 ft spacing), 8-12 terminal posts (corners + ends + gate posts), and 3-6 gates depending on site access. Get an itemized quote — at this scope, freight and gate choice change the total more than a $1/ft mesh difference.",
+      "expanded": false
+    },
+    {
+      "question": "Are privacy slats worth it on a chain-link fence?",
+      "answer": "Privacy slats turn an existing chain-link fence into a 75-90% visual screen at roughly $4 to $10 per linear foot supply — a fraction of replacing the fence with a solid privacy panel. They're worth it when: you already have a structurally sound chain-link run, you need screening fast, and you're not in a high-wind site. They're not worth it when the chain-link is rusted at the bottom rail (slats hide that — they don't fix it), when wind exposure is severe (slats turn a permeable fence into a sail and can pull posts), or when you want a true privacy fence — slats still show some visibility through gaps and they fade in 5-8 years of UV. Best slats: aluminum or HDPE in 8-12 ft drop-in lockable styles; vinyl tube slats for the highest screening (90%+) but most wind load.",
+      "expanded": false
+    },
+    {
+      "question": "How do I turn my chain-link fence into a privacy fence?",
+      "answer": "Three practical paths to convert chain-link to privacy, in increasing cost: 1) Insert privacy slats — vertical aluminum or HDPE strips that lock into the mesh diamonds, gives 75-90% screening at $4 to $10 per linear foot supply, install in a weekend on existing fence. 2) Add a privacy screen fabric or windscreen — vinyl-coated polyester or HDPE mesh in green/black/tan, zip-tied to the fence frame, 85-95% screen at $2 to $5 per linear foot but degrades in UV at 5-7 years. 3) Build a new privacy fence inside or outside the chain-link line — wood, vinyl, or composite — using the chain-link as the legal property fence and the new fence as the screen at $30 to $70 per linear foot. Choice depends on budget, wind exposure, and how permanent the privacy needs to be.",
+      "expanded": false
+    },
+    {
+      "question": "How do you add privacy slats to a chain-link fence?",
+      "answer": "Installing privacy slats is a one-day DIY job for a typical residential run. Step 1: measure fence height and order vertical slats sized 6 inches taller than the fence (you'll trim or fold the top). Step 2: starting from a terminal post, feed slats diagonally through the chain-link diamonds — most slats are designed to slide through alternating diamonds top to bottom. Step 3: secure the lockable channel or bottom locking strip across the bottom rail; this prevents slats walking up in wind. Step 4: trim tops with tin snips and cap any sharp edges. Tools: tape measure, tin snips, cordless drill if you need to attach a locking channel. For a 100-foot fence allow 4-6 hours for one person, 2-3 for two. Don't insert slats on a windy day — partial coverage flaps and walks.",
+      "expanded": false
+    },
+    {
+      "question": "What are alternatives to chain-link privacy slats?",
+      "answer": "Alternatives to drop-in privacy slats for chain-link: 1) Windscreen / privacy fabric — vinyl-coated polyester mesh in 6'-12' rolls, zip-ties to the frame, 85-95% screening, $2-5/ft supply, lasts 5-7 years. 2) Bamboo or reed rolls — natural look, $3-8/ft, lasts 3-5 years, best on sheltered sides. 3) Climbing plants on a wire trellis — slow but free at year 3+, English ivy or Boston ivy in zone 5+, Virginia creeper in zone 3+. 4) A second fence inside the chain-link line — wood, vinyl, or composite — the chain-link stays as legal boundary and security, the new fence does screening. 5) Hedge — cedar or yew, plant 24 inches off the fence so roots don't crowd posts, full screen in 4-6 years. Each trades budget, install speed, longevity, and look.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What is the difference between Class 1 and Class 2C galvanized chain-link?",
+      "answer": "Class 1 and Class 2C refer to the zinc coating weight on galvanized chain-link mesh under ASTM A392. Class 1 carries 1.2 oz of zinc per square foot of wire surface — the residential / light-commercial standard, expected service life 15-25 years in most Canadian climates. Class 2C carries 2.0 oz/sq ft — the industrial / heavy-commercial standard, service life 35-50 years. Class 2C is recommended for coastal installs (Halifax, Vancouver, St. John's), industrial yards with chemical exposure, road-salt-heavy sites, and any project with a 25-year warranty target. The price delta supply-only is typically 15-25%; the freight, posts, gates, and labour are identical, so the lifecycle ROI on Class 2C is strong for any install you expect to last beyond 20 years. We stock both at all our Canada-wide network."
+    },
+    {
+      "question": "How much does 1,000 feet of chain-link fence cost?",
+      "answer": "1,000 linear feet of chain-link fence in Canada in 2026 typically runs $15,000 to $35,000 supply-only and $25,000 to $60,000 turnkey, depending on height, wire gauge, and finish. A 4-foot residential Class 1 galvanized run at 11.5-gauge falls at the low end (~$15-22 per foot supply). A 6-foot commercial Class 2C run at 9-gauge with top rail, tension wire, and barbed-wire extension arms falls at the high end (~$30-35/ft supply). Add 60-100% for installed pricing depending on city, frost line, and gate count. For 1,000 feet you'll need roughly 100 line posts (10 ft spacing), 8-12 terminal posts (corners + ends + gate posts), and 3-6 gates depending on site access. Get an itemized quote — at this scope, freight and gate choice change the total more than a $1/ft mesh difference."
+    },
+    {
+      "question": "Are privacy slats worth it on a chain-link fence?",
+      "answer": "Privacy slats turn an existing chain-link fence into a 75-90% visual screen at roughly $4 to $10 per linear foot supply — a fraction of replacing the fence with a solid privacy panel. They're worth it when: you already have a structurally sound chain-link run, you need screening fast, and you're not in a high-wind site. They're not worth it when the chain-link is rusted at the bottom rail (slats hide that — they don't fix it), when wind exposure is severe (slats turn a permeable fence into a sail and can pull posts), or when you want a true privacy fence — slats still show some visibility through gaps and they fade in 5-8 years of UV. Best slats: aluminum or HDPE in 8-12 ft drop-in lockable styles; vinyl tube slats for the highest screening (90%+) but most wind load."
+    },
+    {
+      "question": "How do I turn my chain-link fence into a privacy fence?",
+      "answer": "Three practical paths to convert chain-link to privacy, in increasing cost: 1) Insert privacy slats — vertical aluminum or HDPE strips that lock into the mesh diamonds, gives 75-90% screening at $4 to $10 per linear foot supply, install in a weekend on existing fence. 2) Add a privacy screen fabric or windscreen — vinyl-coated polyester or HDPE mesh in green/black/tan, zip-tied to the fence frame, 85-95% screen at $2 to $5 per linear foot but degrades in UV at 5-7 years. 3) Build a new privacy fence inside or outside the chain-link line — wood, vinyl, or composite — using the chain-link as the legal property fence and the new fence as the screen at $30 to $70 per linear foot. Choice depends on budget, wind exposure, and how permanent the privacy needs to be."
+    },
+    {
+      "question": "How do you add privacy slats to a chain-link fence?",
+      "answer": "Installing privacy slats is a one-day DIY job for a typical residential run. Step 1: measure fence height and order vertical slats sized 6 inches taller than the fence (you'll trim or fold the top). Step 2: starting from a terminal post, feed slats diagonally through the chain-link diamonds — most slats are designed to slide through alternating diamonds top to bottom. Step 3: secure the lockable channel or bottom locking strip across the bottom rail; this prevents slats walking up in wind. Step 4: trim tops with tin snips and cap any sharp edges. Tools: tape measure, tin snips, cordless drill if you need to attach a locking channel. For a 100-foot fence allow 4-6 hours for one person, 2-3 for two. Don't insert slats on a windy day — partial coverage flaps and walks."
+    },
+    {
+      "question": "What are alternatives to chain-link privacy slats?",
+      "answer": "Alternatives to drop-in privacy slats for chain-link: 1) Windscreen / privacy fabric — vinyl-coated polyester mesh in 6'-12' rolls, zip-ties to the frame, 85-95% screening, $2-5/ft supply, lasts 5-7 years. 2) Bamboo or reed rolls — natural look, $3-8/ft, lasts 3-5 years, best on sheltered sides. 3) Climbing plants on a wire trellis — slow but free at year 3+, English ivy or Boston ivy in zone 5+, Virginia creeper in zone 3+. 4) A second fence inside the chain-link line — wood, vinyl, or composite — the chain-link stays as legal boundary and security, the new fence does screening. 5) Hedge — cedar or yew, plant 24 inches off the fence so roots don't crowd posts, full screen in 4-6 years. Each trades budget, install speed, longevity, and look."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

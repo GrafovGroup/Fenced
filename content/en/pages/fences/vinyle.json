@@ -1,0 +1,2394 @@
+{
+  "url": "https://fenced.ca/fences/vinyle",
+  "path": "/fences/vinyle",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/vinyle/index.html",
+  "originalSHA256": "377ec5873f5e6972d11b12a9f71fb738cea237754783dc988f43149bd533aa4d",
+  "seo": {
+    "title": "Vinyl Fence | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "PVC fence in white, almond, khaki, grey. Privacy, picket, ranch-rail. 25-yr warranty. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Vinyl Fence | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "PVC fence in white, almond, khaki, grey. Privacy, picket, ranch-rail. 25-yr warranty. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/vinyl"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Vinyl Fence | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "PVC fence in white, almond, khaki, grey. Privacy, picket, ranch-rail. 25-yr warranty. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/vinyl",
+      "https://fenced.ca/fences/vinyl"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/vinyl",
+      "fr-CA": "https://fenced.ca/fr/clotures/vinyle",
+      "x-default": "https://fenced.ca/fences/vinyl"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/vinyl"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/vinyl"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/vinyl"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/vinyle"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/vinyl"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Vinyl Fence. Maintenance-free for 25 years.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Coatings & finishes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "White",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tan",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Almond",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Khaki",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Vinyl Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long will a PVC vinyl fence last in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Quality PVC vinyl fence in Canada lasts 25-40+ years with no painting and minimal maintenance — typically the longest service life of any non-metal fence material. Modern vinyl is co-extruded with a UV-stabilized outer layer (titanium dioxide and impact modifiers) over a structural inner layer, so the colour holds and the material resists cracking. Warranties from major manufacturers typically run 20-30 years on residential lines, often \"limited lifetime\" with prorated coverage. What shortens vinyl life: cheaper single-extrusion grades (avoid for cold-climate Canada — they become brittle below -25°C), darker colours on south-facing exposure where surface temps cycle, impact from snow plows or vehicles (vinyl cracks on impact instead of denting), and incorrect post-spacing on tall privacy panels (wind sail effect can crack panels at the lock joints). Specify cold-climate-grade PVC for installs north of zone 5; many big-box vinyl fences are not.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Are PVC vinyl fences worth the cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vinyl fence is worth the higher upfront cost for most Canadian homeowners on a 15-year horizon. Comparison: a cedar board fence supply at $30-50/ft costs more in maintenance — restain every 3-5 years, replace boards by year 12-15, full replacement by year 20. Total 20-year cost on cedar typically lands at $50-70/ft. Vinyl at $35-60/ft supply has effectively zero maintenance and holds for 25-40 years; total 20-year cost stays roughly at install cost plus minor hardware. The break-even is around year 7-9 depending on lumber market and stain costs. Where vinyl loses: aesthetic — it never reads as warm as wood, and the cheaper grades have a slight plastic sheen. Where vinyl wins: low maintenance, dimensional stability, no warping, no rot, no insect damage. For pool fence, vinyl meets code at lower cost than glass. Skip the cheapest big-box grade — it cracks in Canadian winters.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Is PVC fence the same as vinyl fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — \"PVC fence\" and \"vinyl fence\" refer to the same product. PVC (polyvinyl chloride) is the polymer; vinyl is the common consumer name for the finished material. Industry, manufacturers, and contractors use the terms interchangeably. The product is rigid extruded PVC formed into fence pickets, rails, and posts, typically co-extruded with a UV-stabilized outer cap and an impact-modified inner core. \"Plastic fence\" is the same general category but often used loosely to include lower-grade polyethylene products that are not the same — true vinyl/PVC fence is rigid, structurally sound, and rated for 25+ years; plain polyethylene mesh or roll fence is a different (lower-cost, shorter-lived) product. When ordering, the product spec to look for is \"co-extruded virgin PVC with UV stabilizers\" — that's the long-life grade. Recycled-content PVC at lower cost shortens service life and can become brittle below -25°C.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does 400 feet of vinyl fence cost in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "400 linear feet of vinyl fence in Canada in 2026 runs $14,000-24,000 supply-only and $22,000-44,000 turnkey installed, depending on style and height. By style: 4-ft vinyl picket — $14,000-18,000 supply, $22,000-30,000 installed. 6-ft vinyl tongue-and-groove privacy — $18,000-24,000 supply, $30,000-44,000 installed. 6-ft vinyl shadow-box or board-on-board — $20,000-26,000 supply, $34,000-46,000 installed. Add gates: walk gate $300-700 each, double-drive gate $900-1,800 each. For 400 ft you'll typically need 35-45 line posts plus 4-8 terminal/gate posts depending on layout. Cost varies with: post depth (frost line by city), terrain (slope and rock add labour), and material grade (cold-climate co-extruded vs. big-box single-extrusion — spec the former in Canada).",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the cheapest fence to have installed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cheapest fence to have professionally installed in Canada in 2026: galvanized chain-link, 4-ft residential, at $25-40 per linear foot turnkey including posts, mesh, tension wire, line hardware, and labour. For 100 linear feet that's $2,500-4,000 installed. Why chain-link wins on installed cost: the material is cheap, the install is fast (a 2-person crew can complete 100 ft in one day on flat ground with normal frost-line posts), and there are no panels to align — just stretch and tie. Next cheapest installed: cedar split-rail 2-rail at $25-45/ft, pressure-treated wood board fence 6 ft at $35-55/ft, vinyl picket at $40-60/ft. Aluminum picket starts around $50-70/ft, glass pool fence at $90-180/ft. Skip chain-link if you need privacy or pool code compliance; otherwise it's the budget standard. For DIY-installed, welded-wire mesh on T-posts beats chain-link on cost but doesn't carry the same containment rating.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Does Fenced.ca supply fences across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Vinyl Fence",
+          "description": "PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "privacy",
+          "url": "https://fenced.ca/fences/vinyl"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Vinyl Fence",
+          "description": "PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options.",
+          "category": "privacy",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/vinyl",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Vinyl Fence — Supply",
+              "url": "https://fenced.ca/fences/vinyl/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Vinyl Fence — Installation",
+              "url": "https://fenced.ca/fences/vinyl/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Vinyl Fence",
+              "item": "https://fenced.ca/fences/vinyl",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Vinyl Fence"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Fences · privacy"
+        ],
+        [
+          "h1",
+          "Vinyl Fence. Maintenance-free for 25 years."
+        ],
+        [
+          "p",
+          "PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Coatings & finishes"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "PVC vinyl is rated to –40 °C operating temperature — no cracking, fading, or warping in any Canadian winter."
+        ],
+        [
+          "li",
+          "Service life 25–40 years with a single hose-rinse maintenance schedule."
+        ],
+        [
+          "li",
+          "Profiles include privacy 6′, semi-privacy with lattice top, picket 4′, and ranch-rail 2/3/4 rail."
+        ],
+        [
+          "li",
+          "Standard colours: white, almond, khaki, grey. Custom-mould colours available on 50-skid minimum orders."
+        ],
+        [
+          "p",
+          "Vinyl fence is the maintenance-free Canadian winter choice. The PVC formulation includes UV stabilizers and impact modifiers that hold colour and surface finish for the warranty period (typically 20–25 years on residential profiles, 5–10 years against fading specifically). Fenced.ca stocks privacy 6′ with tongue-and-groove rail boards and routed-pocket posts (no exposed fasteners), semi-privacy with lattice top for partial sightline reduction, picket 4′ in classic and Gothic profiles, and ranch-rail in 2-rail, 3-rail, and 4-rail with optional welded-wire backing for livestock."
+        ],
+        [
+          "p",
+          "Installation: posts are PVC sleeve over a 4×4 pressure-treated wood core or hollow PVC with internal steel reinforcement at gate locations. Post settings follow the same frost-depth rules as wood. Rail boards lock into routed post pockets — no nails, no screws, just gravity and the routed slot. This makes vinyl unusually fast to install (a 100′ run takes a 2-person crew about 1.5 days vs 2.5 for wood)."
+        ],
+        [
+          "p",
+          "Trade-offs: vinyl looks less natural than wood up close — the surface is unmistakably plastic. Damage from impacts (lawn mower, hockey ball, vehicle) typically requires whole-board replacement vs the spot-repair possible on wood. Bulk colour selection is limited to the four standards unless you commit to a 50-skid custom-mould order. For Canadian climate and maintenance economics, vinyl wins on a 25-year cost-per-year basis against wood for most homeowners."
+        ],
+        [
+          "p",
+          "Cold-weather performance: Quality vinyl fence panels are UV-stabilized PVC with titanium dioxide impact modifiers that resist cracking down to −40°C. Cheap import vinyl (no titanium dioxide) becomes brittle below −20°C and snaps under snow load. CertainTeed, Bufftech, and Eastern Wholesale Fence are factory-warranty Canadian distributors we ship."
+        ],
+        [
+          "p",
+          "Panel styles: Solid privacy (no gaps) for backyards. Semi-private with lattice top for ornamental privacy. Picket for front-yard decorative. Two-rail ranch for pasture borders. All ship with routed posts so panels slide in without screws — no rust streaks, no annual refinishing."
+        ],
+        [
+          "p",
+          "Installation: Vinyl posts use internal aluminum stiffeners in gate frames and end posts where structural load matters. Standard panel spacing 6 or 8 feet on-centre. Gates need drop rods on double-gate setups. Lead time from order to delivery: 5–10 business days for standard heights/colours; custom heights or non-standard colours add 2 weeks."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Vinyl fence installed pricing: 6-foot privacy runs $50–80 LF, picket at $40–60 LF, semi-private lattice top at $60–90 LF, ranch rail at $25–40 LF. Higher heights and tan/almond/grey colours add 15–25%. Standard white/almond/tan ships in 5–10 business days; custom colours require 3–4 weeks. 20-year manufacturer warranty on the vinyl, 10-year fade warranty on coloured options."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "privacy"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "finishes",
+      "blocks": [
+        [
+          "h2",
+          "Coatings & finishes"
+        ],
+        [
+          "p",
+          "PVC-WH"
+        ],
+        [
+          "h3",
+          "White"
+        ],
+        [
+          "p",
+          "Default residential colour. Highest reflectivity, hides oxidation longest."
+        ],
+        [
+          "p",
+          "PVC-TN"
+        ],
+        [
+          "h3",
+          "Tan"
+        ],
+        [
+          "p",
+          "Warm neutral. Pairs with brick and stone hardscaping."
+        ],
+        [
+          "p",
+          "PVC-AL"
+        ],
+        [
+          "h3",
+          "Almond"
+        ],
+        [
+          "p",
+          "Off-white softer than pure white. Common spec in newer subdivisions."
+        ],
+        [
+          "p",
+          "PVC-KH"
+        ],
+        [
+          "h3",
+          "Khaki"
+        ],
+        [
+          "p",
+          "Earth-tone for properties bordering parks or wooded lots."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How vinyl fence stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "residential privacy"
+        ],
+        [
+          "span",
+          "low-maintenance"
+        ],
+        [
+          "span",
+          "decorative"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Vinyl Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "How long will a PVC vinyl fence last in Canada?+"
+        ],
+        [
+          "p",
+          "Quality PVC vinyl fence in Canada lasts 25-40+ years with no painting and minimal maintenance — typically the longest service life of any non-metal fence material. Modern vinyl is co-extruded with a UV-stabilized outer layer (titanium dioxide and impact modifiers) over a structural inner layer, so the colour holds and the material resists cracking. Warranties from major manufacturers typically run 20-30 years on residential lines, often \"limited lifetime\" with prorated coverage. What shortens vinyl life: cheaper single-extrusion grades (avoid for cold-climate Canada — they become brittle below -25°C), darker colours on south-facing exposure where surface temps cycle, impact from snow plows or vehicles (vinyl cracks on impact instead of denting), and incorrect post-spacing on tall privacy panels (wind sail effect can crack panels at the lock joints). Specify cold-climate-grade PVC for installs north of zone 5; many big-box vinyl fences are not."
+        ],
+        [
+          "summary",
+          "Are PVC vinyl fences worth the cost?+"
+        ],
+        [
+          "p",
+          "Vinyl fence is worth the higher upfront cost for most Canadian homeowners on a 15-year horizon. Comparison: a cedar board fence supply at $30-50/ft costs more in maintenance — restain every 3-5 years, replace boards by year 12-15, full replacement by year 20. Total 20-year cost on cedar typically lands at $50-70/ft. Vinyl at $35-60/ft supply has effectively zero maintenance and holds for 25-40 years; total 20-year cost stays roughly at install cost plus minor hardware. The break-even is around year 7-9 depending on lumber market and stain costs. Where vinyl loses: aesthetic — it never reads as warm as wood, and the cheaper grades have a slight plastic sheen. Where vinyl wins: low maintenance, dimensional stability, no warping, no rot, no insect damage. For pool fence, vinyl meets code at lower cost than glass. Skip the cheapest big-box grade — it cracks in Canadian winters."
+        ],
+        [
+          "summary",
+          "Is PVC fence the same as vinyl fence?+"
+        ],
+        [
+          "p",
+          "Yes — \"PVC fence\" and \"vinyl fence\" refer to the same product. PVC (polyvinyl chloride) is the polymer; vinyl is the common consumer name for the finished material. Industry, manufacturers, and contractors use the terms interchangeably. The product is rigid extruded PVC formed into fence pickets, rails, and posts, typically co-extruded with a UV-stabilized outer cap and an impact-modified inner core. \"Plastic fence\" is the same general category but often used loosely to include lower-grade polyethylene products that are not the same — true vinyl/PVC fence is rigid, structurally sound, and rated for 25+ years; plain polyethylene mesh or roll fence is a different (lower-cost, shorter-lived) product. When ordering, the product spec to look for is \"co-extruded virgin PVC with UV stabilizers\" — that's the long-life grade. Recycled-content PVC at lower cost shortens service life and can become brittle below -25°C."
+        ],
+        [
+          "summary",
+          "How much does 400 feet of vinyl fence cost in Canada?+"
+        ],
+        [
+          "p",
+          "400 linear feet of vinyl fence in Canada in 2026 runs $14,000-24,000 supply-only and $22,000-44,000 turnkey installed, depending on style and height. By style: 4-ft vinyl picket — $14,000-18,000 supply, $22,000-30,000 installed. 6-ft vinyl tongue-and-groove privacy — $18,000-24,000 supply, $30,000-44,000 installed. 6-ft vinyl shadow-box or board-on-board — $20,000-26,000 supply, $34,000-46,000 installed. Add gates: walk gate $300-700 each, double-drive gate $900-1,800 each. For 400 ft you'll typically need 35-45 line posts plus 4-8 terminal/gate posts depending on layout. Cost varies with: post depth (frost line by city), terrain (slope and rock add labour), and material grade (cold-climate co-extruded vs. big-box single-extrusion — spec the former in Canada)."
+        ],
+        [
+          "summary",
+          "What is the cheapest fence to have installed?+"
+        ],
+        [
+          "p",
+          "Cheapest fence to have professionally installed in Canada in 2026: galvanized chain-link, 4-ft residential, at $25-40 per linear foot turnkey including posts, mesh, tension wire, line hardware, and labour. For 100 linear feet that's $2,500-4,000 installed. Why chain-link wins on installed cost: the material is cheap, the install is fast (a 2-person crew can complete 100 ft in one day on flat ground with normal frost-line posts), and there are no panels to align — just stretch and tie. Next cheapest installed: cedar split-rail 2-rail at $25-45/ft, pressure-treated wood board fence 6 ft at $35-55/ft, vinyl picket at $40-60/ft. Aluminum picket starts around $50-70/ft, glass pool fence at $90-180/ft. Skip chain-link if you need privacy or pool code compliance; otherwise it's the budget standard. For DIY-installed, welded-wire mesh on T-posts beats chain-link on cost but doesn't carry the same containment rating."
+        ],
+        [
+          "summary",
+          "Does Fenced.ca supply fences across all of Canada?+"
+        ],
+        [
+          "p",
+          "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote vinyl fence →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Vinyl Fence"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Fence Cost Estimator for Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyl",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyl",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#finishes",
+      "text": "Coatings & finishes"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl/supply",
+      "text": "Supply Panels, rolls, pallets. Vinyl Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote vinyl fence →"
+    },
+    {
+      "area": "main",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "Fence Cost Estimator for Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Vinyl Fence — supply, rental and installation by Fenced.ca across Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Vinyl Fence — supply, rental and installation by Fenced.ca across Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "privacy"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long will a PVC vinyl fence last in Canada?",
+      "answer": "Quality PVC vinyl fence in Canada lasts 25-40+ years with no painting and minimal maintenance — typically the longest service life of any non-metal fence material. Modern vinyl is co-extruded with a UV-stabilized outer layer (titanium dioxide and impact modifiers) over a structural inner layer, so the colour holds and the material resists cracking. Warranties from major manufacturers typically run 20-30 years on residential lines, often \"limited lifetime\" with prorated coverage. What shortens vinyl life: cheaper single-extrusion grades (avoid for cold-climate Canada — they become brittle below -25°C), darker colours on south-facing exposure where surface temps cycle, impact from snow plows or vehicles (vinyl cracks on impact instead of denting), and incorrect post-spacing on tall privacy panels (wind sail effect can crack panels at the lock joints). Specify cold-climate-grade PVC for installs north of zone 5; many big-box vinyl fences are not.",
+      "expanded": true
+    },
+    {
+      "question": "Are PVC vinyl fences worth the cost?",
+      "answer": "Vinyl fence is worth the higher upfront cost for most Canadian homeowners on a 15-year horizon. Comparison: a cedar board fence supply at $30-50/ft costs more in maintenance — restain every 3-5 years, replace boards by year 12-15, full replacement by year 20. Total 20-year cost on cedar typically lands at $50-70/ft. Vinyl at $35-60/ft supply has effectively zero maintenance and holds for 25-40 years; total 20-year cost stays roughly at install cost plus minor hardware. The break-even is around year 7-9 depending on lumber market and stain costs. Where vinyl loses: aesthetic — it never reads as warm as wood, and the cheaper grades have a slight plastic sheen. Where vinyl wins: low maintenance, dimensional stability, no warping, no rot, no insect damage. For pool fence, vinyl meets code at lower cost than glass. Skip the cheapest big-box grade — it cracks in Canadian winters.",
+      "expanded": false
+    },
+    {
+      "question": "Is PVC fence the same as vinyl fence?",
+      "answer": "Yes — \"PVC fence\" and \"vinyl fence\" refer to the same product. PVC (polyvinyl chloride) is the polymer; vinyl is the common consumer name for the finished material. Industry, manufacturers, and contractors use the terms interchangeably. The product is rigid extruded PVC formed into fence pickets, rails, and posts, typically co-extruded with a UV-stabilized outer cap and an impact-modified inner core. \"Plastic fence\" is the same general category but often used loosely to include lower-grade polyethylene products that are not the same — true vinyl/PVC fence is rigid, structurally sound, and rated for 25+ years; plain polyethylene mesh or roll fence is a different (lower-cost, shorter-lived) product. When ordering, the product spec to look for is \"co-extruded virgin PVC with UV stabilizers\" — that's the long-life grade. Recycled-content PVC at lower cost shortens service life and can become brittle below -25°C.",
+      "expanded": false
+    },
+    {
+      "question": "How much does 400 feet of vinyl fence cost in Canada?",
+      "answer": "400 linear feet of vinyl fence in Canada in 2026 runs $14,000-24,000 supply-only and $22,000-44,000 turnkey installed, depending on style and height. By style: 4-ft vinyl picket — $14,000-18,000 supply, $22,000-30,000 installed. 6-ft vinyl tongue-and-groove privacy — $18,000-24,000 supply, $30,000-44,000 installed. 6-ft vinyl shadow-box or board-on-board — $20,000-26,000 supply, $34,000-46,000 installed. Add gates: walk gate $300-700 each, double-drive gate $900-1,800 each. For 400 ft you'll typically need 35-45 line posts plus 4-8 terminal/gate posts depending on layout. Cost varies with: post depth (frost line by city), terrain (slope and rock add labour), and material grade (cold-climate co-extruded vs. big-box single-extrusion — spec the former in Canada).",
+      "expanded": false
+    },
+    {
+      "question": "What is the cheapest fence to have installed?",
+      "answer": "Cheapest fence to have professionally installed in Canada in 2026: galvanized chain-link, 4-ft residential, at $25-40 per linear foot turnkey including posts, mesh, tension wire, line hardware, and labour. For 100 linear feet that's $2,500-4,000 installed. Why chain-link wins on installed cost: the material is cheap, the install is fast (a 2-person crew can complete 100 ft in one day on flat ground with normal frost-line posts), and there are no panels to align — just stretch and tie. Next cheapest installed: cedar split-rail 2-rail at $25-45/ft, pressure-treated wood board fence 6 ft at $35-55/ft, vinyl picket at $40-60/ft. Aluminum picket starts around $50-70/ft, glass pool fence at $90-180/ft. Skip chain-link if you need privacy or pool code compliance; otherwise it's the budget standard. For DIY-installed, welded-wire mesh on T-posts beats chain-link on cost but doesn't carry the same containment rating.",
+      "expanded": false
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "How long will a PVC vinyl fence last in Canada?",
+      "answer": "Quality PVC vinyl fence in Canada lasts 25-40+ years with no painting and minimal maintenance — typically the longest service life of any non-metal fence material. Modern vinyl is co-extruded with a UV-stabilized outer layer (titanium dioxide and impact modifiers) over a structural inner layer, so the colour holds and the material resists cracking. Warranties from major manufacturers typically run 20-30 years on residential lines, often \"limited lifetime\" with prorated coverage. What shortens vinyl life: cheaper single-extrusion grades (avoid for cold-climate Canada — they become brittle below -25°C), darker colours on south-facing exposure where surface temps cycle, impact from snow plows or vehicles (vinyl cracks on impact instead of denting), and incorrect post-spacing on tall privacy panels (wind sail effect can crack panels at the lock joints). Specify cold-climate-grade PVC for installs north of zone 5; many big-box vinyl fences are not."
+    },
+    {
+      "question": "Are PVC vinyl fences worth the cost?",
+      "answer": "Vinyl fence is worth the higher upfront cost for most Canadian homeowners on a 15-year horizon. Comparison: a cedar board fence supply at $30-50/ft costs more in maintenance — restain every 3-5 years, replace boards by year 12-15, full replacement by year 20. Total 20-year cost on cedar typically lands at $50-70/ft. Vinyl at $35-60/ft supply has effectively zero maintenance and holds for 25-40 years; total 20-year cost stays roughly at install cost plus minor hardware. The break-even is around year 7-9 depending on lumber market and stain costs. Where vinyl loses: aesthetic — it never reads as warm as wood, and the cheaper grades have a slight plastic sheen. Where vinyl wins: low maintenance, dimensional stability, no warping, no rot, no insect damage. For pool fence, vinyl meets code at lower cost than glass. Skip the cheapest big-box grade — it cracks in Canadian winters."
+    },
+    {
+      "question": "Is PVC fence the same as vinyl fence?",
+      "answer": "Yes — \"PVC fence\" and \"vinyl fence\" refer to the same product. PVC (polyvinyl chloride) is the polymer; vinyl is the common consumer name for the finished material. Industry, manufacturers, and contractors use the terms interchangeably. The product is rigid extruded PVC formed into fence pickets, rails, and posts, typically co-extruded with a UV-stabilized outer cap and an impact-modified inner core. \"Plastic fence\" is the same general category but often used loosely to include lower-grade polyethylene products that are not the same — true vinyl/PVC fence is rigid, structurally sound, and rated for 25+ years; plain polyethylene mesh or roll fence is a different (lower-cost, shorter-lived) product. When ordering, the product spec to look for is \"co-extruded virgin PVC with UV stabilizers\" — that's the long-life grade. Recycled-content PVC at lower cost shortens service life and can become brittle below -25°C."
+    },
+    {
+      "question": "How much does 400 feet of vinyl fence cost in Canada?",
+      "answer": "400 linear feet of vinyl fence in Canada in 2026 runs $14,000-24,000 supply-only and $22,000-44,000 turnkey installed, depending on style and height. By style: 4-ft vinyl picket — $14,000-18,000 supply, $22,000-30,000 installed. 6-ft vinyl tongue-and-groove privacy — $18,000-24,000 supply, $30,000-44,000 installed. 6-ft vinyl shadow-box or board-on-board — $20,000-26,000 supply, $34,000-46,000 installed. Add gates: walk gate $300-700 each, double-drive gate $900-1,800 each. For 400 ft you'll typically need 35-45 line posts plus 4-8 terminal/gate posts depending on layout. Cost varies with: post depth (frost line by city), terrain (slope and rock add labour), and material grade (cold-climate co-extruded vs. big-box single-extrusion — spec the former in Canada)."
+    },
+    {
+      "question": "What is the cheapest fence to have installed?",
+      "answer": "Cheapest fence to have professionally installed in Canada in 2026: galvanized chain-link, 4-ft residential, at $25-40 per linear foot turnkey including posts, mesh, tension wire, line hardware, and labour. For 100 linear feet that's $2,500-4,000 installed. Why chain-link wins on installed cost: the material is cheap, the install is fast (a 2-person crew can complete 100 ft in one day on flat ground with normal frost-line posts), and there are no panels to align — just stretch and tie. Next cheapest installed: cedar split-rail 2-rail at $25-45/ft, pressure-treated wood board fence 6 ft at $35-55/ft, vinyl picket at $40-60/ft. Aluminum picket starts around $50-70/ft, glass pool fence at $90-180/ft. Skip chain-link if you need privacy or pool code compliance; otherwise it's the budget standard. For DIY-installed, welded-wire mesh on T-posts beats chain-link on cost but doesn't carry the same containment rating."
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

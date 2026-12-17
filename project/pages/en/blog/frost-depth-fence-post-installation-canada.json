@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/blog",
+      "link_2": "Blog",
+      "label_2": "·",
+      "label_3": "Frost-depth fence post installation: Canada city by city"
+    },
+    "city-hero": {
+      "alt_1": "Frost-depth fence post installation: Canada city by city — Fenced.ca Canada-wide fence supplier",
+      "srcSet_1": "/responsive/products/vinyl-640-q75.webp 640w, /responsive/products/vinyl-750-q75.webp 750w, /responsive/products/vinyl-828-q75.webp 828w, /responsive/products/vinyl-1080-q75.webp 1080w, /responsive/products/vinyl-1200-q75.webp 1200w, /responsive/products/vinyl-1920-q75.webp 1920w, /responsive/products/vinyl-2048-q75.webp 2048w, /responsive/products/vinyl-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/vinyl-3840-q75.webp",
+      "label_1": "engineering-guide",
+      "h1_1": "Frost-depth fence post installation: Canada city by city",
+      "paragraph_1": "Frost-depth fence post installation guide for Canadian cities — Toronto 120 cm, Montreal 140 cm, Edmonton 180 cm, Vancouver 60 cm, Winnipeg 180 cm, plus 14 more. Posts set above local frost line heave by the third winter cycle; concrete footings must extend to or below frost depth. Pre-mixed gravel-and-concrete sleeves outperform plain concrete in freeze-thaw zones. Related: [browse all materials](/fences), [start a quote](/quote), [more guides](/guides)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Frost-depth fence post installation: Canada city by city",
+        "description": "Frost-depth fence post installation guide for Canadian cities — Toronto 120 cm, Montreal 140 cm, Edmonton 180 cm, Vancouver 60 cm, Winnipeg 180 cm, plus 14 more. Posts set above local frost line heave by the third winter cycle; concrete footings must extend to or below frost depth. Pre-mixed gravel-",
+        "url": "https://fenced.ca/blog/frost-depth-fence-post-installation-canada",
+        "datePublished": "2026-05-05",
+        "dateModified": "2026-05-05",
+        "inLanguage": "en-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/blog/frost-depth-fence-post-installation-canada",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/vinyl.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://fenced.ca/blog",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Frost-depth fence post installation: Canada city by city",
+            "item": "https://fenced.ca/blog/frost-depth-fence-post-installation-canada",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How deep should fence posts go in Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Below the local frost line — typically 3.5–4 ft in southern Ontario, 4–6 ft in the Prairies, 5–8 ft in the North. Footings shallower than frost depth heave each winter and the fence racks within 2–3 cycles.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Is concrete required around fence posts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For permanent fences in clay or wet soils, yes — a concrete collar at the base resists frost heave and provides lateral stability. For sand or well-drained gravel, compacted aggregate is acceptable. Always set posts below frost line regardless of fill.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Can I install fence posts in winter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In southern Canada, yes — using a gas-powered post-hole auger and dry-mix concrete, posts can be set down to about -10 °C. Below that, soils freeze faster than they can be compacted and water in the mix won't cure. Most installers shut down December–March in Edmonton, Winnipeg, and points north.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

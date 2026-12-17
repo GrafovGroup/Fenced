@@ -1,0 +1,122 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/villes/calgary",
+      "link_2": "Calgary",
+      "label_2": "·",
+      "label_3": "Clôture à maille de chaîne"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Calgary",
+            "item": "https://fenced.ca/fr/villes/calgary",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture à maille de chaîne",
+            "item": "https://fenced.ca/fr/calgary/cloture-maille-de-chaine",
+            "@context": "https://schema.org"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture à maille de chaîne à Calgary",
+        "serviceType": "Clôture à maille de chaîne",
+        "description": "Clôture à maille de chaîne supply, rental and installation in Calgary, Alberta. Frost depth 240 cm. 24-hour quote.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Calgary",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "Alberta",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "url": "https://fenced.ca/fr/calgary/cloture-maille-de-chaine"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "City",
+        "name": "Calgary",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Alberta",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.0447,
+          "longitude": -114.0719,
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Fenced.ca",
+        "url": "https://fenced.ca",
+        "logo": "https://fenced.ca/og-image.jpg",
+        "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "postalCode": "M5V",
+          "addressCountry": "CA",
+          "@context": "https://schema.org"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-833-362-3555",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        },
+        "sameAs": []
+      }
+    ]
+  ]
+}

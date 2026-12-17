@@ -1,0 +1,1777 @@
+{
+  "url": "https://fenced.ca/by-province/saskatchewan",
+  "path": "/by-province/saskatchewan",
+  "lang": "en",
+  "template": "region",
+  "original": "site/by-province/saskatchewan/index.html",
+  "originalSHA256": "06e175ebee1bb5f9c9177c605bd3e235b6d8e07f3a857064a7cf9b6aa5430c8e",
+  "seo": {
+    "title": "Fences in Saskatchewan | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence supply, rental and installation across Saskatchewan — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences in Saskatchewan | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence supply, rental and installation across Saskatchewan — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/by-province/saskatchewan"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences in Saskatchewan | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence supply, rental and installation across Saskatchewan — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/by-province/saskatchewan"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/by-province/saskatchewan",
+      "fr-CA": "https://fenced.ca/fr/par-province/saskatchewan",
+      "x-default": "https://fenced.ca/by-province/saskatchewan"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/by-province/saskatchewan"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/by-province/saskatchewan"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/par-province/saskatchewan"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/by-province/saskatchewan"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/by-province/%5Bprovince%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fences in Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frost depth & post engineering in Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pool-fence law in Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Climate and material fit for Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Best-fit materials for Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Saskatchewan — permits & pricing band",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Permit requirements",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pricing band",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How we serve Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "3 cities we serve in Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SaskatoonSK",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "ReginaSK",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prince AlbertSK",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common questions about Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Get a Saskatchewan quote in 24 hours",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What we need to quote",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What you get back",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Start the quote",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Saskatchewan cities",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Common materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "By Province",
+              "item": "https://fenced.cahttps://fenced.ca/by-province",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Saskatchewan",
+              "item": "https://fenced.cahttps://fenced.ca/by-province/saskatchewan",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What's typical for Saskatchewan farm fencing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Game-fence (8′–10′ tall, 9-gauge mesh, 4″ × 4″ squares at the top, 4″ × 2″ at the bottom) is the standard for property perimeter where elk, deer, and large livestock are concerns. Page-wire (cattle fence) at 5′ with 2-strand barbed-wire topper is common for grazing perimeters.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Can you handle large rural runs?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — we routinely quote on 5,000–15,000 LF rural perimeters. Materials ship by flatbed direct to site; installation crews are mobile across the prairies in summer (May–October).",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How do extreme winters affect fence material choice?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Brittle-grade steel cracks below –30 °C — we spec cold-rated mesh and tubing for any installation expected to see Saskatchewan winter. PVC-coated mesh stays flexible; bare galvanized is less prone to brittle failure than rolled steel posts.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Province"
+        ],
+        [
+          "h1",
+          "Fences in Saskatchewan"
+        ],
+        [
+          "p",
+          "Supply, rental, and installation across Saskatchewan. 3 cities served, with frost-rated engineering and provincial pool-fence compliance."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Engineering"
+        ],
+        [
+          "h2",
+          "Frost depth & post engineering in Saskatchewan"
+        ],
+        [
+          "p",
+          "Frost-depth range: 1.8 m (Regina, southern SK) – 2.4 m (La Ronge, northern SK)"
+        ],
+        [
+          "p",
+          "Saskatchewan tied with Manitoba for deepest residential frost in Canada. Regina, Saskatoon: 1.8 m. Northern (La Ronge, Meadow Lake): 2.4 m+."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Pool-fence regulation"
+        ],
+        [
+          "h2",
+          "Pool-fence law in Saskatchewan"
+        ],
+        [
+          "p",
+          "Saskatchewan uses the National Building Code — minimum 1.2 m enclosure, self-closing gate. Regina and Saskatoon both permit and inspect pool fences."
+        ],
+        [
+          "p",
+          "Source: National Building Code; Regina Bylaw 2019-29"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Climate fit"
+        ],
+        [
+          "h2",
+          "Climate and material fit for Saskatchewan"
+        ],
+        [
+          "p",
+          "Coldest prairie climate. Wind, snow load, frost penetration all extreme. Open horizon = full wind exposure on most rural sites. Galvanized chain-link with 9-gauge mesh is the workhorse."
+        ],
+        [
+          "h3",
+          "Best-fit materials for Saskatchewan"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Farm & Agricultural Fence"
+        ],
+        [
+          "p",
+          "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Permits & pricing"
+        ],
+        [
+          "h2",
+          "Saskatchewan — permits & pricing band"
+        ],
+        [
+          "h3",
+          "Permit requirements"
+        ],
+        [
+          "p",
+          "Regina and Saskatoon require permits over 1.83 m. Rural farmland projects often exempt under agricultural zoning."
+        ],
+        [
+          "h3",
+          "Pricing band"
+        ],
+        [
+          "p",
+          "Residential 6′ chain-link $35–55 LF; agricultural perimeter (game-fence 8′) $18–32 LF; commercial 8′ chain-link $55–85 LF."
+        ],
+        [
+          "p",
+          "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Saskatchewan quote in 24 hours →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Coverage"
+        ],
+        [
+          "h2",
+          "How we serve Saskatchewan"
+        ],
+        [
+          "p",
+          "We deliver across Saskatchewan in 2–4 business days. Saskatoon-area projects are coordinated on the fastest available route for shorter turnaround."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Cities served"
+        ],
+        [
+          "h2",
+          "3 cities we serve in Saskatchewan"
+        ],
+        [
+          "h3",
+          "SaskatoonSK"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 266k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "ReginaSK"
+        ],
+        [
+          "p",
+          "Frost depth 240 cm · pop. 226k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Prince AlbertSK"
+        ],
+        [
+          "p",
+          "Frost depth 270 cm · pop. 38k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "p",
+          "→ See all cities we serve across Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common questions about Saskatchewan"
+        ],
+        [
+          "summary",
+          "What's typical for Saskatchewan farm fencing?"
+        ],
+        [
+          "div",
+          "Game-fence (8′–10′ tall, 9-gauge mesh, 4″ × 4″ squares at the top, 4″ × 2″ at the bottom) is the standard for property perimeter where elk, deer, and large livestock are concerns. Page-wire (cattle fence) at 5′ with 2-strand barbed-wire topper is common for grazing perimeters."
+        ],
+        [
+          "summary",
+          "Can you handle large rural runs?"
+        ],
+        [
+          "div",
+          "Yes — we routinely quote on 5,000–15,000 LF rural perimeters. Materials ship by flatbed direct to site; installation crews are mobile across the prairies in summer (May–October)."
+        ],
+        [
+          "summary",
+          "How do extreme winters affect fence material choice?"
+        ],
+        [
+          "div",
+          "Brittle-grade steel cracks below –30 °C — we spec cold-rated mesh and tubing for any installation expected to see Saskatchewan winter. PVC-coated mesh stays flexible; bare galvanized is less prone to brittle failure than rolled steel posts."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Next step"
+        ],
+        [
+          "h2",
+          "Get a Saskatchewan quote in 24 hours"
+        ],
+        [
+          "h3",
+          "What we need to quote"
+        ],
+        [
+          "li",
+          "Linear feet and height"
+        ],
+        [
+          "li",
+          "Postal code (we confirm frost depth + local code)"
+        ],
+        [
+          "li",
+          "Material preference (or we'll spec)"
+        ],
+        [
+          "li",
+          "Gate count and type"
+        ],
+        [
+          "h3",
+          "What you get back"
+        ],
+        [
+          "li",
+          "Itemized material list"
+        ],
+        [
+          "li",
+          "Installed-price option (with warranty)"
+        ],
+        [
+          "li",
+          "Lead-time confirmation"
+        ],
+        [
+          "li",
+          "Permit-coordination cost (if needed)"
+        ],
+        [
+          "h3",
+          "Start the quote"
+        ],
+        [
+          "p",
+          "Two-minute form. Bilingual quote returned in 24 hours."
+        ],
+        [
+          "a",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Saskatchewan cities"
+        ],
+        [
+          "li",
+          "Saskatoon"
+        ],
+        [
+          "li",
+          "Regina"
+        ],
+        [
+          "li",
+          "Prince Albert"
+        ],
+        [
+          "h3",
+          "Common materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "h3",
+          "Guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/saskatchewan",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/saskatchewan",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/farm",
+      "text": "Farm & Agricultural Fence"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Saskatchewan quote in 24 hours →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/saskatoon",
+      "text": "SaskatoonSK Frost depth 240 cm · pop. 266k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/regina",
+      "text": "ReginaSK Frost depth 240 cm · pop. 226k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/prince-albert",
+      "text": "Prince AlbertSK Frost depth 270 cm · pop. 38k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "→ See all cities we serve across Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/cities/saskatoon",
+      "text": "Saskatoon"
+    },
+    {
+      "area": "main",
+      "href": "/cities/regina",
+      "text": "Regina"
+    },
+    {
+      "area": "main",
+      "href": "/cities/prince-albert",
+      "text": "Prince Albert"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "What's typical for Saskatchewan farm fencing?",
+      "answer": "Game-fence (8′–10′ tall, 9-gauge mesh, 4″ × 4″ squares at the top, 4″ × 2″ at the bottom) is the standard for property perimeter where elk, deer, and large livestock are concerns. Page-wire (cattle fence) at 5′ with 2-strand barbed-wire topper is common for grazing perimeters.",
+      "expanded": false
+    },
+    {
+      "question": "Can you handle large rural runs?",
+      "answer": "Yes — we routinely quote on 5,000–15,000 LF rural perimeters. Materials ship by flatbed direct to site; installation crews are mobile across the prairies in summer (May–October).",
+      "expanded": false
+    },
+    {
+      "question": "How do extreme winters affect fence material choice?",
+      "answer": "Brittle-grade steel cracks below –30 °C — we spec cold-rated mesh and tubing for any installation expected to see Saskatchewan winter. PVC-coated mesh stays flexible; bare galvanized is less prone to brittle failure than rolled steel posts.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What's typical for Saskatchewan farm fencing?",
+      "answer": "Game-fence (8′–10′ tall, 9-gauge mesh, 4″ × 4″ squares at the top, 4″ × 2″ at the bottom) is the standard for property perimeter where elk, deer, and large livestock are concerns. Page-wire (cattle fence) at 5′ with 2-strand barbed-wire topper is common for grazing perimeters."
+    },
+    {
+      "question": "Can you handle large rural runs?",
+      "answer": "Yes — we routinely quote on 5,000–15,000 LF rural perimeters. Materials ship by flatbed direct to site; installation crews are mobile across the prairies in summer (May–October)."
+    },
+    {
+      "question": "How do extreme winters affect fence material choice?",
+      "answer": "Brittle-grade steel cracks below –30 °C — we spec cold-rated mesh and tubing for any installation expected to see Saskatchewan winter. PVC-coated mesh stays flexible; bare galvanized is less prone to brittle failure than rolled steel posts."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

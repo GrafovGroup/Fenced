@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Clôture à piquets"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "La clôture à piquets blancs est-elle toujours désirable au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La clôture à piquets blancs reste un look résidentiel reconnu au Canada, mais la tendance dominante 2026 est l'aluminium ou vinyle piquet noir mat et le cèdre naturel. Le piquet blanc fonctionne sur : maisons patrimoniales (victorien, Cape Cod, ferme), cours avant où la maison est de couleur contrastante foncée, chalets en bord de mer. Il paraît démodé sur les constructions contemporaines et dans les banlieues où chaque maison en a une. Matériau : le vinyle blanc tient son blanc 15+ ans sans entretien; le bois peint blanc demande repeinture tous les 4-7 ans et se décolore au sel et à la sève.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Est-il moins cher de faire ses propres piquets que d'acheter des panneaux?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Couper ses propres piquets dans des planches de cèdre brut 1×4 revient typiquement 25-40 % moins cher en matériaux que d'acheter des panneaux préassemblés. Pour 30 m de clôture piquet de 1,2 m : bois cèdre pour piquets + lattes 2×4 = 400-700 $; panneaux préassemblés 700-1 200 $. Mais le DIY ajoute du travail : 8-15 h de coupe des têtes, perçage et assemblage le long d'une corde tendue. DIY gagne sur les longues courses et les profils historiques; le préassemblé gagne aux portails, aux coins et aux installations chronométrées. Le piquet vinyle est toujours préassemblé.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Que signifie au juste « clôture à piquets »?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Une clôture à piquets est une clôture composée de planches verticales (« piquets ») fixées à des lattes horizontales, avec des écarts visibles entre les piquets. Les piquets mesurent typiquement 7-10 cm de large, espacés de 5-7 cm, et 0,9-1,2 m de haut. Les lattes courent en haut et en bas (parfois une au milieu sur les hauteurs supérieures). Les têtes de piquet peuvent être plates, à oreilles de chien, gothiques, gothiques françaises ou festonnées — le profil fait l'essentiel de l'esthétique. Historiquement clôture résidentielle nord-américaine 18e-19e; le piquet blanc peint est devenu un raccourci culturel de la maison de banlieue idéalisée.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Pourquoi appelle-t-on cela une clôture à piquets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le nom vient du français piquet, désignant à l'origine un pieu pointu planté en terre pour les campements militaires — pointé en haut pour servir de barrière défensive basse. Au 18e siècle, le terme migre en Amérique du Nord et désigne toute planche verticale pointue dans une clôture résidentielle. Le sommet pointu (gothique) des piquets traditionnels est le lien étymologique direct, bien que la majorité des piquets modernes aient une tête plate ou à oreilles de chien pour réduire le coût et améliorer la sécurité. Fenced.ca utilise « piquet » en français et « picket » en anglais pour la même construction verticale-sur-latte.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est une alternative moderne à la clôture à piquets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alternatives modernes à la clôture à piquets traditionnelle : 1) Clôture à lattes horizontales — planches 1×4 ou 1×6 posées horizontalement, look contemporain, 35-65 $/pi en cèdre ou frêne thermomodifié. 2) Aluminium piquet en noir mat ou bronze — même silhouette que le bois, entretien minimal, 35-70 $/pi. 3) Câble d'acier sur poteaux cèdre ou acier — léger visuellement, 40-90 $/pi, courant en bord de lac. 4) Panneau d'acier Cor-Ten patiné — esthétique architecturale, 80-150 $/pi. 5) Maille de chaîne noire avec lattes — version budget du look moderne à 20-40 $/pi. 6) Haie comme limite (sans clôture).",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Que signifie l'expression « mentalité de clôture à piquets blancs »?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'expression anglaise « white picket fence mentality » désigne la vision idéalisée de la vie domestique de banlieue d'après-guerre en Amérique du Nord — maison unifamiliale, garage double, pelouse, clôture à piquets blancs, famille nucléaire — devenue le modèle d'aspiration des années 1950. L'expression est utilisée nostalgiquement (stabilité, propriété) ou critiquement (vision limitée, exclusive, naïve). Ce n'est pas un concept de propriété et n'influe pas sur les décisions d'achat de clôture, mais on le voit en copie immobilière et écriture mode de vie. Côté pratique, la clôture à piquets blancs reste un choix résidentiel valide en 2026, le vinyle dominant pour éviter la repeinture constante.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture à piquets",
+        "description": "Piquet classique 3' et 4' en bois, vinyle, aluminium. Profils gothique, gothique français, oreille de chien, plat. Blanc, naturel, couleur personnalisée.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "decorative",
+        "url": "https://fenced.ca/fr/clotures/piquet"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Clôture à piquets",
+        "description": "Piquet classique 3' et 4' en bois, vinyle, aluminium. Profils gothique, gothique français, oreille de chien, plat. Blanc, naturel, couleur personnalisée.",
+        "category": "decorative",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/piquet",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Clôture à piquets — Vente",
+            "url": "https://fenced.ca/fr/clotures/piquet/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Clôture à piquets — Installation",
+            "url": "https://fenced.ca/fr/clotures/piquet/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture à piquets",
+            "item": "https://fenced.ca/fr/clotures/piquet",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

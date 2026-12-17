@@ -1,0 +1,88 @@
+{
+  "url": "https://fenced.ca/barrie/chain-link-fence",
+  "path": "/barrie/chain-link-fence",
+  "lang": "und",
+  "template": "error",
+  "original": "archive/error/afba8184083fa0ac20ac8107.html",
+  "originalSHA256": "0f98b289963a7a00e81adc87f500cec0cf1ace4778022b3541a132dfe2d43f38",
+  "seo": {
+    "title": "Fenced.ca — Every fence. One source. Coast to coast.",
+    "htmlLang": null,
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "content": "noindex"
+      },
+      {
+        "name": "description",
+        "content": "Canada-wide fence supply, rental, and installation. Every material — chain-link, wood, vinyl, aluminum, pool, farm, temporary and more."
+      },
+      {
+        "name": "robots",
+        "content": "index, follow"
+      },
+      {
+        "name": "googlebot",
+        "content": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      }
+    ],
+    "canonical": [],
+    "alternates": {},
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [],
+    "jsonLD": []
+  },
+  "sections": [],
+  "links": [],
+  "media": [],
+  "controls": [],
+  "accessibility": [],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": [],
+  "status": 404,
+  "embeddedErrorStrings": [
+    "404",
+    "Page not found",
+    "That page doesn't exist. Try the materials index, cities list, or the quote form.",
+    "Back to home"
+  ]
+}

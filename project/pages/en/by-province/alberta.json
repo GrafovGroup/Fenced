@@ -1,0 +1,71 @@
+{
+  "blocks": {
+    "hero": {
+      "label_1": "Province",
+      "h1_1": "Fences in Alberta",
+      "paragraph_1": "Supply, rental, and installation across Alberta. 4 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "By Province",
+            "item": "https://fenced.cahttps://fenced.ca/by-province",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Alberta",
+            "item": "https://fenced.cahttps://fenced.ca/by-province/alberta",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why are Alberta posts so deep?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alberta's frost penetrates 1.5–2.1 m on a typical winter — deepest residential frost in southern Canada. Posts set shallower frost-jack out of the ground over 5–10 winters, leaning, then collapsing. Going to code depth is the difference between a 5-year fence and a 25-year fence.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How do you handle oilfield and acreage projects?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Game-fence (8′–10′ tall, 9-gauge mesh), barbed-wire toppers, and high-tensile wire perimeters are standard for Alberta oilfield and acreage. We can spec for cattle/horse exclusion or full security perimeter, with truck-gate hardware and drive-through gates rated for ranch vehicles.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Do chinooks really damage fences?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — the freeze-thaw cycle a chinook produces (warming 20–30 °C above freezing within hours, then refreezing overnight) is hard on wood expansion-contraction and on improperly-cured concrete footings. Cure concrete fully (5–7 days) before backfill. Composite and vinyl pickets handle the swings better than solid cedar.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

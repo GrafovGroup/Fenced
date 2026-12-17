@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/blog",
+      "link_2": "Blog",
+      "label_2": "·",
+      "label_3": "Quebec 2025 pool fence regulation: compliance guide"
+    },
+    "city-hero": {
+      "alt_1": "Quebec 2025 pool fence regulation: compliance guide — Fenced.ca Canada-wide fence supplier",
+      "srcSet_1": "/responsive/products/pool-glass-640-q75.webp 640w, /responsive/products/pool-glass-750-q75.webp 750w, /responsive/products/pool-glass-828-q75.webp 828w, /responsive/products/pool-glass-1080-q75.webp 1080w, /responsive/products/pool-glass-1200-q75.webp 1200w, /responsive/products/pool-glass-1920-q75.webp 1920w, /responsive/products/pool-glass-2048-q75.webp 2048w, /responsive/products/pool-glass-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/pool-glass-3840-q75.webp",
+      "label_1": "regulation-guide",
+      "h1_1": "Quebec 2025 pool fence regulation: compliance guide",
+      "paragraph_1": "Complete guide to Quebec's 2025 pool fence regulation: 1.2 m minimum height measured outside, self-closing self-latching gate, no climbable surface within 1 m, picket spacing ≤100 mm. Applies to every residential pool ≥60 cm depth. Compliance window is 60 days from installation. Frameless glass and aluminum picket are the compliant material defaults. Related: [pool fence regulations across Canada](/guides/pool-fence-regulations-canada), [start a quote](/quote), [browse pool fence](/fences/pool-glass)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Quebec 2025 pool fence regulation: compliance guide",
+        "description": "Complete guide to Quebec's 2025 pool fence regulation: 1.2 m minimum height measured outside, self-closing self-latching gate, no climbable surface within 1 m, picket spacing ≤100 mm. Applies to every residential pool ≥60 cm depth. Compliance window is 60 days from installation. Frameless glass and ",
+        "url": "https://fenced.ca/blog/quebec-pool-fence-regulation-2025-guide",
+        "datePublished": "2026-05-10",
+        "dateModified": "2026-05-10",
+        "inLanguage": "en-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/blog/quebec-pool-fence-regulation-2025-guide",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/pool-glass.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://fenced.ca/blog",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Quebec 2025 pool fence regulation: compliance guide",
+            "item": "https://fenced.ca/blog/quebec-pool-fence-regulation-2025-guide",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does Quebec's 2025 pool fence regulation require?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Loi 322 mandates a minimum 1.2 m enclosure height, a maximum 100 mm gap under the fence, no horizontal members between 1.0–1.4 m height (climb hazard), and a self-closing self-latching gate at 1.5 m latch height. The regulation applies to in-ground, above-ground, and seasonal pools accessible by water depth ≥60 cm.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Does an above-ground pool need a fence in Quebec?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — if the water surface is more than 60 cm deep, the regulation applies, regardless of whether the pool is in-ground or above-ground. Above-ground pools with rigid walls ≥1.2 m can use the pool wall itself as part of the enclosure, provided the ladder is removable or locks in the up position.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What's the fine for non-compliance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Quebec municipalities can issue fines from $500 to $2,500 per offense, with each day of non-compliance counting as a separate offense after a warning. Sale of a property with a non-compliant pool also creates seller liability under Civil Code disclosure obligations.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,1674 @@
+{
+  "url": "https://fenced.ca/guides/automatic-driveway-gates",
+  "path": "/guides/automatic-driveway-gates",
+  "lang": "en",
+  "template": "guide",
+  "original": "site/guides/automatic-driveway-gates/index.html",
+  "originalSHA256": "294974540b005050d968dbda63a64b5fa9643945be8452b81d3bc4cd133e780f",
+  "seo": {
+    "title": "Automatic driveway gates Canada — swing, slide, cantilever",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Automatic driveway gates combine a swing, slide, or cantilever gate with a powered operator and safety controls. This page covers gate type selection, operator"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Automatic driveway gates Canada — swing, slide, cantilever"
+      },
+      {
+        "property": "og:description",
+        "content": "Automatic driveway gates combine a swing, slide, or cantilever gate with a powered operator and safety controls. This page covers gate type selection, operator"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/guides/automatic-driveway-gates"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Automatic driveway gates Canada — swing, slide, cantilever"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Automatic driveway gates combine a swing, slide, or cantilever gate with a powered operator and safety controls. This page covers gate type selection, operator"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/guides/automatic-driveway-gates"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/guides/automatic-driveway-gates",
+      "fr-CA": "https://fenced.ca/fr/conseils/portails-de-cour-automatiques",
+      "x-default": "https://fenced.ca/guides/automatic-driveway-gates"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/guides/automatic-driveway-gates"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/automatic-driveway-gates"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/portails-de-cour-automatiques"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/automatic-driveway-gates"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/guides/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Automatic Driveway Gates in Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Gate type selection",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Operator brand and sizing",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "UL 325 and CSA compliance",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Cost in Canada 2026",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Fenced.ca driveway gate supply",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Next step",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much does it cost to install an automatic gate opener?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Installing an automatic gate opener on an existing driveway gate in Canada in 2026 runs $1,800 to $6,500 turnkey, depending on gate type, power source, and access controls. Single-leaf swing operator (most residential applications) is $1,800 to $3,500 installed. Dual-leaf swing operator is $2,800 to $5,000. Slide-gate operator is $3,500 to $6,500 because the track and trolley install adds labour. Add $400-1,200 for accessories: keypad, remote, intercom, photo-eye safety sensors (required by UL 325 and CSA), loop detector. Electric power is cheaper than solar by $300-800 if a 120V circuit is already within 50 feet of the operator; solar packages add a charge controller and battery. Existing gate condition matters: if hinges or posts won't take operator load, those upgrade first.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost to automate an existing driveway gate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Retrofitting automation onto an existing manual driveway gate typically runs $2,200 to $5,500 in Canada in 2026 — that's the operator, controls, safety sensors, electrical, and labour, but assumes the gate, hinges, and posts are operator-rated. The hidden cost is the gate itself: residential decorative gates often weren't built for automation cycles, and the posts may not be deep enough to hold operator torque. Budget $500-1,500 to upgrade hinges and reinforce posts if needed. Power is the next variable — a 120V outlet within 50 ft of the operator is the cheap path; if you need a new circuit run from the panel add $400-1,000, or go solar for $300-800 extra plus a battery. Add $400-800 for a keypad and remote, $600-1,500 if you also want a video intercom or LTE smart-home integration.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Can I DIY install a driveway gate myself?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DIY driveway gate install is realistic for a manual swing gate on flat ground with two helpers and a weekend. Critical points: posts must be set below frost (1.2-2.4 m depending on city) with concrete bell footings, gate diagonal brace must run from bottom-hinge corner to top-latch corner (not the reverse, that's a common mistake), and the gap at the bottom needs to clear winter snow accumulation — typically 4-6 inches in southern Canada, 8-10 inches further north. What's not DIY: automation. Operators must be installed and commissioned to UL 325 and CSA — that means entrapment protection zones, photo-eyes, force-limit testing, and signage. The electrical hookup to a 120V circuit needs a licensed electrician in every province. Many warranty programs also void if the operator isn't installer-certified. Supply the gate and posts yourself, then bring in a certified installer for automation if you go that route.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Is it cheaper to build a driveway gate or buy a prefabricated one?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Buying prefab is cheaper than building custom for 80% of residential driveway gates. A 12-foot single-leaf aluminum or steel prefab gate runs $800-2,500 supply; a 16-foot dual-leaf runs $1,400-4,500. Building the same gate from scratch — steel tube frame welded, primed, painted, with custom pickets and latch hardware — runs $2,000-6,000 in materials and shop time, before the welder's labour. Where DIY-build wins: heritage estates wanting a specific historical pattern, very wide spans (over 20 ft) that need engineered cross-bracing, sloped driveways needing a custom-angled bottom rail, and wood ranch-style gates where the lumber and joinery are the look. Where prefab wins: anything standard, anything automated (operator manufacturers certify prefab models, custom needs separate engineering), and any project on a deadline.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the best driveway gate automation system?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There's no single best system — it depends on gate type, daily cycle count, and feature needs. Top operator families in Canada in 2026: LiftMaster / Chamberlain (CSA listed, strong dealer network, residential and light commercial), FAAC (Italian, premium hydraulic and electromechanical, heavy residential and commercial), Nice (Italian, broad price/feature range, strong smart-home integration), and BFT (Italian, heavy commercial and gated community). For light residential swing gates under 250 lbs and 12 ft, LiftMaster LA-series or Nice TOONA suit most jobs. For heavy / industrial use look at FAAC 770 hydraulic or BFT Phebe. Slide-gate operators add Allstar or DoorKing as top choices for residential, FAAC 844 for commercial. All listed brands meet UL 325 / CSA entrapment protection requirements when installed with photo-eyes; without those sensors no system is safe or compliant.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost to build a gate for a driveway from scratch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Custom-build driveway gate costs at the supply level run $1,200-3,500 for a 12-foot single-leaf in steel tube and picket, $2,200-5,500 for a 16-foot dual-leaf, $3,000-8,000 for ornamental wrought-iron with custom pattern. Materials breakdown: 2x2 or 2x3 steel tube frame $200-500, pickets or panel $300-1,500, hinges and latch hardware rated for gate weight $200-600, primer and powder-coat or paint $300-800, plus welder shop time at $80-130/hr typically 8-16 hours. Add posts at $400-1,200 each, set below frost in 6-cubic-foot concrete footings. Add operator and controls $1,800-4,500 if automated. For most homeowners a prefab gate beats custom on cost; custom makes sense for heritage homes, unusual spans, sloped driveways, or signature ornamental designs where the look is the point.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://fenced.ca/guides",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Automatic Driveway Gates in Canada",
+              "item": "https://fenced.ca/guides/automatic-driveway-gates",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Automatic Driveway Gates in Canada",
+          "description": "Automatic driveway gates combine a swing, slide, or cantilever gate with a powered operator and safety controls. This page covers gate type selection, operator brand and sizing, code requirements (UL 325 / CSA), and installation cost in Canada in 2026. Gate type selection 1) Swing gate (single or du",
+          "url": "https://fenced.ca/guides/automatic-driveway-gates",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "en-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/guides/automatic-driveway-gates",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Guides·"
+        ],
+        [
+          "span",
+          "Automatic Driveway Gates in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Automatic Driveway Gates in Canada"
+        ],
+        [
+          "p",
+          "Complete guide to driveway gate for Canadian homeowners and contractors."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Covered: driveway gate — specifications, options, and typical choices for the Canadian market."
+        ],
+        [
+          "li",
+          "Technical distinctions, provincial code notes, and cost ranges so you can plan the project."
+        ],
+        [
+          "li",
+          "Supply, rental, and installation available Canada-wide — quote in 24 hours."
+        ],
+        [
+          "li",
+          "Related: driveway gate, driveway gates, automatic gate."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Automatic driveway gates combine a swing, slide, or cantilever gate with a powered operator and safety controls. This page covers gate type selection, operator brand and sizing, code requirements (UL 325 / CSA), and installation cost in Canada in 2026."
+        ],
+        [
+          "h2",
+          "Gate type selection"
+        ],
+        [
+          "p",
+          "1) Swing gate (single or dual leaf) — opens like a door. Single-leaf for driveways up to 14 ft wide; dual-leaf for 14-20 ft. Cheapest to install, suits flat driveways with no snowbank on opening side. Avoid swing on driveways that slope toward the gate. Cost: $1,500-4,000 supply, $2,800-7,000 installed including operator. 2) Slide gate — rolls on a ground track parallel to the fence line. Suits sloped driveways (no swing radius), wider spans up to 30 ft. Needs side-yard space equal to gate width for slide travel. Cost: $2,500-6,000 supply, $4,500-9,000 installed. 3) Cantilever slide gate — slides on overhead rollers, no ground track. Best for snow-country sites (track-free) but more expensive. Cost: $3,500-9,000 supply, $6,000-13,000 installed."
+        ],
+        [
+          "h2",
+          "Operator brand and sizing"
+        ],
+        [
+          "p",
+          "Top operator families in Canada 2026: LiftMaster / Chamberlain (CSA listed, strong dealer network, residential and light commercial), FAAC (premium Italian, hydraulic and electromechanical, heavy residential and commercial), Nice (Italian, broad price/feature range, strong smart-home integration), BFT (Italian, heavy commercial). Size by gate weight, length, and cycle count: residential under 250 lbs / 12 ft / 50 cycles per day = light-duty operator (LiftMaster LA-series, Nice TOONA, FAAC 391); 250-600 lbs / 14-20 ft / 100 cycles = mid-duty (FAAC 770, LiftMaster CSL-24, Nice WINGO); heavy / industrial commercial = FAAC 884, BFT Phebe, Nice TOM."
+        ],
+        [
+          "h2",
+          "UL 325 and CSA compliance"
+        ],
+        [
+          "p",
+          "All powered gate operators sold and installed in Canada must comply with UL 325 (US/Canada gate operator safety standard) and CSA C22.2 No. 247. Required features: external photo-eye sensors at gate sweep paths (prevents entrapment), internal force-limit detection, audible alarm on cycle, automatic reversal on obstruction, manual disconnect for emergency operation, and signage. Installing an operator without these is illegal and unsafe. Licensed electrician required for 120 V hookup in every province; the gate operator itself does not need a licensed installer but the electrical does."
+        ],
+        [
+          "h2",
+          "Cost in Canada 2026"
+        ],
+        [
+          "p",
+          "Total turnkey for a typical residential automatic driveway gate: $4,500-12,000. Breakdown: gate $1,500-4,000, operator $1,200-3,500, controls (keypad, remote, photo-eyes) $400-1,200, electrical hookup $400-1,000, install labour $800-2,500. Solar-powered systems add $300-800 for charge controller and battery vs. 120 V hardwire. Smart-home / LTE integration adds $400-1,200. Existing manual gate retrofit (operator + controls + electrical) typically runs $2,200-5,500 if the gate is operator-rated."
+        ],
+        [
+          "h2",
+          "Fenced.ca driveway gate supply"
+        ],
+        [
+          "p",
+          "Fenced.ca supplies driveway gates in aluminum, steel, wrought-iron, and wood, paired with LiftMaster, FAAC, Nice, and BFT operators. Quotes include gate, operator, controls, photo-eyes, signage, and installation through certified gate-system installers in the GTA, Montreal, Calgary, Vancouver, and Ottawa."
+        ],
+        [
+          "p",
+          "Related: see start a quote, browse all fence categories, or full transactional details on the linked product page."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "How much does it cost to install an automatic gate opener?+"
+        ],
+        [
+          "div",
+          "Installing an automatic gate opener on an existing driveway gate in Canada in 2026 runs $1,800 to $6,500 turnkey, depending on gate type, power source, and access controls. Single-leaf swing operator (most residential applications) is $1,800 to $3,500 installed. Dual-leaf swing operator is $2,800 to $5,000. Slide-gate operator is $3,500 to $6,500 because the track and trolley install adds labour. Add $400-1,200 for accessories: keypad, remote, intercom, photo-eye safety sensors (required by UL 325 and CSA), loop detector. Electric power is cheaper than solar by $300-800 if a 120V circuit is already within 50 feet of the operator; solar packages add a charge controller and battery. Existing gate condition matters: if hinges or posts won't take operator load, those upgrade first."
+        ],
+        [
+          "summary",
+          "How much does it cost to automate an existing driveway gate?+"
+        ],
+        [
+          "div",
+          "Retrofitting automation onto an existing manual driveway gate typically runs $2,200 to $5,500 in Canada in 2026 — that's the operator, controls, safety sensors, electrical, and labour, but assumes the gate, hinges, and posts are operator-rated. The hidden cost is the gate itself: residential decorative gates often weren't built for automation cycles, and the posts may not be deep enough to hold operator torque. Budget $500-1,500 to upgrade hinges and reinforce posts if needed. Power is the next variable — a 120V outlet within 50 ft of the operator is the cheap path; if you need a new circuit run from the panel add $400-1,000, or go solar for $300-800 extra plus a battery. Add $400-800 for a keypad and remote, $600-1,500 if you also want a video intercom or LTE smart-home integration."
+        ],
+        [
+          "summary",
+          "Can I DIY install a driveway gate myself?+"
+        ],
+        [
+          "div",
+          "DIY driveway gate install is realistic for a manual swing gate on flat ground with two helpers and a weekend. Critical points: posts must be set below frost (1.2-2.4 m depending on city) with concrete bell footings, gate diagonal brace must run from bottom-hinge corner to top-latch corner (not the reverse, that's a common mistake), and the gap at the bottom needs to clear winter snow accumulation — typically 4-6 inches in southern Canada, 8-10 inches further north. What's not DIY: automation. Operators must be installed and commissioned to UL 325 and CSA — that means entrapment protection zones, photo-eyes, force-limit testing, and signage. The electrical hookup to a 120V circuit needs a licensed electrician in every province. Many warranty programs also void if the operator isn't installer-certified. Supply the gate and posts yourself, then bring in a certified installer for automation if you go that route."
+        ],
+        [
+          "summary",
+          "Is it cheaper to build a driveway gate or buy a prefabricated one?+"
+        ],
+        [
+          "div",
+          "Buying prefab is cheaper than building custom for 80% of residential driveway gates. A 12-foot single-leaf aluminum or steel prefab gate runs $800-2,500 supply; a 16-foot dual-leaf runs $1,400-4,500. Building the same gate from scratch — steel tube frame welded, primed, painted, with custom pickets and latch hardware — runs $2,000-6,000 in materials and shop time, before the welder's labour. Where DIY-build wins: heritage estates wanting a specific historical pattern, very wide spans (over 20 ft) that need engineered cross-bracing, sloped driveways needing a custom-angled bottom rail, and wood ranch-style gates where the lumber and joinery are the look. Where prefab wins: anything standard, anything automated (operator manufacturers certify prefab models, custom needs separate engineering), and any project on a deadline."
+        ],
+        [
+          "summary",
+          "What is the best driveway gate automation system?+"
+        ],
+        [
+          "div",
+          "There's no single best system — it depends on gate type, daily cycle count, and feature needs. Top operator families in Canada in 2026: LiftMaster / Chamberlain (CSA listed, strong dealer network, residential and light commercial), FAAC (Italian, premium hydraulic and electromechanical, heavy residential and commercial), Nice (Italian, broad price/feature range, strong smart-home integration), and BFT (Italian, heavy commercial and gated community). For light residential swing gates under 250 lbs and 12 ft, LiftMaster LA-series or Nice TOONA suit most jobs. For heavy / industrial use look at FAAC 770 hydraulic or BFT Phebe. Slide-gate operators add Allstar or DoorKing as top choices for residential, FAAC 844 for commercial. All listed brands meet UL 325 / CSA entrapment protection requirements when installed with photo-eyes; without those sensors no system is safe or compliant."
+        ],
+        [
+          "summary",
+          "How much does it cost to build a gate for a driveway from scratch?+"
+        ],
+        [
+          "div",
+          "Custom-build driveway gate costs at the supply level run $1,200-3,500 for a 12-foot single-leaf in steel tube and picket, $2,200-5,500 for a 16-foot dual-leaf, $3,000-8,000 for ornamental wrought-iron with custom pattern. Materials breakdown: 2x2 or 2x3 steel tube frame $200-500, pickets or panel $300-1,500, hinges and latch hardware rated for gate weight $200-600, primer and powder-coat or paint $300-800, plus welder shop time at $80-130/hr typically 8-16 hours. Add posts at $400-1,200 each, set below frost in 6-cubic-foot concrete footings. Add operator and controls $1,800-4,500 if automated. For most homeowners a prefab gate beats custom on cost; custom makes sense for heritage homes, unusual spans, sloped driveways, or signature ornamental designs where the look is the point."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ],
+        [
+          "li",
+          "Aluminum Deck Railing in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "h3",
+          "Next step"
+        ],
+        [
+          "li",
+          "Get a quote"
+        ],
+        [
+          "li",
+          "Browse by province"
+        ],
+        [
+          "li",
+          "Browse cities"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/automatic-driveway-gates",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/automatic-driveway-gates",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "start a quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "browse all fence categories"
+    },
+    {
+      "area": "main",
+      "href": "/fences/driveway-gates",
+      "text": "full transactional details on the linked product page"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/aluminum-deck-railing",
+      "text": "Aluminum Deck Railing in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum)"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/by-province",
+      "text": "Browse by province"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "Browse cities"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "How much does it cost to install an automatic gate opener?",
+      "answer": "Installing an automatic gate opener on an existing driveway gate in Canada in 2026 runs $1,800 to $6,500 turnkey, depending on gate type, power source, and access controls. Single-leaf swing operator (most residential applications) is $1,800 to $3,500 installed. Dual-leaf swing operator is $2,800 to $5,000. Slide-gate operator is $3,500 to $6,500 because the track and trolley install adds labour. Add $400-1,200 for accessories: keypad, remote, intercom, photo-eye safety sensors (required by UL 325 and CSA), loop detector. Electric power is cheaper than solar by $300-800 if a 120V circuit is already within 50 feet of the operator; solar packages add a charge controller and battery. Existing gate condition matters: if hinges or posts won't take operator load, those upgrade first.",
+      "expanded": false
+    },
+    {
+      "question": "How much does it cost to automate an existing driveway gate?",
+      "answer": "Retrofitting automation onto an existing manual driveway gate typically runs $2,200 to $5,500 in Canada in 2026 — that's the operator, controls, safety sensors, electrical, and labour, but assumes the gate, hinges, and posts are operator-rated. The hidden cost is the gate itself: residential decorative gates often weren't built for automation cycles, and the posts may not be deep enough to hold operator torque. Budget $500-1,500 to upgrade hinges and reinforce posts if needed. Power is the next variable — a 120V outlet within 50 ft of the operator is the cheap path; if you need a new circuit run from the panel add $400-1,000, or go solar for $300-800 extra plus a battery. Add $400-800 for a keypad and remote, $600-1,500 if you also want a video intercom or LTE smart-home integration.",
+      "expanded": false
+    },
+    {
+      "question": "Can I DIY install a driveway gate myself?",
+      "answer": "DIY driveway gate install is realistic for a manual swing gate on flat ground with two helpers and a weekend. Critical points: posts must be set below frost (1.2-2.4 m depending on city) with concrete bell footings, gate diagonal brace must run from bottom-hinge corner to top-latch corner (not the reverse, that's a common mistake), and the gap at the bottom needs to clear winter snow accumulation — typically 4-6 inches in southern Canada, 8-10 inches further north. What's not DIY: automation. Operators must be installed and commissioned to UL 325 and CSA — that means entrapment protection zones, photo-eyes, force-limit testing, and signage. The electrical hookup to a 120V circuit needs a licensed electrician in every province. Many warranty programs also void if the operator isn't installer-certified. Supply the gate and posts yourself, then bring in a certified installer for automation if you go that route.",
+      "expanded": false
+    },
+    {
+      "question": "Is it cheaper to build a driveway gate or buy a prefabricated one?",
+      "answer": "Buying prefab is cheaper than building custom for 80% of residential driveway gates. A 12-foot single-leaf aluminum or steel prefab gate runs $800-2,500 supply; a 16-foot dual-leaf runs $1,400-4,500. Building the same gate from scratch — steel tube frame welded, primed, painted, with custom pickets and latch hardware — runs $2,000-6,000 in materials and shop time, before the welder's labour. Where DIY-build wins: heritage estates wanting a specific historical pattern, very wide spans (over 20 ft) that need engineered cross-bracing, sloped driveways needing a custom-angled bottom rail, and wood ranch-style gates where the lumber and joinery are the look. Where prefab wins: anything standard, anything automated (operator manufacturers certify prefab models, custom needs separate engineering), and any project on a deadline.",
+      "expanded": false
+    },
+    {
+      "question": "What is the best driveway gate automation system?",
+      "answer": "There's no single best system — it depends on gate type, daily cycle count, and feature needs. Top operator families in Canada in 2026: LiftMaster / Chamberlain (CSA listed, strong dealer network, residential and light commercial), FAAC (Italian, premium hydraulic and electromechanical, heavy residential and commercial), Nice (Italian, broad price/feature range, strong smart-home integration), and BFT (Italian, heavy commercial and gated community). For light residential swing gates under 250 lbs and 12 ft, LiftMaster LA-series or Nice TOONA suit most jobs. For heavy / industrial use look at FAAC 770 hydraulic or BFT Phebe. Slide-gate operators add Allstar or DoorKing as top choices for residential, FAAC 844 for commercial. All listed brands meet UL 325 / CSA entrapment protection requirements when installed with photo-eyes; without those sensors no system is safe or compliant.",
+      "expanded": false
+    },
+    {
+      "question": "How much does it cost to build a gate for a driveway from scratch?",
+      "answer": "Custom-build driveway gate costs at the supply level run $1,200-3,500 for a 12-foot single-leaf in steel tube and picket, $2,200-5,500 for a 16-foot dual-leaf, $3,000-8,000 for ornamental wrought-iron with custom pattern. Materials breakdown: 2x2 or 2x3 steel tube frame $200-500, pickets or panel $300-1,500, hinges and latch hardware rated for gate weight $200-600, primer and powder-coat or paint $300-800, plus welder shop time at $80-130/hr typically 8-16 hours. Add posts at $400-1,200 each, set below frost in 6-cubic-foot concrete footings. Add operator and controls $1,800-4,500 if automated. For most homeowners a prefab gate beats custom on cost; custom makes sense for heritage homes, unusual spans, sloped driveways, or signature ornamental designs where the look is the point.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "How much does it cost to install an automatic gate opener?",
+      "answer": "Installing an automatic gate opener on an existing driveway gate in Canada in 2026 runs $1,800 to $6,500 turnkey, depending on gate type, power source, and access controls. Single-leaf swing operator (most residential applications) is $1,800 to $3,500 installed. Dual-leaf swing operator is $2,800 to $5,000. Slide-gate operator is $3,500 to $6,500 because the track and trolley install adds labour. Add $400-1,200 for accessories: keypad, remote, intercom, photo-eye safety sensors (required by UL 325 and CSA), loop detector. Electric power is cheaper than solar by $300-800 if a 120V circuit is already within 50 feet of the operator; solar packages add a charge controller and battery. Existing gate condition matters: if hinges or posts won't take operator load, those upgrade first."
+    },
+    {
+      "question": "How much does it cost to automate an existing driveway gate?",
+      "answer": "Retrofitting automation onto an existing manual driveway gate typically runs $2,200 to $5,500 in Canada in 2026 — that's the operator, controls, safety sensors, electrical, and labour, but assumes the gate, hinges, and posts are operator-rated. The hidden cost is the gate itself: residential decorative gates often weren't built for automation cycles, and the posts may not be deep enough to hold operator torque. Budget $500-1,500 to upgrade hinges and reinforce posts if needed. Power is the next variable — a 120V outlet within 50 ft of the operator is the cheap path; if you need a new circuit run from the panel add $400-1,000, or go solar for $300-800 extra plus a battery. Add $400-800 for a keypad and remote, $600-1,500 if you also want a video intercom or LTE smart-home integration."
+    },
+    {
+      "question": "Can I DIY install a driveway gate myself?",
+      "answer": "DIY driveway gate install is realistic for a manual swing gate on flat ground with two helpers and a weekend. Critical points: posts must be set below frost (1.2-2.4 m depending on city) with concrete bell footings, gate diagonal brace must run from bottom-hinge corner to top-latch corner (not the reverse, that's a common mistake), and the gap at the bottom needs to clear winter snow accumulation — typically 4-6 inches in southern Canada, 8-10 inches further north. What's not DIY: automation. Operators must be installed and commissioned to UL 325 and CSA — that means entrapment protection zones, photo-eyes, force-limit testing, and signage. The electrical hookup to a 120V circuit needs a licensed electrician in every province. Many warranty programs also void if the operator isn't installer-certified. Supply the gate and posts yourself, then bring in a certified installer for automation if you go that route."
+    },
+    {
+      "question": "Is it cheaper to build a driveway gate or buy a prefabricated one?",
+      "answer": "Buying prefab is cheaper than building custom for 80% of residential driveway gates. A 12-foot single-leaf aluminum or steel prefab gate runs $800-2,500 supply; a 16-foot dual-leaf runs $1,400-4,500. Building the same gate from scratch — steel tube frame welded, primed, painted, with custom pickets and latch hardware — runs $2,000-6,000 in materials and shop time, before the welder's labour. Where DIY-build wins: heritage estates wanting a specific historical pattern, very wide spans (over 20 ft) that need engineered cross-bracing, sloped driveways needing a custom-angled bottom rail, and wood ranch-style gates where the lumber and joinery are the look. Where prefab wins: anything standard, anything automated (operator manufacturers certify prefab models, custom needs separate engineering), and any project on a deadline."
+    },
+    {
+      "question": "What is the best driveway gate automation system?",
+      "answer": "There's no single best system — it depends on gate type, daily cycle count, and feature needs. Top operator families in Canada in 2026: LiftMaster / Chamberlain (CSA listed, strong dealer network, residential and light commercial), FAAC (Italian, premium hydraulic and electromechanical, heavy residential and commercial), Nice (Italian, broad price/feature range, strong smart-home integration), and BFT (Italian, heavy commercial and gated community). For light residential swing gates under 250 lbs and 12 ft, LiftMaster LA-series or Nice TOONA suit most jobs. For heavy / industrial use look at FAAC 770 hydraulic or BFT Phebe. Slide-gate operators add Allstar or DoorKing as top choices for residential, FAAC 844 for commercial. All listed brands meet UL 325 / CSA entrapment protection requirements when installed with photo-eyes; without those sensors no system is safe or compliant."
+    },
+    {
+      "question": "How much does it cost to build a gate for a driveway from scratch?",
+      "answer": "Custom-build driveway gate costs at the supply level run $1,200-3,500 for a 12-foot single-leaf in steel tube and picket, $2,200-5,500 for a 16-foot dual-leaf, $3,000-8,000 for ornamental wrought-iron with custom pattern. Materials breakdown: 2x2 or 2x3 steel tube frame $200-500, pickets or panel $300-1,500, hinges and latch hardware rated for gate weight $200-600, primer and powder-coat or paint $300-800, plus welder shop time at $80-130/hr typically 8-16 hours. Add posts at $400-1,200 each, set below frost in 6-cubic-foot concrete footings. Add operator and controls $1,800-4,500 if automated. For most homeowners a prefab gate beats custom on cost; custom makes sense for heritage homes, unusual spans, sloped driveways, or signature ornamental designs where the look is the point."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Covered: driveway gate — specifications, options, and typical choices for the Canadian market.",
+    "Technical distinctions, provincial code notes, and cost ranges so you can plan the project.",
+    "Supply, rental, and installation available Canada-wide — quote in 24 hours.",
+    "Related: driveway gate, driveway gates, automatic gate."
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Clôture en fer forgé"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quel est le coût moyen d'une clôture en fer forgé?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coût moyen d'une clôture en fer forgé au Canada en 2026 : 50-120 $/pi en fourniture et 80-180 $/pi clé en main installé. Par catégorie : acier tubulaire ornemental résidentiel (souvent vendu comme « style fer forgé ») 35-65 $/pi fourniture, vrai fer forgé / architectural sur mesure 80-180 $/pi fourniture, palissage commercial lourd avec éléments forgés 100-220 $/pi. « Fer forgé » dans l'usage moderne désigne typiquement de l'acier tubulaire thermolaqué formé dans la silhouette fer forgé — le vrai fer forgé à la main est une catégorie patrimoniale / haut de gamme à 150-400 $/pi. Une course résidentielle décorative de 30 m avec un portillon revient à 10 000-18 000 $ clé en main.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je installer une clôture en fer forgé moi-même?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Installer soi-même une clôture en fer forgé / acier tubulaire est réaliste pour un bricoleur expérimenté avec deux aides, mais plus difficile que vinyle ou maille. Points critiques : les panneaux sont lourds (22-55 kg pour un panneau 1,8 × 1,8 m), les poteaux doivent être parfaitement d'aplomb car les panneaux ont un espacement de support rigide pré-réglé (1 po d'écart et le panneau ne boulonne pas), profondeur de poteau sous la ligne de gel avec semelle béton évasée (1,2-2,4 m selon la ville), poteaux de portail avec semelle surdimensionnée ou manchon d'acier carotté. Temps : 30 m de panneau décoratif = 2-3 week-ends à deux personnes. Pas DIY : tout automatisé, vrai fer forgé patrimonial, commercial avec ingénierie.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Une clôture en fer forgé est-elle moins chère qu'une clôture en bois à long terme?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le fer forgé coûte 50-150 % de plus que le bois à l'installation mais devient comparable ou moins cher sur 30 ans car le bois exige reteinture périodique, remplacement de planches et reconstruction complète vers l'an 20-25 alors que le fer dure 30-50+ ans avec seulement des retouches de peinture. Comparaison 30 m sur 30 ans : cèdre lattes 40 $/pi installé = 4 000 $ construction + 1 500 $ de cycles de teinture (4-6) + 1 800 $ remplacement mi-vie + 4 000 $ refait à l'an 25 = ~11 300 $. Acier tubulaire « style fer forgé » 80 $/pi installé = 8 000 $ + 200-500 $ de retouches sur 30 ans = ~8 500-9 000 $. Le fer forgé augmente aussi la valeur de revente.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quels sont les inconvénients d'une clôture en fer forgé?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Inconvénients d'une clôture en fer forgé / acier tubulaire : 1) Pas d'intimité — motif piquet ajouré, lignes de vue traversantes. 2) Coût initial supérieur au vinyle, bois ou maille — 50-120 $/pi fourniture vs 25-50 $ pour les autres. 3) Panneaux plus lourds — DIY plus difficile, transport plus cher. 4) Risque de rouille si le thermolaquage cède — éraflures et impacts demandent retouche peinture; environnements côtiers et sels de voirie accélèrent. 5) Coût de remplacement de panneau — 300-1 500 $ par panneau installé. 6) Pas d'écran sonore. 7) Verrouillage du motif — assortir des réparations dans 15 ans exige le profil d'origine. Fer forgé gagne sur la durabilité et l'esthétique, perd sur l'intimité et le coût.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Pourquoi le vrai fer forgé n'est-il plus aussi répandu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le vrai fer forgé à la main — matériau historiquement utilisé pour clôtures, portails, garde-corps et ornementation au 19e siècle — est rarement utilisé aujourd'hui car : 1) Économie de production — le fer forgé est un procédé métallurgique à forte main-d'œuvre (fer chauffé à la forge, martelé pour expulser le laitier, formé à l'enclume) qui ne se met pas à l'échelle; l'acier doux et l'acier tubulaire sont produits en usine à une fraction du coût. 2) Les fournisseurs originaux ont fermé au début du 20e siècle; la majorité du « fer forgé » vendu aujourd'hui est de l'acier doux soudé formé dans la silhouette. 3) Le thermolaquage sur acier tubulaire donne une durabilité similaire sans le coût. Le vrai fer forgé survit dans la restauration patrimoniale et le résidentiel haut de gamme.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Peut-on encore acheter du vrai fer forgé au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — le vrai fer forgé à la main est encore disponible au Canada, mais comme produit spécialisé. Des forgerons patrimoniaux et ferronniers d'art produisent sur commande des panneaux, portails et garde-corps en fer forgé pour des projets de restauration, des résidences haut de gamme et de la sculpture. Sources typiques : forgerons indépendants au Québec (concentrés autour du Vieux-Québec et des Cantons-de-l'Est), ateliers de restauration patrimoniale en Ontario (Toronto, Kingston, Niagara), petit nombre de ferronniers d'architecture à travers le pays. Prix : 150-400+ $/pi installé en forgé à la main vs 50-120 $ en acier tubulaire « style fer forgé ». Délais 8-20 semaines.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture en fer forgé",
+        "description": "Fer forgé véritable et tubes d'acier ornementaux. Volutes, fleurons et portails à double arche sur mesure. Thermolaqué ou galvanisé à chaud + peint. Patrimoine et moderne.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "ornamental",
+        "url": "https://fenced.ca/fr/clotures/fer-forge"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Clôture en fer forgé",
+        "description": "Fer forgé véritable et tubes d'acier ornementaux. Volutes, fleurons et portails à double arche sur mesure. Thermolaqué ou galvanisé à chaud + peint. Patrimoine et moderne.",
+        "category": "ornamental",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/fer-forge",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Clôture en fer forgé — Vente",
+            "url": "https://fenced.ca/fr/clotures/fer-forge/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Clôture en fer forgé — Installation",
+            "url": "https://fenced.ca/fr/clotures/fer-forge/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture en fer forgé",
+            "item": "https://fenced.ca/fr/clotures/fer-forge",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

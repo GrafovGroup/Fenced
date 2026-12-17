@@ -1,0 +1,122 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/villes/vancouver",
+      "link_2": "Vancouver",
+      "label_2": "·",
+      "label_3": "Panneaux de clôture"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Vancouver",
+            "item": "https://fenced.ca/fr/villes/vancouver",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Panneaux de clôture",
+            "item": "https://fenced.ca/fr/vancouver/panneaux-de-cloture",
+            "@context": "https://schema.org"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Panneaux de clôture à Vancouver",
+        "serviceType": "Panneaux de clôture",
+        "description": "Panneaux de clôture supply, rental and installation in Vancouver, British Columbia. Frost depth 45 cm. 24-hour quote.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Vancouver",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "British Columbia",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "url": "https://fenced.ca/fr/vancouver/panneaux-de-cloture"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "City",
+        "name": "Vancouver",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "British Columbia",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 49.2827,
+          "longitude": -123.1207,
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Fenced.ca",
+        "url": "https://fenced.ca",
+        "logo": "https://fenced.ca/og-image.jpg",
+        "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "postalCode": "M5V",
+          "addressCountry": "CA",
+          "@context": "https://schema.org"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-833-362-3555",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        },
+        "sameAs": []
+      }
+    ]
+  ]
+}

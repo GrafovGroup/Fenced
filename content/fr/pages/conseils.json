@@ -1,0 +1,1558 @@
+{
+  "url": "https://fenced.ca/fr/conseils",
+  "path": "/fr/conseils",
+  "lang": "fr",
+  "template": "guide-directory",
+  "original": "site/fr/conseils/index.html",
+  "originalSHA256": "753784d54033aa782129798020c2c4e7d5d56cd6bf2064bc3b996a5977fee773",
+  "seo": {
+    "title": "Guides d'achat de clôtures — prix, code, tutoriels Canada",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Prix au pied, conformité piscine, réparation de poteaux et guides matériaux pour les acheteurs canadiens. Bilingue, ligne de gel, mis à jour pour 2026."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Guides d'achat de clôtures — prix, code, tutoriels Canada"
+      },
+      {
+        "property": "og:description",
+        "content": "Prix au pied, conformité piscine, réparation de poteaux et guides matériaux pour les acheteurs canadiens. Bilingue, ligne de gel, mis à jour pour 2026."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/conseils"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Guides d'achat de clôtures — prix, code, tutoriels Canada"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Prix au pied, conformité piscine, réparation de poteaux et guides matériaux pour les acheteurs canadiens. Bilingue, ligne de gel, mis à jour pour 2026."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/conseils"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/conseils",
+      "en-CA": "https://fenced.ca/guides",
+      "x-default": "https://fenced.ca/guides"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/conseils"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/2619-38012e79151e370a.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/conseils/page-1a7cb8534f18fafe.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Guides d'achat de clôtures",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce que couvrent les guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Comment les utiliser",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prix d'une clôture en maille de chaîne au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Réglementations sur les clôtures de piscine au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Lattes d'intimité pour clôture en maille de chaîne",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Réparation de poteaux de clôture au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Garde-corps en aluminium au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Portails de cour automatiques au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture pour piscine hors-terre",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture Frost au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Location de clôture temporaire au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Estimateur de coût de clôture pour le Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Panneaux de clôture au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Planches de clôture au Canada",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Guides d’achat de clôtures",
+          "url": "https://fenced.ca/fr/conseils",
+          "description": "Prix au pied linéaire, code, réparation de poteaux et guides de matériaux pour les acheteurs canadiens — conscient du gel, mis à jour pour 2026.",
+          "inLanguage": "fr-CA",
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Prix d'une clôture en maille de chaîne au Canada",
+                "url": "https://fenced.ca/fr/conseils/prix-cloture-maille-de-chaine",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Règlements clôture de piscine au Canada — Provinces",
+                "url": "https://fenced.ca/fr/conseils/reglementations-cloture-piscine-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Lattes d'intimité pour maille de chaîne — rétrofit",
+                "url": "https://fenced.ca/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Réparation de poteaux de clôture au Canada",
+                "url": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Garde-corps en aluminium au Canada — Thermolaqué",
+                "url": "https://fenced.ca/fr/conseils/garde-corps-aluminium",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Portails de cour automatiques Canada — battant, coulissant",
+                "url": "https://fenced.ca/fr/conseils/portails-de-cour-automatiques",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Clôture piscine hors-terre Canada — terrasse ou sol",
+                "url": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Clôture Frost au Canada — définition et achat",
+                "url": "https://fenced.ca/fr/conseils/cloture-frost-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Location clôture temporaire Canada — chantier, événement",
+                "url": "https://fenced.ca/fr/conseils/location-cloture-temporaire-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Estimateur coût clôture Canada 2026 — matériau, longueur",
+                "url": "https://fenced.ca/fr/conseils/estimateur-cout-cloture-canada",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "name": "Panneaux de clôture Canada — bois, vinyle, métal, composite",
+                "url": "https://fenced.ca/fr/conseils/panneaux-de-cloture",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "name": "Planches de clôture Canada — cèdre, traité, composite",
+                "url": "https://fenced.ca/fr/conseils/planches-de-cloture",
+                "@context": "https://schema.org"
+              }
+            ],
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Conseils",
+              "item": "https://fenced.ca/fr/conseils",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Conseils"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Base de connaissances"
+        ],
+        [
+          "h1",
+          "Guides d'achat de clôtures"
+        ],
+        [
+          "p",
+          "Prix au pied linéaire, conformité aux codes, tutoriels d'installation et guides par catégorie — rédigés pour le climat canadien, les lignes de gel et les règlements provinciaux."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Acheter une clôture au Canada change à chaque étape. Le prix est au pied linéaire, pas au panneau — et il varie selon le matériau, la province, la ligne de gel, et selon que vous fournissez le matériau ou payez un installateur pour tout faire. La conformité réglementaire est fragmentée : la Loi 322du Québec définit les clôtures de piscine; le OBC 9.10 de l’Ontario se superpose aux règlements municipaux; la Colombie-Britannique combine le Pool Safety Bylaw avec les règles de strata; l’Alberta et les Prairies héritent des exigences fédérales de galvanisation Classe 3 pour le périmètre agricole. Les guides ci-dessous regroupent ce que nous expliquons aux acheteurs par téléphone chaque semaine."
+        ],
+        [
+          "span",
+          "Portée"
+        ],
+        [
+          "h2",
+          "Ce que couvrent les guides"
+        ],
+        [
+          "li",
+          "Prix — plages au pied par matériau, répartition fourniture/installation, variance régionale de main-d’œuvre, et ce qui n’est PAS inclus dans un devis au pied (portails, pente, retrait, fondations)."
+        ],
+        [
+          "li",
+          "Code et conformité — règlements piscine par province, seuils municipaux de permis, quand un sceau d’ingénieur est requis pour les murs de gabion ou de soutènement."
+        ],
+        [
+          "li",
+          "Climat et durabilité — Classe 1 vs 2C vs 3 pour la galvanisation, fondations de poteaux sous la ligne de gel, résistance aux cycles de gel-dégel, exposition au sel et UV."
+        ],
+        [
+          "li",
+          "Tutoriels acheteurs — lattes d’intimité sur clôture maille existante, clôture piscine hors-terre sur terrasse ou au sol, sélection de portail de cour automatique, réparation de poteau sans remplacement."
+        ],
+        [
+          "span",
+          "Utilisation"
+        ],
+        [
+          "h2",
+          "Comment les utiliser"
+        ],
+        [
+          "p",
+          "Chaque guide est bilingue (français et anglais) et reflète les taux du marché canadien 2026, les réglementations provinciales actuelles et les données climatiques que nous utilisons pour chiffrer une clôture — profondeur de gel, neige moyenne, saison de construction et exposition au sel routier. Quand un guide dit « au pied linéaire », le montant est réel; quand il dit « sceau d’ingénieur requis », c’est la réalité juridictionnelle, pas du remplissage légal. Lorsque vous êtes prêt, le formulaire de devis recueille les mêmes informations que nos estimateurs demandent, et nous revenons sous 24 heures avec prix, délai et créneau local de livraison ou d’installation."
+        ],
+        [
+          "p",
+          "Vous cherchez des réponses courtes plutôt que des guides complets? La FAQcouvre les vingt principales questions d’acheteurs, et le bloguepublie des analyses plus longues (comparaisons de coûts, études de durabilité, données régionales)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "commercial · 880 / mois"
+        ],
+        [
+          "h3",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "p",
+          "Le prix d'une clôture en maille de chaîne au Canada en 2026 va de 15 $ à 35 $ par pied linéaire en fourniture seule et 25 $ à 60 $ par pied …"
+        ],
+        [
+          "span",
+          "commercial · 2 900 / mois"
+        ],
+        [
+          "h3",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "p",
+          "Toutes les provinces canadiennes ayant un parc résidentiel de piscines significatif ont une législation d'enceinte exigeant une barrière aut…"
+        ],
+        [
+          "span",
+          "achat · 1 900 / mois"
+        ],
+        [
+          "h3",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "p",
+          "Les lattes d'intimité transforment une clôture en maille de chaîne existante en écran visuel à 75-90 % pour 4 $ à 10 $ par pied linéaire en …"
+        ],
+        [
+          "span",
+          "commercial · 1 900 / mois"
+        ],
+        [
+          "h3",
+          "Réparation de poteaux de clôture au Canada"
+        ],
+        [
+          "p",
+          "La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, …"
+        ],
+        [
+          "span",
+          "achat · 3 600 / mois"
+        ],
+        [
+          "h3",
+          "Garde-corps en aluminium au Canada"
+        ],
+        [
+          "p",
+          "Le garde-corps en aluminium est l'un des trois meilleurs matériaux pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteau…"
+        ],
+        [
+          "span",
+          "achat · 1 600 / mois"
+        ],
+        [
+          "h3",
+          "Portails de cour automatiques au Canada"
+        ],
+        [
+          "p",
+          "Les portails de cour automatiques combinent un portail battant, coulissant ou en porte-à-faux avec un opérateur motorisé et des commandes de…"
+        ],
+        [
+          "span",
+          "achat · 1 600 / mois"
+        ],
+        [
+          "h3",
+          "Clôture pour piscine hors-terre"
+        ],
+        [
+          "p",
+          "Les exigences pour les clôtures de piscine hors-terre ont changé partout au Canada avec la mise à jour 2025 du règlement québécois sur la sé…"
+        ],
+        [
+          "span",
+          "achat · 2 900 / mois"
+        ],
+        [
+          "h3",
+          "Clôture Frost au Canada"
+        ],
+        [
+          "p",
+          "Frost dans le commerce de la clôture canadienne désigne la marque historique de longue date de clôture en maille de chaîne et produits résid…"
+        ],
+        [
+          "span",
+          "achat · 720 / mois"
+        ],
+        [
+          "h3",
+          "Location de clôture temporaire au Canada"
+        ],
+        [
+          "p",
+          "La location de clôture temporaire couvre quatre cas d'usage au Canada : périmètre de chantier de construction, contrôle de foule événementie…"
+        ],
+        [
+          "span",
+          "commercial · 1 300 / mois"
+        ],
+        [
+          "h3",
+          "Estimateur de coût de clôture pour le Canada"
+        ],
+        [
+          "p",
+          "Le coût d'une clôture au Canada en 2026 dépend de cinq variables : matériau, longueur, hauteur, portails et marché de la main-d'œuvre. Cette…"
+        ],
+        [
+          "span",
+          "achat · 6 600 / mois"
+        ],
+        [
+          "h3",
+          "Panneaux de clôture au Canada"
+        ],
+        [
+          "p",
+          "Les panneaux de clôture préassemblés se livrent en sections 1,8 m × 1,8 m ou 1,8 m × 2,4 m qui s'insèrent dans des supports de poteaux — typ…"
+        ],
+        [
+          "span",
+          "achat · 3 600 / mois"
+        ],
+        [
+          "h3",
+          "Planches de clôture au Canada"
+        ],
+        [
+          "p",
+          "Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vi…"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "formulaire de devis"
+    },
+    {
+      "area": "main",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "main",
+      "href": "/fr/blogue",
+      "text": "blogue"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "commercial · 880 / mois Prix d'une clôture en maille de chaîne au Canada Le prix d'une clôture en maille de chaîne au Canada en 2026 va de 15 $ à 35 $ par pied linéaire en fourniture seule et 25 $ à 60 $ par pied …"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "commercial · 2 900 / mois Réglementations sur les clôtures de piscine au Canada Toutes les provinces canadiennes ayant un parc résidentiel de piscines significatif ont une législation d'enceinte exigeant une barrière aut…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "achat · 1 900 / mois Lattes d'intimité pour clôture en maille de chaîne Les lattes d'intimité transforment une clôture en maille de chaîne existante en écran visuel à 75-90 % pour 4 $ à 10 $ par pied linéaire en …"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reparation-poteau-cloture",
+      "text": "commercial · 1 900 / mois Réparation de poteaux de clôture au Canada La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, …"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/garde-corps-aluminium",
+      "text": "achat · 3 600 / mois Garde-corps en aluminium au Canada Le garde-corps en aluminium est l'un des trois meilleurs matériaux pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteau…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/portails-de-cour-automatiques",
+      "text": "achat · 1 600 / mois Portails de cour automatiques au Canada Les portails de cour automatiques combinent un portail battant, coulissant ou en porte-à-faux avec un opérateur motorisé et des commandes de…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/cloture-piscine-hors-terre",
+      "text": "achat · 1 600 / mois Clôture pour piscine hors-terre Les exigences pour les clôtures de piscine hors-terre ont changé partout au Canada avec la mise à jour 2025 du règlement québécois sur la sé…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/cloture-frost-canada",
+      "text": "achat · 2 900 / mois Clôture Frost au Canada Frost dans le commerce de la clôture canadienne désigne la marque historique de longue date de clôture en maille de chaîne et produits résid…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/location-cloture-temporaire-canada",
+      "text": "achat · 720 / mois Location de clôture temporaire au Canada La location de clôture temporaire couvre quatre cas d'usage au Canada : périmètre de chantier de construction, contrôle de foule événementie…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/estimateur-cout-cloture-canada",
+      "text": "commercial · 1 300 / mois Estimateur de coût de clôture pour le Canada Le coût d'une clôture au Canada en 2026 dépend de cinq variables : matériau, longueur, hauteur, portails et marché de la main-d'œuvre. Cette…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/panneaux-de-cloture",
+      "text": "achat · 6 600 / mois Panneaux de clôture au Canada Les panneaux de clôture préassemblés se livrent en sections 1,8 m × 1,8 m ou 1,8 m × 2,4 m qui s'insèrent dans des supports de poteaux — typ…"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/planches-de-cloture",
+      "text": "achat · 3 600 / mois Planches de clôture au Canada Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vi…"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

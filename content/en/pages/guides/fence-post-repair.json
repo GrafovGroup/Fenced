@@ -1,0 +1,1642 @@
+{
+  "url": "https://fenced.ca/guides/fence-post-repair",
+  "path": "/guides/fence-post-repair",
+  "lang": "en",
+  "template": "guide",
+  "original": "site/guides/fence-post-repair/index.html",
+  "originalSHA256": "869384e620eab23265d8ea63a4dc3a41f6e05ecaba686418a0f463ed9b83ebeb",
+  "seo": {
+    "title": "Fence Post Repair Canada — Leaning, Rotted, Heaved",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence post repair fixes the three most common Canadian fence failures: rotted wood posts at grade line, leaning posts from frost heave, and broken posts at the"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fence Post Repair Canada — Leaning, Rotted, Heaved"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence post repair fixes the three most common Canadian fence failures: rotted wood posts at grade line, leaning posts from frost heave, and broken posts at the"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/guides/fence-post-repair"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fence Post Repair Canada — Leaning, Rotted, Heaved"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence post repair fixes the three most common Canadian fence failures: rotted wood posts at grade line, leaning posts from frost heave, and broken posts at the"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/guides/fence-post-repair"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/guides/fence-post-repair",
+      "fr-CA": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+      "x-default": "https://fenced.ca/guides/fence-post-repair"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/guides/fence-post-repair"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/fence-post-repair"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/reparation-poteau-cloture"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/fence-post-repair"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/guides/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fence Post Repair in Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Three common post failures",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "When to call a pro",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Cost ranges in Canada 2026",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Source repair parts from Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Next step",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the cheapest fence material in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Galvanized chain-link is the lowest cost-per-foot fence material in Canada in 2026, typically $8 to $20 per linear foot supply-only depending on gauge (9 vs. 11) and height. After chain-link, untreated cedar picket and split-rail come next at $15 to $30 per linear foot supply. Pressure-treated wood board fence runs $20 to $40 supply, vinyl $25 to $50, aluminum $35 to $70, and wrought-iron $50 to $120. The cheapest material isn't always the cheapest project: chain-link in a high-frost-line Prairie install can cost more in posts and concrete than a vinyl fence in southern Ontario because the post count and frost-bell are equal but the freight is heavier. Ask for an itemized quote — Fenced.ca shows materials, hardware, gates, and freight as separate lines.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a permit to install a fence in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fence permit requirements in Canada are set by your municipality, not the province, so the answer depends on your address. Most large cities require a permit for any fence over 2.0 metres (about 6'6\") and some require a permit for any fence in a front yard regardless of height. Pool enclosure fences are permitted everywhere because they fall under separate provincial pool-safety legislation (Ontario PSWA 2015, Quebec Pool Safety Regulation 2025, etc.). Side and rear yard fences under 2.0 m typically don't need a permit in Toronto, Calgary, or Vancouver, but Montreal requires a permit in many boroughs regardless of height. Check your municipal zoning bylaw under \"fence\" or \"clôture\" before ordering, and always call BC-1-Call / Ontario One Call / Info-Excavation before digging post holes — that's free and required everywhere.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How deep should fence posts be set in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fence post depth in Canada is driven by your local frost line — the post base must sit below frost, otherwise frost-heave will lift it. Frost lines run 1.2 m (4 ft) in southern Ontario and Lower Mainland BC, 1.5 m (5 ft) in Montreal, Ottawa, and most of the Prairies, 1.8 m (6 ft) in northern Ontario and central Alberta, and up to 2.4 m (8 ft) in the North. The rule of thumb is: post-hole depth = frost line + 6 inches of gravel base. For a 6-foot fence, plan a 5 to 7-foot hole depending on city. Concrete bell-out at the base (a flared footing wider than the post) resists heave better than a straight cylinder. Always call Ontario One Call / Info-Excavation / BC-1-Call before digging — utility locates are free and mandatory.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Does Fenced.ca supply fences across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between supply, rental, and installation through Fenced.ca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://fenced.ca/guides",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Fence Post Repair in Canada",
+              "item": "https://fenced.ca/guides/fence-post-repair",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Fence Post Repair in Canada",
+          "description": "Fence post repair fixes the three most common Canadian fence failures: rotted wood posts at grade line, leaning posts from frost heave, and broken posts at the concrete top. Each has a distinct repair method and cost. This page covers DIY repair, when to call a pro, and how much each job runs in 202",
+          "url": "https://fenced.ca/guides/fence-post-repair",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "en-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/guides/fence-post-repair",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Guides·"
+        ],
+        [
+          "span",
+          "Fence Post Repair in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Fence Post Repair in Canada"
+        ],
+        [
+          "p",
+          "Complete guide to fence post repair for Canadian homeowners and contractors."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Covered: fence post repair — specifications, options, and typical choices for the Canadian market."
+        ],
+        [
+          "li",
+          "Technical distinctions, provincial code notes, and cost ranges so you can plan the project."
+        ],
+        [
+          "li",
+          "Supply, rental, and installation available Canada-wide — quote in 24 hours."
+        ],
+        [
+          "li",
+          "Related: fence post repair, fix a fence post, fix fence post."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Fence post repair fixes the three most common Canadian fence failures: rotted wood posts at grade line, leaning posts from frost heave, and broken posts at the concrete top. Each has a distinct repair method and cost. This page covers DIY repair, when to call a pro, and how much each job runs in 2026."
+        ],
+        [
+          "h2",
+          "Three common post failures"
+        ],
+        [
+          "p",
+          "1) Rotted wood post at grade line. Pressure-treated and cedar wood posts rot fastest at the soil/air interface where moisture cycles between wet and dry. Symptoms: wobble when you push the fence; visible rot at the base; soft wood that crumbles. Repair: cut the post off above the rot line and either (a) splice with a steel post-saver sleeve driven beside the rotted base, $30-60 supply per post, $80-150 installed, or (b) excavate the entire post and concrete, replace with a new pressure-treated 4×4 in fresh concrete, $80-150 in materials plus 2-4 hours labour per post."
+        ],
+        [
+          "p",
+          "2) Leaning post from frost heave or wind. Wet clay soil that freezes and thaws lifts shallow posts every winter. Wind on a privacy fence rotates posts in soft soil. Repair: pull the post plumb, fill the void with crushed stone or fresh concrete, install a metal post anchor or T-anchor below the concrete bell. Cost: $40-80 in materials per post, $100-200 installed."
+        ],
+        [
+          "p",
+          "3) Snapped post above concrete. Vehicle impact or a fallen tree snaps a post at the concrete top while leaving the base intact. Repair: cut the broken stub flush, drill and epoxy a steel pin or threaded rod into the existing concrete, slide a steel post-sleeve over the pin and bolt the new post into it. $50-120 materials, $150-300 installed."
+        ],
+        [
+          "h2",
+          "When to call a pro"
+        ],
+        [
+          "p",
+          "Call a contractor when: the fence is over 6 ft tall (privacy panels are heavy), the post is on a sloped or rocky lot (excavation gets hard), gates are involved (alignment matters), or you have more than 3-4 posts to repair (labour adds up; DIY is one weekend per repair). DIY makes sense for single-post repair on flat terrain in soft soil."
+        ],
+        [
+          "h2",
+          "Cost ranges in Canada 2026"
+        ],
+        [
+          "p",
+          "Single post repair by a contractor: $150-400 per post depending on city and access. Multi-post repair (5-10 posts): $100-250 per post with volume discount. Full post replacement including new concrete footing: $200-450 per post. Add gate post replacement (oversized footing): $400-800 per post. Emergency / weekend rates: 20-40% surcharge."
+        ],
+        [
+          "h2",
+          "Source repair parts from Fenced.ca"
+        ],
+        [
+          "p",
+          "Fenced.ca stocks post-saver sleeves, post anchors, T-anchors, steel post sleeves, replacement 4×4 PT and cedar posts, fast-set concrete, and matching fence hardware. Same-week shipping nationally. For installer-grade fence repair across Toronto, Montreal, Calgary, Vancouver, Ottawa, and Edmonton, we quote per-post or per-project through our installer network."
+        ],
+        [
+          "p",
+          "Related: see get an itemized quote, other fence buying guides, or full commercial details on the linked product page."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "What is the cheapest fence material in Canada?+"
+        ],
+        [
+          "div",
+          "Galvanized chain-link is the lowest cost-per-foot fence material in Canada in 2026, typically $8 to $20 per linear foot supply-only depending on gauge (9 vs. 11) and height. After chain-link, untreated cedar picket and split-rail come next at $15 to $30 per linear foot supply. Pressure-treated wood board fence runs $20 to $40 supply, vinyl $25 to $50, aluminum $35 to $70, and wrought-iron $50 to $120. The cheapest material isn't always the cheapest project: chain-link in a high-frost-line Prairie install can cost more in posts and concrete than a vinyl fence in southern Ontario because the post count and frost-bell are equal but the freight is heavier. Ask for an itemized quote — Fenced.ca shows materials, hardware, gates, and freight as separate lines."
+        ],
+        [
+          "summary",
+          "Do I need a permit to install a fence in Canada?+"
+        ],
+        [
+          "div",
+          "Fence permit requirements in Canada are set by your municipality, not the province, so the answer depends on your address. Most large cities require a permit for any fence over 2.0 metres (about 6'6\") and some require a permit for any fence in a front yard regardless of height. Pool enclosure fences are permitted everywhere because they fall under separate provincial pool-safety legislation (Ontario PSWA 2015, Quebec Pool Safety Regulation 2025, etc.). Side and rear yard fences under 2.0 m typically don't need a permit in Toronto, Calgary, or Vancouver, but Montreal requires a permit in many boroughs regardless of height. Check your municipal zoning bylaw under \"fence\" or \"clôture\" before ordering, and always call BC-1-Call / Ontario One Call / Info-Excavation before digging post holes — that's free and required everywhere."
+        ],
+        [
+          "summary",
+          "How deep should fence posts be set in Canada?+"
+        ],
+        [
+          "div",
+          "Fence post depth in Canada is driven by your local frost line — the post base must sit below frost, otherwise frost-heave will lift it. Frost lines run 1.2 m (4 ft) in southern Ontario and Lower Mainland BC, 1.5 m (5 ft) in Montreal, Ottawa, and most of the Prairies, 1.8 m (6 ft) in northern Ontario and central Alberta, and up to 2.4 m (8 ft) in the North. The rule of thumb is: post-hole depth = frost line + 6 inches of gravel base. For a 6-foot fence, plan a 5 to 7-foot hole depending on city. Concrete bell-out at the base (a flared footing wider than the post) resists heave better than a straight cylinder. Always call Ontario One Call / Info-Excavation / BC-1-Call before digging — utility locates are free and mandatory."
+        ],
+        [
+          "summary",
+          "Does Fenced.ca supply fences across all of Canada?+"
+        ],
+        [
+          "div",
+          "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+        ],
+        [
+          "summary",
+          "What is the difference between supply, rental, and installation through Fenced.ca?+"
+        ],
+        [
+          "div",
+          "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Aluminum Deck Railing in Canada"
+        ],
+        [
+          "li",
+          "Automatic Driveway Gates in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "h3",
+          "Next step"
+        ],
+        [
+          "li",
+          "Get a quote"
+        ],
+        [
+          "li",
+          "Browse by province"
+        ],
+        [
+          "li",
+          "Browse cities"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/fence-post-repair",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/fence-post-repair",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "get an itemized quote"
+    },
+    {
+      "area": "main",
+      "href": "/guides",
+      "text": "other fence buying guides"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "full commercial details on the linked product page"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/aluminum-deck-railing",
+      "text": "Aluminum Deck Railing in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/automatic-driveway-gates",
+      "text": "Automatic Driveway Gates in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum)"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/by-province",
+      "text": "Browse by province"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "Browse cities"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the cheapest fence material in Canada?",
+      "answer": "Galvanized chain-link is the lowest cost-per-foot fence material in Canada in 2026, typically $8 to $20 per linear foot supply-only depending on gauge (9 vs. 11) and height. After chain-link, untreated cedar picket and split-rail come next at $15 to $30 per linear foot supply. Pressure-treated wood board fence runs $20 to $40 supply, vinyl $25 to $50, aluminum $35 to $70, and wrought-iron $50 to $120. The cheapest material isn't always the cheapest project: chain-link in a high-frost-line Prairie install can cost more in posts and concrete than a vinyl fence in southern Ontario because the post count and frost-bell are equal but the freight is heavier. Ask for an itemized quote — Fenced.ca shows materials, hardware, gates, and freight as separate lines.",
+      "expanded": false
+    },
+    {
+      "question": "Do I need a permit to install a fence in Canada?",
+      "answer": "Fence permit requirements in Canada are set by your municipality, not the province, so the answer depends on your address. Most large cities require a permit for any fence over 2.0 metres (about 6'6\") and some require a permit for any fence in a front yard regardless of height. Pool enclosure fences are permitted everywhere because they fall under separate provincial pool-safety legislation (Ontario PSWA 2015, Quebec Pool Safety Regulation 2025, etc.). Side and rear yard fences under 2.0 m typically don't need a permit in Toronto, Calgary, or Vancouver, but Montreal requires a permit in many boroughs regardless of height. Check your municipal zoning bylaw under \"fence\" or \"clôture\" before ordering, and always call BC-1-Call / Ontario One Call / Info-Excavation before digging post holes — that's free and required everywhere.",
+      "expanded": false
+    },
+    {
+      "question": "How deep should fence posts be set in Canada?",
+      "answer": "Fence post depth in Canada is driven by your local frost line — the post base must sit below frost, otherwise frost-heave will lift it. Frost lines run 1.2 m (4 ft) in southern Ontario and Lower Mainland BC, 1.5 m (5 ft) in Montreal, Ottawa, and most of the Prairies, 1.8 m (6 ft) in northern Ontario and central Alberta, and up to 2.4 m (8 ft) in the North. The rule of thumb is: post-hole depth = frost line + 6 inches of gravel base. For a 6-foot fence, plan a 5 to 7-foot hole depending on city. Concrete bell-out at the base (a flared footing wider than the post) resists heave better than a straight cylinder. Always call Ontario One Call / Info-Excavation / BC-1-Call before digging — utility locates are free and mandatory.",
+      "expanded": false
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+      "expanded": false
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What is the cheapest fence material in Canada?",
+      "answer": "Galvanized chain-link is the lowest cost-per-foot fence material in Canada in 2026, typically $8 to $20 per linear foot supply-only depending on gauge (9 vs. 11) and height. After chain-link, untreated cedar picket and split-rail come next at $15 to $30 per linear foot supply. Pressure-treated wood board fence runs $20 to $40 supply, vinyl $25 to $50, aluminum $35 to $70, and wrought-iron $50 to $120. The cheapest material isn't always the cheapest project: chain-link in a high-frost-line Prairie install can cost more in posts and concrete than a vinyl fence in southern Ontario because the post count and frost-bell are equal but the freight is heavier. Ask for an itemized quote — Fenced.ca shows materials, hardware, gates, and freight as separate lines."
+    },
+    {
+      "question": "Do I need a permit to install a fence in Canada?",
+      "answer": "Fence permit requirements in Canada are set by your municipality, not the province, so the answer depends on your address. Most large cities require a permit for any fence over 2.0 metres (about 6'6\") and some require a permit for any fence in a front yard regardless of height. Pool enclosure fences are permitted everywhere because they fall under separate provincial pool-safety legislation (Ontario PSWA 2015, Quebec Pool Safety Regulation 2025, etc.). Side and rear yard fences under 2.0 m typically don't need a permit in Toronto, Calgary, or Vancouver, but Montreal requires a permit in many boroughs regardless of height. Check your municipal zoning bylaw under \"fence\" or \"clôture\" before ordering, and always call BC-1-Call / Ontario One Call / Info-Excavation before digging post holes — that's free and required everywhere."
+    },
+    {
+      "question": "How deep should fence posts be set in Canada?",
+      "answer": "Fence post depth in Canada is driven by your local frost line — the post base must sit below frost, otherwise frost-heave will lift it. Frost lines run 1.2 m (4 ft) in southern Ontario and Lower Mainland BC, 1.5 m (5 ft) in Montreal, Ottawa, and most of the Prairies, 1.8 m (6 ft) in northern Ontario and central Alberta, and up to 2.4 m (8 ft) in the North. The rule of thumb is: post-hole depth = frost line + 6 inches of gravel base. For a 6-foot fence, plan a 5 to 7-foot hole depending on city. Concrete bell-out at the base (a flared footing wider than the post) resists heave better than a straight cylinder. Always call Ontario One Call / Info-Excavation / BC-1-Call before digging — utility locates are free and mandatory."
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Covered: fence post repair — specifications, options, and typical choices for the Canadian market.",
+    "Technical distinctions, provincial code notes, and cost ranges so you can plan the project.",
+    "Supply, rental, and installation available Canada-wide — quote in 24 hours.",
+    "Related: fence post repair, fix a fence post, fix fence post."
+  ]
+}

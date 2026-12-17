@@ -1,0 +1,7 @@
+# Optional only for capture, inventory generation, and HTML comparison.
+# The actual offline site build, preview, checksum and HTTP checks use the Python standard library.
+requests==2.34.2
+lxml==6.2.1
+Pillow==13.0.0
+fonttools==4.69.1
+brotli==1.2.1

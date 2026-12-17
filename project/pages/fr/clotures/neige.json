@@ -1,0 +1,176 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Clôture à neige"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Combien coûte une clôture à neige?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coût d'une clôture à neige au Canada en 2026 selon le type. Plastique (HDPE) orange ou noire en rouleaux de 15 m ou 30 m : 40-150 $/rouleau en fourniture, soit 0,80-1,50 $/pi linéaire, durée 1-3 saisons. Lattes de bois traditionnelles sur fil en rouleaux 15 m : 80-200 $/rouleau, 1,50-4,00 $/pi, durée 5-10 saisons avec roulage et entreposage corrects. Clôture à neige structurale permanente (bois, acier ou composite sur poteaux enfoncés, brise-vent hivernal pour autoroutes, ranchs, lignes ferroviaires) : 15-40 $/pi installé, durée 20+ ans. Ajoutez piquets et attaches pour la plastique : 3-6 $/piquet.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Une clôture à neige vaut-elle la peine pour une résidence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La clôture à neige vaut la peine en résidence dans des situations précises : 1) Exposition prairie ouverte, lac ou champ avec vent dominant hivernal traversant un long fetch et formant des congères dans l'entrée, le sentier ou le champ d'épuration. 2) Entrée traversant une approche exposée au vent où vous déneigez régulièrement plus de 30 cm de congère. 3) Maison rurale où l'accès compte pour les urgences. PAS rentable en banlieue dense ni en lot urbain ni avec un brise-vent d'arbres matures. Installation : placer la clôture à 15-25× sa hauteur en amont du vent par rapport à ce qu'on protège (clôture 1,2 m à 18-30 m en amont de l'entrée). La zone protégée est en aval.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Une clôture à neige fonctionne-t-elle vraiment pour arrêter les congères?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — la clôture à neige fonctionne en réduisant la vitesse du vent en aval, ce qui force le vent à déposer sa charge de neige dans un schéma de congère contrôlé plutôt qu'aux endroits indésirables. Des décennies de recherche (Manitoba Highways, Wyoming DOT, vulgarisation agricole Saskatchewan) documentent des réductions de congère de 60-90 % dans la zone protégée avec une clôture bien placée. Mot clé : correctement. Porosité 40-50 % (les panneaux pleins créent de l'érosion plutôt que du dépôt), clôture perpendiculaire au vent dominant hivernal, zone protégée 15-25× la hauteur en aval. La clôture ne « stoppe » pas la neige; elle la déplace.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "À quelle hauteur du sol installer une clôture à neige?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Une clôture à neige doit être installée avec un espace au sol de 10-15 % de sa hauteur — pour une clôture de 1,2 m, soit 12-15 cm au-dessus du niveau. Cet espace est critique : il accélère le vent sous la clôture et empêche un schéma d'érosion qui détruirait la congère protectrice juste derrière. Sans l'espace, la congère se forme serrée contre la clôture et protège moins en aval. Avec l'espace correct, la congère prend un profil plus long et plus bas et la zone protégée s'étend 15-25× la hauteur. Clôtures structurales permanentes (type autoroute Wyoming) : 2,4-3,6 m de haut avec espace au sol 30-45 cm.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Combien de pieds y a-t-il dans un rouleau de clôture à neige?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Longueurs standard des rouleaux de clôture à neige au Canada en 2026 : la clôture plastique (HDPE) orange ou noire se vend en rouleaux de 15 m et 30 m, hauteur 1,2 m étant la plus courante. La clôture à lattes de bois fait typiquement 15 m par rouleau à 1,2 m de haut; certaines lattes lourdes en 7,5 m à cause du poids. Géotextile et mailles tissées peuvent venir en rouleaux de 30, 45 ou 90 m selon le fournisseur. Pour planifier : mesurer la distance linéaire à couvrir, ajouter 10-15 % pour le chevauchement et les pertes, arrondir à la taille de rouleau supérieure. Fenced.ca tient en stock les rouleaux 15 m et 30 m en hauteurs 1,2 m et 1,8 m.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est l'utilité d'une clôture à neige?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'utilité d'une clôture à neige est la gestion du vent : elle ralentit localement la vitesse du vent pour que celui-ci dépose la neige qu'il transporte à un endroit contrôlé, épargnant la zone en aval. Usages pratiques au Canada : protection des autoroutes et routes rurales des congères (les ministères des transports utilisent des clôtures structurales permanentes sur les corridors exposés), dégagement des entrées et cours de ferme, protection des champs d'épuration, abri des enclos d'élevage, captage de sable sur les plages en été, et alternatives en brise-vent vivant (rangées de conifères). La clôture à neige ne stoppe pas la neige, elle déplace la congère.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture à neige",
+        "description": "Rouleaux de clôture à neige en treillis plastique et lattes de bois. Hauteur standard 1,2 m. Contrôle des bancs de neige sur routes, entrées et propriétés rurales. Installation saisonnière réutilisable.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "seasonal",
+        "url": "https://fenced.ca/fr/clotures/neige"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Clôture à neige",
+        "description": "Rouleaux de clôture à neige en treillis plastique et lattes de bois. Hauteur standard 1,2 m. Contrôle des bancs de neige sur routes, entrées et propriétés rurales. Installation saisonnière réutilisable.",
+        "category": "seasonal",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/neige",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Clôture à neige — Vente",
+            "url": "https://fenced.ca/fr/clotures/neige/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture à neige",
+            "item": "https://fenced.ca/fr/clotures/neige",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

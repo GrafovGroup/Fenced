@@ -1,0 +1,2213 @@
+{
+  "url": "https://fenced.ca/fences/security",
+  "path": "/fences/security",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/security/index.html",
+  "originalSHA256": "0c698fafa55077d4f44d4661ab1f346d4cb8ffc6ed7133cabf0d03fd5d790009",
+  "seo": {
+    "title": "Security & Palisade Fence | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Security & Palisade Fence | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/security"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Security & Palisade Fence | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/security",
+      "https://fenced.ca/fences/security"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/security",
+      "fr-CA": "https://fenced.ca/fr/clotures/securite",
+      "x-default": "https://fenced.ca/fences/security"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/security"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/security"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/security"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/securite"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/security"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Security & Palisade Fence. Engineered to specification.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Security & Palisade Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Fenced.ca supply fences across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between supply, rental, and installation through Fenced.ca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a fence cost in Canada in 2026?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Security & Palisade Fence",
+          "description": "Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. CPTED-compliant, Crime Prevention Through Environmental Design.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "perimeter",
+          "url": "https://fenced.ca/fences/security"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Security & Palisade Fence",
+          "description": "Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. CPTED-compliant, Crime Prevention Through Environmental Design.",
+          "category": "perimeter",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/security",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Security & Palisade Fence — Supply",
+              "url": "https://fenced.ca/fences/security/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Security & Palisade Fence — Installation",
+              "url": "https://fenced.ca/fences/security/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Security & Palisade Fence",
+              "item": "https://fenced.ca/fences/security",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Security & Palisade Fence"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero",
+      "blocks": [
+        [
+          "p",
+          "Fences · perimeter"
+        ],
+        [
+          "h1",
+          "Security & Palisade Fence. Engineered to specification."
+        ],
+        [
+          "p",
+          "Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. CPTED-compliant, Crime Prevention Through Environmental Design."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Anti-climb 358 welded mesh, palisade W-pale or D-pale, expanded metal, razor-wire toppings."
+        ],
+        [
+          "li",
+          "CPTED-compliant — Crime Prevention Through Environmental Design — the Canadian commercial-security standard."
+        ],
+        [
+          "li",
+          "Used for industrial sites, utility substations, data centres, critical infrastructure, federal facilities, school perimeter, retail backlot."
+        ],
+        [
+          "li",
+          "Always paired with stamped engineering, anti-climb spec sheets, and (for federal work) ITAR / Controlled-Goods documentation as required."
+        ],
+        [
+          "p",
+          "Security fence is the regulated commercial perimeter. Where steel mesh and tubular steel handle generic commercial perimeter, security fence handles the engineering specification — the perimeter where intrusion has measurable consequence and the fence design is a deliverable subject to inspection and audit. Fenced.ca's security range covers four substrate categories: 358 welded mesh (3″ × 0.5″ × 8 gauge — the residential-equivalent commercial anti-climb), palisade W-pale or D-pale (vertical steel pales with triple-pointed tops, the European-standard urban perimeter), expanded metal (cut-and-stretched steel sheet with diamond apertures — high architectural appearance with anti-climb function), and razor-wire toppings (concertina or flat-wrap; specified as a topper on any of the above for high-security applications)."
+        ],
+        [
+          "p",
+          "CPTED compliance: Crime Prevention Through Environmental Design is the Canadian commercial-security framework — fence height ≥ 2.4 m for industrial perimeter; no climbing aids within 0.6 m of the exterior face (no horizontal rails on the climb side, no adjacent furniture); intervisibility maintained between fence interior and adjoining public space; appropriate lighting and surveillance coverage. Our shop drawings cite the relevant CPTED guidance and provincial security-code references."
+        ],
+        [
+          "p",
+          "Federal procurement: PSPC, Public Services and Procurement Canada, and DCC (Defence Construction Canada) work requires ITAR-compliant supply chain documentation for some sensitive sites. Our bid desk handles federal procurement workflow including controlled-goods registration where required."
+        ],
+        [
+          "p",
+          "Threat tiers: Class 1 deterrent (chain-link 1.8 m, residential) vs Class 2 medium (palisade 2.4 m, commercial) vs Class 3 high (palisade 3.0 m + razor wire, industrial) vs Class 4 critical (anti-ram bollards + multi-layer perimeter, military/critical infrastructure). Each tier has documented ASTM F2781 climb-rating and PAS 68 crash-rating where applicable."
+        ],
+        [
+          "p",
+          "Palisade specifics: Vertical pales are W-section, D-section, or triple-point pales with anti-climb tips. 3.0 m height is the commercial industrial standard. Toppings add anti-climb rotators, razor coil, or electrified outriggers."
+        ],
+        [
+          "p",
+          "Engineered detection: Modern security fence integrates fibre-optic vibration sensors along the top rail, CCTV mast brackets, and passive infrared detection zones. Engineering report (P. Eng stamped) required for CCDC-3 specified projects above $500k."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Security fence pricing: Class 1 chain-link 1.8 m runs $25–40 LF installed, Class 2 palisade 2.4 m at $120–200 LF, Class 3 palisade 3.0 m + razor coil at $180–280 LF, Class 4 high-security multi-layer at $350–600 LF. P.Eng-stamped drawings included for CCDC-3 specified projects. 5–10 week lead time for palisade fabrication."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "perimeter"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How security & palisade fence stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "industrial site"
+        ],
+        [
+          "span",
+          "utility substation"
+        ],
+        [
+          "span",
+          "data centre"
+        ],
+        [
+          "span",
+          "critical infrastructure"
+        ],
+        [
+          "span",
+          "school perimeter"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Security & Palisade Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "Does Fenced.ca supply fences across all of Canada?+"
+        ],
+        [
+          "p",
+          "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+        ],
+        [
+          "summary",
+          "What is the difference between supply, rental, and installation through Fenced.ca?+"
+        ],
+        [
+          "p",
+          "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+        ],
+        [
+          "summary",
+          "How much does a fence cost in Canada in 2026?+"
+        ],
+        [
+          "p",
+          "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote security & palisade fence →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Security & Palisade Fence"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Fence Cost Estimator for Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/security",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/security",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/security/supply",
+      "text": "Supply Panels, rolls, pallets. Security & Palisade Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/security/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote security & palisade fence →"
+    },
+    {
+      "area": "main",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "main",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "Fence Cost Estimator for Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "perimeter"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+      "expanded": true
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+      "expanded": false
+    },
+    {
+      "question": "How much does a fence cost in Canada in 2026?",
+      "answer": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+    },
+    {
+      "question": "How much does a fence cost in Canada in 2026?",
+      "answer": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

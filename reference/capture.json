@@ -1,0 +1,54 @@
+{
+  "start": "2026-12-17T07:36:49.782Z",
+  "browser": "159.0.8154.107",
+  "playwright": "1.62.1",
+  "sharp": "0.35.6",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 960
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "sessions": [
+    {
+      "browser": "159.0.8154.107",
+      "playwright": "1.62.1",
+      "start": "2026-12-17T07:36:49.782Z",
+      "mode": "capture",
+      "viewports": {
+        "desktop": {
+          "width": 1440,
+          "height": 960
+        },
+        "mobile": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      "end": "2026-12-17T07:43:59.101Z",
+      "problems": []
+    },
+    {
+      "browser": "159.0.8154.107",
+      "playwright": "1.62.1",
+      "start": "2026-12-17T07:38:19.308Z",
+      "mode": "capture",
+      "viewports": {
+        "desktop": {
+          "width": 1440,
+          "height": 960
+        },
+        "mobile": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      "end": "2026-12-17T07:38:30.013Z",
+      "problems": []
+    }
+  ]
+}

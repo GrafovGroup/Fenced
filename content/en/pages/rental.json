@@ -1,0 +1,1471 @@
+{
+  "url": "https://fenced.ca/rental",
+  "path": "/rental",
+  "lang": "en",
+  "template": "rental",
+  "original": "site/rental/index.html",
+  "originalSHA256": "c7529c42db6f26a47bc902d1d215a7738f3cfb538ae4564622646ce916648059",
+  "seo": {
+    "title": "Fence rental Canada — weekly, monthly, multi-month",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Temporary fence panels, crowd-control barricades, hoarding, silt fence. B2B NET-30 fast-track. Canada-wide delivery."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fence rental Canada — weekly, monthly, multi-month"
+      },
+      {
+        "property": "og:description",
+        "content": "Temporary fence panels, crowd-control barricades, hoarding, silt fence. B2B NET-30 fast-track. Canada-wide delivery."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/rental"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fence rental Canada — weekly, monthly, multi-month"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Temporary fence panels, crowd-control barricades, hoarding, silt fence. B2B NET-30 fast-track. Canada-wide delivery."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/rental"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/rental",
+      "fr-CA": "https://fenced.ca/fr/location",
+      "x-default": "https://fenced.ca/rental"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/rental"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/rental"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/location"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/rental"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/rental/page-f307d0bdd58480fb.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Rent the perimeter. Skip the capex.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Rental tiers",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "1 week or less",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "1 month",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "3+ months",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What we rent",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Temporary fence panels",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Mesh hoarding panels",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Crowd-control barricades",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How rental pricing works",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common rental applications",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Construction",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Events",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Emergency & seasonal",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How to book a rental",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tell us the site",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Rate quote in 24 hours",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Schedule delivery",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set-up & deploy",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pickup at end of term",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common rental questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Rental",
+              "item": "https://fenced.ca/rental",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero tint-security",
+      "blocks": [
+        [
+          "span",
+          "Rental"
+        ],
+        [
+          "h1",
+          "Rent the perimeter. Skip the capex."
+        ],
+        [
+          "p",
+          "Temporary fence panels, crowd-control barricades, hoarding, silt fence — by the week, by the month, or by the project. B2B NET-30 fast-track for GCs and event ops. Canada-wide delivery from our Canada-wide network."
+        ],
+        [
+          "p",
+          "★ B2B NET-30 fast-track"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Rental tiers"
+        ],
+        [
+          "h3",
+          "1 week or less"
+        ],
+        [
+          "p",
+          "Events, festivals, short-term retail hoarding, emergency damage perimeter."
+        ],
+        [
+          "h3",
+          "1 month"
+        ],
+        [
+          "p",
+          "Standard construction sites, multi-week renovations, mid-duration ops."
+        ],
+        [
+          "h3",
+          "3+ months"
+        ],
+        [
+          "p",
+          "Major capital projects, multi-phase developments, long-haul site ops. Volume discount applies."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "What we rent"
+        ],
+        [
+          "h3",
+          "Temporary fence panels"
+        ],
+        [
+          "p",
+          "6′ × 10′ or 6′ × 12′ chain-link panels with concrete-block feet — the construction-site standard."
+        ],
+        [
+          "h3",
+          "Mesh hoarding panels"
+        ],
+        [
+          "p",
+          "6′ or 8′ with solid black mesh scrim — retail storefront and public-realm hoarding."
+        ],
+        [
+          "h3",
+          "Crowd-control barricades"
+        ],
+        [
+          "p",
+          "3′ × 8′ welded steel — festivals, fairs, road races, street closures."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Pricing model"
+        ],
+        [
+          "h2",
+          "How rental pricing works"
+        ],
+        [
+          "p",
+          "Three components: panel/barricade base rate (priced per linear foot per month), one-time delivery & set-up (priced by distance to your site), and optional add-ons (windscreen, gates, anchored set-up, damage waiver). All rates include standard wear and pickup at end of term."
+        ],
+        [
+          "p",
+          "Typical rates: chain-link panel rental $4–7 per linear foot per month for standard 10′ × 6′ panels. Crowd-control barricades $0.80–1.40 each per day. Solid hoarding $7–11 per linear foot per month. Volume discounts apply at 3-month and 6-month commitments — typically 10–18% off list."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Where rental fits"
+        ],
+        [
+          "h2",
+          "Common rental applications"
+        ],
+        [
+          "h3",
+          "Construction"
+        ],
+        [
+          "p",
+          "Site perimeter for ground-up builds, additions, infrastructure projects. Typical term: 6–18 months. WSIB/CCQ-aware crews handle multi-phase rephasing as the project moves through trades."
+        ],
+        [
+          "h3",
+          "Events"
+        ],
+        [
+          "p",
+          "Festivals, fairs, marathons, outdoor concerts, film shoots. Typical term: 1–4 weeks. Crowd-control barricades plus optional branded windscreen."
+        ],
+        [
+          "h3",
+          "Emergency & seasonal"
+        ],
+        [
+          "p",
+          "Post-fire/storm property security, seasonal access control (skating rinks, ice paths, ski resorts), insurance-mandated containment. Same-day delivery available in metros with surcharge."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Process"
+        ],
+        [
+          "h2",
+          "How to book a rental"
+        ],
+        [
+          "li",
+          "01 Tell us the site Linear feet of perimeter, panel type (chain-link / solid / barricades), term length, access notes, postal code."
+        ],
+        [
+          "li",
+          "02 Rate quote in 24 hours Itemized: base rate, delivery, set-up, add-ons. NET-30 terms available for B2B accounts with credit reference."
+        ],
+        [
+          "li",
+          "03 Schedule delivery 48-hour standard in major metros (Toronto, Montreal, Calgary, Vancouver). 3–5 days for Atlantic and Prairie rural. Same-day with surcharge where crew availability allows."
+        ],
+        [
+          "li",
+          "04 Set-up & deploy Anchored set-up by our crew, or drop-off only (you set up — lower rate). Optional damage waiver activates at sign-off."
+        ],
+        [
+          "li",
+          "05 Pickup at end of term One call to schedule. Damage assessment within 5 business days. Auto-extensions at the same rate with 5-day notice."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common rental questions"
+        ],
+        [
+          "summary",
+          "What's the minimum rental term?"
+        ],
+        [
+          "div",
+          "Daily rates apply with a 1-week minimum billing for events. Construction sites typically book in 4-week increments. Long-term commitments (3+ months) qualify for discounted rates."
+        ],
+        [
+          "summary",
+          "Do you provide windscreen or printed scrim?"
+        ],
+        [
+          "div",
+          "Yes — 9 oz green or black windscreen at $1.50–2.50 per linear foot per month. Branded printed scrim quoted by graphics. 4-week lead time on printed work."
+        ],
+        [
+          "summary",
+          "Can you set up on asphalt, gravel, or grass?"
+        ],
+        [
+          "div",
+          "Standard concrete-block feet work on asphalt, gravel, and compacted soil. For grass or soft turf, we use sandbag weighting or pin-anchor feet — confirmed on the site survey."
+        ],
+        [
+          "summary",
+          "What happens if a panel is damaged on site?"
+        ],
+        [
+          "div",
+          "Normal wear is covered in the base rate. Significant damage is your responsibility unless you've added the damage waiver (typically 8–12% of rental). Assessment on pickup, billed within 5 business days."
+        ],
+        [
+          "summary",
+          "Do you serve all of Canada?"
+        ],
+        [
+          "div",
+          "Coast-to-coast rental, with the fastest turnaround in major metros (Toronto, Montreal, Calgary, Edmonton, Vancouver). Remote and Atlantic Canada deliveries take 3–7 business days."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "What's the minimum rental term?",
+      "answer": "Daily rates apply with a 1-week minimum billing for events. Construction sites typically book in 4-week increments. Long-term commitments (3+ months) qualify for discounted rates.",
+      "expanded": false
+    },
+    {
+      "question": "Do you provide windscreen or printed scrim?",
+      "answer": "Yes — 9 oz green or black windscreen at $1.50–2.50 per linear foot per month. Branded printed scrim quoted by graphics. 4-week lead time on printed work.",
+      "expanded": false
+    },
+    {
+      "question": "Can you set up on asphalt, gravel, or grass?",
+      "answer": "Standard concrete-block feet work on asphalt, gravel, and compacted soil. For grass or soft turf, we use sandbag weighting or pin-anchor feet — confirmed on the site survey.",
+      "expanded": false
+    },
+    {
+      "question": "What happens if a panel is damaged on site?",
+      "answer": "Normal wear is covered in the base rate. Significant damage is your responsibility unless you've added the damage waiver (typically 8–12% of rental). Assessment on pickup, billed within 5 business days.",
+      "expanded": false
+    },
+    {
+      "question": "Do you serve all of Canada?",
+      "answer": "Coast-to-coast rental, with the fastest turnaround in major metros (Toronto, Montreal, Calgary, Edmonton, Vancouver). Remote and Atlantic Canada deliveries take 3–7 business days.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

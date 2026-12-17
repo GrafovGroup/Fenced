@@ -1,0 +1,2954 @@
+{
+  "/": {
+    "language": "en",
+    "switch": "/fr",
+    "active": null,
+    "source": "en/home"
+  },
+  "/about": {
+    "language": "en",
+    "switch": "/fr/a-propos",
+    "active": "/about",
+    "source": "en/about"
+  },
+  "/blog": {
+    "language": "en",
+    "switch": "/fr/blogue",
+    "active": "/blog",
+    "source": "en/blog"
+  },
+  "/blog/best-fence-canadian-winter": {
+    "language": "en",
+    "switch": "/fr/blogue/meilleure-cloture-hiver-canadien",
+    "active": "/blog",
+    "source": "en/blog/best-fence-canadian-winter"
+  },
+  "/blog/cattle-fence-spec-canadian-ranch": {
+    "language": "en",
+    "switch": "/fr/blogue/specification-cloture-bovine-ranch-canadien",
+    "active": "/blog",
+    "source": "en/blog/cattle-fence-spec-canadian-ranch"
+  },
+  "/blog/chain-link-class-1-vs-2c-galvanized": {
+    "language": "en",
+    "switch": "/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise",
+    "active": "/blog",
+    "source": "en/blog/chain-link-class-1-vs-2c-galvanized"
+  },
+  "/blog/cout-cloture-canada-2026": {
+    "language": "en",
+    "switch": "/fr/blogue/cout-cloture-canada-2026",
+    "active": "/blog",
+    "source": "en/blog/fence-cost-canada-2026"
+  },
+  "/blog/exigences-permis-cloture-villes-canadiennes": {
+    "language": "en",
+    "switch": "/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+    "active": "/blog",
+    "source": "en/blog/fence-permit-requirements-canadian-cities"
+  },
+  "/blog/fence-cost-canada-2026": {
+    "language": "en",
+    "switch": "/fr/blogue/cout-cloture-canada-2026",
+    "active": "/blog",
+    "source": "en/blog/fence-cost-canada-2026"
+  },
+  "/blog/fence-permit-requirements-canadian-cities": {
+    "language": "en",
+    "switch": "/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+    "active": "/blog",
+    "source": "en/blog/fence-permit-requirements-canadian-cities"
+  },
+  "/blog/frost-depth-fence-post-installation-canada": {
+    "language": "en",
+    "switch": "/fr/blogue/profondeur-gel-installation-poteau-cloture-canada",
+    "active": "/blog",
+    "source": "en/blog/frost-depth-fence-post-installation-canada"
+  },
+  "/blog/gabion-retaining-wall-engineering-canada": {
+    "language": "en",
+    "switch": "/fr/blogue/ingenierie-mur-soutenement-gabion-canada",
+    "active": "/blog",
+    "source": "en/blog/gabion-retaining-wall-engineering-canada"
+  },
+  "/blog/guide-reglement-cloture-piscine-quebec-2025": {
+    "language": "en",
+    "switch": "/fr/blogue/guide-reglement-cloture-piscine-quebec-2025",
+    "active": "/blog",
+    "source": "en/blog/quebec-pool-fence-regulation-2025-guide"
+  },
+  "/blog/ingenierie-mur-soutenement-gabion-canada": {
+    "language": "en",
+    "switch": "/fr/blogue/ingenierie-mur-soutenement-gabion-canada",
+    "active": "/blog",
+    "source": "en/blog/gabion-retaining-wall-engineering-canada"
+  },
+  "/blog/location-vs-achat-cloture-temporaire-canada": {
+    "language": "en",
+    "switch": "/fr/blogue/location-vs-achat-cloture-temporaire-canada",
+    "active": "/blog",
+    "source": "en/blog/temporary-fence-rental-vs-buy-canada"
+  },
+  "/blog/maille-chaine-classe-1-vs-2c-galvanise": {
+    "language": "en",
+    "switch": "/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise",
+    "active": "/blog",
+    "source": "en/blog/chain-link-class-1-vs-2c-galvanized"
+  },
+  "/blog/meilleure-cloture-hiver-canadien": {
+    "language": "en",
+    "switch": "/fr/blogue/meilleure-cloture-hiver-canadien",
+    "active": "/blog",
+    "source": "en/blog/best-fence-canadian-winter"
+  },
+  "/blog/profondeur-gel-installation-poteau-cloture-canada": {
+    "language": "en",
+    "switch": "/fr/blogue/profondeur-gel-installation-poteau-cloture-canada",
+    "active": "/blog",
+    "source": "en/blog/frost-depth-fence-post-installation-canada"
+  },
+  "/blog/quebec-pool-fence-regulation-2025-guide": {
+    "language": "en",
+    "switch": "/fr/blogue/guide-reglement-cloture-piscine-quebec-2025",
+    "active": "/blog",
+    "source": "en/blog/quebec-pool-fence-regulation-2025-guide"
+  },
+  "/blog/specification-cloture-bovine-ranch-canadien": {
+    "language": "en",
+    "switch": "/fr/blogue/specification-cloture-bovine-ranch-canadien",
+    "active": "/blog",
+    "source": "en/blog/cattle-fence-spec-canadian-ranch"
+  },
+  "/blog/temporary-fence-rental-vs-buy-canada": {
+    "language": "en",
+    "switch": "/fr/blogue/location-vs-achat-cloture-temporaire-canada",
+    "active": "/blog",
+    "source": "en/blog/temporary-fence-rental-vs-buy-canada"
+  },
+  "/by-province": {
+    "language": "en",
+    "switch": "/fr/par-province",
+    "active": null,
+    "source": "en/by-province"
+  },
+  "/by-province/alberta": {
+    "language": "en",
+    "switch": "/fr/par-province/alberta",
+    "active": null,
+    "source": "en/by-province/alberta"
+  },
+  "/by-province/british-columbia": {
+    "language": "en",
+    "switch": "/fr/par-province/british-columbia",
+    "active": null,
+    "source": "en/by-province/british-columbia"
+  },
+  "/by-province/manitoba": {
+    "language": "en",
+    "switch": "/fr/par-province/manitoba",
+    "active": null,
+    "source": "en/by-province/manitoba"
+  },
+  "/by-province/new-brunswick": {
+    "language": "en",
+    "switch": "/fr/par-province/new-brunswick",
+    "active": null,
+    "source": "en/by-province/new-brunswick"
+  },
+  "/by-province/newfoundland-and-labrador": {
+    "language": "en",
+    "switch": "/fr/par-province/newfoundland-and-labrador",
+    "active": null,
+    "source": "en/by-province/newfoundland-and-labrador"
+  },
+  "/by-province/northwest-territories": {
+    "language": "en",
+    "switch": "/fr/par-province/northwest-territories",
+    "active": null,
+    "source": "en/by-province/northwest-territories"
+  },
+  "/by-province/nova-scotia": {
+    "language": "en",
+    "switch": "/fr/par-province/nova-scotia",
+    "active": null,
+    "source": "en/by-province/nova-scotia"
+  },
+  "/by-province/nunavut": {
+    "language": "en",
+    "switch": "/fr/par-province/nunavut",
+    "active": null,
+    "source": "en/by-province/nunavut"
+  },
+  "/by-province/ontario": {
+    "language": "en",
+    "switch": "/fr/par-province/ontario",
+    "active": null,
+    "source": "en/by-province/ontario"
+  },
+  "/by-province/prince-edward-island": {
+    "language": "en",
+    "switch": "/fr/par-province/prince-edward-island",
+    "active": null,
+    "source": "en/by-province/prince-edward-island"
+  },
+  "/by-province/quebec": {
+    "language": "en",
+    "switch": "/fr/par-province/quebec",
+    "active": null,
+    "source": "en/by-province/quebec"
+  },
+  "/by-province/saskatchewan": {
+    "language": "en",
+    "switch": "/fr/par-province/saskatchewan",
+    "active": null,
+    "source": "en/by-province/saskatchewan"
+  },
+  "/by-province/yukon": {
+    "language": "en",
+    "switch": "/fr/par-province/yukon",
+    "active": null,
+    "source": "en/by-province/yukon"
+  },
+  "/calgary/chain-link-fence": {
+    "language": "en",
+    "switch": "/fr/calgary/cloture-maille-de-chaine",
+    "active": null,
+    "source": "en/calgary/chain-link-fence"
+  },
+  "/calgary/vinyl-fence": {
+    "language": "en",
+    "switch": "/fr/calgary/cloture-vinyle",
+    "active": null,
+    "source": "en/calgary/vinyl-fence"
+  },
+  "/cities": {
+    "language": "en",
+    "switch": "/fr/villes",
+    "active": "/cities",
+    "source": "en/cities"
+  },
+  "/cities/barrie": {
+    "language": "en",
+    "switch": "/fr/villes/barrie",
+    "active": "/cities",
+    "source": "en/cities/barrie"
+  },
+  "/cities/brampton": {
+    "language": "en",
+    "switch": "/fr/villes/brampton",
+    "active": "/cities",
+    "source": "en/cities/brampton"
+  },
+  "/cities/brandon": {
+    "language": "en",
+    "switch": "/fr/villes/brandon",
+    "active": "/cities",
+    "source": "en/cities/brandon"
+  },
+  "/cities/burnaby": {
+    "language": "en",
+    "switch": "/fr/villes/burnaby",
+    "active": "/cities",
+    "source": "en/cities/burnaby"
+  },
+  "/cities/calgary": {
+    "language": "en",
+    "switch": "/fr/villes/calgary",
+    "active": "/cities",
+    "source": "en/cities/calgary"
+  },
+  "/cities/cambridge-on": {
+    "language": "en",
+    "switch": "/fr/villes/cambridge-on",
+    "active": "/cities",
+    "source": "en/cities/cambridge-on"
+  },
+  "/cities/charlottetown": {
+    "language": "en",
+    "switch": "/fr/villes/charlottetown",
+    "active": "/cities",
+    "source": "en/cities/charlottetown"
+  },
+  "/cities/corner-brook": {
+    "language": "en",
+    "switch": "/fr/villes/corner-brook",
+    "active": "/cities",
+    "source": "en/cities/corner-brook"
+  },
+  "/cities/edmonton": {
+    "language": "en",
+    "switch": "/fr/villes/edmonton",
+    "active": "/cities",
+    "source": "en/cities/edmonton"
+  },
+  "/cities/fredericton": {
+    "language": "en",
+    "switch": "/fr/villes/fredericton",
+    "active": "/cities",
+    "source": "en/cities/fredericton"
+  },
+  "/cities/gatineau": {
+    "language": "en",
+    "switch": "/fr/villes/gatineau",
+    "active": "/cities",
+    "source": "en/cities/gatineau"
+  },
+  "/cities/halifax": {
+    "language": "en",
+    "switch": "/fr/villes/halifax",
+    "active": "/cities",
+    "source": "en/cities/halifax"
+  },
+  "/cities/hamilton": {
+    "language": "en",
+    "switch": "/fr/villes/hamilton",
+    "active": "/cities",
+    "source": "en/cities/hamilton"
+  },
+  "/cities/iqaluit": {
+    "language": "en",
+    "switch": "/fr/villes/iqaluit",
+    "active": "/cities",
+    "source": "en/cities/iqaluit"
+  },
+  "/cities/kelowna": {
+    "language": "en",
+    "switch": "/fr/villes/kelowna",
+    "active": "/cities",
+    "source": "en/cities/kelowna"
+  },
+  "/cities/kitchener": {
+    "language": "en",
+    "switch": "/fr/villes/kitchener",
+    "active": "/cities",
+    "source": "en/cities/kitchener"
+  },
+  "/cities/laval": {
+    "language": "en",
+    "switch": "/fr/villes/laval",
+    "active": "/cities",
+    "source": "en/cities/laval"
+  },
+  "/cities/lethbridge": {
+    "language": "en",
+    "switch": "/fr/villes/lethbridge",
+    "active": "/cities",
+    "source": "en/cities/lethbridge"
+  },
+  "/cities/london": {
+    "language": "en",
+    "switch": "/fr/villes/london",
+    "active": "/cities",
+    "source": "en/cities/london"
+  },
+  "/cities/longueuil": {
+    "language": "en",
+    "switch": "/fr/villes/longueuil",
+    "active": "/cities",
+    "source": "en/cities/longueuil"
+  },
+  "/cities/mississauga": {
+    "language": "en",
+    "switch": "/fr/villes/mississauga",
+    "active": "/cities",
+    "source": "en/cities/mississauga"
+  },
+  "/cities/moncton": {
+    "language": "en",
+    "switch": "/fr/villes/moncton",
+    "active": "/cities",
+    "source": "en/cities/moncton"
+  },
+  "/cities/montreal": {
+    "language": "en",
+    "switch": "/fr/villes/montreal",
+    "active": "/cities",
+    "source": "en/cities/montreal"
+  },
+  "/cities/oshawa": {
+    "language": "en",
+    "switch": "/fr/villes/oshawa",
+    "active": "/cities",
+    "source": "en/cities/oshawa"
+  },
+  "/cities/ottawa": {
+    "language": "en",
+    "switch": "/fr/villes/ottawa",
+    "active": "/cities",
+    "source": "en/cities/ottawa"
+  },
+  "/cities/prince-albert": {
+    "language": "en",
+    "switch": "/fr/villes/prince-albert",
+    "active": "/cities",
+    "source": "en/cities/prince-albert"
+  },
+  "/cities/quebec-city": {
+    "language": "en",
+    "switch": "/fr/villes/quebec-city",
+    "active": "/cities",
+    "source": "en/cities/quebec-city"
+  },
+  "/cities/red-deer": {
+    "language": "en",
+    "switch": "/fr/villes/red-deer",
+    "active": "/cities",
+    "source": "en/cities/red-deer"
+  },
+  "/cities/regina": {
+    "language": "en",
+    "switch": "/fr/villes/regina",
+    "active": "/cities",
+    "source": "en/cities/regina"
+  },
+  "/cities/saguenay": {
+    "language": "en",
+    "switch": "/fr/villes/saguenay",
+    "active": "/cities",
+    "source": "en/cities/saguenay"
+  },
+  "/cities/saint-john": {
+    "language": "en",
+    "switch": "/fr/villes/saint-john",
+    "active": "/cities",
+    "source": "en/cities/saint-john"
+  },
+  "/cities/saskatoon": {
+    "language": "en",
+    "switch": "/fr/villes/saskatoon",
+    "active": "/cities",
+    "source": "en/cities/saskatoon"
+  },
+  "/cities/sherbrooke": {
+    "language": "en",
+    "switch": "/fr/villes/sherbrooke",
+    "active": "/cities",
+    "source": "en/cities/sherbrooke"
+  },
+  "/cities/st-johns": {
+    "language": "en",
+    "switch": "/fr/villes/st-johns",
+    "active": "/cities",
+    "source": "en/cities/st-johns"
+  },
+  "/cities/sudbury": {
+    "language": "en",
+    "switch": "/fr/villes/sudbury",
+    "active": "/cities",
+    "source": "en/cities/sudbury"
+  },
+  "/cities/surrey": {
+    "language": "en",
+    "switch": "/fr/villes/surrey",
+    "active": "/cities",
+    "source": "en/cities/surrey"
+  },
+  "/cities/sydney-ns": {
+    "language": "en",
+    "switch": "/fr/villes/sydney-ns",
+    "active": "/cities",
+    "source": "en/cities/sydney-ns"
+  },
+  "/cities/thompson": {
+    "language": "en",
+    "switch": "/fr/villes/thompson",
+    "active": "/cities",
+    "source": "en/cities/thompson"
+  },
+  "/cities/thunder-bay": {
+    "language": "en",
+    "switch": "/fr/villes/thunder-bay",
+    "active": "/cities",
+    "source": "en/cities/thunder-bay"
+  },
+  "/cities/toronto": {
+    "language": "en",
+    "switch": "/fr/villes/toronto",
+    "active": "/cities",
+    "source": "en/cities/toronto"
+  },
+  "/cities/trois-rivieres": {
+    "language": "en",
+    "switch": "/fr/villes/trois-rivieres",
+    "active": "/cities",
+    "source": "en/cities/trois-rivieres"
+  },
+  "/cities/truro": {
+    "language": "en",
+    "switch": "/fr/villes/truro",
+    "active": "/cities",
+    "source": "en/cities/truro"
+  },
+  "/cities/vancouver": {
+    "language": "en",
+    "switch": "/fr/villes/vancouver",
+    "active": "/cities",
+    "source": "en/cities/vancouver"
+  },
+  "/cities/victoria": {
+    "language": "en",
+    "switch": "/fr/villes/victoria",
+    "active": "/cities",
+    "source": "en/cities/victoria"
+  },
+  "/cities/whitehorse": {
+    "language": "en",
+    "switch": "/fr/villes/whitehorse",
+    "active": "/cities",
+    "source": "en/cities/whitehorse"
+  },
+  "/cities/windsor": {
+    "language": "en",
+    "switch": "/fr/villes/windsor",
+    "active": "/cities",
+    "source": "en/cities/windsor"
+  },
+  "/cities/winnipeg": {
+    "language": "en",
+    "switch": "/fr/villes/winnipeg",
+    "active": "/cities",
+    "source": "en/cities/winnipeg"
+  },
+  "/cities/yellowknife": {
+    "language": "en",
+    "switch": "/fr/villes/yellowknife",
+    "active": "/cities",
+    "source": "en/cities/yellowknife"
+  },
+  "/contact": {
+    "language": "en",
+    "switch": "/fr/nous-joindre",
+    "active": null,
+    "source": "en/contact"
+  },
+  "/edmonton/chain-link-fence": {
+    "language": "en",
+    "switch": "/fr/edmonton/cloture-maille-de-chaine",
+    "active": null,
+    "source": "en/edmonton/chain-link-fence"
+  },
+  "/edmonton/vinyl-fence": {
+    "language": "en",
+    "switch": "/fr/edmonton/cloture-vinyle",
+    "active": null,
+    "source": "en/edmonton/vinyl-fence"
+  },
+  "/faq": {
+    "language": "en",
+    "switch": "/fr/faq",
+    "active": null,
+    "source": "en/faq"
+  },
+  "/fences": {
+    "language": "en",
+    "switch": "/fr/clotures",
+    "active": "/fences",
+    "source": "en/fences"
+  },
+  "/fences/acier": {
+    "language": "en",
+    "switch": "/fr/clotures/acier",
+    "active": "/fences",
+    "source": "en/fences/steel"
+  },
+  "/fences/acier/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/acier/installation",
+    "active": "/fences",
+    "source": "en/fences/steel/installation"
+  },
+  "/fences/acier/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/acier/supply",
+    "active": "/fences",
+    "source": "en/fences/steel/supply"
+  },
+  "/fences/agricole": {
+    "language": "en",
+    "switch": "/fr/clotures/agricole",
+    "active": "/fences",
+    "source": "en/fences/farm"
+  },
+  "/fences/agricole/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/agricole/installation",
+    "active": "/fences",
+    "source": "en/fences/farm/installation"
+  },
+  "/fences/agricole/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/agricole/supply",
+    "active": "/fences",
+    "source": "en/fences/farm/supply"
+  },
+  "/fences/aluminium": {
+    "language": "en",
+    "switch": "/fr/clotures/aluminium",
+    "active": "/fences",
+    "source": "en/fences/aluminum"
+  },
+  "/fences/aluminium/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/aluminium/installation",
+    "active": "/fences",
+    "source": "en/fences/aluminum/installation"
+  },
+  "/fences/aluminium/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/aluminium/supply",
+    "active": "/fences",
+    "source": "en/fences/aluminum/supply"
+  },
+  "/fences/aluminum": {
+    "language": "en",
+    "switch": "/fr/clotures/aluminium",
+    "active": "/fences",
+    "source": "en/fences/aluminum"
+  },
+  "/fences/aluminum/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/aluminium/installation",
+    "active": "/fences",
+    "source": "en/fences/aluminum/installation"
+  },
+  "/fences/aluminum/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/aluminium/supply",
+    "active": "/fences",
+    "source": "en/fences/aluminum/supply"
+  },
+  "/fences/bois": {
+    "language": "en",
+    "switch": "/fr/clotures/bois",
+    "active": "/fences",
+    "source": "en/fences/wood"
+  },
+  "/fences/bois/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/bois/installation",
+    "active": "/fences",
+    "source": "en/fences/wood/installation"
+  },
+  "/fences/bois/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/bois/supply",
+    "active": "/fences",
+    "source": "en/fences/wood/supply"
+  },
+  "/fences/chain-link": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine",
+    "active": "/fences",
+    "source": "en/fences/chain-link"
+  },
+  "/fences/chain-link/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine/installation",
+    "active": "/fences",
+    "source": "en/fences/chain-link/installation"
+  },
+  "/fences/chain-link/rental": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine/rental",
+    "active": "/fences",
+    "source": "en/fences/chain-link/rental"
+  },
+  "/fences/chain-link/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine/supply",
+    "active": "/fences",
+    "source": "en/fences/chain-link/supply"
+  },
+  "/fences/chien": {
+    "language": "en",
+    "switch": "/fr/clotures/chien",
+    "active": "/fences",
+    "source": "en/fences/dog"
+  },
+  "/fences/chien/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/chien/installation",
+    "active": "/fences",
+    "source": "en/fences/dog/installation"
+  },
+  "/fences/chien/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/chien/supply",
+    "active": "/fences",
+    "source": "en/fences/dog/supply"
+  },
+  "/fences/dog": {
+    "language": "en",
+    "switch": "/fr/clotures/chien",
+    "active": "/fences",
+    "source": "en/fences/dog"
+  },
+  "/fences/dog/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/chien/installation",
+    "active": "/fences",
+    "source": "en/fences/dog/installation"
+  },
+  "/fences/dog/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/chien/supply",
+    "active": "/fences",
+    "source": "en/fences/dog/supply"
+  },
+  "/fences/driveway-gates": {
+    "language": "en",
+    "switch": "/fr/clotures/portails-entree",
+    "active": "/fences",
+    "source": "en/fences/driveway-gates"
+  },
+  "/fences/driveway-gates/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/portails-entree/installation",
+    "active": "/fences",
+    "source": "en/fences/driveway-gates/installation"
+  },
+  "/fences/driveway-gates/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/portails-entree/supply",
+    "active": "/fences",
+    "source": "en/fences/driveway-gates/supply"
+  },
+  "/fences/electric": {
+    "language": "en",
+    "switch": "/fr/clotures/electrique",
+    "active": "/fences",
+    "source": "en/fences/electric"
+  },
+  "/fences/electric/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/electrique/installation",
+    "active": "/fences",
+    "source": "en/fences/electric/installation"
+  },
+  "/fences/electric/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/electrique/supply",
+    "active": "/fences",
+    "source": "en/fences/electric/supply"
+  },
+  "/fences/electrique": {
+    "language": "en",
+    "switch": "/fr/clotures/electrique",
+    "active": "/fences",
+    "source": "en/fences/electric"
+  },
+  "/fences/electrique/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/electrique/installation",
+    "active": "/fences",
+    "source": "en/fences/electric/installation"
+  },
+  "/fences/electrique/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/electrique/supply",
+    "active": "/fences",
+    "source": "en/fences/electric/supply"
+  },
+  "/fences/farm": {
+    "language": "en",
+    "switch": "/fr/clotures/agricole",
+    "active": "/fences",
+    "source": "en/fences/farm"
+  },
+  "/fences/farm/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/agricole/installation",
+    "active": "/fences",
+    "source": "en/fences/farm/installation"
+  },
+  "/fences/farm/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/agricole/supply",
+    "active": "/fences",
+    "source": "en/fences/farm/supply"
+  },
+  "/fences/fer-forge": {
+    "language": "en",
+    "switch": "/fr/clotures/fer-forge",
+    "active": "/fences",
+    "source": "en/fences/wrought-iron"
+  },
+  "/fences/fer-forge/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/fer-forge/installation",
+    "active": "/fences",
+    "source": "en/fences/wrought-iron/installation"
+  },
+  "/fences/fer-forge/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/fer-forge/supply",
+    "active": "/fences",
+    "source": "en/fences/wrought-iron/supply"
+  },
+  "/fences/gabion": {
+    "language": "en",
+    "switch": "/fr/clotures/gabion",
+    "active": "/fences",
+    "source": "en/fences/gabion"
+  },
+  "/fences/gabion/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/gabion/installation",
+    "active": "/fences",
+    "source": "en/fences/gabion/installation"
+  },
+  "/fences/gabion/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/gabion/supply",
+    "active": "/fences",
+    "source": "en/fences/gabion/supply"
+  },
+  "/fences/garden": {
+    "language": "en",
+    "switch": "/fr/clotures/jardin",
+    "active": "/fences",
+    "source": "en/fences/garden"
+  },
+  "/fences/garden/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/jardin/supply",
+    "active": "/fences",
+    "source": "en/fences/garden/supply"
+  },
+  "/fences/intimite": {
+    "language": "en",
+    "switch": "/fr/clotures/intimite",
+    "active": "/fences",
+    "source": "en/fences/privacy"
+  },
+  "/fences/intimite/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/intimite/installation",
+    "active": "/fences",
+    "source": "en/fences/privacy/installation"
+  },
+  "/fences/intimite/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/intimite/supply",
+    "active": "/fences",
+    "source": "en/fences/privacy/supply"
+  },
+  "/fences/jardin": {
+    "language": "en",
+    "switch": "/fr/clotures/jardin",
+    "active": "/fences",
+    "source": "en/fences/garden"
+  },
+  "/fences/jardin/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/jardin/supply",
+    "active": "/fences",
+    "source": "en/fences/garden/supply"
+  },
+  "/fences/maille-de-chaine": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine",
+    "active": "/fences",
+    "source": "en/fences/chain-link"
+  },
+  "/fences/maille-de-chaine/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine/installation",
+    "active": "/fences",
+    "source": "en/fences/chain-link/installation"
+  },
+  "/fences/maille-de-chaine/rental": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine/rental",
+    "active": "/fences",
+    "source": "en/fences/chain-link/rental"
+  },
+  "/fences/maille-de-chaine/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/maille-de-chaine/supply",
+    "active": "/fences",
+    "source": "en/fences/chain-link/supply"
+  },
+  "/fences/neige": {
+    "language": "en",
+    "switch": "/fr/clotures/neige",
+    "active": "/fences",
+    "source": "en/fences/snow"
+  },
+  "/fences/neige/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/neige/supply",
+    "active": "/fences",
+    "source": "en/fences/snow/supply"
+  },
+  "/fences/perches-fendues": {
+    "language": "en",
+    "switch": "/fr/clotures/perches-fendues",
+    "active": "/fences",
+    "source": "en/fences/split-rail"
+  },
+  "/fences/perches-fendues/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/perches-fendues/installation",
+    "active": "/fences",
+    "source": "en/fences/split-rail/installation"
+  },
+  "/fences/perches-fendues/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/perches-fendues/supply",
+    "active": "/fences",
+    "source": "en/fences/split-rail/supply"
+  },
+  "/fences/picket": {
+    "language": "en",
+    "switch": "/fr/clotures/piquet",
+    "active": "/fences",
+    "source": "en/fences/picket"
+  },
+  "/fences/picket/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/piquet/installation",
+    "active": "/fences",
+    "source": "en/fences/picket/installation"
+  },
+  "/fences/picket/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/piquet/supply",
+    "active": "/fences",
+    "source": "en/fences/picket/supply"
+  },
+  "/fences/piquet": {
+    "language": "en",
+    "switch": "/fr/clotures/piquet",
+    "active": "/fences",
+    "source": "en/fences/picket"
+  },
+  "/fences/piquet/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/piquet/installation",
+    "active": "/fences",
+    "source": "en/fences/picket/installation"
+  },
+  "/fences/piquet/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/piquet/supply",
+    "active": "/fences",
+    "source": "en/fences/picket/supply"
+  },
+  "/fences/piscine": {
+    "language": "en",
+    "switch": "/fr/clotures/piscine",
+    "active": "/fences",
+    "source": "en/fences/pool-glass"
+  },
+  "/fences/piscine/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/piscine/installation",
+    "active": "/fences",
+    "source": "en/fences/pool-glass/installation"
+  },
+  "/fences/piscine/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/piscine/supply",
+    "active": "/fences",
+    "source": "en/fences/pool-glass/supply"
+  },
+  "/fences/pool-glass": {
+    "language": "en",
+    "switch": "/fr/clotures/piscine",
+    "active": "/fences",
+    "source": "en/fences/pool-glass"
+  },
+  "/fences/pool-glass/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/piscine/installation",
+    "active": "/fences",
+    "source": "en/fences/pool-glass/installation"
+  },
+  "/fences/pool-glass/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/piscine/supply",
+    "active": "/fences",
+    "source": "en/fences/pool-glass/supply"
+  },
+  "/fences/portails-entree": {
+    "language": "en",
+    "switch": "/fr/clotures/portails-entree",
+    "active": "/fences",
+    "source": "en/fences/driveway-gates"
+  },
+  "/fences/portails-entree/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/portails-entree/installation",
+    "active": "/fences",
+    "source": "en/fences/driveway-gates/installation"
+  },
+  "/fences/portails-entree/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/portails-entree/supply",
+    "active": "/fences",
+    "source": "en/fences/driveway-gates/supply"
+  },
+  "/fences/privacy": {
+    "language": "en",
+    "switch": "/fr/clotures/intimite",
+    "active": "/fences",
+    "source": "en/fences/privacy"
+  },
+  "/fences/privacy/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/intimite/installation",
+    "active": "/fences",
+    "source": "en/fences/privacy/installation"
+  },
+  "/fences/privacy/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/intimite/supply",
+    "active": "/fences",
+    "source": "en/fences/privacy/supply"
+  },
+  "/fences/securite": {
+    "language": "en",
+    "switch": "/fr/clotures/securite",
+    "active": "/fences",
+    "source": "en/fences/security"
+  },
+  "/fences/securite/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/securite/installation",
+    "active": "/fences",
+    "source": "en/fences/security/installation"
+  },
+  "/fences/securite/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/securite/supply",
+    "active": "/fences",
+    "source": "en/fences/security/supply"
+  },
+  "/fences/security": {
+    "language": "en",
+    "switch": "/fr/clotures/securite",
+    "active": "/fences",
+    "source": "en/fences/security"
+  },
+  "/fences/security/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/securite/installation",
+    "active": "/fences",
+    "source": "en/fences/security/installation"
+  },
+  "/fences/security/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/securite/supply",
+    "active": "/fences",
+    "source": "en/fences/security/supply"
+  },
+  "/fences/silt": {
+    "language": "en",
+    "switch": "/fr/clotures/silt",
+    "active": "/fences",
+    "source": "en/fences/silt"
+  },
+  "/fences/silt/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/silt/installation",
+    "active": "/fences",
+    "source": "en/fences/silt/installation"
+  },
+  "/fences/silt/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/silt/supply",
+    "active": "/fences",
+    "source": "en/fences/silt/supply"
+  },
+  "/fences/snow": {
+    "language": "en",
+    "switch": "/fr/clotures/neige",
+    "active": "/fences",
+    "source": "en/fences/snow"
+  },
+  "/fences/snow/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/neige/supply",
+    "active": "/fences",
+    "source": "en/fences/snow/supply"
+  },
+  "/fences/split-rail": {
+    "language": "en",
+    "switch": "/fr/clotures/perches-fendues",
+    "active": "/fences",
+    "source": "en/fences/split-rail"
+  },
+  "/fences/split-rail/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/perches-fendues/installation",
+    "active": "/fences",
+    "source": "en/fences/split-rail/installation"
+  },
+  "/fences/split-rail/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/perches-fendues/supply",
+    "active": "/fences",
+    "source": "en/fences/split-rail/supply"
+  },
+  "/fences/steel": {
+    "language": "en",
+    "switch": "/fr/clotures/acier",
+    "active": "/fences",
+    "source": "en/fences/steel"
+  },
+  "/fences/steel/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/acier/installation",
+    "active": "/fences",
+    "source": "en/fences/steel/installation"
+  },
+  "/fences/steel/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/acier/supply",
+    "active": "/fences",
+    "source": "en/fences/steel/supply"
+  },
+  "/fences/temporaire": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire",
+    "active": "/fences",
+    "source": "en/fences/temporary"
+  },
+  "/fences/temporaire/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire/installation",
+    "active": "/fences",
+    "source": "en/fences/temporary/installation"
+  },
+  "/fences/temporaire/rental": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire/rental",
+    "active": "/fences",
+    "source": "en/fences/temporary/rental"
+  },
+  "/fences/temporaire/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire/supply",
+    "active": "/fences",
+    "source": "en/fences/temporary/supply"
+  },
+  "/fences/temporary": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire",
+    "active": "/fences",
+    "source": "en/fences/temporary"
+  },
+  "/fences/temporary/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire/installation",
+    "active": "/fences",
+    "source": "en/fences/temporary/installation"
+  },
+  "/fences/temporary/rental": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire/rental",
+    "active": "/fences",
+    "source": "en/fences/temporary/rental"
+  },
+  "/fences/temporary/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/temporaire/supply",
+    "active": "/fences",
+    "source": "en/fences/temporary/supply"
+  },
+  "/fences/vinyl": {
+    "language": "en",
+    "switch": "/fr/clotures/vinyle",
+    "active": "/fences",
+    "source": "en/fences/vinyl"
+  },
+  "/fences/vinyl/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/vinyle/installation",
+    "active": "/fences",
+    "source": "en/fences/vinyl/installation"
+  },
+  "/fences/vinyl/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/vinyle/supply",
+    "active": "/fences",
+    "source": "en/fences/vinyl/supply"
+  },
+  "/fences/vinyle": {
+    "language": "en",
+    "switch": "/fr/clotures/vinyle",
+    "active": "/fences",
+    "source": "en/fences/vinyl"
+  },
+  "/fences/vinyle/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/vinyle/installation",
+    "active": "/fences",
+    "source": "en/fences/vinyl/installation"
+  },
+  "/fences/vinyle/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/vinyle/supply",
+    "active": "/fences",
+    "source": "en/fences/vinyl/supply"
+  },
+  "/fences/wood": {
+    "language": "en",
+    "switch": "/fr/clotures/bois",
+    "active": "/fences",
+    "source": "en/fences/wood"
+  },
+  "/fences/wood/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/bois/installation",
+    "active": "/fences",
+    "source": "en/fences/wood/installation"
+  },
+  "/fences/wood/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/bois/supply",
+    "active": "/fences",
+    "source": "en/fences/wood/supply"
+  },
+  "/fences/wrought-iron": {
+    "language": "en",
+    "switch": "/fr/clotures/fer-forge",
+    "active": "/fences",
+    "source": "en/fences/wrought-iron"
+  },
+  "/fences/wrought-iron/installation": {
+    "language": "en",
+    "switch": "/fr/clotures/fer-forge/installation",
+    "active": "/fences",
+    "source": "en/fences/wrought-iron/installation"
+  },
+  "/fences/wrought-iron/supply": {
+    "language": "en",
+    "switch": "/fr/clotures/fer-forge/supply",
+    "active": "/fences",
+    "source": "en/fences/wrought-iron/supply"
+  },
+  "/fr": {
+    "language": "fr",
+    "switch": "/",
+    "active": null,
+    "source": "fr/home"
+  },
+  "/fr/a-propos": {
+    "language": "fr",
+    "switch": "/about",
+    "active": "/fr/a-propos",
+    "source": "fr/a-propos"
+  },
+  "/fr/blogue": {
+    "language": "fr",
+    "switch": "/blog",
+    "active": "/fr/blogue",
+    "source": "fr/blogue"
+  },
+  "/fr/blogue/best-fence-canadian-winter": {
+    "language": "fr",
+    "switch": "/blog/best-fence-canadian-winter",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/meilleure-cloture-hiver-canadien"
+  },
+  "/fr/blogue/cattle-fence-spec-canadian-ranch": {
+    "language": "fr",
+    "switch": "/blog/cattle-fence-spec-canadian-ranch",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/specification-cloture-bovine-ranch-canadien"
+  },
+  "/fr/blogue/chain-link-class-1-vs-2c-galvanized": {
+    "language": "fr",
+    "switch": "/blog/chain-link-class-1-vs-2c-galvanized",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/maille-chaine-classe-1-vs-2c-galvanise"
+  },
+  "/fr/blogue/cout-cloture-canada-2026": {
+    "language": "fr",
+    "switch": "/blog/fence-cost-canada-2026",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/cout-cloture-canada-2026"
+  },
+  "/fr/blogue/exigences-permis-cloture-villes-canadiennes": {
+    "language": "fr",
+    "switch": "/blog/fence-permit-requirements-canadian-cities",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/exigences-permis-cloture-villes-canadiennes"
+  },
+  "/fr/blogue/fence-cost-canada-2026": {
+    "language": "fr",
+    "switch": "/blog/fence-cost-canada-2026",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/cout-cloture-canada-2026"
+  },
+  "/fr/blogue/fence-permit-requirements-canadian-cities": {
+    "language": "fr",
+    "switch": "/blog/fence-permit-requirements-canadian-cities",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/exigences-permis-cloture-villes-canadiennes"
+  },
+  "/fr/blogue/frost-depth-fence-post-installation-canada": {
+    "language": "fr",
+    "switch": "/blog/frost-depth-fence-post-installation-canada",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/profondeur-gel-installation-poteau-cloture-canada"
+  },
+  "/fr/blogue/gabion-retaining-wall-engineering-canada": {
+    "language": "fr",
+    "switch": "/blog/gabion-retaining-wall-engineering-canada",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/ingenierie-mur-soutenement-gabion-canada"
+  },
+  "/fr/blogue/guide-reglement-cloture-piscine-quebec-2025": {
+    "language": "fr",
+    "switch": "/blog/quebec-pool-fence-regulation-2025-guide",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/guide-reglement-cloture-piscine-quebec-2025"
+  },
+  "/fr/blogue/ingenierie-mur-soutenement-gabion-canada": {
+    "language": "fr",
+    "switch": "/blog/gabion-retaining-wall-engineering-canada",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/ingenierie-mur-soutenement-gabion-canada"
+  },
+  "/fr/blogue/location-vs-achat-cloture-temporaire-canada": {
+    "language": "fr",
+    "switch": "/blog/temporary-fence-rental-vs-buy-canada",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/location-vs-achat-cloture-temporaire-canada"
+  },
+  "/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise": {
+    "language": "fr",
+    "switch": "/blog/chain-link-class-1-vs-2c-galvanized",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/maille-chaine-classe-1-vs-2c-galvanise"
+  },
+  "/fr/blogue/meilleure-cloture-hiver-canadien": {
+    "language": "fr",
+    "switch": "/blog/best-fence-canadian-winter",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/meilleure-cloture-hiver-canadien"
+  },
+  "/fr/blogue/profondeur-gel-installation-poteau-cloture-canada": {
+    "language": "fr",
+    "switch": "/blog/frost-depth-fence-post-installation-canada",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/profondeur-gel-installation-poteau-cloture-canada"
+  },
+  "/fr/blogue/quebec-pool-fence-regulation-2025-guide": {
+    "language": "fr",
+    "switch": "/blog/quebec-pool-fence-regulation-2025-guide",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/guide-reglement-cloture-piscine-quebec-2025"
+  },
+  "/fr/blogue/specification-cloture-bovine-ranch-canadien": {
+    "language": "fr",
+    "switch": "/blog/cattle-fence-spec-canadian-ranch",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/specification-cloture-bovine-ranch-canadien"
+  },
+  "/fr/blogue/temporary-fence-rental-vs-buy-canada": {
+    "language": "fr",
+    "switch": "/blog/temporary-fence-rental-vs-buy-canada",
+    "active": "/fr/blogue",
+    "source": "fr/blogue/location-vs-achat-cloture-temporaire-canada"
+  },
+  "/fr/calgary/cloture-maille-de-chaine": {
+    "language": "fr",
+    "switch": "/calgary/chain-link-fence",
+    "active": null,
+    "source": "fr/calgary/cloture-maille-de-chaine"
+  },
+  "/fr/calgary/cloture-vinyle": {
+    "language": "fr",
+    "switch": "/calgary/vinyl-fence",
+    "active": null,
+    "source": "fr/calgary/cloture-vinyle"
+  },
+  "/fr/clotures": {
+    "language": "fr",
+    "switch": "/fences",
+    "active": "/fr/clotures",
+    "source": "fr/clotures"
+  },
+  "/fr/clotures/acier": {
+    "language": "fr",
+    "switch": "/fences/steel",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/acier"
+  },
+  "/fr/clotures/acier/installation": {
+    "language": "fr",
+    "switch": "/fences/steel/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/acier/installation"
+  },
+  "/fr/clotures/acier/supply": {
+    "language": "fr",
+    "switch": "/fences/steel/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/acier/supply"
+  },
+  "/fr/clotures/agricole": {
+    "language": "fr",
+    "switch": "/fences/farm",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/agricole"
+  },
+  "/fr/clotures/agricole/installation": {
+    "language": "fr",
+    "switch": "/fences/farm/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/agricole/installation"
+  },
+  "/fr/clotures/agricole/supply": {
+    "language": "fr",
+    "switch": "/fences/farm/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/agricole/supply"
+  },
+  "/fr/clotures/aluminium": {
+    "language": "fr",
+    "switch": "/fences/aluminum",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/aluminium"
+  },
+  "/fr/clotures/aluminium/installation": {
+    "language": "fr",
+    "switch": "/fences/aluminum/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/aluminium/installation"
+  },
+  "/fr/clotures/aluminium/supply": {
+    "language": "fr",
+    "switch": "/fences/aluminum/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/aluminium/supply"
+  },
+  "/fr/clotures/aluminum": {
+    "language": "fr",
+    "switch": "/fences/aluminum",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/aluminium"
+  },
+  "/fr/clotures/aluminum/installation": {
+    "language": "fr",
+    "switch": "/fences/aluminum/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/aluminium/installation"
+  },
+  "/fr/clotures/aluminum/supply": {
+    "language": "fr",
+    "switch": "/fences/aluminum/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/aluminium/supply"
+  },
+  "/fr/clotures/bois": {
+    "language": "fr",
+    "switch": "/fences/wood",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/bois"
+  },
+  "/fr/clotures/bois/installation": {
+    "language": "fr",
+    "switch": "/fences/wood/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/bois/installation"
+  },
+  "/fr/clotures/bois/supply": {
+    "language": "fr",
+    "switch": "/fences/wood/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/bois/supply"
+  },
+  "/fr/clotures/chain-link": {
+    "language": "fr",
+    "switch": "/fences/chain-link",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine"
+  },
+  "/fr/clotures/chain-link/installation": {
+    "language": "fr",
+    "switch": "/fences/chain-link/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine/installation"
+  },
+  "/fr/clotures/chain-link/rental": {
+    "language": "fr",
+    "switch": "/fences/chain-link/rental",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine/rental"
+  },
+  "/fr/clotures/chain-link/supply": {
+    "language": "fr",
+    "switch": "/fences/chain-link/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine/supply"
+  },
+  "/fr/clotures/chien": {
+    "language": "fr",
+    "switch": "/fences/dog",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/chien"
+  },
+  "/fr/clotures/chien/installation": {
+    "language": "fr",
+    "switch": "/fences/dog/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/chien/installation"
+  },
+  "/fr/clotures/chien/supply": {
+    "language": "fr",
+    "switch": "/fences/dog/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/chien/supply"
+  },
+  "/fr/clotures/dog": {
+    "language": "fr",
+    "switch": "/fences/dog",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/chien"
+  },
+  "/fr/clotures/dog/installation": {
+    "language": "fr",
+    "switch": "/fences/dog/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/chien/installation"
+  },
+  "/fr/clotures/dog/supply": {
+    "language": "fr",
+    "switch": "/fences/dog/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/chien/supply"
+  },
+  "/fr/clotures/driveway-gates": {
+    "language": "fr",
+    "switch": "/fences/driveway-gates",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/portails-entree"
+  },
+  "/fr/clotures/driveway-gates/installation": {
+    "language": "fr",
+    "switch": "/fences/driveway-gates/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/portails-entree/installation"
+  },
+  "/fr/clotures/driveway-gates/supply": {
+    "language": "fr",
+    "switch": "/fences/driveway-gates/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/portails-entree/supply"
+  },
+  "/fr/clotures/electric": {
+    "language": "fr",
+    "switch": "/fences/electric",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/electrique"
+  },
+  "/fr/clotures/electric/installation": {
+    "language": "fr",
+    "switch": "/fences/electric/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/electrique/installation"
+  },
+  "/fr/clotures/electric/supply": {
+    "language": "fr",
+    "switch": "/fences/electric/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/electrique/supply"
+  },
+  "/fr/clotures/electrique": {
+    "language": "fr",
+    "switch": "/fences/electric",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/electrique"
+  },
+  "/fr/clotures/electrique/installation": {
+    "language": "fr",
+    "switch": "/fences/electric/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/electrique/installation"
+  },
+  "/fr/clotures/electrique/supply": {
+    "language": "fr",
+    "switch": "/fences/electric/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/electrique/supply"
+  },
+  "/fr/clotures/farm": {
+    "language": "fr",
+    "switch": "/fences/farm",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/agricole"
+  },
+  "/fr/clotures/farm/installation": {
+    "language": "fr",
+    "switch": "/fences/farm/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/agricole/installation"
+  },
+  "/fr/clotures/farm/supply": {
+    "language": "fr",
+    "switch": "/fences/farm/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/agricole/supply"
+  },
+  "/fr/clotures/fer-forge": {
+    "language": "fr",
+    "switch": "/fences/wrought-iron",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/fer-forge"
+  },
+  "/fr/clotures/fer-forge/installation": {
+    "language": "fr",
+    "switch": "/fences/wrought-iron/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/fer-forge/installation"
+  },
+  "/fr/clotures/fer-forge/supply": {
+    "language": "fr",
+    "switch": "/fences/wrought-iron/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/fer-forge/supply"
+  },
+  "/fr/clotures/gabion": {
+    "language": "fr",
+    "switch": "/fences/gabion",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/gabion"
+  },
+  "/fr/clotures/gabion/installation": {
+    "language": "fr",
+    "switch": "/fences/gabion/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/gabion/installation"
+  },
+  "/fr/clotures/gabion/supply": {
+    "language": "fr",
+    "switch": "/fences/gabion/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/gabion/supply"
+  },
+  "/fr/clotures/garden": {
+    "language": "fr",
+    "switch": "/fences/garden",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/jardin"
+  },
+  "/fr/clotures/garden/supply": {
+    "language": "fr",
+    "switch": "/fences/garden/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/jardin/supply"
+  },
+  "/fr/clotures/intimite": {
+    "language": "fr",
+    "switch": "/fences/privacy",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/intimite"
+  },
+  "/fr/clotures/intimite/installation": {
+    "language": "fr",
+    "switch": "/fences/privacy/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/intimite/installation"
+  },
+  "/fr/clotures/intimite/supply": {
+    "language": "fr",
+    "switch": "/fences/privacy/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/intimite/supply"
+  },
+  "/fr/clotures/jardin": {
+    "language": "fr",
+    "switch": "/fences/garden",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/jardin"
+  },
+  "/fr/clotures/jardin/supply": {
+    "language": "fr",
+    "switch": "/fences/garden/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/jardin/supply"
+  },
+  "/fr/clotures/maille-de-chaine": {
+    "language": "fr",
+    "switch": "/fences/chain-link",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine"
+  },
+  "/fr/clotures/maille-de-chaine/installation": {
+    "language": "fr",
+    "switch": "/fences/chain-link/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine/installation"
+  },
+  "/fr/clotures/maille-de-chaine/rental": {
+    "language": "fr",
+    "switch": "/fences/chain-link/rental",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine/rental"
+  },
+  "/fr/clotures/maille-de-chaine/supply": {
+    "language": "fr",
+    "switch": "/fences/chain-link/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/maille-de-chaine/supply"
+  },
+  "/fr/clotures/neige": {
+    "language": "fr",
+    "switch": "/fences/snow",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/neige"
+  },
+  "/fr/clotures/neige/supply": {
+    "language": "fr",
+    "switch": "/fences/snow/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/neige/supply"
+  },
+  "/fr/clotures/perches-fendues": {
+    "language": "fr",
+    "switch": "/fences/split-rail",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/perches-fendues"
+  },
+  "/fr/clotures/perches-fendues/installation": {
+    "language": "fr",
+    "switch": "/fences/split-rail/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/perches-fendues/installation"
+  },
+  "/fr/clotures/perches-fendues/supply": {
+    "language": "fr",
+    "switch": "/fences/split-rail/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/perches-fendues/supply"
+  },
+  "/fr/clotures/picket": {
+    "language": "fr",
+    "switch": "/fences/picket",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piquet"
+  },
+  "/fr/clotures/picket/installation": {
+    "language": "fr",
+    "switch": "/fences/picket/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piquet/installation"
+  },
+  "/fr/clotures/picket/supply": {
+    "language": "fr",
+    "switch": "/fences/picket/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piquet/supply"
+  },
+  "/fr/clotures/piquet": {
+    "language": "fr",
+    "switch": "/fences/picket",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piquet"
+  },
+  "/fr/clotures/piquet/installation": {
+    "language": "fr",
+    "switch": "/fences/picket/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piquet/installation"
+  },
+  "/fr/clotures/piquet/supply": {
+    "language": "fr",
+    "switch": "/fences/picket/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piquet/supply"
+  },
+  "/fr/clotures/piscine": {
+    "language": "fr",
+    "switch": "/fences/pool-glass",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piscine"
+  },
+  "/fr/clotures/piscine/installation": {
+    "language": "fr",
+    "switch": "/fences/pool-glass/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piscine/installation"
+  },
+  "/fr/clotures/piscine/supply": {
+    "language": "fr",
+    "switch": "/fences/pool-glass/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piscine/supply"
+  },
+  "/fr/clotures/pool-glass": {
+    "language": "fr",
+    "switch": "/fences/pool-glass",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piscine"
+  },
+  "/fr/clotures/pool-glass/installation": {
+    "language": "fr",
+    "switch": "/fences/pool-glass/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piscine/installation"
+  },
+  "/fr/clotures/pool-glass/supply": {
+    "language": "fr",
+    "switch": "/fences/pool-glass/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/piscine/supply"
+  },
+  "/fr/clotures/portails-entree": {
+    "language": "fr",
+    "switch": "/fences/driveway-gates",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/portails-entree"
+  },
+  "/fr/clotures/portails-entree/installation": {
+    "language": "fr",
+    "switch": "/fences/driveway-gates/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/portails-entree/installation"
+  },
+  "/fr/clotures/portails-entree/supply": {
+    "language": "fr",
+    "switch": "/fences/driveway-gates/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/portails-entree/supply"
+  },
+  "/fr/clotures/privacy": {
+    "language": "fr",
+    "switch": "/fences/privacy",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/intimite"
+  },
+  "/fr/clotures/privacy/installation": {
+    "language": "fr",
+    "switch": "/fences/privacy/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/intimite/installation"
+  },
+  "/fr/clotures/privacy/supply": {
+    "language": "fr",
+    "switch": "/fences/privacy/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/intimite/supply"
+  },
+  "/fr/clotures/securite": {
+    "language": "fr",
+    "switch": "/fences/security",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/securite"
+  },
+  "/fr/clotures/securite/installation": {
+    "language": "fr",
+    "switch": "/fences/security/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/securite/installation"
+  },
+  "/fr/clotures/securite/supply": {
+    "language": "fr",
+    "switch": "/fences/security/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/securite/supply"
+  },
+  "/fr/clotures/security": {
+    "language": "fr",
+    "switch": "/fences/security",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/securite"
+  },
+  "/fr/clotures/security/installation": {
+    "language": "fr",
+    "switch": "/fences/security/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/securite/installation"
+  },
+  "/fr/clotures/security/supply": {
+    "language": "fr",
+    "switch": "/fences/security/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/securite/supply"
+  },
+  "/fr/clotures/silt": {
+    "language": "fr",
+    "switch": "/fences/silt",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/silt"
+  },
+  "/fr/clotures/silt/installation": {
+    "language": "fr",
+    "switch": "/fences/silt/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/silt/installation"
+  },
+  "/fr/clotures/silt/supply": {
+    "language": "fr",
+    "switch": "/fences/silt/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/silt/supply"
+  },
+  "/fr/clotures/snow": {
+    "language": "fr",
+    "switch": "/fences/snow",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/neige"
+  },
+  "/fr/clotures/snow/supply": {
+    "language": "fr",
+    "switch": "/fences/snow/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/neige/supply"
+  },
+  "/fr/clotures/split-rail": {
+    "language": "fr",
+    "switch": "/fences/split-rail",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/perches-fendues"
+  },
+  "/fr/clotures/split-rail/installation": {
+    "language": "fr",
+    "switch": "/fences/split-rail/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/perches-fendues/installation"
+  },
+  "/fr/clotures/split-rail/supply": {
+    "language": "fr",
+    "switch": "/fences/split-rail/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/perches-fendues/supply"
+  },
+  "/fr/clotures/steel": {
+    "language": "fr",
+    "switch": "/fences/steel",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/acier"
+  },
+  "/fr/clotures/steel/installation": {
+    "language": "fr",
+    "switch": "/fences/steel/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/acier/installation"
+  },
+  "/fr/clotures/steel/supply": {
+    "language": "fr",
+    "switch": "/fences/steel/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/acier/supply"
+  },
+  "/fr/clotures/temporaire": {
+    "language": "fr",
+    "switch": "/fences/temporary",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire"
+  },
+  "/fr/clotures/temporaire/installation": {
+    "language": "fr",
+    "switch": "/fences/temporary/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire/installation"
+  },
+  "/fr/clotures/temporaire/rental": {
+    "language": "fr",
+    "switch": "/fences/temporary/rental",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire/rental"
+  },
+  "/fr/clotures/temporaire/supply": {
+    "language": "fr",
+    "switch": "/fences/temporary/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire/supply"
+  },
+  "/fr/clotures/temporary": {
+    "language": "fr",
+    "switch": "/fences/temporary",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire"
+  },
+  "/fr/clotures/temporary/installation": {
+    "language": "fr",
+    "switch": "/fences/temporary/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire/installation"
+  },
+  "/fr/clotures/temporary/rental": {
+    "language": "fr",
+    "switch": "/fences/temporary/rental",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire/rental"
+  },
+  "/fr/clotures/temporary/supply": {
+    "language": "fr",
+    "switch": "/fences/temporary/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/temporaire/supply"
+  },
+  "/fr/clotures/vinyl": {
+    "language": "fr",
+    "switch": "/fences/vinyl",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/vinyle"
+  },
+  "/fr/clotures/vinyl/installation": {
+    "language": "fr",
+    "switch": "/fences/vinyl/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/vinyle/installation"
+  },
+  "/fr/clotures/vinyl/supply": {
+    "language": "fr",
+    "switch": "/fences/vinyl/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/vinyle/supply"
+  },
+  "/fr/clotures/vinyle": {
+    "language": "fr",
+    "switch": "/fences/vinyl",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/vinyle"
+  },
+  "/fr/clotures/vinyle/installation": {
+    "language": "fr",
+    "switch": "/fences/vinyl/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/vinyle/installation"
+  },
+  "/fr/clotures/vinyle/supply": {
+    "language": "fr",
+    "switch": "/fences/vinyl/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/vinyle/supply"
+  },
+  "/fr/clotures/wood": {
+    "language": "fr",
+    "switch": "/fences/wood",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/bois"
+  },
+  "/fr/clotures/wood/installation": {
+    "language": "fr",
+    "switch": "/fences/wood/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/bois/installation"
+  },
+  "/fr/clotures/wood/supply": {
+    "language": "fr",
+    "switch": "/fences/wood/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/bois/supply"
+  },
+  "/fr/clotures/wrought-iron": {
+    "language": "fr",
+    "switch": "/fences/wrought-iron",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/fer-forge"
+  },
+  "/fr/clotures/wrought-iron/installation": {
+    "language": "fr",
+    "switch": "/fences/wrought-iron/installation",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/fer-forge/installation"
+  },
+  "/fr/clotures/wrought-iron/supply": {
+    "language": "fr",
+    "switch": "/fences/wrought-iron/supply",
+    "active": "/fr/clotures",
+    "source": "fr/clotures/fer-forge/supply"
+  },
+  "/fr/conditions": {
+    "language": "fr",
+    "switch": "/terms",
+    "active": null,
+    "source": "fr/conditions"
+  },
+  "/fr/confidentialite": {
+    "language": "fr",
+    "switch": "/privacy",
+    "active": null,
+    "source": "fr/confidentialite"
+  },
+  "/fr/conseils": {
+    "language": "fr",
+    "switch": "/guides",
+    "active": null,
+    "source": "fr/conseils"
+  },
+  "/fr/conseils/cloture-frost-canada": {
+    "language": "fr",
+    "switch": "/guides/frost-fence-canada",
+    "active": null,
+    "source": "fr/conseils/cloture-frost-canada"
+  },
+  "/fr/conseils/cloture-piscine-hors-terre": {
+    "language": "fr",
+    "switch": "/guides/above-ground-pool-fence",
+    "active": null,
+    "source": "fr/conseils/cloture-piscine-hors-terre"
+  },
+  "/fr/conseils/estimateur-cout-cloture-canada": {
+    "language": "fr",
+    "switch": "/guides/fence-cost-estimator-canada",
+    "active": null,
+    "source": "fr/conseils/estimateur-cout-cloture-canada"
+  },
+  "/fr/conseils/garde-corps-aluminium": {
+    "language": "fr",
+    "switch": "/guides/aluminum-deck-railing",
+    "active": null,
+    "source": "fr/conseils/garde-corps-aluminium"
+  },
+  "/fr/conseils/lattes-intimite-pour-maille-de-chaine": {
+    "language": "fr",
+    "switch": "/guides/privacy-slats-for-chain-link",
+    "active": null,
+    "source": "fr/conseils/lattes-intimite-pour-maille-de-chaine"
+  },
+  "/fr/conseils/location-cloture-temporaire-canada": {
+    "language": "fr",
+    "switch": "/guides/temporary-fence-rental-canada",
+    "active": null,
+    "source": "fr/conseils/location-cloture-temporaire-canada"
+  },
+  "/fr/conseils/panneaux-de-cloture": {
+    "language": "fr",
+    "switch": "/guides/fence-panels",
+    "active": null,
+    "source": "fr/conseils/panneaux-de-cloture"
+  },
+  "/fr/conseils/planches-de-cloture": {
+    "language": "fr",
+    "switch": "/guides/fence-boards",
+    "active": null,
+    "source": "fr/conseils/planches-de-cloture"
+  },
+  "/fr/conseils/portails-de-cour-automatiques": {
+    "language": "fr",
+    "switch": "/guides/automatic-driveway-gates",
+    "active": null,
+    "source": "fr/conseils/portails-de-cour-automatiques"
+  },
+  "/fr/conseils/prix-cloture-maille-de-chaine": {
+    "language": "fr",
+    "switch": "/guides/chain-link-fence-cost",
+    "active": null,
+    "source": "fr/conseils/prix-cloture-maille-de-chaine"
+  },
+  "/fr/conseils/reglementations-cloture-piscine-canada": {
+    "language": "fr",
+    "switch": "/guides/pool-fence-regulations-canada",
+    "active": null,
+    "source": "fr/conseils/reglementations-cloture-piscine-canada"
+  },
+  "/fr/conseils/reparation-poteau-cloture": {
+    "language": "fr",
+    "switch": "/guides/fence-post-repair",
+    "active": null,
+    "source": "fr/conseils/reparation-poteau-cloture"
+  },
+  "/fr/edmonton/cloture-maille-de-chaine": {
+    "language": "fr",
+    "switch": "/edmonton/chain-link-fence",
+    "active": null,
+    "source": "fr/edmonton/cloture-maille-de-chaine"
+  },
+  "/fr/edmonton/cloture-vinyle": {
+    "language": "fr",
+    "switch": "/edmonton/vinyl-fence",
+    "active": null,
+    "source": "fr/edmonton/cloture-vinyle"
+  },
+  "/fr/faq": {
+    "language": "fr",
+    "switch": "/faq",
+    "active": null,
+    "source": "fr/faq"
+  },
+  "/fr/hamilton/cloture-vinyle": {
+    "language": "fr",
+    "switch": "/hamilton/vinyl-fence",
+    "active": null,
+    "source": "fr/hamilton/cloture-vinyle"
+  },
+  "/fr/location": {
+    "language": "fr",
+    "switch": "/rental",
+    "active": "/fr/location",
+    "source": "fr/location"
+  },
+  "/fr/mississauga/cloture-vinyle": {
+    "language": "fr",
+    "switch": "/mississauga/vinyl-fence",
+    "active": null,
+    "source": "fr/mississauga/cloture-vinyle"
+  },
+  "/fr/nous-joindre": {
+    "language": "fr",
+    "switch": "/contact",
+    "active": null,
+    "source": "fr/nous-joindre"
+  },
+  "/fr/ottawa/cloture-vinyle": {
+    "language": "fr",
+    "switch": "/ottawa/vinyl-fence",
+    "active": null,
+    "source": "fr/ottawa/cloture-vinyle"
+  },
+  "/fr/par-province": {
+    "language": "fr",
+    "switch": "/by-province",
+    "active": null,
+    "source": "fr/par-province"
+  },
+  "/fr/par-province/alberta": {
+    "language": "fr",
+    "switch": "/by-province/alberta",
+    "active": null,
+    "source": "fr/par-province/alberta"
+  },
+  "/fr/par-province/british-columbia": {
+    "language": "fr",
+    "switch": "/by-province/british-columbia",
+    "active": null,
+    "source": "fr/par-province/british-columbia"
+  },
+  "/fr/par-province/manitoba": {
+    "language": "fr",
+    "switch": "/by-province/manitoba",
+    "active": null,
+    "source": "fr/par-province/manitoba"
+  },
+  "/fr/par-province/new-brunswick": {
+    "language": "fr",
+    "switch": "/by-province/new-brunswick",
+    "active": null,
+    "source": "fr/par-province/new-brunswick"
+  },
+  "/fr/par-province/newfoundland-and-labrador": {
+    "language": "fr",
+    "switch": "/by-province/newfoundland-and-labrador",
+    "active": null,
+    "source": "fr/par-province/newfoundland-and-labrador"
+  },
+  "/fr/par-province/northwest-territories": {
+    "language": "fr",
+    "switch": "/by-province/northwest-territories",
+    "active": null,
+    "source": "fr/par-province/northwest-territories"
+  },
+  "/fr/par-province/nova-scotia": {
+    "language": "fr",
+    "switch": "/by-province/nova-scotia",
+    "active": null,
+    "source": "fr/par-province/nova-scotia"
+  },
+  "/fr/par-province/nunavut": {
+    "language": "fr",
+    "switch": "/by-province/nunavut",
+    "active": null,
+    "source": "fr/par-province/nunavut"
+  },
+  "/fr/par-province/ontario": {
+    "language": "fr",
+    "switch": "/by-province/ontario",
+    "active": null,
+    "source": "fr/par-province/ontario"
+  },
+  "/fr/par-province/prince-edward-island": {
+    "language": "fr",
+    "switch": "/by-province/prince-edward-island",
+    "active": null,
+    "source": "fr/par-province/prince-edward-island"
+  },
+  "/fr/par-province/quebec": {
+    "language": "fr",
+    "switch": "/by-province/quebec",
+    "active": null,
+    "source": "fr/par-province/quebec"
+  },
+  "/fr/par-province/saskatchewan": {
+    "language": "fr",
+    "switch": "/by-province/saskatchewan",
+    "active": null,
+    "source": "fr/par-province/saskatchewan"
+  },
+  "/fr/par-province/yukon": {
+    "language": "fr",
+    "switch": "/by-province/yukon",
+    "active": null,
+    "source": "fr/par-province/yukon"
+  },
+  "/fr/regina/cloture-maille-de-chaine": {
+    "language": "fr",
+    "switch": "/regina/chain-link-fence",
+    "active": null,
+    "source": "fr/regina/cloture-maille-de-chaine"
+  },
+  "/fr/regina/cloture-vinyle": {
+    "language": "fr",
+    "switch": "/regina/vinyl-fence",
+    "active": null,
+    "source": "fr/regina/cloture-vinyle"
+  },
+  "/fr/saskatoon/cloture-vinyle": {
+    "language": "fr",
+    "switch": "/saskatoon/vinyl-fence",
+    "active": null,
+    "source": "fr/saskatoon/cloture-vinyle"
+  },
+  "/fr/secteurs": {
+    "language": "fr",
+    "switch": "/industries",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs"
+  },
+  "/fr/secteurs/agricole": {
+    "language": "fr",
+    "switch": "/industries/agricultural",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/agricole"
+  },
+  "/fr/secteurs/agricultural": {
+    "language": "fr",
+    "switch": "/industries/agricultural",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/agricole"
+  },
+  "/fr/secteurs/commercial": {
+    "language": "fr",
+    "switch": "/industries/commercial",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/commercial"
+  },
+  "/fr/secteurs/education": {
+    "language": "fr",
+    "switch": "/industries/education",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/education"
+  },
+  "/fr/secteurs/evenements-chantiers": {
+    "language": "fr",
+    "switch": "/industries/event-construction-ops",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/evenements-chantiers"
+  },
+  "/fr/secteurs/event-construction-ops": {
+    "language": "fr",
+    "switch": "/industries/event-construction-ops",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/evenements-chantiers"
+  },
+  "/fr/secteurs/hospitality": {
+    "language": "fr",
+    "switch": "/industries/hospitality",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/hotellerie"
+  },
+  "/fr/secteurs/hotellerie": {
+    "language": "fr",
+    "switch": "/industries/hospitality",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/hotellerie"
+  },
+  "/fr/secteurs/municipal": {
+    "language": "fr",
+    "switch": "/industries/municipal",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/municipal"
+  },
+  "/fr/secteurs/pool-owner-qc": {
+    "language": "fr",
+    "switch": "/industries/pool-owner-qc",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/proprietaire-piscine-qc"
+  },
+  "/fr/secteurs/proprietaire-piscine-qc": {
+    "language": "fr",
+    "switch": "/industries/pool-owner-qc",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/proprietaire-piscine-qc"
+  },
+  "/fr/secteurs/residential": {
+    "language": "fr",
+    "switch": "/industries/residential",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/residentiel"
+  },
+  "/fr/secteurs/residentiel": {
+    "language": "fr",
+    "switch": "/industries/residential",
+    "active": "/fr/secteurs",
+    "source": "fr/secteurs/residentiel"
+  },
+  "/fr/soumission": {
+    "language": "fr",
+    "switch": "/quote",
+    "active": null,
+    "source": "fr/soumission"
+  },
+  "/fr/surrey/panneaux-de-cloture": {
+    "language": "fr",
+    "switch": "/surrey/fence-panels",
+    "active": null,
+    "source": "fr/surrey/panneaux-de-cloture"
+  },
+  "/fr/vancouver/panneaux-de-cloture": {
+    "language": "fr",
+    "switch": "/vancouver/fence-panels",
+    "active": null,
+    "source": "fr/vancouver/panneaux-de-cloture"
+  },
+  "/fr/victoria/panneaux-de-cloture": {
+    "language": "fr",
+    "switch": "/victoria/fence-panels",
+    "active": null,
+    "source": "fr/victoria/panneaux-de-cloture"
+  },
+  "/fr/villes": {
+    "language": "fr",
+    "switch": "/cities",
+    "active": "/fr/villes",
+    "source": "fr/villes"
+  },
+  "/fr/villes/barrie": {
+    "language": "fr",
+    "switch": "/cities/barrie",
+    "active": "/fr/villes",
+    "source": "fr/villes/barrie"
+  },
+  "/fr/villes/brampton": {
+    "language": "fr",
+    "switch": "/cities/brampton",
+    "active": "/fr/villes",
+    "source": "fr/villes/brampton"
+  },
+  "/fr/villes/brandon": {
+    "language": "fr",
+    "switch": "/cities/brandon",
+    "active": "/fr/villes",
+    "source": "fr/villes/brandon"
+  },
+  "/fr/villes/burnaby": {
+    "language": "fr",
+    "switch": "/cities/burnaby",
+    "active": "/fr/villes",
+    "source": "fr/villes/burnaby"
+  },
+  "/fr/villes/calgary": {
+    "language": "fr",
+    "switch": "/cities/calgary",
+    "active": "/fr/villes",
+    "source": "fr/villes/calgary"
+  },
+  "/fr/villes/cambridge-on": {
+    "language": "fr",
+    "switch": "/cities/cambridge-on",
+    "active": "/fr/villes",
+    "source": "fr/villes/cambridge-on"
+  },
+  "/fr/villes/charlottetown": {
+    "language": "fr",
+    "switch": "/cities/charlottetown",
+    "active": "/fr/villes",
+    "source": "fr/villes/charlottetown"
+  },
+  "/fr/villes/corner-brook": {
+    "language": "fr",
+    "switch": "/cities/corner-brook",
+    "active": "/fr/villes",
+    "source": "fr/villes/corner-brook"
+  },
+  "/fr/villes/edmonton": {
+    "language": "fr",
+    "switch": "/cities/edmonton",
+    "active": "/fr/villes",
+    "source": "fr/villes/edmonton"
+  },
+  "/fr/villes/fredericton": {
+    "language": "fr",
+    "switch": "/cities/fredericton",
+    "active": "/fr/villes",
+    "source": "fr/villes/fredericton"
+  },
+  "/fr/villes/gatineau": {
+    "language": "fr",
+    "switch": "/cities/gatineau",
+    "active": "/fr/villes",
+    "source": "fr/villes/gatineau"
+  },
+  "/fr/villes/halifax": {
+    "language": "fr",
+    "switch": "/cities/halifax",
+    "active": "/fr/villes",
+    "source": "fr/villes/halifax"
+  },
+  "/fr/villes/hamilton": {
+    "language": "fr",
+    "switch": "/cities/hamilton",
+    "active": "/fr/villes",
+    "source": "fr/villes/hamilton"
+  },
+  "/fr/villes/iqaluit": {
+    "language": "fr",
+    "switch": "/cities/iqaluit",
+    "active": "/fr/villes",
+    "source": "fr/villes/iqaluit"
+  },
+  "/fr/villes/kelowna": {
+    "language": "fr",
+    "switch": "/cities/kelowna",
+    "active": "/fr/villes",
+    "source": "fr/villes/kelowna"
+  },
+  "/fr/villes/kitchener": {
+    "language": "fr",
+    "switch": "/cities/kitchener",
+    "active": "/fr/villes",
+    "source": "fr/villes/kitchener"
+  },
+  "/fr/villes/laval": {
+    "language": "fr",
+    "switch": "/cities/laval",
+    "active": "/fr/villes",
+    "source": "fr/villes/laval"
+  },
+  "/fr/villes/lethbridge": {
+    "language": "fr",
+    "switch": "/cities/lethbridge",
+    "active": "/fr/villes",
+    "source": "fr/villes/lethbridge"
+  },
+  "/fr/villes/london": {
+    "language": "fr",
+    "switch": "/cities/london",
+    "active": "/fr/villes",
+    "source": "fr/villes/london"
+  },
+  "/fr/villes/longueuil": {
+    "language": "fr",
+    "switch": "/cities/longueuil",
+    "active": "/fr/villes",
+    "source": "fr/villes/longueuil"
+  },
+  "/fr/villes/mississauga": {
+    "language": "fr",
+    "switch": "/cities/mississauga",
+    "active": "/fr/villes",
+    "source": "fr/villes/mississauga"
+  },
+  "/fr/villes/moncton": {
+    "language": "fr",
+    "switch": "/cities/moncton",
+    "active": "/fr/villes",
+    "source": "fr/villes/moncton"
+  },
+  "/fr/villes/montreal": {
+    "language": "fr",
+    "switch": "/cities/montreal",
+    "active": "/fr/villes",
+    "source": "fr/villes/montreal"
+  },
+  "/fr/villes/oshawa": {
+    "language": "fr",
+    "switch": "/cities/oshawa",
+    "active": "/fr/villes",
+    "source": "fr/villes/oshawa"
+  },
+  "/fr/villes/ottawa": {
+    "language": "fr",
+    "switch": "/cities/ottawa",
+    "active": "/fr/villes",
+    "source": "fr/villes/ottawa"
+  },
+  "/fr/villes/prince-albert": {
+    "language": "fr",
+    "switch": "/cities/prince-albert",
+    "active": "/fr/villes",
+    "source": "fr/villes/prince-albert"
+  },
+  "/fr/villes/quebec-city": {
+    "language": "fr",
+    "switch": "/cities/quebec-city",
+    "active": "/fr/villes",
+    "source": "fr/villes/quebec-city"
+  },
+  "/fr/villes/red-deer": {
+    "language": "fr",
+    "switch": "/cities/red-deer",
+    "active": "/fr/villes",
+    "source": "fr/villes/red-deer"
+  },
+  "/fr/villes/regina": {
+    "language": "fr",
+    "switch": "/cities/regina",
+    "active": "/fr/villes",
+    "source": "fr/villes/regina"
+  },
+  "/fr/villes/saguenay": {
+    "language": "fr",
+    "switch": "/cities/saguenay",
+    "active": "/fr/villes",
+    "source": "fr/villes/saguenay"
+  },
+  "/fr/villes/saint-john": {
+    "language": "fr",
+    "switch": "/cities/saint-john",
+    "active": "/fr/villes",
+    "source": "fr/villes/saint-john"
+  },
+  "/fr/villes/saskatoon": {
+    "language": "fr",
+    "switch": "/cities/saskatoon",
+    "active": "/fr/villes",
+    "source": "fr/villes/saskatoon"
+  },
+  "/fr/villes/sherbrooke": {
+    "language": "fr",
+    "switch": "/cities/sherbrooke",
+    "active": "/fr/villes",
+    "source": "fr/villes/sherbrooke"
+  },
+  "/fr/villes/st-johns": {
+    "language": "fr",
+    "switch": "/cities/st-johns",
+    "active": "/fr/villes",
+    "source": "fr/villes/st-johns"
+  },
+  "/fr/villes/sudbury": {
+    "language": "fr",
+    "switch": "/cities/sudbury",
+    "active": "/fr/villes",
+    "source": "fr/villes/sudbury"
+  },
+  "/fr/villes/surrey": {
+    "language": "fr",
+    "switch": "/cities/surrey",
+    "active": "/fr/villes",
+    "source": "fr/villes/surrey"
+  },
+  "/fr/villes/sydney-ns": {
+    "language": "fr",
+    "switch": "/cities/sydney-ns",
+    "active": "/fr/villes",
+    "source": "fr/villes/sydney-ns"
+  },
+  "/fr/villes/thompson": {
+    "language": "fr",
+    "switch": "/cities/thompson",
+    "active": "/fr/villes",
+    "source": "fr/villes/thompson"
+  },
+  "/fr/villes/thunder-bay": {
+    "language": "fr",
+    "switch": "/cities/thunder-bay",
+    "active": "/fr/villes",
+    "source": "fr/villes/thunder-bay"
+  },
+  "/fr/villes/toronto": {
+    "language": "fr",
+    "switch": "/cities/toronto",
+    "active": "/fr/villes",
+    "source": "fr/villes/toronto"
+  },
+  "/fr/villes/trois-rivieres": {
+    "language": "fr",
+    "switch": "/cities/trois-rivieres",
+    "active": "/fr/villes",
+    "source": "fr/villes/trois-rivieres"
+  },
+  "/fr/villes/truro": {
+    "language": "fr",
+    "switch": "/cities/truro",
+    "active": "/fr/villes",
+    "source": "fr/villes/truro"
+  },
+  "/fr/villes/vancouver": {
+    "language": "fr",
+    "switch": "/cities/vancouver",
+    "active": "/fr/villes",
+    "source": "fr/villes/vancouver"
+  },
+  "/fr/villes/victoria": {
+    "language": "fr",
+    "switch": "/cities/victoria",
+    "active": "/fr/villes",
+    "source": "fr/villes/victoria"
+  },
+  "/fr/villes/whitehorse": {
+    "language": "fr",
+    "switch": "/cities/whitehorse",
+    "active": "/fr/villes",
+    "source": "fr/villes/whitehorse"
+  },
+  "/fr/villes/windsor": {
+    "language": "fr",
+    "switch": "/cities/windsor",
+    "active": "/fr/villes",
+    "source": "fr/villes/windsor"
+  },
+  "/fr/villes/winnipeg": {
+    "language": "fr",
+    "switch": "/cities/winnipeg",
+    "active": "/fr/villes",
+    "source": "fr/villes/winnipeg"
+  },
+  "/fr/villes/yellowknife": {
+    "language": "fr",
+    "switch": "/cities/yellowknife",
+    "active": "/fr/villes",
+    "source": "fr/villes/yellowknife"
+  },
+  "/fr/winnipeg/cloture-maille-de-chaine": {
+    "language": "fr",
+    "switch": "/winnipeg/chain-link-fence",
+    "active": null,
+    "source": "fr/winnipeg/cloture-maille-de-chaine"
+  },
+  "/guides": {
+    "language": "en",
+    "switch": "/fr/conseils",
+    "active": null,
+    "source": "en/guides"
+  },
+  "/guides/above-ground-pool-fence": {
+    "language": "en",
+    "switch": "/fr/conseils/cloture-piscine-hors-terre",
+    "active": null,
+    "source": "en/guides/above-ground-pool-fence"
+  },
+  "/guides/aluminum-deck-railing": {
+    "language": "en",
+    "switch": "/fr/conseils/garde-corps-aluminium",
+    "active": null,
+    "source": "en/guides/aluminum-deck-railing"
+  },
+  "/guides/automatic-driveway-gates": {
+    "language": "en",
+    "switch": "/fr/conseils/portails-de-cour-automatiques",
+    "active": null,
+    "source": "en/guides/automatic-driveway-gates"
+  },
+  "/guides/chain-link-fence-cost": {
+    "language": "en",
+    "switch": "/fr/conseils/prix-cloture-maille-de-chaine",
+    "active": null,
+    "source": "en/guides/chain-link-fence-cost"
+  },
+  "/guides/fence-boards": {
+    "language": "en",
+    "switch": "/fr/conseils/planches-de-cloture",
+    "active": null,
+    "source": "en/guides/fence-boards"
+  },
+  "/guides/fence-cost-estimator-canada": {
+    "language": "en",
+    "switch": "/fr/conseils/estimateur-cout-cloture-canada",
+    "active": null,
+    "source": "en/guides/fence-cost-estimator-canada"
+  },
+  "/guides/fence-panels": {
+    "language": "en",
+    "switch": "/fr/conseils/panneaux-de-cloture",
+    "active": null,
+    "source": "en/guides/fence-panels"
+  },
+  "/guides/fence-post-repair": {
+    "language": "en",
+    "switch": "/fr/conseils/reparation-poteau-cloture",
+    "active": null,
+    "source": "en/guides/fence-post-repair"
+  },
+  "/guides/frost-fence-canada": {
+    "language": "en",
+    "switch": "/fr/conseils/cloture-frost-canada",
+    "active": null,
+    "source": "en/guides/frost-fence-canada"
+  },
+  "/guides/pool-fence-regulations-canada": {
+    "language": "en",
+    "switch": "/fr/conseils/reglementations-cloture-piscine-canada",
+    "active": null,
+    "source": "en/guides/pool-fence-regulations-canada"
+  },
+  "/guides/privacy-slats-for-chain-link": {
+    "language": "en",
+    "switch": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+    "active": null,
+    "source": "en/guides/privacy-slats-for-chain-link"
+  },
+  "/guides/temporary-fence-rental-canada": {
+    "language": "en",
+    "switch": "/fr/conseils/location-cloture-temporaire-canada",
+    "active": null,
+    "source": "en/guides/temporary-fence-rental-canada"
+  },
+  "/hamilton/vinyl-fence": {
+    "language": "en",
+    "switch": "/fr/hamilton/cloture-vinyle",
+    "active": null,
+    "source": "en/hamilton/vinyl-fence"
+  },
+  "/industries": {
+    "language": "en",
+    "switch": "/fr/secteurs",
+    "active": "/industries",
+    "source": "en/industries"
+  },
+  "/industries/agricole": {
+    "language": "en",
+    "switch": "/fr/secteurs/agricole",
+    "active": "/industries",
+    "source": "en/industries/agricultural"
+  },
+  "/industries/agricultural": {
+    "language": "en",
+    "switch": "/fr/secteurs/agricole",
+    "active": "/industries",
+    "source": "en/industries/agricultural"
+  },
+  "/industries/commercial": {
+    "language": "en",
+    "switch": "/fr/secteurs/commercial",
+    "active": "/industries",
+    "source": "en/industries/commercial"
+  },
+  "/industries/education": {
+    "language": "en",
+    "switch": "/fr/secteurs/education",
+    "active": "/industries",
+    "source": "en/industries/education"
+  },
+  "/industries/evenements-chantiers": {
+    "language": "en",
+    "switch": "/fr/secteurs/evenements-chantiers",
+    "active": "/industries",
+    "source": "en/industries/event-construction-ops"
+  },
+  "/industries/event-construction-ops": {
+    "language": "en",
+    "switch": "/fr/secteurs/evenements-chantiers",
+    "active": "/industries",
+    "source": "en/industries/event-construction-ops"
+  },
+  "/industries/hospitality": {
+    "language": "en",
+    "switch": "/fr/secteurs/hotellerie",
+    "active": "/industries",
+    "source": "en/industries/hospitality"
+  },
+  "/industries/hotellerie": {
+    "language": "en",
+    "switch": "/fr/secteurs/hotellerie",
+    "active": "/industries",
+    "source": "en/industries/hospitality"
+  },
+  "/industries/municipal": {
+    "language": "en",
+    "switch": "/fr/secteurs/municipal",
+    "active": "/industries",
+    "source": "en/industries/municipal"
+  },
+  "/industries/pool-owner-qc": {
+    "language": "en",
+    "switch": "/fr/secteurs/proprietaire-piscine-qc",
+    "active": "/industries",
+    "source": "en/industries/pool-owner-qc"
+  },
+  "/industries/proprietaire-piscine-qc": {
+    "language": "en",
+    "switch": "/fr/secteurs/proprietaire-piscine-qc",
+    "active": "/industries",
+    "source": "en/industries/pool-owner-qc"
+  },
+  "/industries/residential": {
+    "language": "en",
+    "switch": "/fr/secteurs/residentiel",
+    "active": "/industries",
+    "source": "en/industries/residential"
+  },
+  "/industries/residentiel": {
+    "language": "en",
+    "switch": "/fr/secteurs/residentiel",
+    "active": "/industries",
+    "source": "en/industries/residential"
+  },
+  "/mississauga/vinyl-fence": {
+    "language": "en",
+    "switch": "/fr/mississauga/cloture-vinyle",
+    "active": null,
+    "source": "en/mississauga/vinyl-fence"
+  },
+  "/ottawa/vinyl-fence": {
+    "language": "en",
+    "switch": "/fr/ottawa/cloture-vinyle",
+    "active": null,
+    "source": "en/ottawa/vinyl-fence"
+  },
+  "/privacy": {
+    "language": "en",
+    "switch": "/fr/confidentialite",
+    "active": null,
+    "source": "en/privacy"
+  },
+  "/quote": {
+    "language": "en",
+    "switch": "/fr/soumission",
+    "active": null,
+    "source": "en/quote"
+  },
+  "/regina/chain-link-fence": {
+    "language": "en",
+    "switch": "/fr/regina/cloture-maille-de-chaine",
+    "active": null,
+    "source": "en/regina/chain-link-fence"
+  },
+  "/regina/vinyl-fence": {
+    "language": "en",
+    "switch": "/fr/regina/cloture-vinyle",
+    "active": null,
+    "source": "en/regina/vinyl-fence"
+  },
+  "/rental": {
+    "language": "en",
+    "switch": "/fr/location",
+    "active": "/rental",
+    "source": "en/rental"
+  },
+  "/saskatoon/vinyl-fence": {
+    "language": "en",
+    "switch": "/fr/saskatoon/cloture-vinyle",
+    "active": null,
+    "source": "en/saskatoon/vinyl-fence"
+  },
+  "/surrey/fence-panels": {
+    "language": "en",
+    "switch": "/fr/surrey/panneaux-de-cloture",
+    "active": null,
+    "source": "en/surrey/fence-panels"
+  },
+  "/terms": {
+    "language": "en",
+    "switch": "/fr/conditions",
+    "active": null,
+    "source": "en/terms"
+  },
+  "/vancouver/fence-panels": {
+    "language": "en",
+    "switch": "/fr/vancouver/panneaux-de-cloture",
+    "active": null,
+    "source": "en/vancouver/fence-panels"
+  },
+  "/victoria/fence-panels": {
+    "language": "en",
+    "switch": "/fr/victoria/panneaux-de-cloture",
+    "active": null,
+    "source": "en/victoria/fence-panels"
+  },
+  "/winnipeg/chain-link-fence": {
+    "language": "en",
+    "switch": "/fr/winnipeg/cloture-maille-de-chaine",
+    "active": null,
+    "source": "en/winnipeg/chain-link-fence"
+  }
+}

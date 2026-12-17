@@ -1,0 +1,2306 @@
+{
+  "url": "https://fenced.ca/fences/gabion",
+  "path": "/fences/gabion",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/gabion/index.html",
+  "originalSHA256": "edfbc75957c7d4ac3c5344b03ce29751f99543710f4c401e6e09b7d1fe878899",
+  "seo": {
+    "title": "Gabion Baskets & Walls | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Gabion Baskets & Walls | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/gabion"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Gabion Baskets & Walls | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/gabion",
+      "https://fenced.ca/fences/gabion"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/gabion",
+      "fr-CA": "https://fenced.ca/fr/clotures/gabion",
+      "x-default": "https://fenced.ca/fences/gabion"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/gabion"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/gabion"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/gabion"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/gabion"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/gabion"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Gabion Baskets & Walls. Engineering meets earthwork.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Gabion Baskets & Walls",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long do gabion walls last?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A properly built gabion wall lasts 50 to 100 years in Canadian climates, with the basket wire being the limiting factor. PVC-coated galvanized welded mesh — the standard for residential and decorative gabions — carries a 50-60 year design life. Galvanized-only welded mesh runs 30-50 years, accelerated by road salt or coastal salt spray. Heavy galfan or stainless mesh used in marine and infrastructure work pushes the life to 75-100+ years. The fill effectively lasts forever — what fails is the basket. Specify welded mesh (not woven) for retaining applications, a compacted gravel base with geotextile underlayment, and internal tension wires on walls taller than 1.5 m.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Are gabion walls cheaper than a poured-concrete retaining wall?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Gabion walls are usually 30-50% cheaper than poured-concrete retaining walls for the same retained height, with the gap widening on taller installs. Gabion supply runs $40-90 per square face foot installed (basket, fill, geotextile, base prep), depending on basket spec and stone choice. Poured-concrete retaining wall runs $80-180 per square face foot installed, more if engineered footings are required. Gabion's other cost advantages: no formwork, faster install, no curing time, drainage built-in through the stone fill (no weeping tile design), and stone fill can sometimes come from local quarries cheaper than imported aggregate. Concrete wins on: footprint (concrete wall is thinner, gabion needs 0.5-0.7× height in base width), aesthetics for high-finish architectural work, and very tall walls (over 4 m) where engineering favours concrete with rebar.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Do gabion walls need a foundation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Gabion walls need a prepared base, not a concrete foundation in the conventional sense. The standard base is: excavate to bearing soil (typically 200-400 mm below grade and below frost for retaining walls in Canada), level the cut, install woven geotextile or non-woven filter fabric to stop fines migration, and place 150-300 mm of compacted granular A or 19 mm clear crushed stone as the bearing course. Tall retaining gabions (over 1.5 m) often add a wider base by stepping the bottom course, and engineered walls may require a 100-150 mm unreinforced concrete mud-slab or a compacted aggregate pad designed by a geotechnical engineer. Decorative gabions under 1 m height can sit on stripped topsoil with geotextile and 100 mm of gravel. Frost-line considerations: in Canada the base should sit below the local frost line for retaining or load-bearing applications.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What are the disadvantages of a gabion wall?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Disadvantages of gabion walls: 1) Footprint — a retaining gabion needs 0.5-0.7× its height as base width, so a 2 m wall takes 1.0-1.4 m off your yard, much more than a concrete wall. 2) Aesthetic constraint — gabions look industrial; they don't match heritage or high-finish architectural styles unless you choose carefully sized stone. 3) Vegetation creep — seeds catch in the stone voids and weeds, mosses, small shrubs grow out of the wall face after 3-5 years; some homeowners like the look, some don't. 4) Basket corrosion timeline — even with PVC-coated mesh, the eventual failure mode is basket rust at the weld points; the wall doesn't fall but stones loosen and the face roughens over decades. 5) Stone supply — large clean stone can be expensive or unavailable far from quarries. 6) Pest harbour — small mammals and snakes use the voids; not an issue everywhere but a consideration.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the price of a filled gabion wall in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Filled gabion wall pricing in Canada in 2026 runs $40 to $90 per square face foot installed for residential and landscaping applications, $90 to $180 for engineered retaining and infrastructure work. A typical residential 30 ft × 4 ft decorative gabion (120 sq ft of face) lands at $5,000-11,000 installed. Cost breakdown: PVC-coated welded baskets $8-22/sq ft of face, clean stone fill (granite, limestone, or local quarry) $15-30/cu yd delivered, geotextile $1-3/sq ft of footprint, base prep and excavation $10-25/sq ft, install labour $10-25/sq ft. Engineered tall walls add geotechnical consult ($2,000-8,000) and a design drawing for permit. Stone fill is the variable: local quarry stone is cheap; specified architectural stone (river rock, marble, basalt) can double the material cost.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is a gabion exactly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A gabion is a wire mesh cage filled with stone or rock, used as a structural or landscape element. The name comes from the Italian gabbione, meaning \"large cage.\" Modern gabions are factory-made welded-mesh boxes — typically 0.5×0.5×1.0 m or 1×1×2 m — wired together on site and filled with clean stone (granite, limestone, basalt, recycled concrete, or river rock). Gabion applications: retaining walls along driveways and slopes, erosion control on stream banks and shorelines, decorative landscape walls and seating, sound barriers along highways, security walls, military hesco-style fortification, and fence cladding for industrial sites. The strength comes from mass plus the interlock between stones; the mesh just keeps the stones in place. Properly built, a gabion structure is more durable than mortared stone — water passes through, freeze-thaw doesn't crack it, and individual stones can settle without compromising the wall.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Gabion Baskets & Walls",
+          "description": "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Galvanized + PVC-coated. Retaining walls, erosion control, decorative architectural.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "structural",
+          "url": "https://fenced.ca/fences/gabion"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Gabion Baskets & Walls",
+          "description": "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Galvanized + PVC-coated. Retaining walls, erosion control, decorative architectural.",
+          "category": "structural",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/gabion",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Gabion Baskets & Walls — Supply",
+              "url": "https://fenced.ca/fences/gabion/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Gabion Baskets & Walls — Installation",
+              "url": "https://fenced.ca/fences/gabion/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gabion Baskets & Walls",
+              "item": "https://fenced.ca/fences/gabion",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Gabion Baskets & Walls"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Fences · structural"
+        ],
+        [
+          "h1",
+          "Gabion Baskets & Walls. Engineering meets earthwork."
+        ],
+        [
+          "p",
+          "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Galvanized + PVC-coated. Retaining walls, erosion control, decorative architectural."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions — retaining walls, erosion control, decorative architectural."
+        ],
+        [
+          "li",
+          "Galvanized + PVC-coated for coastal and salt-spray applications."
+        ],
+        [
+          "li",
+          "Fill with on-site stone, quarry-run, or specified decorative rock for architectural appearance."
+        ],
+        [
+          "li",
+          "Engineering for retaining walls ≥ 1.2 m — stamped drawings, geotextile and drainage spec, base preparation."
+        ],
+        [
+          "p",
+          "Gabion is the engineering category that doubles as architecture. The wire basket filled with stone is one of the oldest engineered retaining structures (Roman aqueducts used wicker-and-stone gabions) and one of the most contemporary architectural materials (gabion garden walls, gabion cladding, gabion benches all feature in 2020s landscape architecture). Fenced.ca supplies welded-mesh gabion baskets (rigid PVC-coated or galvanized wire welded at every intersection; the architectural choice for visible work), twisted-mesh (woven hexagonal) gabions (the engineering substrate for retaining walls and erosion control; flexible, ground-conforming, cheaper per ft³), gabion mattresses (thin gabions for slope-protection and channel-lining), and sack gabions (round vertical gabions for column-and-wall design)."
+        ],
+        [
+          "p",
+          "Filling: gabion is engineered to be filled on-site with stone. On-site fill (excavated rock) is cheapest; quarry-run (limestone, granite, sandstone) is the engineering default; decorative fill (river rock, slate, recycled glass, even bottles for art-gabion) is the architectural choice. Fill stone must be larger than the mesh opening — typically 100–250 mm diameter for standard 100×100 mm mesh."
+        ],
+        [
+          "p",
+          "Retaining-wall engineering: gabion walls ≥ 1.2 m height require stamped engineering drawings — base preparation, drainage detail, geotextile separation behind the wall, fill specification, batter angle (typical 6° rear lean). Fenced.ca supplies engineered drawings as part of any commercial gabion-wall order."
+        ],
+        [
+          "p",
+          "Stone fill: Locally-sourced quarry stone, 150–250 mm graded, density ≥1500 kg/m³. Cost depends on quarry proximity — Ontario projects often use limestone from the Niagara Escarpment quarries; BC uses basalt from interior quarries. Avoid round river stone (slumps under load)."
+        ],
+        [
+          "p",
+          "Wire grade: Galfan-coated (95% zinc + 5% aluminum) wire lasts 2-3× longer than standard galvanized in coastal and acid-rain environments. Maccaferri and Hesco are the dominant Canadian suppliers. Mesh aperture 80 mm × 100 mm for 2 m × 1 m × 1 m baskets is the standard retaining-wall format."
+        ],
+        [
+          "p",
+          "Engineering: Gabion retaining walls follow CSA S304 masonry-style design with geotextile drainage layer behind. Heights above 3 m require P.Eng-stamped structural drawings. Walls can be stepped for slope retention or vertical for property-line walls."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Gabion pricing: 2 m × 1 m × 1 m basket runs $120–180 each empty, stone fill at $60–120 per ton delivered, installation labour at $80–150 per cubic metre. P.Eng-stamped drawings included for walls >3 m height. 2–4 week lead time for galvanized baskets; 6–8 weeks for Galfan-coated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "structural"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How gabion baskets & walls stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "retaining wall"
+        ],
+        [
+          "span",
+          "erosion control"
+        ],
+        [
+          "span",
+          "architectural feature"
+        ],
+        [
+          "span",
+          "garden wall"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Gabion Baskets & Walls shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "How long do gabion walls last?+"
+        ],
+        [
+          "p",
+          "A properly built gabion wall lasts 50 to 100 years in Canadian climates, with the basket wire being the limiting factor. PVC-coated galvanized welded mesh — the standard for residential and decorative gabions — carries a 50-60 year design life. Galvanized-only welded mesh runs 30-50 years, accelerated by road salt or coastal salt spray. Heavy galfan or stainless mesh used in marine and infrastructure work pushes the life to 75-100+ years. The fill effectively lasts forever — what fails is the basket. Specify welded mesh (not woven) for retaining applications, a compacted gravel base with geotextile underlayment, and internal tension wires on walls taller than 1.5 m."
+        ],
+        [
+          "summary",
+          "Are gabion walls cheaper than a poured-concrete retaining wall?+"
+        ],
+        [
+          "p",
+          "Gabion walls are usually 30-50% cheaper than poured-concrete retaining walls for the same retained height, with the gap widening on taller installs. Gabion supply runs $40-90 per square face foot installed (basket, fill, geotextile, base prep), depending on basket spec and stone choice. Poured-concrete retaining wall runs $80-180 per square face foot installed, more if engineered footings are required. Gabion's other cost advantages: no formwork, faster install, no curing time, drainage built-in through the stone fill (no weeping tile design), and stone fill can sometimes come from local quarries cheaper than imported aggregate. Concrete wins on: footprint (concrete wall is thinner, gabion needs 0.5-0.7× height in base width), aesthetics for high-finish architectural work, and very tall walls (over 4 m) where engineering favours concrete with rebar."
+        ],
+        [
+          "summary",
+          "Do gabion walls need a foundation?+"
+        ],
+        [
+          "p",
+          "Gabion walls need a prepared base, not a concrete foundation in the conventional sense. The standard base is: excavate to bearing soil (typically 200-400 mm below grade and below frost for retaining walls in Canada), level the cut, install woven geotextile or non-woven filter fabric to stop fines migration, and place 150-300 mm of compacted granular A or 19 mm clear crushed stone as the bearing course. Tall retaining gabions (over 1.5 m) often add a wider base by stepping the bottom course, and engineered walls may require a 100-150 mm unreinforced concrete mud-slab or a compacted aggregate pad designed by a geotechnical engineer. Decorative gabions under 1 m height can sit on stripped topsoil with geotextile and 100 mm of gravel. Frost-line considerations: in Canada the base should sit below the local frost line for retaining or load-bearing applications."
+        ],
+        [
+          "summary",
+          "What are the disadvantages of a gabion wall?+"
+        ],
+        [
+          "p",
+          "Disadvantages of gabion walls: 1) Footprint — a retaining gabion needs 0.5-0.7× its height as base width, so a 2 m wall takes 1.0-1.4 m off your yard, much more than a concrete wall. 2) Aesthetic constraint — gabions look industrial; they don't match heritage or high-finish architectural styles unless you choose carefully sized stone. 3) Vegetation creep — seeds catch in the stone voids and weeds, mosses, small shrubs grow out of the wall face after 3-5 years; some homeowners like the look, some don't. 4) Basket corrosion timeline — even with PVC-coated mesh, the eventual failure mode is basket rust at the weld points; the wall doesn't fall but stones loosen and the face roughens over decades. 5) Stone supply — large clean stone can be expensive or unavailable far from quarries. 6) Pest harbour — small mammals and snakes use the voids; not an issue everywhere but a consideration."
+        ],
+        [
+          "summary",
+          "What is the price of a filled gabion wall in Canada?+"
+        ],
+        [
+          "p",
+          "Filled gabion wall pricing in Canada in 2026 runs $40 to $90 per square face foot installed for residential and landscaping applications, $90 to $180 for engineered retaining and infrastructure work. A typical residential 30 ft × 4 ft decorative gabion (120 sq ft of face) lands at $5,000-11,000 installed. Cost breakdown: PVC-coated welded baskets $8-22/sq ft of face, clean stone fill (granite, limestone, or local quarry) $15-30/cu yd delivered, geotextile $1-3/sq ft of footprint, base prep and excavation $10-25/sq ft, install labour $10-25/sq ft. Engineered tall walls add geotechnical consult ($2,000-8,000) and a design drawing for permit. Stone fill is the variable: local quarry stone is cheap; specified architectural stone (river rock, marble, basalt) can double the material cost."
+        ],
+        [
+          "summary",
+          "What is a gabion exactly?+"
+        ],
+        [
+          "p",
+          "A gabion is a wire mesh cage filled with stone or rock, used as a structural or landscape element. The name comes from the Italian gabbione, meaning \"large cage.\" Modern gabions are factory-made welded-mesh boxes — typically 0.5×0.5×1.0 m or 1×1×2 m — wired together on site and filled with clean stone (granite, limestone, basalt, recycled concrete, or river rock). Gabion applications: retaining walls along driveways and slopes, erosion control on stream banks and shorelines, decorative landscape walls and seating, sound barriers along highways, security walls, military hesco-style fortification, and fence cladding for industrial sites. The strength comes from mass plus the interlock between stones; the mesh just keeps the stones in place. Properly built, a gabion structure is more durable than mortared stone — water passes through, freeze-thaw doesn't crack it, and individual stones can settle without compromising the wall."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote gabion baskets & walls →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Gabion Baskets & Walls"
+        ],
+        [
+          "li",
+          "All industries"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Fence Cost Estimator for Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/gabion",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/gabion",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/gabion/supply",
+      "text": "Supply Panels, rolls, pallets. Gabion Baskets & Walls shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/gabion/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote gabion baskets & walls →"
+    },
+    {
+      "area": "main",
+      "href": "/industries",
+      "text": "All industries"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "Fence Cost Estimator for Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Gabion Baskets & Walls — supply, rental and installation by Fenced.ca across Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Gabion Baskets & Walls — supply, rental and installation by Fenced.ca across Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "structural"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long do gabion walls last?",
+      "answer": "A properly built gabion wall lasts 50 to 100 years in Canadian climates, with the basket wire being the limiting factor. PVC-coated galvanized welded mesh — the standard for residential and decorative gabions — carries a 50-60 year design life. Galvanized-only welded mesh runs 30-50 years, accelerated by road salt or coastal salt spray. Heavy galfan or stainless mesh used in marine and infrastructure work pushes the life to 75-100+ years. The fill effectively lasts forever — what fails is the basket. Specify welded mesh (not woven) for retaining applications, a compacted gravel base with geotextile underlayment, and internal tension wires on walls taller than 1.5 m.",
+      "expanded": true
+    },
+    {
+      "question": "Are gabion walls cheaper than a poured-concrete retaining wall?",
+      "answer": "Gabion walls are usually 30-50% cheaper than poured-concrete retaining walls for the same retained height, with the gap widening on taller installs. Gabion supply runs $40-90 per square face foot installed (basket, fill, geotextile, base prep), depending on basket spec and stone choice. Poured-concrete retaining wall runs $80-180 per square face foot installed, more if engineered footings are required. Gabion's other cost advantages: no formwork, faster install, no curing time, drainage built-in through the stone fill (no weeping tile design), and stone fill can sometimes come from local quarries cheaper than imported aggregate. Concrete wins on: footprint (concrete wall is thinner, gabion needs 0.5-0.7× height in base width), aesthetics for high-finish architectural work, and very tall walls (over 4 m) where engineering favours concrete with rebar.",
+      "expanded": false
+    },
+    {
+      "question": "Do gabion walls need a foundation?",
+      "answer": "Gabion walls need a prepared base, not a concrete foundation in the conventional sense. The standard base is: excavate to bearing soil (typically 200-400 mm below grade and below frost for retaining walls in Canada), level the cut, install woven geotextile or non-woven filter fabric to stop fines migration, and place 150-300 mm of compacted granular A or 19 mm clear crushed stone as the bearing course. Tall retaining gabions (over 1.5 m) often add a wider base by stepping the bottom course, and engineered walls may require a 100-150 mm unreinforced concrete mud-slab or a compacted aggregate pad designed by a geotechnical engineer. Decorative gabions under 1 m height can sit on stripped topsoil with geotextile and 100 mm of gravel. Frost-line considerations: in Canada the base should sit below the local frost line for retaining or load-bearing applications.",
+      "expanded": false
+    },
+    {
+      "question": "What are the disadvantages of a gabion wall?",
+      "answer": "Disadvantages of gabion walls: 1) Footprint — a retaining gabion needs 0.5-0.7× its height as base width, so a 2 m wall takes 1.0-1.4 m off your yard, much more than a concrete wall. 2) Aesthetic constraint — gabions look industrial; they don't match heritage or high-finish architectural styles unless you choose carefully sized stone. 3) Vegetation creep — seeds catch in the stone voids and weeds, mosses, small shrubs grow out of the wall face after 3-5 years; some homeowners like the look, some don't. 4) Basket corrosion timeline — even with PVC-coated mesh, the eventual failure mode is basket rust at the weld points; the wall doesn't fall but stones loosen and the face roughens over decades. 5) Stone supply — large clean stone can be expensive or unavailable far from quarries. 6) Pest harbour — small mammals and snakes use the voids; not an issue everywhere but a consideration.",
+      "expanded": false
+    },
+    {
+      "question": "What is the price of a filled gabion wall in Canada?",
+      "answer": "Filled gabion wall pricing in Canada in 2026 runs $40 to $90 per square face foot installed for residential and landscaping applications, $90 to $180 for engineered retaining and infrastructure work. A typical residential 30 ft × 4 ft decorative gabion (120 sq ft of face) lands at $5,000-11,000 installed. Cost breakdown: PVC-coated welded baskets $8-22/sq ft of face, clean stone fill (granite, limestone, or local quarry) $15-30/cu yd delivered, geotextile $1-3/sq ft of footprint, base prep and excavation $10-25/sq ft, install labour $10-25/sq ft. Engineered tall walls add geotechnical consult ($2,000-8,000) and a design drawing for permit. Stone fill is the variable: local quarry stone is cheap; specified architectural stone (river rock, marble, basalt) can double the material cost.",
+      "expanded": false
+    },
+    {
+      "question": "What is a gabion exactly?",
+      "answer": "A gabion is a wire mesh cage filled with stone or rock, used as a structural or landscape element. The name comes from the Italian gabbione, meaning \"large cage.\" Modern gabions are factory-made welded-mesh boxes — typically 0.5×0.5×1.0 m or 1×1×2 m — wired together on site and filled with clean stone (granite, limestone, basalt, recycled concrete, or river rock). Gabion applications: retaining walls along driveways and slopes, erosion control on stream banks and shorelines, decorative landscape walls and seating, sound barriers along highways, security walls, military hesco-style fortification, and fence cladding for industrial sites. The strength comes from mass plus the interlock between stones; the mesh just keeps the stones in place. Properly built, a gabion structure is more durable than mortared stone — water passes through, freeze-thaw doesn't crack it, and individual stones can settle without compromising the wall.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "How long do gabion walls last?",
+      "answer": "A properly built gabion wall lasts 50 to 100 years in Canadian climates, with the basket wire being the limiting factor. PVC-coated galvanized welded mesh — the standard for residential and decorative gabions — carries a 50-60 year design life. Galvanized-only welded mesh runs 30-50 years, accelerated by road salt or coastal salt spray. Heavy galfan or stainless mesh used in marine and infrastructure work pushes the life to 75-100+ years. The fill effectively lasts forever — what fails is the basket. Specify welded mesh (not woven) for retaining applications, a compacted gravel base with geotextile underlayment, and internal tension wires on walls taller than 1.5 m."
+    },
+    {
+      "question": "Are gabion walls cheaper than a poured-concrete retaining wall?",
+      "answer": "Gabion walls are usually 30-50% cheaper than poured-concrete retaining walls for the same retained height, with the gap widening on taller installs. Gabion supply runs $40-90 per square face foot installed (basket, fill, geotextile, base prep), depending on basket spec and stone choice. Poured-concrete retaining wall runs $80-180 per square face foot installed, more if engineered footings are required. Gabion's other cost advantages: no formwork, faster install, no curing time, drainage built-in through the stone fill (no weeping tile design), and stone fill can sometimes come from local quarries cheaper than imported aggregate. Concrete wins on: footprint (concrete wall is thinner, gabion needs 0.5-0.7× height in base width), aesthetics for high-finish architectural work, and very tall walls (over 4 m) where engineering favours concrete with rebar."
+    },
+    {
+      "question": "Do gabion walls need a foundation?",
+      "answer": "Gabion walls need a prepared base, not a concrete foundation in the conventional sense. The standard base is: excavate to bearing soil (typically 200-400 mm below grade and below frost for retaining walls in Canada), level the cut, install woven geotextile or non-woven filter fabric to stop fines migration, and place 150-300 mm of compacted granular A or 19 mm clear crushed stone as the bearing course. Tall retaining gabions (over 1.5 m) often add a wider base by stepping the bottom course, and engineered walls may require a 100-150 mm unreinforced concrete mud-slab or a compacted aggregate pad designed by a geotechnical engineer. Decorative gabions under 1 m height can sit on stripped topsoil with geotextile and 100 mm of gravel. Frost-line considerations: in Canada the base should sit below the local frost line for retaining or load-bearing applications."
+    },
+    {
+      "question": "What are the disadvantages of a gabion wall?",
+      "answer": "Disadvantages of gabion walls: 1) Footprint — a retaining gabion needs 0.5-0.7× its height as base width, so a 2 m wall takes 1.0-1.4 m off your yard, much more than a concrete wall. 2) Aesthetic constraint — gabions look industrial; they don't match heritage or high-finish architectural styles unless you choose carefully sized stone. 3) Vegetation creep — seeds catch in the stone voids and weeds, mosses, small shrubs grow out of the wall face after 3-5 years; some homeowners like the look, some don't. 4) Basket corrosion timeline — even with PVC-coated mesh, the eventual failure mode is basket rust at the weld points; the wall doesn't fall but stones loosen and the face roughens over decades. 5) Stone supply — large clean stone can be expensive or unavailable far from quarries. 6) Pest harbour — small mammals and snakes use the voids; not an issue everywhere but a consideration."
+    },
+    {
+      "question": "What is the price of a filled gabion wall in Canada?",
+      "answer": "Filled gabion wall pricing in Canada in 2026 runs $40 to $90 per square face foot installed for residential and landscaping applications, $90 to $180 for engineered retaining and infrastructure work. A typical residential 30 ft × 4 ft decorative gabion (120 sq ft of face) lands at $5,000-11,000 installed. Cost breakdown: PVC-coated welded baskets $8-22/sq ft of face, clean stone fill (granite, limestone, or local quarry) $15-30/cu yd delivered, geotextile $1-3/sq ft of footprint, base prep and excavation $10-25/sq ft, install labour $10-25/sq ft. Engineered tall walls add geotechnical consult ($2,000-8,000) and a design drawing for permit. Stone fill is the variable: local quarry stone is cheap; specified architectural stone (river rock, marble, basalt) can double the material cost."
+    },
+    {
+      "question": "What is a gabion exactly?",
+      "answer": "A gabion is a wire mesh cage filled with stone or rock, used as a structural or landscape element. The name comes from the Italian gabbione, meaning \"large cage.\" Modern gabions are factory-made welded-mesh boxes — typically 0.5×0.5×1.0 m or 1×1×2 m — wired together on site and filled with clean stone (granite, limestone, basalt, recycled concrete, or river rock). Gabion applications: retaining walls along driveways and slopes, erosion control on stream banks and shorelines, decorative landscape walls and seating, sound barriers along highways, security walls, military hesco-style fortification, and fence cladding for industrial sites. The strength comes from mass plus the interlock between stones; the mesh just keeps the stones in place. Properly built, a gabion structure is more durable than mortared stone — water passes through, freeze-thaw doesn't crack it, and individual stones can settle without compromising the wall."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

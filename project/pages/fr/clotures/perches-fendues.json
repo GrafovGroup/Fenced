@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Clôture en perches fendues"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la longueur des lattes d'une clôture demi-rondins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les lattes de demi-rondin (split-rail) standard au Canada mesurent 10 ou 11 pieds (3,0-3,4 m) pour les clôtures résidentielles et rurales à 2 ou 3 lattes; les lattes de 8 pi (2,4 m) sont courantes dans les motifs patrimoniaux de l'Est. La longueur 10-11 pi place les poteaux à ~3 m d'entraxe, ce qui correspond à l'espacement standard des tarières. Lattes ranch et agricoles plus lourdes : 12-16 pi sur poteaux cèdre ou robinier à espacement plus large. Dimensions : 10-13 cm de large × 6-8 cm d'épaisseur au centre, effilées aux extrémités pour s'insérer dans les mortaises. Comptez (longueur/longueur de latte) + 1 poteau pour les terminaisons.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "À quelle profondeur planter les poteaux d'une clôture demi-rondins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les poteaux de clôture demi-rondins doivent être plantés à 30-40 % de leur hauteur sous le sol, avec la règle dominante : profondeur sous la ligne de gel locale. Pour une clôture 1,2 m hors sol typique, ça donne 60-90 cm de trou dans le sud du Canada (ligne de gel 1,2 m); dans les Prairies ou le nord où le gel atteint 1,5-2,0 m, le poteau enterré utile est 0,9-1,5 m. Les semelles évasées (cloche béton) résistent au soulèvement par le gel; les cylindres droits non. Pour la majorité du résidentiel, des poteaux compactés au gravier sans béton suffisent car les lattes sont légères, mais en sol argileux ou site très exposé au gel, exigez béton avec base évasée.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "La clôture demi-rondins est-elle une option économique?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La clôture demi-rondins est l'une des options rurales et décoratives les plus économiques au Canada. Fourniture : cèdre 2 lattes 8-15 $/pi linéaire, 3 lattes 12-20 $/pi — bien sous le bois lattes (25-45 $/pi), le vinyle (25-50 $/pi) ou l'aluminium piquet (35-70 $/pi). Pourquoi : assemblage simple mortaise-tenon sans quincaillerie, lattes légères donc transport économique, espacement de poteaux large (~3 m vs 1,8 m), aucune pièce de quincaillerie. Compromis : ce n'est pas une clôture de confinement (grands chiens traversent, petits chiens passent dessous), ni de sécurité, ni d'intimité. C'est un marqueur visuel rural ou patrimonial.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Comment fendre des billots en lattes de clôture à la manière traditionnelle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le fendage traditionnel pour lattes de clôture utilise des coins en fer et une masse (« merlin ») sur des billots de cèdre, robinier, chêne ou châtaignier au fil droit, typiquement 2,4-3,4 m de long et 20-35 cm de diamètre. Procédé : 1) Marquer la ligne de fente sur la face d'about à la hache. 2) Enfoncer un coin d'acier dans la marque jusqu'à amorcer la fente. 3) Enfoncer des coins successifs le long de la ligne pour étendre la fissure. 4) Continuer en quarts; le cèdre se fend net en 4 lattes par billot, robinier et chêne 4-8 selon le diamètre. 5) Effiler les bouts en tenon pour la mortaise. Le bois vert se fend plus net. La majorité du commerce moderne est scié-façonné pour imiter le look.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est un autre nom pour la clôture demi-rondins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La clôture demi-rondins porte plusieurs noms régionaux en Amérique du Nord : « zig-zag », « snake fence » ou « Virginia fence » (quand les lattes sont posées sans poteaux en motif zig-zag, style colonial précoce), « worm fence » (même motif, nom du Midwest), « buck fence » (avec poteaux en X au lieu de verticaux, courant en montagne), « post-and-rail » (terme générique), « ranch rail » (style à lattes sciées pour chevaux et bovins), et en contexte patrimonial canadien « cedar-rail fence » car le cèdre blanc de l'Est était le bois dominant de l'Ontario vers l'Est. Le terme patrimonial canadien-français est clôture de perche ou clôture en perches.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Pourquoi appelle-t-on cela une clôture demi-rondins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le nom décrit la fabrication des lattes : les billots étaient historiquement fendus dans le sens du fil au coin d'acier et à la masse, produisant des lattes triangulaires ou trapézoïdales avec l'écorce sur une face. Fendre était plus rapide que scier sur une ferme — un colon avec un coin et une masse produisait des lattes d'un cèdre abattu sans scierie — et une latte fendue suit le fil naturel du bois donc elle est plus résistante qu'une latte sciée de même dimension. Le commerce moderne « split-rail » est habituellement scié et façonné pour imiter le look historique. Le terme patrimonial canadien-français est clôture de perche.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture en perches fendues",
+        "description": "Perches fendues en cèdre et acacia. 2 ou 3 perches. Limites de propriété rurale, esthétique de ferme, grands terrains. Treillis métallique en option pour le bétail.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "rural",
+        "url": "https://fenced.ca/fr/clotures/perches-fendues"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Clôture en perches fendues",
+        "description": "Perches fendues en cèdre et acacia. 2 ou 3 perches. Limites de propriété rurale, esthétique de ferme, grands terrains. Treillis métallique en option pour le bétail.",
+        "category": "rural",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/perches-fendues",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Clôture en perches fendues — Vente",
+            "url": "https://fenced.ca/fr/clotures/perches-fendues/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Clôture en perches fendues — Installation",
+            "url": "https://fenced.ca/fr/clotures/perches-fendues/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture en perches fendues",
+            "item": "https://fenced.ca/fr/clotures/perches-fendues",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

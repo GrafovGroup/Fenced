@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/blog",
+      "link_2": "Blog",
+      "label_2": "·",
+      "label_3": "Temporary fence rental vs buy in Canada: break-even"
+    },
+    "city-hero": {
+      "alt_1": "Temporary fence rental vs buy in Canada: break-even — Fenced.ca Canada-wide fence supplier",
+      "srcSet_1": "/responsive/products/temporary-640-q75.webp 640w, /responsive/products/temporary-750-q75.webp 750w, /responsive/products/temporary-828-q75.webp 828w, /responsive/products/temporary-1080-q75.webp 1080w, /responsive/products/temporary-1200-q75.webp 1200w, /responsive/products/temporary-1920-q75.webp 1920w, /responsive/products/temporary-2048-q75.webp 2048w, /responsive/products/temporary-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/temporary-3840-q75.webp",
+      "label_1": "buyer-guide",
+      "h1_1": "Temporary fence rental vs buy in Canada: break-even",
+      "paragraph_1": "Break-even analysis: rent temporary fence panels vs buy your own fleet for ongoing construction work. Rental tiers run 1-week / 1-month / 3+ month. Ownership economics flip in favour of buy after roughly 14-18 months of continuous use per panel, depending on freight and storage costs. B2B accounts get NET-30 terms and fast-track scheduling on either choice. Related: [temporary fence rental guide](/guides/temporary-fence-rental-canada), [browse temporary fence](/fences/temporary), [start a quote](/quote)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Temporary fence rental vs buy in Canada: break-even",
+        "description": "Break-even analysis: rent temporary fence panels vs buy your own fleet for ongoing construction work. Rental tiers run 1-week / 1-month / 3+ month. Ownership economics flip in favour of buy after roughly 14-18 months of continuous use per panel, depending on freight and storage costs. B2B accounts g",
+        "url": "https://fenced.ca/blog/temporary-fence-rental-vs-buy-canada",
+        "datePublished": "2026-05-02",
+        "dateModified": "2026-05-02",
+        "inLanguage": "en-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/blog/temporary-fence-rental-vs-buy-canada",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/temporary.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://fenced.ca/blog",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Temporary fence rental vs buy in Canada: break-even",
+            "item": "https://fenced.ca/blog/temporary-fence-rental-vs-buy-canada",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When does it make sense to rent vs buy temporary fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rental is cheaper for projects under 12 months, single-site work, or when storage between uses is expensive. Buying makes sense when you have ≥3 active sites at once, 5+ years of recurring use planned, and storage/transport capacity. Break-even is typically 14–18 months of continuous use.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What does temporary fence rental cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard chain-link panels (6′ × 10′) run $1.20–$2.40 per panel per week in most Canadian cities, with $80–$160 delivery and pickup. Crowd-control barricades run $4–$8/panel/week. Long-term contracts (3+ months) typically cut weekly rates 30–40%.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Are there permit requirements for temporary fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes in most cities — temporary construction-site fence requires a hoarding permit (Toronto, Vancouver, Montreal all require this). Event fencing on public property requires an additional permit. Private-property temporary fence under 30 days typically does not require a permit, but check the municipality.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

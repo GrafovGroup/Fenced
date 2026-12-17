@@ -1,0 +1,928 @@
+[
+  {
+    "url": "https://fenced.ca/by-province/alberta",
+    "lang": "en",
+    "heading": "Fences in Alberta",
+    "sourceRecord": "content/en/pages/by-province/alberta.json",
+    "region": "alberta",
+    "cities": [
+      "calgary",
+      "edmonton",
+      "red-deer",
+      "lethbridge"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Alberta",
+      "Supply, rental, and installation across Alberta. 4 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Alberta",
+      "Frost-depth range: 1.5 m (Lethbridge, southern AB) – 2.1 m (Edmonton, Fort McMurray)",
+      "Alberta has the deepest residential frost depth in southern Canada. Calgary: 1.5–1.8 m. Edmonton: 1.8–2.1 m. Fort McMurray and Peace Region: 2.1 m+. Posts must be set with proper drainage to avoid frost-jacking."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Alberta",
+      "Alberta requires pool-fence enclosure under the Alberta Safety Codes Act — minimum 1.2 m barrier, self-latching gate, no climbable surface within 1.0 m. Municipal permits required; Calgary and Edmonton both have inspection processes.",
+      "Source: Alberta Safety Codes Act; Calgary Bylaw 26M2018; Edmonton Bylaw 14600"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Alberta",
+      "Cold continental with chinooks — Calgary sees 60+ chinook days/year, driving rapid freeze-thaw cycles (30 °C swings in 24 hours). Frost-jacking on shallow posts is a real failure mode. Hail loading on horizontal surfaces favours steel and aluminum over cedar.",
+      "Best-fit materials for Alberta",
+      "Chain-Link Fence",
+      "Vinyl Fence",
+      "Steel Fence",
+      "Wood Fence",
+      "Wrought-Iron Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Alberta — permits & pricing band",
+      "Permit requirements",
+      "Calgary and Edmonton require permits over 1.83 m residential. Pool enclosures always permitted. Rural counties (Strathcona, Rocky View) have varied rules.",
+      "Pricing band",
+      "Deep-post premium adds 10–15% vs Ontario equivalent. 6′ cedar residential: $50–70 LF. Commercial chain-link 8′: $55–85 LF. Pool-glass: $200–310 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Alberta quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Alberta",
+      "We deliver across Alberta — Calgary, Edmonton, Red Deer, Lethbridge, Medicine Hat, and Fort McMurray typically within 48–72 hours. Northern AB and the BC Peace Region run 5–7 business days."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "4 cities we serve in Alberta",
+      "CalgaryAB",
+      "Frost depth 240 cm · pop. 1307k",
+      "View city page →",
+      "EdmontonAB",
+      "Frost depth 240 cm · pop. 1011k",
+      "View city page →",
+      "Red DeerAB",
+      "Frost depth 240 cm · pop. 101k",
+      "View city page →",
+      "LethbridgeAB",
+      "Frost depth 210 cm · pop. 98k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/british-columbia",
+    "lang": "en",
+    "heading": "Fences in British Columbia",
+    "sourceRecord": "content/en/pages/by-province/british-columbia.json",
+    "region": "british-columbia",
+    "cities": [
+      "vancouver",
+      "surrey",
+      "burnaby",
+      "victoria",
+      "kelowna"
+    ],
+    "hero": [
+      "Province",
+      "Fences in British Columbia",
+      "Supply, rental, and installation across British Columbia. 5 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in British Columbia",
+      "Frost-depth range: 0.6 m (Vancouver, Victoria coastal) – 1.5 m (Interior, Kootenays)",
+      "BC Building Code calls for footings below frost. Lower Mainland and Vancouver Island: 0.6–0.9 m. Okanagan and Kootenays: 1.2–1.5 m. Northern BC and Peace Region: 1.5+ m."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in British Columbia",
+      "BC delegates pool-fence regulation to local bylaws. Vancouver, Surrey, Burnaby, Victoria, Kelowna require enclosure of at least 1.2–1.5 m with self-closing/self-latching gate hardware. Vancouver requires permit and inspection. Strata properties have additional requirements.",
+      "Source: Municipal bylaws (Vancouver Pool Safety Bylaw 10968)"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for British Columbia",
+      "Mild coastal on Lower Mainland and Island (60–80 frost days). Salt air drives PVC-coated chain-link over galvanized for coastal properties. Interior is cold continental (130–160 frost days). Heavy rain on the coast (1,100–1,500 mm/yr) favours pressure-treated wood and aluminum over uncoated steel.",
+      "Best-fit materials for British Columbia",
+      "Aluminum Fence",
+      "Chain-Link Fence",
+      "Wood Fence",
+      "Pool Fence (Glass + Aluminum)",
+      "Vinyl Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "British Columbia — permits & pricing band",
+      "Permit requirements",
+      "Most BC municipalities require permit over 1.0 m residential. Vancouver: $200–$400. Pool enclosures always permit-required.",
+      "Pricing band",
+      "Coastal premium for salt-air spec: 6′ aluminum privacy $60–90 LF, PVC-coated chain-link $35–55 LF. Pool-glass on Lower Mainland: $200–320 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a British Columbia quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve British Columbia",
+      "We deliver across British Columbia — Lower Mainland, Victoria, Nanaimo, Kelowna, and Kamloops typically within 48–72 hours. Northern BC (Prince George, Fort St. John) runs 5–7 business days."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "5 cities we serve in British Columbia",
+      "VancouverBC",
+      "Frost depth 45 cm · pop. 662k",
+      "View city page →",
+      "SurreyBC",
+      "Frost depth 45 cm · pop. 568k",
+      "View city page →",
+      "BurnabyBC",
+      "Frost depth 45 cm · pop. 249k",
+      "View city page →",
+      "VictoriaBC",
+      "Frost depth 30 cm · pop. 92k",
+      "View city page →",
+      "KelownaBC",
+      "Frost depth 90 cm · pop. 145k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/manitoba",
+    "lang": "en",
+    "heading": "Fences in Manitoba",
+    "sourceRecord": "content/en/pages/by-province/manitoba.json",
+    "region": "manitoba",
+    "cities": [
+      "winnipeg",
+      "brandon",
+      "thompson"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Manitoba",
+      "Supply, rental, and installation across Manitoba. 3 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Manitoba",
+      "Frost-depth range: 1.8 m (Winnipeg, southern MB) – 2.4 m (Thompson, northern MB)",
+      "Manitoba shares the deepest residential frost depths in Canada with Saskatchewan. Winnipeg, Brandon: 1.8 m. Northern Manitoba (Thompson, Flin Flon): 2.4 m+."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Manitoba",
+      "Manitoba follows the National Building Code on pool enclosure — minimum 1.2 m barrier, self-closing gate. Winnipeg and Brandon both require permits for pool fencing and conduct inspections.",
+      "Source: National Building Code adopted by Manitoba; Winnipeg By-law 4555/87"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Manitoba",
+      "Cold continental — Winnipeg averages 195 frost days/year (deepest of any major Canadian city). Wind loading on prairie sites favours heavy-gauge mesh and braced corner posts. Snow load 1.5–2.0 kPa typical.",
+      "Best-fit materials for Manitoba",
+      "Chain-Link Fence",
+      "Wood Fence",
+      "Vinyl Fence",
+      "Steel Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Manitoba — permits & pricing band",
+      "Permit requirements",
+      "Winnipeg requires permit over 1.83 m residential. Rural municipalities vary — Springfield, Tache, Headingley generally lighter rules.",
+      "Pricing band",
+      "Deep-post installation: 6′ residential cedar $55–75 LF; commercial chain-link 8′ $60–90 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Manitoba quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Manitoba",
+      "We deliver across Manitoba — typically 3–4 business days to Winnipeg by flatbed freight, 5–7 days to northern communities. Larger runs are dispatched on the route with the fastest available transit."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "3 cities we serve in Manitoba",
+      "WinnipegMB",
+      "Frost depth 240 cm · pop. 750k",
+      "View city page →",
+      "BrandonMB",
+      "Frost depth 240 cm · pop. 51k",
+      "View city page →",
+      "ThompsonMB",
+      "Frost depth 350 cm · pop. 13k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/new-brunswick",
+    "lang": "en",
+    "heading": "Fences in New Brunswick",
+    "sourceRecord": "content/en/pages/by-province/new-brunswick.json",
+    "region": "new-brunswick",
+    "cities": [
+      "moncton",
+      "saint-john",
+      "fredericton"
+    ],
+    "hero": [
+      "Province",
+      "Fences in New Brunswick",
+      "Supply, rental, and installation across New Brunswick. 3 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in New Brunswick",
+      "Frost-depth range: 1.2 m (Moncton, southern NB) – 1.5 m (Edmundston, northern NB)",
+      "Frost depth ranges 1.2 m on the southern coast to 1.5 m inland and in the Saint John River valley. Northern NB (Edmundston, Bathurst): 1.5 m+."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in New Brunswick",
+      "New Brunswick uses the National Building Code (1.2 m enclosure). Bilingual (French/English) permit and inspection documents required throughout the province.",
+      "Source: National Building Code adopted by NB; Moncton By-law H-101"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for New Brunswick",
+      "Maritime with continental influence inland. Saint-Lawrence valley sees salt-spray and ice loading. Fundy coast experiences extreme tide-driven wind exposure. Winter snow load 1.5–2.5 kPa.",
+      "Best-fit materials for New Brunswick",
+      "Chain-Link Fence",
+      "Wood Fence",
+      "Vinyl Fence",
+      "Aluminum Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "New Brunswick — permits & pricing band",
+      "Permit requirements",
+      "Most NB municipalities permit-required over 2.0 m residential. Pool enclosures always permitted. Bilingual documents standard.",
+      "Pricing band",
+      "Residential cedar 6′: $42–62 LF; PVC-coated chain-link 6′: $32–52 LF; commercial 8′: $50–80 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a New Brunswick quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve New Brunswick",
+      "We deliver across New Brunswick in 3–5 business days. Moncton, Fredericton, and Saint John have the fastest turn-around; northern NB and rural counties add 1–2 days."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "3 cities we serve in New Brunswick",
+      "MonctonNB",
+      "Frost depth 150 cm · pop. 79k",
+      "View city page →",
+      "Saint JohnNB",
+      "Frost depth 150 cm · pop. 70k",
+      "View city page →",
+      "FrederictonNB",
+      "Frost depth 150 cm · pop. 63k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/newfoundland-and-labrador",
+    "lang": "en",
+    "heading": "Fences in Newfoundland and Labrador",
+    "sourceRecord": "content/en/pages/by-province/newfoundland-and-labrador.json",
+    "region": "newfoundland-and-labrador",
+    "cities": [
+      "st-johns",
+      "corner-brook"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Newfoundland and Labrador",
+      "Supply, rental, and installation across Newfoundland and Labrador. 2 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Newfoundland and Labrador",
+      "Frost-depth range: 1.5 m (St. John's coast) – 1.8 m (Labrador interior)",
+      "Coastal Newfoundland has moderate frost (1.5 m) due to maritime climate. Labrador interior reaches 1.8 m+. Some Labrador communities require permafrost-rated foundations."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Newfoundland and Labrador",
+      "Newfoundland follows the National Building Code (1.2 m enclosure). City of St. John's requires permit and inspection.",
+      "Source: National Building Code; St. John's Municipal Plan"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Newfoundland and Labrador",
+      "Extreme maritime — heavy fog, salt-spray, ice storms, gale-force winds 80+ days/year on Avalon Peninsula. Galvanized + PVC double-coat mesh standard on all coastal residential. Hurricane-band tropical systems hit Newfoundland September–October.",
+      "Best-fit materials for Newfoundland and Labrador",
+      "Chain-Link Fence",
+      "Aluminum Fence",
+      "Vinyl Fence",
+      "Wood Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Newfoundland and Labrador — permits & pricing band",
+      "Permit requirements",
+      "St. John's, Mount Pearl, Conception Bay South: permits over 2.0 m residential. Rural NL: generally permit-free under 2.5 m.",
+      "Pricing band",
+      "Coastal-spec premium adds 15–25%. PVC-coated chain-link 6′: $42–62 LF; aluminum residential: $60–85 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Newfoundland and Labrador quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Newfoundland and Labrador",
+      "We ship to Newfoundland in 5–8 business days via Marine Atlantic ferry from North Sydney. Labrador access is seasonal — confirm at quote."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "2 cities we serve in Newfoundland and Labrador",
+      "St. John'sNL",
+      "Frost depth 120 cm · pop. 111k",
+      "View city page →",
+      "Corner BrookNL",
+      "Frost depth 150 cm · pop. 19k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/northwest-territories",
+    "lang": "en",
+    "heading": "Fences in Northwest Territories",
+    "sourceRecord": "content/en/pages/by-province/northwest-territories.json",
+    "region": "northwest-territories",
+    "cities": [
+      "yellowknife"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Northwest Territories",
+      "Supply, rental, and installation across Northwest Territories. 1 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Northwest Territories",
+      "Frost-depth range: 1.8 m (Hay River) – permafrost (Yellowknife and north)",
+      "NWT splits into two engineering zones. Southern NWT (Hay River, Fort Smith) has deep but seasonal frost — 1.8 m footings reach stable ground. Yellowknife and north sit on the Canadian Shield with discontinuous permafrost — conventional concrete footings fail in active-layer churn. Standard practice is screw-pile or thermosyphon foundations anchored 5–7 m into permafrost."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Northwest Territories",
+      "NWT has no pool-fence regulation — outdoor residential pools are essentially nonexistent due to climate. Indoor pools (hotels, recreation centres) follow general NBC 9.10 fenced-barrier requirements for industrial assembly.",
+      "Source: NWT Building Standards Act + National Building Code 9.10"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Northwest Territories",
+      "Sub-arctic to arctic — winters average −25 to −30 °C with extremes to −55 °C. 220+ frost days per year. Permafrost zones require thermosyphon or screw-pile foundations. Above-ground mining and government compounds dominate the commercial-perimeter market.",
+      "Best-fit materials for Northwest Territories",
+      "Chain-Link Fence",
+      "Security & Palisade Fence",
+      "Farm & Agricultural Fence",
+      "Temporary Fence",
+      "Wood Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Northwest Territories — permits & pricing band",
+      "Permit requirements",
+      "Yellowknife requires a fence permit for any installation over 1.0 m on a developed lot. Hay River and Fort Smith follow NWT Building Standards. Indigenous community land (Tlicho, Akaitcho) has separate planning authority. Typical fee: $100–$220 in Yellowknife.",
+      "Pricing band",
+      "NWT freight is the dominant cost driver. Yellowknife is 1,500 km from Edmonton via the Mackenzie Highway. Installed pricing runs 35–60% above southern Canada. Chain-link 6′: $36–$58/ft. Custom security perimeter (mining sites): $85–$160/ft including stamped engineering.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Northwest Territories quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Northwest Territories",
+      "Yellowknife is our primary dispatch point in NWT. Hay River, Fort Smith, and Inuvik served via Mackenzie Highway or winter-road freight (December–March). Air freight available for time-sensitive orders — expect 4–8 week lead time on bulk material."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "1 city we serve in Northwest Territories",
+      "YellowknifeNT",
+      "Frost depth 450 cm · pop. 20k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/nova-scotia",
+    "lang": "en",
+    "heading": "Fences in Nova Scotia",
+    "sourceRecord": "content/en/pages/by-province/nova-scotia.json",
+    "region": "nova-scotia",
+    "cities": [
+      "halifax",
+      "sydney-ns",
+      "truro"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Nova Scotia",
+      "Supply, rental, and installation across Nova Scotia. 3 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Nova Scotia",
+      "Frost-depth range: 1.2 m (Halifax, southern NS) – 1.5 m (Cape Breton)",
+      "Atlantic Canada's milder climate produces shallower frost than the prairies. Halifax, Truro, Yarmouth: 1.2 m. Cape Breton highlands: 1.5 m."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Nova Scotia",
+      "Nova Scotia follows the National Building Code for pool enclosure (1.2 m minimum). HRM (Halifax Regional Municipality) requires permit and pre-pour inspection.",
+      "Source: National Building Code; HRM By-law A-300"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Nova Scotia",
+      "Maritime — heavy fog, salt-spray from the Atlantic, 1,400+ mm rainfall/year. PVC-coated chain-link strongly recommended within 2 km of coastline. Hurricane-band wind loading on Atlantic-facing properties (gusts 120+ km/h in tropical systems).",
+      "Best-fit materials for Nova Scotia",
+      "Aluminum Fence",
+      "Chain-Link Fence",
+      "Vinyl Fence",
+      "Pool Fence (Glass + Aluminum)",
+      "Wood Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Nova Scotia — permits & pricing band",
+      "Permit requirements",
+      "HRM requires permit over 2.0 m. Cape Breton Regional Municipality similar. Many rural NS counties are permit-free for residential under 1.8 m.",
+      "Pricing band",
+      "Coastal corrosion premium: PVC-coated chain-link 6′ $38–58 LF; aluminum residential $55–80 LF; pool-glass $200–290 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Nova Scotia quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Nova Scotia",
+      "We deliver across Nova Scotia in 3–5 business days via interprovincial freight. Halifax-area projects often coordinate with regional Maritime partners for shorter lead times."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "3 cities we serve in Nova Scotia",
+      "HalifaxNS",
+      "Frost depth 120 cm · pop. 440k",
+      "View city page →",
+      "SydneyNS",
+      "Frost depth 120 cm · pop. 30k",
+      "View city page →",
+      "TruroNS",
+      "Frost depth 120 cm · pop. 13k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/nunavut",
+    "lang": "en",
+    "heading": "Fences in Nunavut",
+    "sourceRecord": "content/en/pages/by-province/nunavut.json",
+    "region": "nunavut",
+    "cities": [
+      "iqaluit"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Nunavut",
+      "Supply, rental, and installation across Nunavut. 1 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Nunavut",
+      "Frost-depth range: Continuous permafrost (Iqaluit and all of Nunavut)",
+      "All of Nunavut sits in continuous permafrost. Active layer (2.5–3.5 m deep, summer thaw) churns conventional concrete out of plumb by the second freeze cycle. Standard practice is thermosyphon piles (passive refrigeration) or helical screw-pile foundations anchored 6–9 m into stable permafrost. Engineering review is mandatory for any commercial perimeter."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Nunavut",
+      "Nunavut has no pool-fence regulation — outdoor residential pools do not exist. Indoor pools (Iqaluit Aquatic Centre, hotel facilities) follow National Building Code 9.10 fenced-barrier requirements adapted for arctic enclosure construction.",
+      "Source: Government of Nunavut Building Code + NBC 9.10"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Nunavut",
+      "Arctic — winters average −30 to −40 °C with extremes to −60 °C and 250+ frost days per year. Sealift-only freight (one summer barge season, July–September). Government, fly-in mining (Mary River, Meadowbank), and Inuit-owned business compounds drive the commercial perimeter market. Iqaluit dominates demand.",
+      "Best-fit materials for Nunavut",
+      "Chain-Link Fence",
+      "Security & Palisade Fence",
+      "Temporary Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Nunavut — permits & pricing band",
+      "Permit requirements",
+      "Iqaluit and most Nunavut hamlets require building permits for any structural installation including fences over 1.0 m. Permit process goes through the Government of Nunavut Department of Community and Government Services. Typical fee: $150–$300; complex permafrost installs require an engineer-stamped foundation design (additional $1,500–$3,500).",
+      "Pricing band",
+      "Nunavut is our highest-freight market. Sealift from Montreal to Iqaluit runs $0.85–$1.40 per kilogram on the annual barge. A typical 100-ft chain-link run carries 320 kg of material, so freight alone is $275–$450 before installation. Installed pricing runs 80–150% above southern Canada. Chain-link 6′: $48–$85/ft; security palisade with engineering: $145–$240/ft.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Nunavut quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Nunavut",
+      "Iqaluit is our primary dispatch point in Nunavut. We co-load with adjacent Baffin Island orders (Pangnirtung, Cape Dorset, Pond Inlet) when sealift schedules align. Air-freight surcharge for time-sensitive Iqaluit orders runs 4–6× the standard rate — every quote is freight-inclusive."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "1 city we serve in Nunavut",
+      "IqaluitNU",
+      "Frost depth 600 cm · pop. 7k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/ontario",
+    "lang": "en",
+    "heading": "Fences in Ontario",
+    "sourceRecord": "content/en/pages/by-province/ontario.json",
+    "region": "ontario",
+    "cities": [
+      "toronto",
+      "ottawa",
+      "mississauga",
+      "brampton",
+      "hamilton",
+      "london",
+      "kitchener",
+      "windsor",
+      "oshawa",
+      "sudbury",
+      "thunder-bay",
+      "cambridge-on",
+      "barrie"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Ontario",
+      "Supply, rental, and installation across Ontario. 13 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Ontario",
+      "Frost-depth range: 1.2 m (southern ON) – 1.5 m (northern ON)",
+      "Ontario Building Code requires foundations below frost penetration. Southern Ontario (Toronto, Hamilton, Niagara, Windsor) typically 1.2 m; central and northern (Sudbury, Thunder Bay) 1.5 m. Posts set on a 4″ gravel drainage base in 8″–12″ concrete footings."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Ontario",
+      "Ontario does not have a single province-wide pool-fence law — enforcement is municipal. Toronto, Mississauga, Ottawa, Hamilton, and most major cities require a barrier at minimum 1.5 m (4′11″) tall, with self-closing, self-latching gate hardware. Pool-fence permits are mandatory; inspection is required before water is added.",
+      "Source: Municipal bylaws (Toronto Ch. 447, Mississauga By-law 0214-2008)"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Ontario",
+      "Continental climate — freeze-thaw cycles drive frost-heave damage on shallow posts. Southern Ontario sees 100–120 frost days/year; northern sees 160+. Lake-effect ice loading along Lakes Erie and Ontario favours galvanized over uncoated steel.",
+      "Best-fit materials for Ontario",
+      "Chain-Link Fence",
+      "Wood Fence",
+      "Vinyl Fence",
+      "Wrought-Iron Fence",
+      "Pool Fence (Glass + Aluminum)",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Ontario — permits & pricing band",
+      "Permit requirements",
+      "Most Ontario municipalities require a permit for fences over 1.0 m on residential lots, and any pool enclosure. Typical municipal fee: $80–$250. Heritage districts (Toronto Annex, Old Ottawa South) have additional design review.",
+      "Pricing band",
+      "Residential 6′ wood privacy: $40–60 per linear foot installed. Commercial 8′ chain-link: $50–80 LF. Pool-glass enclosure: $180–280 LF. Permit and locate (call-before-dig) included in our quotes.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Ontario quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Ontario",
+      "We deliver across Ontario — GTA, Hamilton, KW, London, Windsor, and Ottawa typically within 48 hours of dispatch. Northern Ontario (Sudbury, Thunder Bay) runs 3–5 business days."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "13 cities we serve in Ontario",
+      "TorontoON",
+      "Frost depth 120 cm · pop. 2794k",
+      "View city page →",
+      "OttawaON",
+      "Frost depth 150 cm · pop. 1017k",
+      "View city page →",
+      "MississaugaON",
+      "Frost depth 120 cm · pop. 718k",
+      "View city page →",
+      "BramptonON",
+      "Frost depth 120 cm · pop. 656k",
+      "View city page →",
+      "HamiltonON",
+      "Frost depth 120 cm · pop. 569k",
+      "View city page →",
+      "LondonON",
+      "Frost depth 130 cm · pop. 422k",
+      "View city page →",
+      "KitchenerON",
+      "Frost depth 130 cm · pop. 257k",
+      "View city page →",
+      "WindsorON",
+      "Frost depth 100 cm · pop. 230k",
+      "View city page →",
+      "OshawaON",
+      "Frost depth 130 cm · pop. 175k",
+      "View city page →",
+      "SudburyON",
+      "Frost depth 180 cm · pop. 166k",
+      "View city page →",
+      "Thunder BayON",
+      "Frost depth 210 cm · pop. 109k",
+      "View city page →",
+      "CambridgeON",
+      "Frost depth 130 cm · pop. 138k",
+      "View city page →",
+      "BarrieON",
+      "Frost depth 140 cm · pop. 150k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/prince-edward-island",
+    "lang": "en",
+    "heading": "Fences in Prince Edward Island",
+    "sourceRecord": "content/en/pages/by-province/prince-edward-island.json",
+    "region": "prince-edward-island",
+    "cities": [
+      "charlottetown"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Prince Edward Island",
+      "Supply, rental, and installation across Prince Edward Island. 1 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Prince Edward Island",
+      "Frost-depth range: 1.2 m (province-wide)",
+      "PEI's small size and maritime climate produce uniform frost depth of 1.2 m across the province. All municipalities use the same standard."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Prince Edward Island",
+      "PEI follows the National Building Code (1.2 m enclosure). Charlottetown and Summerside both permit and inspect.",
+      "Source: National Building Code; Charlottetown Bylaw P-1"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Prince Edward Island",
+      "Maritime — strong winter winds off the Northumberland Strait and Gulf of St. Lawrence, heavy salt-spray on north and south shores. Sandy soil makes for easy augering but requires extra-deep footings on dunes and salt-marsh adjacents.",
+      "Best-fit materials for Prince Edward Island",
+      "Chain-Link Fence",
+      "Vinyl Fence",
+      "Aluminum Fence",
+      "Wood Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Prince Edward Island — permits & pricing band",
+      "Permit requirements",
+      "Charlottetown, Summerside, Stratford: permits over 1.83 m residential, all pool enclosures. Rural PEI typically permit-free under 2.0 m.",
+      "Pricing band",
+      "PVC-coated chain-link 6′: $35–55 LF; cedar residential 6′: $42–62 LF; aluminum: $58–80 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Prince Edward Island quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Prince Edward Island",
+      "We deliver across PEI in 3–5 business days via the Confederation Bridge. Charlottetown-area projects have the fastest turn-around."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "1 city we serve in Prince Edward Island",
+      "CharlottetownPE",
+      "Frost depth 120 cm · pop. 39k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/quebec",
+    "lang": "en",
+    "heading": "Fences in Quebec",
+    "sourceRecord": "content/en/pages/by-province/quebec.json",
+    "region": "quebec",
+    "cities": [
+      "montreal",
+      "quebec-city",
+      "laval",
+      "gatineau",
+      "longueuil",
+      "sherbrooke",
+      "trois-rivieres",
+      "saguenay"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Quebec",
+      "Supply, rental, and installation across Quebec. 8 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Quebec",
+      "Frost-depth range: 1.2 m (Montréal, southern QC) – 1.8 m (Saguenay, Abitibi)",
+      "Code de construction du Québec requires footings below frost penetration. Montréal, Laval, Longueuil typically 1.2 m. Québec City, Trois-Rivières 1.5 m. Saguenay and Abitibi 1.8 m+."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Quebec",
+      "Quebec has the strictest pool-fence law in Canada — the Règlement sur la sécurité des piscines résidentielles (updated 2025) requires every residential pool (above-ground over 60 cm, all in-ground) to be enclosed by a barrier of at least 1.2 m with no climbable surface within 1.0 m, self-closing/self-latching gate hardware, and locking gate top at 1.5 m. Existing pools had to comply by Sept 30, 2025.",
+      "Source: Règlement sur la sécurité des piscines résidentielles (RLRQ c. S-3.1.02, r. 1, 2025)"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Quebec",
+      "Cold continental — Montreal averages 150+ frost days/year, Québec City 175+. Heavy spring snow load (1.5–2.5 kPa). Salt-spray corrosion along the St. Lawrence favours PVC-coated chain-link over bare galvanized.",
+      "Best-fit materials for Quebec",
+      "Chain-Link Fence",
+      "Wood Fence",
+      "Vinyl Fence",
+      "Pool Fence (Glass + Aluminum)",
+      "Wrought-Iron Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Quebec — permits & pricing band",
+      "Permit requirements",
+      "Quebec municipalities require a permit for any fence over 1.0 m and for all pool enclosures. Montreal: $50–$150 per address. Quebec City: similar. Bilingual support included on all Quebec quotes.",
+      "Pricing band",
+      "Residential 6′ cedar privacy: $45–65 LF installed. Commercial 8′ chain-link: $55–85 LF. Pool-glass: $200–300 LF. Quebec installations include Info-Excavation locate.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Quebec quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Quebec",
+      "We deliver across Quebec — Greater Montreal, Quebec City, Trois-Rivières, Sherbrooke, and Gatineau typically within 48 hours. Saguenay, Abitibi, and Côte-Nord run 5–7 business days."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "8 cities we serve in Quebec",
+      "MontrealQC",
+      "Frost depth 150 cm · pop. 1763k",
+      "View city page →",
+      "Quebec CityQC",
+      "Frost depth 160 cm · pop. 549k",
+      "View city page →",
+      "LavalQC",
+      "Frost depth 150 cm · pop. 438k",
+      "View city page →",
+      "GatineauQC",
+      "Frost depth 150 cm · pop. 291k",
+      "View city page →",
+      "LongueuilQC",
+      "Frost depth 150 cm · pop. 254k",
+      "View city page →",
+      "SherbrookeQC",
+      "Frost depth 150 cm · pop. 173k",
+      "View city page →",
+      "Trois-RivièresQC",
+      "Frost depth 150 cm · pop. 139k",
+      "View city page →",
+      "SaguenayQC",
+      "Frost depth 180 cm · pop. 146k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/saskatchewan",
+    "lang": "en",
+    "heading": "Fences in Saskatchewan",
+    "sourceRecord": "content/en/pages/by-province/saskatchewan.json",
+    "region": "saskatchewan",
+    "cities": [
+      "saskatoon",
+      "regina",
+      "prince-albert"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Saskatchewan",
+      "Supply, rental, and installation across Saskatchewan. 3 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Saskatchewan",
+      "Frost-depth range: 1.8 m (Regina, southern SK) – 2.4 m (La Ronge, northern SK)",
+      "Saskatchewan tied with Manitoba for deepest residential frost in Canada. Regina, Saskatoon: 1.8 m. Northern (La Ronge, Meadow Lake): 2.4 m+."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Saskatchewan",
+      "Saskatchewan uses the National Building Code — minimum 1.2 m enclosure, self-closing gate. Regina and Saskatoon both permit and inspect pool fences.",
+      "Source: National Building Code; Regina Bylaw 2019-29"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Saskatchewan",
+      "Coldest prairie climate. Wind, snow load, frost penetration all extreme. Open horizon = full wind exposure on most rural sites. Galvanized chain-link with 9-gauge mesh is the workhorse.",
+      "Best-fit materials for Saskatchewan",
+      "Chain-Link Fence",
+      "Steel Fence",
+      "Wood Fence",
+      "Farm & Agricultural Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Saskatchewan — permits & pricing band",
+      "Permit requirements",
+      "Regina and Saskatoon require permits over 1.83 m. Rural farmland projects often exempt under agricultural zoning.",
+      "Pricing band",
+      "Residential 6′ chain-link $35–55 LF; agricultural perimeter (game-fence 8′) $18–32 LF; commercial 8′ chain-link $55–85 LF.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Saskatchewan quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Saskatchewan",
+      "We deliver across Saskatchewan in 2–4 business days. Saskatoon-area projects are coordinated on the fastest available route for shorter turnaround."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "3 cities we serve in Saskatchewan",
+      "SaskatoonSK",
+      "Frost depth 240 cm · pop. 266k",
+      "View city page →",
+      "ReginaSK",
+      "Frost depth 240 cm · pop. 226k",
+      "View city page →",
+      "Prince AlbertSK",
+      "Frost depth 270 cm · pop. 38k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/by-province/yukon",
+    "lang": "en",
+    "heading": "Fences in Yukon",
+    "sourceRecord": "content/en/pages/by-province/yukon.json",
+    "region": "yukon",
+    "cities": [
+      "whitehorse"
+    ],
+    "hero": [
+      "Province",
+      "Fences in Yukon",
+      "Supply, rental, and installation across Yukon. 1 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    ],
+    "engineering": [
+      "Engineering",
+      "Frost depth & post engineering in Yukon",
+      "Frost-depth range: 1.5 m (south) – 2.4 m (north)",
+      "Yukon Building Code requires foundations below the maximum recorded frost penetration. Whitehorse and southern Yukon typically 1.5 m; discontinuous permafrost zones in the north require 2.4 m or screw-pile foundations rated to −50 °C. Active-layer thaw in summer means winter-set posts can shift if foundations stop short of stable permafrost."
+    ],
+    "poolRules": [
+      "Pool-fence regulation",
+      "Pool-fence law in Yukon",
+      "Yukon has no province-wide pool-fence regulation — outdoor pools are rare because of the short summer season. Indoor and seasonal pools fall under municipal bylaws (Whitehorse) requiring fenced enclosure with self-latching gate. Hot-tub enclosures are more common and follow general 1.2 m residential-fence rules.",
+      "Source: Yukon Building Standards Act + City of Whitehorse Building Bylaw 2009-01"
+    ],
+    "climate": [
+      "Climate fit",
+      "Climate and material fit for Yukon",
+      "Sub-arctic continental — winters average −18 to −25 °C with extremes to −50 °C. 200+ frost days per year. Frost-heave is the dominant material stress; lateral loading from snow accumulation requires reinforced post spacing on exposed runs. Galvanized chain-link, pressure-treated wood, and screw-pile foundations dominate.",
+      "Best-fit materials for Yukon",
+      "Chain-Link Fence",
+      "Wood Fence",
+      "Farm & Agricultural Fence",
+      "Security & Palisade Fence",
+      "Temporary Fence",
+      "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+    ],
+    "permitsAndPricing": [
+      "Permits & pricing",
+      "Yukon — permits & pricing band",
+      "Permit requirements",
+      "Whitehorse requires a permit for fences over 1.2 m (front-yard) or 1.8 m (rear-yard). Typical municipal fee: $80–$180. Outside Whitehorse, fence permits follow the Yukon Building Standards Act — First Nations land has separate planning processes.",
+      "Pricing band",
+      "Installed pricing in Yukon runs 25–40% above southern Canada due to freight (Whitehorse is 1,600 km from Edmonton on the Alaska Highway). Chain-link 6′ installed: $32–$48/ft. Wood privacy 6′: $52–$95/ft. Most contractor work concentrates in Whitehorse.",
+      "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Yukon quote in 24 hours →"
+    ],
+    "coverage": [
+      "Coverage",
+      "How we serve Yukon",
+      "Whitehorse is our primary dispatch point in Yukon. Outside Whitehorse, freight-inclusive quotes available via Alaska Highway shipping to Watson Lake, Dawson City, and First Nations communities. Lead times are typically 3–6 weeks for bulk orders."
+    ],
+    "citiesServed": [
+      "Cities served",
+      "1 city we serve in Yukon",
+      "WhitehorseYT",
+      "Frost depth 300 cm · pop. 28k",
+      "View city page →",
+      "→ See all cities we serve across Canada"
+    ]
+  }
+]

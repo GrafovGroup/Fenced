@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/blogue",
+      "link_2": "Blogue",
+      "label_2": "·",
+      "label_3": "Exigences permis clôture villes canadiennes : par ville"
+    },
+    "city-hero": {
+      "alt_1": "Exigences permis clôture villes canadiennes : par ville — Fenced.ca fournisseur canadien de clôtures",
+      "srcSet_1": "/responsive/products/wrought-iron-640-q75.webp 640w, /responsive/products/wrought-iron-750-q75.webp 750w, /responsive/products/wrought-iron-828-q75.webp 828w, /responsive/products/wrought-iron-1080-q75.webp 1080w, /responsive/products/wrought-iron-1200-q75.webp 1200w, /responsive/products/wrought-iron-1920-q75.webp 1920w, /responsive/products/wrought-iron-2048-q75.webp 2048w, /responsive/products/wrought-iron-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/wrought-iron-3840-q75.webp",
+      "label_1": "regulation-guide",
+      "h1_1": "Exigences permis clôture villes canadiennes : par ville",
+      "paragraph_1": "Exigences de permis de clôture par ville canadienne — Toronto, Montréal, Vancouver, Calgary, Ottawa, Edmonton, plus 18 autres. Les clôtures de cour avant sont typiquement plafonnées à 1,0-1,2 m, la cour arrière à 1,8-2,4 m. Les districts patrimoniaux de Toronto, du Plateau et de Strathcona ont une révision additionnelle. Voir aussi : [parcourir les pages villes](/fr/villes), [demander un devis](/fr/soumission), [autres guides](/fr/conseils)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Exigences permis clôture villes canadiennes : par ville",
+        "description": "Exigences de permis de clôture par ville canadienne — Toronto, Montréal, Vancouver, Calgary, Ottawa, Edmonton, plus 18 autres. Les clôtures de cour avant sont typiquement plafonnées à 1,0-1,2 m, la cour arrière à 1,8-2,4 m. Les districts patrimoniaux de Toronto, du Plateau et de Strathcona ont une r",
+        "url": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+        "datePublished": "2026-04-20",
+        "dateModified": "2026-04-20",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/wrought-iron.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blogue",
+            "item": "https://fenced.ca/fr/blogue",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Exigences permis clôture villes canadiennes : par ville",
+            "item": "https://fenced.ca/fr/blogue/exigences-permis-cloture-villes-canadiennes",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Faut-il un permis pour construire une clôture au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ça dépend de la ville et de la hauteur. La plupart des municipalités exemptent les clôtures résidentielles sous 1,2 m en cour avant et 1,8–2,0 m en cours latérales/arrière. Les permis sont typiquement requis pour : clôtures de piscine (exigence provinciale), clôture commerciale, dépassement de hauteur, clôtures de lot d'angle (règles de visibilité), et propriétés en district patrimonial.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le coût typique d'un permis de clôture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La plupart des villes canadiennes facturent 50–200 $ pour un permis résidentiel, 200–600 $ pour commercial. Toronto : 100 $ résidentiel, 200 $+ commercial. Vancouver : 79 $ résidentiel. Montréal : 50–110 $ selon l'arrondissement. Calgary : 115 $ minimum. Vérifiez toujours le département municipal des permis pour les taux actuels.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Que se passe-t-il si je construis sans permis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La plupart des villes émettent des ordres d'arrêt de travaux, peuvent exiger la démolition/reconstruction au code, et imposent des pénalités (1,5–3× le coût original du permis). Pour les infractions de clôture piscine, des amendes quotidiennes et la responsabilité de divulgation au vendeur s'appliquent. Le permis réactif (demande après construction) coûte plus et offre moins de flexibilité que le permis en amont.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

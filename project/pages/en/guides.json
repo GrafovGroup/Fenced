@@ -1,0 +1,144 @@
+{
+  "blocks": {
+    "breadcrumb-2": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "label_2": "Guides"
+    },
+    "hero": {
+      "label_1": "Knowledge base",
+      "h1_1": "Fence buying guides",
+      "paragraph_1": "Per-foot pricing, code compliance, install how-to, and category-specific guides — written for Canadian climates, frost lines, and provincial regulations."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Fence buying guides",
+        "url": "https://fenced.ca/guides",
+        "description": "Per-foot pricing, code, post repair, and material guides for fence buyers across Canada — frost-line aware, updated for 2026.",
+        "inLanguage": "en-CA",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": 12,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Chain-Link Fence Cost in Canada — Per-Foot Pricing",
+              "url": "https://fenced.ca/guides/chain-link-fence-cost",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Pool Fence Regulations Canada — Provincial Rules",
+              "url": "https://fenced.ca/guides/pool-fence-regulations-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Privacy slats for chain-link fence — retrofit guide",
+              "url": "https://fenced.ca/guides/privacy-slats-for-chain-link",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Fence Post Repair Canada — Leaning, Rotted, Heaved",
+              "url": "https://fenced.ca/guides/fence-post-repair",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Aluminum Deck Railing Canada — Powder-Coated",
+              "url": "https://fenced.ca/guides/aluminum-deck-railing",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "Automatic driveway gates Canada — swing, slide, cantilever",
+              "url": "https://fenced.ca/guides/automatic-driveway-gates",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "Above-ground pool fence Canada — deck or ground mount",
+              "url": "https://fenced.ca/guides/above-ground-pool-fence",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "Frost Fence in Canada — What It Is and Where to Buy",
+              "url": "https://fenced.ca/guides/frost-fence-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "Temporary fence rental Canada — site, event, crowd-control",
+              "url": "https://fenced.ca/guides/temporary-fence-rental-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "Fence cost estimator Canada 2026 — by material and length",
+              "url": "https://fenced.ca/guides/fence-cost-estimator-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "Fence Panels Canada — Wood, Vinyl, Metal & Composite",
+              "url": "https://fenced.ca/guides/fence-panels",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "Fence Boards Canada — Cedar, Pressure-Treated, Composite",
+              "url": "https://fenced.ca/guides/fence-boards",
+              "@context": "https://schema.org"
+            }
+          ],
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Guides",
+            "item": "https://fenced.ca/guides",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

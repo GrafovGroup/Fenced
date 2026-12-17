@@ -1,0 +1,1999 @@
+{
+  "url": "https://fenced.ca/fr/secteurs/agricultural",
+  "path": "/fr/secteurs/agricultural",
+  "lang": "fr",
+  "template": "industry",
+  "original": "site/fr/secteurs/agricultural/index.html",
+  "originalSHA256": "69327f40ba949ad168db22edc60ff44e3e006fecc051b48cfd22d3d836e37ed9",
+  "seo": {
+    "title": "Clôtures pour Agricole au Canada | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Bovin, équin, mouton, chèvre, chevreuil, exclusion de prédateurs. Rouleaux de treillis tissé en gros, piquets en T, énergisants électriques. Prix à la palette."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôtures pour Agricole au Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Bovin, équin, mouton, chèvre, chevreuil, exclusion de prédateurs. Rouleaux de treillis tissé en gros, piquets en T, énergisants électriques. Prix à la palette."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/secteurs/agricole"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôtures pour Agricole au Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Bovin, équin, mouton, chèvre, chevreuil, exclusion de prédateurs. Rouleaux de treillis tissé en gros, piquets en T, énergisants électriques. Prix à la palette."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/secteurs/agricole",
+      "https://fenced.ca/fr/secteurs/agricole"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/secteurs/agricole",
+      "en-CA": "https://fenced.ca/industries/agricultural",
+      "x-default": "https://fenced.ca/industries/agricultural"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=3840&q=75 3840w",
+        "imagesizes": "100vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/secteurs/agricole"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/secteurs/agricole"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/secteurs/agricole"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/industries/agricultural"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/industries/agricultural"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/secteurs/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Agricole",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Clôtures pour agricole",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Matériaux principaux",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture agricole",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture électrique",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en perches fendues",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture à maille de chaîne",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Clôtures connexes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture électrique",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture à maille de chaîne",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en bois",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en vinyle",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux les mieux adaptés",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Villes desservies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Combien coûte une clôture au Canada en 2026?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Au Canada en 2026, le prix d'une clôture varie d'environ 15 $ le pied linéaire pour une maille de chaîne de base à plus de 120 $ le pied linéaire pour de l'aluminium ou du fer forgé haut de gamme avec portails sur mesure. Les matériaux milieu de gamme — bois traité, vinyle, aluminium standard — se situent entre 30 $ et 70 $ le pied linéaire installé. Les principaux facteurs après le matériau : profondeur des poteaux (la ligne de gel varie de 4 pi à 8 pi selon la région), nombre de portails, terrain (pente, roc, racines) et taux de main-d'œuvre — RGT, Vancouver et Calgary sont plus chers que les centres plus petits.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": "https://fenced.ca/og-image.jpg",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Toronto",
+            "addressRegion": "ON",
+            "postalCode": "M5V",
+            "addressCountry": "CA",
+            "@context": "https://schema.org"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-833-362-3555",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          },
+          "sameAs": []
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Fence supply, rental, and installation",
+          "name": "Fenced.ca — Canada-wide fence supplier",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "@context": "https://schema.org"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Fence categories",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "position": 1,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Chain-link fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 2,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wood fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 3,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vinyl fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 4,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Aluminum fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 5,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wrought-iron fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 6,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Steel fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 7,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Privacy fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 8,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Picket fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 9,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Split-rail fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 10,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Pool fence (glass + aluminum)",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 11,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Temporary fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 12,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Security fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 13,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Farm fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 14,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Dog fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 15,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Electric fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 16,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Garden fence and trellis",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 17,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Gabion baskets",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 18,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Snow fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 19,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Silt fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 20,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Driveway gates",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              }
+            ],
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Secteurs",
+              "item": "https://fenced.ca/fr/secteurs",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Agricole",
+              "item": "https://fenced.ca/fr/secteurs/agricole",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Secteurs·"
+        ],
+        [
+          "span",
+          "Agricole"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero tint-farm has-image",
+      "blocks": [
+        [
+          "span",
+          "Secteurs"
+        ],
+        [
+          "h1",
+          "Agricole"
+        ],
+        [
+          "p",
+          "Bovin, équin, mouton, chèvre, chevreuil, exclusion de prédateurs. Rouleaux de treillis tissé en gros, piquets en T, énergisants électriques. Prix à la palette."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Secteurs"
+        ],
+        [
+          "h2",
+          "Clôtures pour agricole"
+        ],
+        [
+          "p",
+          "Points clés"
+        ],
+        [
+          "li",
+          "Bovin, équin, mouton, chèvre, chevreuil, exclusion de prédateurs — dimensionné pour chaque troupeau et espèce."
+        ],
+        [
+          "li",
+          "Prix à la palette pour treillis tissé, barbelé, piquets en T, haute tension, énergisants électriques — rabais de volume 8–22 %."
+        ],
+        [
+          "li",
+          "Galvanisé Classe 3 est le standard agricole (vs Classe 1 résidentiel / Classe 2C commercial)."
+        ],
+        [
+          "li",
+          "Camionnage complet et LTL directement au ranch ou ligne de section; livraison rurale normale."
+        ],
+        [
+          "p",
+          "Le marché agricole est le marché à la palette. Ranchs et vergers achètent la clôture à la palette. Substrats : treillis tissé (bovin, mouton, chèvre, chevreuil, exclusion de prédateurs); barbelé 2-points et 4-points; panneaux à bovins (16′); fil lisse haute tension; perches à chevaux en vinyle; piquets en T. Tous les produits de fil spécifiés en zinc Classe 3 (0,80 oz/pi²)."
+        ],
+        [
+          "p",
+          "Applications clôture pour élevage :"
+        ],
+        [
+          "p",
+          "Bovins (boucherie et laitiers) : fil barbelé 3 brins pour limite, 5 brins haute tension électrique pour pâturage tournant, clôture en planches 4 lisses pour zones de manutention. Hauteur standard 1,2–1,4 m."
+        ],
+        [
+          "p",
+          "Chevaux : clôture en planches 4 lisses (1,4 m) est le standard de sécurité — pas de fil qui peut empêtrer. Haute tension lisse électrique acceptable pour paddocks tournants. Évitez le fil barbelé à tout prix."
+        ],
+        [
+          "p",
+          "Moutons et chèvres : page wire 1,2 m avec mesh gradué (plus petit en bas pour agneaux/chevreaux). Résistant aux prédateurs — anti-coyote exige mesh enterré + embout électrique."
+        ],
+        [
+          "p",
+          "Porcs : fil tissé ou multifil électrique. Les porcs creusent et exigent base enterrée ou tranchée bétonnée à la ligne de clôture."
+        ],
+        [
+          "p",
+          "Cultures (vergers, vignobles, marchés maraîchers) : mesh exclusion cerfs 2,4 m prévient dommage de broutage. Filet pour oiseaux sur rangs de petits fruits. Anti-lapins 600 mm mesh enterré aux parcelles de légumes."
+        ],
+        [
+          "p",
+          "Réseaux régionaux : Ranches des Prairies commandent en runs 5 000–50 000 pi livrés au siège du ranch. Fermes laitières québécoises utilisent patrons page wire de style européen."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Matériaux principaux"
+        ],
+        [
+          "h3",
+          "Clôture agricole"
+        ],
+        [
+          "p",
+          "Treillis tissé (page wire), barbelé, panneaux à bovins, clôture mouton et chèvre, perches à chevaux en vinyle, fil lisse haute tension, piquets en T. Rouleaux et palettes en gros."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture électrique"
+        ],
+        [
+          "p",
+          "Énergisants solaires et CA, polyfil, polycorde, polyruban, fil d'acier. Kits permanents et portables. Bétail et faune. Joules pour chaque taille de troupeau."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en perches fendues"
+        ],
+        [
+          "p",
+          "Perches fendues en cèdre et acacia. 2 ou 3 perches. Limites de propriété rurale, esthétique de ferme, grands terrains. Treillis métallique en option pour le bétail."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "p",
+          "Maille de chaîne galvanisée et plastifiée en 3', 4', 5', 6', 8', 10', 12'. Calibres 9 à 11,5. Classe 1 / Classe 2C / couleurs vinyle noir, vert, brun."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Clôtures connexes"
+        ],
+        [
+          "h3",
+          "Clôture électrique"
+        ],
+        [
+          "p",
+          "Énergisants solaires et CA, polyfil, polycorde, polyruban, fil d'acier. Kits permanents et portables. Bétail et faune. Joules pour chaque taille de troupeau."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "p",
+          "Maille de chaîne galvanisée et plastifiée en 3', 4', 5', 6', 8', 10', 12'. Calibres 9 à 11,5. Classe 1 / Classe 2C / couleurs vinyle noir, vert, brun."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en bois"
+        ],
+        [
+          "p",
+          "Pin traité sous pression, cèdre rouge de l'Ouest et épinette. Planche sur planche, oreille de chien, treillis, horizontal moderne, ombragé. Pré-teint ou brut."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en vinyle"
+        ],
+        [
+          "p",
+          "Clôture PVC en blanc, amande, kaki, gris. Intimité, semi-intimité, piquet, ranch. Stable aux UV, peu d'entretien, garanties jusqu'à 25 ans."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Fenced.ca livre-t-il des clôtures partout au Canada?+"
+        ],
+        [
+          "div",
+          "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+        ],
+        [
+          "summary",
+          "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?+"
+        ],
+        [
+          "div",
+          "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs."
+        ],
+        [
+          "summary",
+          "Combien coûte une clôture au Canada en 2026?+"
+        ],
+        [
+          "div",
+          "Au Canada en 2026, le prix d'une clôture varie d'environ 15 $ le pied linéaire pour une maille de chaîne de base à plus de 120 $ le pied linéaire pour de l'aluminium ou du fer forgé haut de gamme avec portails sur mesure. Les matériaux milieu de gamme — bois traité, vinyle, aluminium standard — se situent entre 30 $ et 70 $ le pied linéaire installé. Les principaux facteurs après le matériau : profondeur des poteaux (la ligne de gel varie de 4 pi à 8 pi selon la région), nombre de portails, terrain (pente, roc, racines) et taux de main-d'œuvre — RGT, Vancouver et Calgary sont plus chers que les centres plus petits."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Matériaux les mieux adaptés"
+        ],
+        [
+          "li",
+          "Clôture agricole"
+        ],
+        [
+          "li",
+          "Clôture électrique"
+        ],
+        [
+          "li",
+          "Clôture en perches fendues"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "h3",
+          "Villes desservies"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "h3",
+          "Guides"
+        ],
+        [
+          "li",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "li",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "li",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "li",
+          "Réparation de poteaux de clôture au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricole",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricole",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/agricole",
+      "text": "Clôture agricole Treillis tissé (page wire), barbelé, panneaux à bovins, clôture mouton et chèvre, perches à chevaux en vinyle, fil lisse haute tension, piquets en T. Rouleaux et palettes en gros. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/electrique",
+      "text": "Clôture électrique Énergisants solaires et CA, polyfil, polycorde, polyruban, fil d'acier. Kits permanents et portables. Bétail et faune. Joules pour chaque taille de troupeau. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/perches-fendues",
+      "text": "Clôture en perches fendues Perches fendues en cèdre et acacia. 2 ou 3 perches. Limites de propriété rurale, esthétique de ferme, grands terrains. Treillis métallique en option pour le bétail. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne Maille de chaîne galvanisée et plastifiée en 3', 4', 5', 6', 8', 10', 12'. Calibres 9 à 11,5. Classe 1 / Classe 2C / couleurs vinyle noir, vert, brun. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/electrique",
+      "text": "Clôture électrique Énergisants solaires et CA, polyfil, polycorde, polyruban, fil d'acier. Kits permanents et portables. Bétail et faune. Joules pour chaque taille de troupeau. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne Maille de chaîne galvanisée et plastifiée en 3', 4', 5', 6', 8', 10', 12'. Calibres 9 à 11,5. Classe 1 / Classe 2C / couleurs vinyle noir, vert, brun. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois Pin traité sous pression, cèdre rouge de l'Ouest et épinette. Planche sur planche, oreille de chien, treillis, horizontal moderne, ombragé. Pré-teint ou brut. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle Clôture PVC en blanc, amande, kaki, gris. Intimité, semi-intimité, piquet, ranch. Stable aux UV, peu d'entretien, garanties jusqu'à 25 ans. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/agricole",
+      "text": "Clôture agricole"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/electrique",
+      "text": "Clôture électrique"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/perches-fendues",
+      "text": "Clôture en perches fendues"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "Prix d'une clôture en maille de chaîne au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "Réglementations sur les clôtures de piscine au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reparation-poteau-cloture",
+      "text": "Réparation de poteaux de clôture au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Clôture agricole sur ferme canadienne — page wire, barbelé et fil électrique haute tension pour bovins, chevaux, moutons et exclusion des cultures par Fenced.ca",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;z-index:0",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fagricultural.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Clôture agricole sur ferme canadienne — page wire, barbelé et fil électrique haute tension pour bovins, chevaux, moutons et exclusion des cultures par Fenced.ca"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+      "expanded": false
+    },
+    {
+      "question": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+      "answer": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+      "expanded": false
+    },
+    {
+      "question": "Combien coûte une clôture au Canada en 2026?",
+      "answer": "Au Canada en 2026, le prix d'une clôture varie d'environ 15 $ le pied linéaire pour une maille de chaîne de base à plus de 120 $ le pied linéaire pour de l'aluminium ou du fer forgé haut de gamme avec portails sur mesure. Les matériaux milieu de gamme — bois traité, vinyle, aluminium standard — se situent entre 30 $ et 70 $ le pied linéaire installé. Les principaux facteurs après le matériau : profondeur des poteaux (la ligne de gel varie de 4 pi à 8 pi selon la région), nombre de portails, terrain (pente, roc, racines) et taux de main-d'œuvre — RGT, Vancouver et Calgary sont plus chers que les centres plus petits.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+    },
+    {
+      "question": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+      "answer": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs."
+    },
+    {
+      "question": "Combien coûte une clôture au Canada en 2026?",
+      "answer": "Au Canada en 2026, le prix d'une clôture varie d'environ 15 $ le pied linéaire pour une maille de chaîne de base à plus de 120 $ le pied linéaire pour de l'aluminium ou du fer forgé haut de gamme avec portails sur mesure. Les matériaux milieu de gamme — bois traité, vinyle, aluminium standard — se situent entre 30 $ et 70 $ le pied linéaire installé. Les principaux facteurs après le matériau : profondeur des poteaux (la ligne de gel varie de 4 pi à 8 pi selon la région), nombre de portails, terrain (pente, roc, racines) et taux de main-d'œuvre — RGT, Vancouver et Calgary sont plus chers que les centres plus petits."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

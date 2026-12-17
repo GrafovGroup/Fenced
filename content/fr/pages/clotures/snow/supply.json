@@ -1,0 +1,1979 @@
+{
+  "url": "https://fenced.ca/fr/clotures/snow/supply",
+  "path": "/fr/clotures/snow/supply",
+  "lang": "fr",
+  "template": "service",
+  "original": "site/fr/clotures/snow/supply/index.html",
+  "originalSHA256": "813ce46794d794074c8fedde081c701866cad8d5a9f36834f5d1881ecdd68f51",
+  "seo": {
+    "title": "Clôture à neige supply au Canada | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Supply pour Clôture à neige partout au Canada. Rouleaux de clôture à neige en treillis plastique et lattes de bois. Soumission en 24 h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôture à neige supply au Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Supply pour Clôture à neige partout au Canada. Rouleaux de clôture à neige en treillis plastique et lattes de bois. Soumission en 24 h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/clotures/neige/supply"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôture à neige supply au Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Supply pour Clôture à neige partout au Canada. Rouleaux de clôture à neige en treillis plastique et lattes de bois. Soumission en 24 h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/clotures/neige/supply"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/clotures/neige/supply",
+      "en-CA": "https://fenced.ca/fences/snow/supply",
+      "x-default": "https://fenced.ca/fences/snow/supply"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/clotures/neige/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/neige/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/snow/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/snow/supply"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/clotures/%5Bslug%5D/%5Bservice%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Clôture à neige — Vente partout au Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce que la vente de clôture à neige signifie chez Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce qui est inclus dans la vente de clôture à neige",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Clôture à neige — ce que nous tenons",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Applications courantes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Comment fonctionne la vente",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Décrivez le parcours",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Soumission en 24 h",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Commande et acompte",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Expédition à votre site",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Décharger et installer",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Clôture à neige — prix et délais de vente",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fourchette de prix",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Délais par région",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions courantes — vente de clôture à neige",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Prochaines étapes et pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guide parent",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prêt à commencer ?",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Clôtures",
+              "item": "https://fenced.cahttps://fenced.ca/fr/clotures",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Clôture à neige",
+              "item": "https://fenced.cahttps://fenced.ca/fr/clotures/neige",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Vente",
+              "item": "https://fenced.cahttps://fenced.ca/fr/clotures/neige/supply",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Clôture à neige — Vente",
+          "description": "Rouleaux de clôture à neige en treillis plastique et lattes de bois. Hauteur standard 1,2 m. Contrôle des bancs de neige sur routes, entrées et propriétés rurales. Installation saisonnière réutilisable.",
+          "serviceType": "Fence vente",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Ontario",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Quebec",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "British Columbia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Alberta",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Manitoba",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Saskatchewan",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Nova Scotia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "New Brunswick",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Newfoundland and Labrador",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Prince Edward Island",
+              "@context": "https://schema.org"
+            }
+          ],
+          "audience": {
+            "@type": "Audience",
+            "audienceType": "Particuliers, entrepreneurs, commercial, municipal",
+            "@context": "https://schema.org"
+          },
+          "category": "seasonal",
+          "url": "https://fenced.ca/fr/clotures/neige/supply",
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Clôtures·"
+        ],
+        [
+          "span",
+          "Clôture à neige·"
+        ],
+        [
+          "span",
+          "Vente"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Clôture à neige · Vente"
+        ],
+        [
+          "h1",
+          "Clôture à neige — Vente partout au Canada"
+        ],
+        [
+          "p",
+          "Clôture à neige certifié sur essai d'usine, vente avec livraison partout au Canada. Soumission en 24 heures."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--intent",
+      "blocks": [
+        [
+          "span",
+          "Ce que ça signifie"
+        ],
+        [
+          "h2",
+          "Ce que la vente de clôture à neige signifie chez Fenced.ca"
+        ],
+        [
+          "p",
+          "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture à neige certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Portée"
+        ],
+        [
+          "h2",
+          "Ce qui est inclus dans la vente de clôture à neige"
+        ],
+        [
+          "p",
+          "Une portée claire évite les surprises. Voici ce que chaque soumission de vente de clôture à neige couvre et ne couvre pas."
+        ],
+        [
+          "th",
+          "Élément"
+        ],
+        [
+          "th",
+          "Inclus"
+        ],
+        [
+          "th",
+          "Notes"
+        ],
+        [
+          "td",
+          "Maille / panneaux / piquets"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Certifiés sur essai d'usine"
+        ],
+        [
+          "td",
+          "Poteaux, rails, capuchons, quincaillerie"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Regroupés au pied linéaire"
+        ],
+        [
+          "td",
+          "Fil de tension et accessoires"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Livraison au site"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Expédition partout au Canada"
+        ],
+        [
+          "td",
+          "Déchargement à la livraison"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Chariot élévateur ou palettes"
+        ],
+        [
+          "td",
+          "Main-d'œuvre d'installation"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Voir /installation"
+        ],
+        [
+          "td",
+          "Béton pour semelles"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Fourniture locale"
+        ],
+        [
+          "td",
+          "Demande de permis"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Votre responsabilité"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--specs",
+      "blocks": [
+        [
+          "span",
+          "Spécifications"
+        ],
+        [
+          "h2",
+          "Clôture à neige — ce que nous tenons"
+        ],
+        [
+          "p",
+          "Points clés"
+        ],
+        [
+          "li",
+          "Rouleaux de clôture à neige en treillis plastique et lattes de bois — contrôle des bancs de neige sur routes, entrées, propriétés rurales."
+        ],
+        [
+          "li",
+          "Hauteur standard 1,2 m, rouleaux 50′, installation saisonnière réutilisable (piquets T en printemps, ranger rouleaux en été, redéployer automne)."
+        ],
+        [
+          "li",
+          "Conçu pour recul de 40–60′ de la zone protégée — la clôture attrape la neige du côté au vent."
+        ],
+        [
+          "li",
+          "Prix à la palette pour contrats d'entretien routier et municipal."
+        ],
+        [
+          "p",
+          "La clôture à neige est l'infrastructure saisonnière. Le principe est la physique du vent : une clôture à 50 % de porosité force le vent à ralentir et déposer sa charge de neige du côté au vent. Deux substrats : treillis plastique (orange ou vert en polyéthylène haute densité, 4′ × 50′), lattes de bois (lattes de cèdre câblées en rouleaux 50′)."
+        ],
+        [
+          "p",
+          "Déploiement : piquets en T enfoncés 18″ dans le sol à 8′ d'entraxe en automne. Recul de 40–60′ de la route ou entrée protégée."
+        ],
+        [
+          "p",
+          "Types de clôture à neige : Mesh plastique orange vif (léger, réutilisable, rouleau 1,2 m), lattes de bois (traditionnel, sections portables 1,5 m), mesh fil permanent (bords de propriété rurale)."
+        ],
+        [
+          "p",
+          "Placement : Les clôtures à neige piègent la neige qui dérive en amont des routes, maisons et entrées. Placement standard : 20× la hauteur de clôture en amont de la zone protégée."
+        ],
+        [
+          "p",
+          "Prix et délais : Prix de clôture à neige : mesh plastique orange vif 1,2 m × rouleau 30 m à 80–150 $, section portable lattes de bois 1,5 m × 8 pi à 60–110 $ chacune, mesh fil permanent installé à 15–25 $/pi. En stock octobre–novembre; commandes municipales en bulk expédient en 1–2 semaines depuis centre de dispatch régionaux."
+        ],
+        [
+          "p",
+          "Routes provinciales canadiennes : Nos clôtures à neige permanentes sont spécifiées par les ministères provinciaux des transports — MTO Ontario, MTQ Québec, MIT Saskatchewan, Alberta Transportation — pour les autoroutes traversant les zones de dérive de neige élevée. Hauteur structurelle standard 3,6 m, porosité 50 % pour piège optimal. Installation avant gel du sol (octobre à mi-novembre) pour ancrage de poteaux dans le sol non gelé."
+        ],
+        [
+          "p",
+          "Pour commander : Visitez fenced.ca/soumission pour obtenir une soumission gratuite en 24 heures avec ventilation détaillée des matériaux, main-d'œuvre, livraison et options de garantie. Notre équipe bilingue répond aux courriels et appels téléphoniques du lundi au vendredi, 7 h à 19 h heure de l'Est. Pour les projets commerciaux et institutionnels au-dessus de 50 000 $, un chargé de compte dédié vous accompagne du devis à l'inspection finale, avec soutien technique en français au Québec et au Nouveau-Brunswick."
+        ],
+        [
+          "p",
+          "Nous expédions partout au Canada — des grandes métropoles comme Toronto, Montréal, Vancouver, Calgary et Edmonton, jusqu'aux régions plus éloignées comme Yellowknife, Whitehorse, Iqaluit et Thompson. Tous les prix indiqués sont des fourchettes typiques 2026 en dollars canadiens avant taxes et permis municipaux. Les promotions saisonnières (printemps, automne) peuvent réduire les prix de 5 à 15 % sur certaines catégories."
+        ],
+        [
+          "h3",
+          "Applications courantes"
+        ],
+        [
+          "li",
+          "highway snow drift"
+        ],
+        [
+          "li",
+          "driveway snow control"
+        ],
+        [
+          "li",
+          "rural property"
+        ],
+        [
+          "p",
+          "→ Voir le guide complet Clôture à neige (spécifications, calibres, finis, description complète)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--process",
+      "blocks": [
+        [
+          "span",
+          "Processus"
+        ],
+        [
+          "h2",
+          "Comment fonctionne la vente"
+        ],
+        [
+          "li",
+          "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone."
+        ],
+        [
+          "li",
+          "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai."
+        ],
+        [
+          "li",
+          "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production."
+        ],
+        [
+          "li",
+          "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada."
+        ],
+        [
+          "li",
+          "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Prix et délais"
+        ],
+        [
+          "h2",
+          "Clôture à neige — prix et délais de vente"
+        ],
+        [
+          "h3",
+          "Fourchette de prix"
+        ],
+        [
+          "p",
+          "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis."
+        ],
+        [
+          "p",
+          "Le prix final est spécifique au projet — terrain, nombre de portails, qualité de quincaillerie et couleur de matériau influencent. Soumission détaillée en 24 heures →"
+        ],
+        [
+          "h3",
+          "Délais par région"
+        ],
+        [
+          "th",
+          "Région"
+        ],
+        [
+          "th",
+          "Délai"
+        ],
+        [
+          "td",
+          "Toronto / RGT"
+        ],
+        [
+          "td",
+          "Jour ouvrable suivant (en stock)"
+        ],
+        [
+          "td",
+          "Montréal / Québec"
+        ],
+        [
+          "td",
+          "Jour ouvrable suivant"
+        ],
+        [
+          "td",
+          "Calgary / Edmonton"
+        ],
+        [
+          "td",
+          "1–2 jours ouvrables"
+        ],
+        [
+          "td",
+          "Vancouver / Lower Mainland"
+        ],
+        [
+          "td",
+          "Jour ouvrable suivant"
+        ],
+        [
+          "td",
+          "Canada atlantique"
+        ],
+        [
+          "td",
+          "3–5 jours ouvrables"
+        ],
+        [
+          "td",
+          "Prairies (rural)"
+        ],
+        [
+          "td",
+          "3–5 jours ouvrables"
+        ],
+        [
+          "td",
+          "SKUs sur mesure"
+        ],
+        [
+          "td",
+          "5–10 jours ouvrables"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--faq",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Questions courantes — vente de clôture à neige"
+        ],
+        [
+          "summary",
+          "Dois-je payer la livraison pour la vente de clôture à neige ?"
+        ],
+        [
+          "div",
+          "La livraison standard est incluse pour les commandes de plus de 2 000 $ dans les grandes villes (Grand Toronto, Grand Montréal, Calgary, Edmonton, Grand Vancouver). En dehors des grandes villes, le transport est ajouté à la commande selon la distance et la route. Le déchargement est votre responsabilité — chariot élévateur recommandé pour palettes complètes."
+        ],
+        [
+          "summary",
+          "Puis-je commander des paquets partiels ou dois-je acheter des rouleaux complets ?"
+        ],
+        [
+          "div",
+          "Nous vendons au pied linéaire et regroupons la quincaillerie en conséquence. Vous ne payez pas l'excédent. Pour clôture à neige, nous arrondissons à la longueur standard (typiquement rouleaux de 50′ ou 100′) et créditons les accessoires retournables non utilisés."
+        ],
+        [
+          "summary",
+          "Quelle est la différence entre prix de vente et prix installé ?"
+        ],
+        [
+          "div",
+          "La vente est matériaux seulement — livrés à votre site, vous (ou votre équipe) installez. Le prix installé inclut relevé, forage des poteaux, semelles béton, installation, quincaillerie au couple, nettoyage et garantie 5 ans. Installé ajoute typiquement 25–40 $/pi linéaire en résidentiel."
+        ],
+        [
+          "summary",
+          "Vendez-vous partout au Canada ?"
+        ],
+        [
+          "div",
+          "Vente d'un océan à l'autre, Halifax à Victoria, incluant Yukon et Territoires du Nord-Ouest. Le délai augmente avec la distance — 1–2 jours dans les grandes villes, 3–5 jours pour Maritimes et Prairies rurales, 7–14 jours pour le grand Nord."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Pages reliées"
+        ],
+        [
+          "h2",
+          "Prochaines étapes et pages reliées"
+        ],
+        [
+          "h3",
+          "Guide parent"
+        ],
+        [
+          "li",
+          "Clôture à neige — guide complet"
+        ],
+        [
+          "h3",
+          "Prêt à commencer ?"
+        ],
+        [
+          "p",
+          "Envoyez-nous les détails — code postal, pieds linéaires, hauteur. Nous répondons avec une soumission détaillée en 24 heures."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/neige/supply",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/neige/supply",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/neige",
+      "text": "Clôture à neige"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/neige",
+      "text": "→ Voir le guide complet Clôture à neige (spécifications, calibres, finis, description complète)"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Soumission détaillée en 24 heures →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/neige",
+      "text": "Clôture à neige — guide complet"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "table",
+      "class": "msp-table",
+      "label": "",
+      "rows": [
+        [
+          "Élément",
+          "Inclus",
+          "Notes"
+        ],
+        [
+          "Maille / panneaux / piquets",
+          "✓",
+          "Certifiés sur essai d'usine"
+        ],
+        [
+          "Poteaux, rails, capuchons, quincaillerie",
+          "✓",
+          "Regroupés au pied linéaire"
+        ],
+        [
+          "Fil de tension et accessoires",
+          "✓",
+          ""
+        ],
+        [
+          "Livraison au site",
+          "✓",
+          "Expédition partout au Canada"
+        ],
+        [
+          "Déchargement à la livraison",
+          "—",
+          "Chariot élévateur ou palettes"
+        ],
+        [
+          "Main-d'œuvre d'installation",
+          "—",
+          "Voir /installation"
+        ],
+        [
+          "Béton pour semelles",
+          "—",
+          "Fourniture locale"
+        ],
+        [
+          "Demande de permis",
+          "—",
+          "Votre responsabilité"
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "class": "msp-table msp-table--lead",
+      "label": "",
+      "rows": [
+        [
+          "Région",
+          "Délai"
+        ],
+        [
+          "Toronto / RGT",
+          "Jour ouvrable suivant (en stock)"
+        ],
+        [
+          "Montréal / Québec",
+          "Jour ouvrable suivant"
+        ],
+        [
+          "Calgary / Edmonton",
+          "1–2 jours ouvrables"
+        ],
+        [
+          "Vancouver / Lower Mainland",
+          "Jour ouvrable suivant"
+        ],
+        [
+          "Canada atlantique",
+          "3–5 jours ouvrables"
+        ],
+        [
+          "Prairies (rural)",
+          "3–5 jours ouvrables"
+        ],
+        [
+          "SKUs sur mesure",
+          "5–10 jours ouvrables"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dois-je payer la livraison pour la vente de clôture à neige ?",
+      "answer": "La livraison standard est incluse pour les commandes de plus de 2 000 $ dans les grandes villes (Grand Toronto, Grand Montréal, Calgary, Edmonton, Grand Vancouver). En dehors des grandes villes, le transport est ajouté à la commande selon la distance et la route. Le déchargement est votre responsabilité — chariot élévateur recommandé pour palettes complètes.",
+      "expanded": false
+    },
+    {
+      "question": "Puis-je commander des paquets partiels ou dois-je acheter des rouleaux complets ?",
+      "answer": "Nous vendons au pied linéaire et regroupons la quincaillerie en conséquence. Vous ne payez pas l'excédent. Pour clôture à neige, nous arrondissons à la longueur standard (typiquement rouleaux de 50′ ou 100′) et créditons les accessoires retournables non utilisés.",
+      "expanded": false
+    },
+    {
+      "question": "Quelle est la différence entre prix de vente et prix installé ?",
+      "answer": "La vente est matériaux seulement — livrés à votre site, vous (ou votre équipe) installez. Le prix installé inclut relevé, forage des poteaux, semelles béton, installation, quincaillerie au couple, nettoyage et garantie 5 ans. Installé ajoute typiquement 25–40 $/pi linéaire en résidentiel.",
+      "expanded": false
+    },
+    {
+      "question": "Vendez-vous partout au Canada ?",
+      "answer": "Vente d'un océan à l'autre, Halifax à Victoria, incluant Yukon et Territoires du Nord-Ouest. Le délai augmente avec la distance — 1–2 jours dans les grandes villes, 3–5 jours pour Maritimes et Prairies rurales, 7–14 jours pour le grand Nord.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

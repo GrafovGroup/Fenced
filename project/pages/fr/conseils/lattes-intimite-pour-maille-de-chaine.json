@@ -1,0 +1,152 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/conseils",
+      "link_2": "Conseils",
+      "label_2": "·",
+      "label_3": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    "hero": {
+      "label_1": "Guide",
+      "h1_1": "Lattes d'intimité pour clôture en maille de chaîne",
+      "paragraph_1": "Guide complet sur chain link fence privacy slats pour propriétaires et entrepreneurs au Canada."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la différence entre une maille de chaîne galvanisée Classe 1 et Classe 2C?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Classe 1 et Classe 2C désignent le poids de zingage sur la maille de chaîne galvanisée selon ASTM A392. Classe 1 = 1,2 oz de zinc/pi² de surface de fil — standard résidentiel/commercial léger, durée 15-25 ans. Classe 2C = 2,0 oz/pi² — standard industriel, durée 35-50 ans. Classe 2C est recommandée en bord de mer (Halifax, Vancouver, St. John's), en cours industrielles, sur sites à fort épandage de sel et pour tout projet visant 25 ans de garantie. Écart de prix typique 15-25 % en fourniture seule.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Combien coûte 1 000 pi de clôture en maille de chaîne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1 000 pi linéaires de maille de chaîne au Canada en 2026 reviennent typiquement à 15 000 $ à 35 000 $ en fourniture et 25 000 $ à 60 000 $ clé en main, selon hauteur, calibre et fini. Une course résidentielle 4 pi Classe 1 calibre 11,5 = bas de fourchette (~15-22 $/pi fourniture). Une course commerciale 6 pi Classe 2C calibre 9 avec rail supérieur, fil tendeur et bras-Y pour barbelé = haut de fourchette (~30-35 $/pi). Comptez ~100 poteaux de ligne (espacement 3 m), 8-12 poteaux terminaux, 3-6 portails.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Les lattes d'intimité valent-elles le coup sur une maille de chaîne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les lattes d'intimité transforment une maille de chaîne en écran visuel à 75-90 % pour environ 4 $ à 10 $ le pied linéaire en fourniture — une fraction du coût de remplacer la clôture. Elles sont rentables quand la maille existante est en bon état, qu'il faut un écran rapide, et que le site n'est pas très venteux. Elles ne le sont pas si la maille rouille en bas (les lattes cachent sans réparer), si le vent est fort (les lattes transforment la clôture en voilure) ou si vous voulez une vraie clôture d'intimité. Meilleurs choix : aluminium ou HDPE en insertion verticale verrouillable.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Comment transformer ma maille de chaîne en clôture d'intimité?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trois options pour transformer une maille de chaîne en clôture d'intimité, du moins cher au plus cher : 1) Insérer des lattes d'intimité — bandes verticales aluminium ou HDPE qui se verrouillent dans la maille, écran 75-90 % à 4-10 $/pi en fourniture. 2) Ajouter une toile pare-vue — polyester enduit vinyle ou maille HDPE en vert/noir/beige, écran 85-95 % à 2-5 $/pi mais durée 5-7 ans aux UV. 3) Construire une nouvelle clôture intimité (bois, vinyle, composite) en parallèle à la maille à 30-70 $/pi.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Comment installer des lattes d'intimité dans une maille de chaîne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'installation des lattes d'intimité est un projet bricolage d'une journée pour une course résidentielle. Étape 1 : mesurer la hauteur et commander des lattes 15 cm plus longues que la clôture. Étape 2 : à partir d'un poteau terminal, glisser les lattes en diagonale dans les losanges de la maille. Étape 3 : fixer le canal de verrouillage au rail inférieur pour empêcher la marche par le vent. Étape 4 : tailler les hauts à la cisaille. Outils : ruban à mesurer, cisaille, perceuse sans fil. Pour 30 m, comptez 4-6 heures à une personne.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelles sont les alternatives aux lattes d'intimité pour maille de chaîne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alternatives aux lattes d'intimité : 1) Toile pare-vue — polyester enduit vinyle en rouleaux de 2-4 m, écran 85-95 %, 2-5 $/pi, durée 5-7 ans. 2) Bambou ou roseau en rouleaux — aspect naturel, 3-8 $/pi, durée 3-5 ans. 3) Plantes grimpantes sur treillis — lent mais gratuit à terme, lierre anglais ou de Boston en zone 5+. 4) Deuxième clôture intimité (bois, vinyle, composite) en parallèle. 5) Haie — cèdre ou if, planté à 60 cm de la clôture, écran complet en 4-6 ans.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Conseils",
+            "item": "https://fenced.ca/fr/conseils",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Lattes d'intimité pour clôture en maille de chaîne",
+            "item": "https://fenced.ca/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Lattes d'intimité pour clôture en maille de chaîne",
+        "description": "Les lattes d'intimité transforment une clôture en maille de chaîne existante en écran visuel à 75-90 % pour 4 $ à 10 $ par pied linéaire en fourniture — une fraction du coût de remplacer la clôture par un panneau d'intimité plein. Cette page couvre quand les lattes sont la bonne réponse, quoi achete",
+        "url": "https://fenced.ca/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+        "datePublished": "2026-01-01",
+        "dateModified": "2026-01-01",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

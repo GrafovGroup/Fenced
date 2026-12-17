@@ -1,0 +1,1661 @@
+{
+  "url": "https://fenced.ca/fr/conseils/cloture-frost-canada",
+  "path": "/fr/conseils/cloture-frost-canada",
+  "lang": "fr",
+  "template": "guide",
+  "original": "site/fr/conseils/cloture-frost-canada/index.html",
+  "originalSHA256": "26c49bb36515506313ea077087cdbca77059d765471ce7c92055cb4660d3f505",
+  "seo": {
+    "title": "Clôture Frost au Canada — définition et achat",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Frost dans le commerce de la clôture canadienne désigne la marque historique de longue date de clôture en maille de chaîne et produits résidentiels apparentés —"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôture Frost au Canada — définition et achat"
+      },
+      {
+        "property": "og:description",
+        "content": "Frost dans le commerce de la clôture canadienne désigne la marque historique de longue date de clôture en maille de chaîne et produits résidentiels apparentés —"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/conseils/cloture-frost-canada"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôture Frost au Canada — définition et achat"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Frost dans le commerce de la clôture canadienne désigne la marque historique de longue date de clôture en maille de chaîne et produits résidentiels apparentés —"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/conseils/cloture-frost-canada"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/conseils/cloture-frost-canada",
+      "en-CA": "https://fenced.ca/guides/frost-fence-canada",
+      "x-default": "https://fenced.ca/guides/frost-fence-canada"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/conseils/cloture-frost-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/cloture-frost-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/frost-fence-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/frost-fence-canada"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/conseils/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Clôture Frost au Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce que « clôture frost » signifie en 2026",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Lattes d'intimité compatibles Frost",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tarification en 2026",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Fourniture neutre de marque chez Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides reliés",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prochaine étape",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quelle est la différence entre une maille de chaîne galvanisée Classe 1 et Classe 2C?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Classe 1 et Classe 2C désignent le poids de zingage sur la maille de chaîne galvanisée selon ASTM A392. Classe 1 = 1,2 oz de zinc/pi² de surface de fil — standard résidentiel/commercial léger, durée 15-25 ans. Classe 2C = 2,0 oz/pi² — standard industriel, durée 35-50 ans. Classe 2C est recommandée en bord de mer (Halifax, Vancouver, St. John's), en cours industrielles, sur sites à fort épandage de sel et pour tout projet visant 25 ans de garantie. Écart de prix typique 15-25 % en fourniture seule.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Combien coûte 1 000 pi de clôture en maille de chaîne?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "1 000 pi linéaires de maille de chaîne au Canada en 2026 reviennent typiquement à 15 000 $ à 35 000 $ en fourniture et 25 000 $ à 60 000 $ clé en main, selon hauteur, calibre et fini. Une course résidentielle 4 pi Classe 1 calibre 11,5 = bas de fourchette (~15-22 $/pi fourniture). Une course commerciale 6 pi Classe 2C calibre 9 avec rail supérieur, fil tendeur et bras-Y pour barbelé = haut de fourchette (~30-35 $/pi). Comptez ~100 poteaux de ligne (espacement 3 m), 8-12 poteaux terminaux, 3-6 portails.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Les lattes d'intimité valent-elles le coup sur une maille de chaîne?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les lattes d'intimité transforment une maille de chaîne en écran visuel à 75-90 % pour environ 4 $ à 10 $ le pied linéaire en fourniture — une fraction du coût de remplacer la clôture. Elles sont rentables quand la maille existante est en bon état, qu'il faut un écran rapide, et que le site n'est pas très venteux. Elles ne le sont pas si la maille rouille en bas (les lattes cachent sans réparer), si le vent est fort (les lattes transforment la clôture en voilure) ou si vous voulez une vraie clôture d'intimité. Meilleurs choix : aluminium ou HDPE en insertion verticale verrouillable.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Comment transformer ma maille de chaîne en clôture d'intimité?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Trois options pour transformer une maille de chaîne en clôture d'intimité, du moins cher au plus cher : 1) Insérer des lattes d'intimité — bandes verticales aluminium ou HDPE qui se verrouillent dans la maille, écran 75-90 % à 4-10 $/pi en fourniture. 2) Ajouter une toile pare-vue — polyester enduit vinyle ou maille HDPE en vert/noir/beige, écran 85-95 % à 2-5 $/pi mais durée 5-7 ans aux UV. 3) Construire une nouvelle clôture intimité (bois, vinyle, composite) en parallèle à la maille à 30-70 $/pi.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Comment installer des lattes d'intimité dans une maille de chaîne?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "L'installation des lattes d'intimité est un projet bricolage d'une journée pour une course résidentielle. Étape 1 : mesurer la hauteur et commander des lattes 15 cm plus longues que la clôture. Étape 2 : à partir d'un poteau terminal, glisser les lattes en diagonale dans les losanges de la maille. Étape 3 : fixer le canal de verrouillage au rail inférieur pour empêcher la marche par le vent. Étape 4 : tailler les hauts à la cisaille. Outils : ruban à mesurer, cisaille, perceuse sans fil. Pour 30 m, comptez 4-6 heures à une personne.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelles sont les alternatives aux lattes d'intimité pour maille de chaîne?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Alternatives aux lattes d'intimité : 1) Toile pare-vue — polyester enduit vinyle en rouleaux de 2-4 m, écran 85-95 %, 2-5 $/pi, durée 5-7 ans. 2) Bambou ou roseau en rouleaux — aspect naturel, 3-8 $/pi, durée 3-5 ans. 3) Plantes grimpantes sur treillis — lent mais gratuit à terme, lierre anglais ou de Boston en zone 5+. 4) Deuxième clôture intimité (bois, vinyle, composite) en parallèle. 5) Haie — cèdre ou if, planté à 60 cm de la clôture, écran complet en 4-6 ans.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Conseils",
+              "item": "https://fenced.ca/fr/conseils",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Clôture Frost au Canada",
+              "item": "https://fenced.ca/fr/conseils/cloture-frost-canada",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Clôture Frost au Canada",
+          "description": "Frost dans le commerce de la clôture canadienne désigne la marque historique de longue date de clôture en maille de chaîne et produits résidentiels apparentés — historiquement leader du marché au Québec et en Ontario en maille résidentielle, vendue chez les détaillants de quincaillerie dont Canac, H",
+          "url": "https://fenced.ca/fr/conseils/cloture-frost-canada",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/fr/conseils/cloture-frost-canada",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Conseils·"
+        ],
+        [
+          "span",
+          "Clôture Frost au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Clôture Frost au Canada"
+        ],
+        [
+          "p",
+          "Guide complet sur frost fence pour propriétaires et entrepreneurs au Canada."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "À retenir"
+        ],
+        [
+          "li",
+          "Sujet traité: frost fence — spécifications, options et choix typiques pour le marché canadien."
+        ],
+        [
+          "li",
+          "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet."
+        ],
+        [
+          "li",
+          "Vente, location et installation disponibles partout au Canada — devis sous 24 h."
+        ],
+        [
+          "li",
+          "Voir aussi : frost fence, frost fence canada, frost fence prix."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Frost dans le commerce de la clôture canadienne désigne la marque historique de longue date de clôture en maille de chaîne et produits résidentiels apparentés — historiquement leader du marché au Québec et en Ontario en maille résidentielle, vendue chez les détaillants de quincaillerie dont Canac, Home Depot, RONA et les cours indépendantes. Le volume de recherche sur la marque (2 900+/mois sur « clôtures frost » seul) signifie que « clôture frost » est autant une recherche par nom générique que par marque dans l'usage canadien."
+        ],
+        [
+          "h2",
+          "Ce que « clôture frost » signifie en 2026"
+        ],
+        [
+          "p",
+          "Dans l'usage canadien courant, « clôture frost » désigne le plus souvent : clôture résidentielle en maille de chaîne galvanisée en hauteurs standard (1,2 m, 1,5 m, 1,8 m) vendue en trousse complète ou en composants — maille, poteaux de ligne, poteaux terminaux, rail supérieur, fil tendeur, raccords, portails. La famille de produits de la marque inclut maille noire enduite de vinyle, trousses de portails, pièces de remplacement de poteau et quincaillerie d'accessoires (loquets, charnières, capuchons, lattes)."
+        ],
+        [
+          "h2",
+          "Lattes d'intimité compatibles Frost"
+        ],
+        [
+          "p",
+          "Le fort volume de recherche sur « frost fence privacy slats » (1 900/mois) reflète un schéma résidentiel québécois courant : maille résidentielle existante issue d'une trousse de marque, équipée de lattes d'intimité verticales pour passer d'ouverte à écran 75-90 %. Les lattes résidentielles standard s'adaptent aux dimensions de losanges standard quelle que soit la marque. Voir notre guide des lattes d'intimité pour les détails matériaux et installation."
+        ],
+        [
+          "h2",
+          "Tarification en 2026"
+        ],
+        [
+          "p",
+          "Prix des trousses de maille résidentielle au Canada en 2026 : trousse 1,2 m × 15 m galvanisée résidentielle 400-700 $ fourniture; trousse 1,8 m × 15 m commerciale galvanisée 700-1 200 $; trousse 1,2 m × 15 m noire vinyle 550-850 $. Ajouter trousse de portillon 150-400 $, trousse portail double 400-900 $. Comparé à une installation commerciale professionnelle sur mesure (25-60 $/pi clé en main), les trousses résidentielles supposent un montage DIY et des poteaux résidentiels standard. Pour des installations au nord du sud de l'Ontario ou des Basses-Terres de la C.-B., passer à des poteaux plus longs pour atteindre la ligne de gel plus profonde."
+        ],
+        [
+          "h2",
+          "Fourniture neutre de marque chez Fenced.ca"
+        ],
+        [
+          "p",
+          "Fenced.ca fournit le même produit de maille résidentielle et commerciale vendu sous divers noms de marque en détail, plus les lattes, portails et accessoires apparentés. Nous ne favorisons ni n'excluons aucune marque spécifique — Frost, galvanisée générique et noire vinyle proviennent toutes de la même capacité d'aciérie. Si vous cherchez « clôture frost » pour un remplacement à l'identique, nous appairons calibre de maille, hauteur et profil de poteau."
+        ],
+        [
+          "p",
+          "Voir aussi: demander un devis, parcourir toutes les catégories, ou détails complets sur la page produit liée."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Quelle est la différence entre une maille de chaîne galvanisée Classe 1 et Classe 2C?+"
+        ],
+        [
+          "div",
+          "Classe 1 et Classe 2C désignent le poids de zingage sur la maille de chaîne galvanisée selon ASTM A392. Classe 1 = 1,2 oz de zinc/pi² de surface de fil — standard résidentiel/commercial léger, durée 15-25 ans. Classe 2C = 2,0 oz/pi² — standard industriel, durée 35-50 ans. Classe 2C est recommandée en bord de mer (Halifax, Vancouver, St. John's), en cours industrielles, sur sites à fort épandage de sel et pour tout projet visant 25 ans de garantie. Écart de prix typique 15-25 % en fourniture seule."
+        ],
+        [
+          "summary",
+          "Combien coûte 1 000 pi de clôture en maille de chaîne?+"
+        ],
+        [
+          "div",
+          "1 000 pi linéaires de maille de chaîne au Canada en 2026 reviennent typiquement à 15 000 $ à 35 000 $ en fourniture et 25 000 $ à 60 000 $ clé en main, selon hauteur, calibre et fini. Une course résidentielle 4 pi Classe 1 calibre 11,5 = bas de fourchette (~15-22 $/pi fourniture). Une course commerciale 6 pi Classe 2C calibre 9 avec rail supérieur, fil tendeur et bras-Y pour barbelé = haut de fourchette (~30-35 $/pi). Comptez ~100 poteaux de ligne (espacement 3 m), 8-12 poteaux terminaux, 3-6 portails."
+        ],
+        [
+          "summary",
+          "Les lattes d'intimité valent-elles le coup sur une maille de chaîne?+"
+        ],
+        [
+          "div",
+          "Les lattes d'intimité transforment une maille de chaîne en écran visuel à 75-90 % pour environ 4 $ à 10 $ le pied linéaire en fourniture — une fraction du coût de remplacer la clôture. Elles sont rentables quand la maille existante est en bon état, qu'il faut un écran rapide, et que le site n'est pas très venteux. Elles ne le sont pas si la maille rouille en bas (les lattes cachent sans réparer), si le vent est fort (les lattes transforment la clôture en voilure) ou si vous voulez une vraie clôture d'intimité. Meilleurs choix : aluminium ou HDPE en insertion verticale verrouillable."
+        ],
+        [
+          "summary",
+          "Comment transformer ma maille de chaîne en clôture d'intimité?+"
+        ],
+        [
+          "div",
+          "Trois options pour transformer une maille de chaîne en clôture d'intimité, du moins cher au plus cher : 1) Insérer des lattes d'intimité — bandes verticales aluminium ou HDPE qui se verrouillent dans la maille, écran 75-90 % à 4-10 $/pi en fourniture. 2) Ajouter une toile pare-vue — polyester enduit vinyle ou maille HDPE en vert/noir/beige, écran 85-95 % à 2-5 $/pi mais durée 5-7 ans aux UV. 3) Construire une nouvelle clôture intimité (bois, vinyle, composite) en parallèle à la maille à 30-70 $/pi."
+        ],
+        [
+          "summary",
+          "Comment installer des lattes d'intimité dans une maille de chaîne?+"
+        ],
+        [
+          "div",
+          "L'installation des lattes d'intimité est un projet bricolage d'une journée pour une course résidentielle. Étape 1 : mesurer la hauteur et commander des lattes 15 cm plus longues que la clôture. Étape 2 : à partir d'un poteau terminal, glisser les lattes en diagonale dans les losanges de la maille. Étape 3 : fixer le canal de verrouillage au rail inférieur pour empêcher la marche par le vent. Étape 4 : tailler les hauts à la cisaille. Outils : ruban à mesurer, cisaille, perceuse sans fil. Pour 30 m, comptez 4-6 heures à une personne."
+        ],
+        [
+          "summary",
+          "Quelles sont les alternatives aux lattes d'intimité pour maille de chaîne?+"
+        ],
+        [
+          "div",
+          "Alternatives aux lattes d'intimité : 1) Toile pare-vue — polyester enduit vinyle en rouleaux de 2-4 m, écran 85-95 %, 2-5 $/pi, durée 5-7 ans. 2) Bambou ou roseau en rouleaux — aspect naturel, 3-8 $/pi, durée 3-5 ans. 3) Plantes grimpantes sur treillis — lent mais gratuit à terme, lierre anglais ou de Boston en zone 5+. 4) Deuxième clôture intimité (bois, vinyle, composite) en parallèle. 5) Haie — cèdre ou if, planté à 60 cm de la clôture, écran complet en 4-6 ans."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Guides reliés"
+        ],
+        [
+          "li",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "li",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "li",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "li",
+          "Réparation de poteaux de clôture au Canada"
+        ],
+        [
+          "li",
+          "Garde-corps en aluminium au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture de piscine"
+        ],
+        [
+          "h3",
+          "Prochaine étape"
+        ],
+        [
+          "li",
+          "Obtenir une soumission"
+        ],
+        [
+          "li",
+          "Parcourir par province"
+        ],
+        [
+          "li",
+          "Parcourir les villes"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/cloture-frost-canada",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/cloture-frost-canada",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "demander un devis"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "parcourir toutes les catégories"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/chain-link",
+      "text": "détails complets sur la page produit liée"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "Prix d'une clôture en maille de chaîne au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "Réglementations sur les clôtures de piscine au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reparation-poteau-cloture",
+      "text": "Réparation de poteaux de clôture au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/garde-corps-aluminium",
+      "text": "Garde-corps en aluminium au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piscine",
+      "text": "Clôture de piscine"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/par-province",
+      "text": "Parcourir par province"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes",
+      "text": "Parcourir les villes"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quelle est la différence entre une maille de chaîne galvanisée Classe 1 et Classe 2C?",
+      "answer": "Classe 1 et Classe 2C désignent le poids de zingage sur la maille de chaîne galvanisée selon ASTM A392. Classe 1 = 1,2 oz de zinc/pi² de surface de fil — standard résidentiel/commercial léger, durée 15-25 ans. Classe 2C = 2,0 oz/pi² — standard industriel, durée 35-50 ans. Classe 2C est recommandée en bord de mer (Halifax, Vancouver, St. John's), en cours industrielles, sur sites à fort épandage de sel et pour tout projet visant 25 ans de garantie. Écart de prix typique 15-25 % en fourniture seule.",
+      "expanded": false
+    },
+    {
+      "question": "Combien coûte 1 000 pi de clôture en maille de chaîne?",
+      "answer": "1 000 pi linéaires de maille de chaîne au Canada en 2026 reviennent typiquement à 15 000 $ à 35 000 $ en fourniture et 25 000 $ à 60 000 $ clé en main, selon hauteur, calibre et fini. Une course résidentielle 4 pi Classe 1 calibre 11,5 = bas de fourchette (~15-22 $/pi fourniture). Une course commerciale 6 pi Classe 2C calibre 9 avec rail supérieur, fil tendeur et bras-Y pour barbelé = haut de fourchette (~30-35 $/pi). Comptez ~100 poteaux de ligne (espacement 3 m), 8-12 poteaux terminaux, 3-6 portails.",
+      "expanded": false
+    },
+    {
+      "question": "Les lattes d'intimité valent-elles le coup sur une maille de chaîne?",
+      "answer": "Les lattes d'intimité transforment une maille de chaîne en écran visuel à 75-90 % pour environ 4 $ à 10 $ le pied linéaire en fourniture — une fraction du coût de remplacer la clôture. Elles sont rentables quand la maille existante est en bon état, qu'il faut un écran rapide, et que le site n'est pas très venteux. Elles ne le sont pas si la maille rouille en bas (les lattes cachent sans réparer), si le vent est fort (les lattes transforment la clôture en voilure) ou si vous voulez une vraie clôture d'intimité. Meilleurs choix : aluminium ou HDPE en insertion verticale verrouillable.",
+      "expanded": false
+    },
+    {
+      "question": "Comment transformer ma maille de chaîne en clôture d'intimité?",
+      "answer": "Trois options pour transformer une maille de chaîne en clôture d'intimité, du moins cher au plus cher : 1) Insérer des lattes d'intimité — bandes verticales aluminium ou HDPE qui se verrouillent dans la maille, écran 75-90 % à 4-10 $/pi en fourniture. 2) Ajouter une toile pare-vue — polyester enduit vinyle ou maille HDPE en vert/noir/beige, écran 85-95 % à 2-5 $/pi mais durée 5-7 ans aux UV. 3) Construire une nouvelle clôture intimité (bois, vinyle, composite) en parallèle à la maille à 30-70 $/pi.",
+      "expanded": false
+    },
+    {
+      "question": "Comment installer des lattes d'intimité dans une maille de chaîne?",
+      "answer": "L'installation des lattes d'intimité est un projet bricolage d'une journée pour une course résidentielle. Étape 1 : mesurer la hauteur et commander des lattes 15 cm plus longues que la clôture. Étape 2 : à partir d'un poteau terminal, glisser les lattes en diagonale dans les losanges de la maille. Étape 3 : fixer le canal de verrouillage au rail inférieur pour empêcher la marche par le vent. Étape 4 : tailler les hauts à la cisaille. Outils : ruban à mesurer, cisaille, perceuse sans fil. Pour 30 m, comptez 4-6 heures à une personne.",
+      "expanded": false
+    },
+    {
+      "question": "Quelles sont les alternatives aux lattes d'intimité pour maille de chaîne?",
+      "answer": "Alternatives aux lattes d'intimité : 1) Toile pare-vue — polyester enduit vinyle en rouleaux de 2-4 m, écran 85-95 %, 2-5 $/pi, durée 5-7 ans. 2) Bambou ou roseau en rouleaux — aspect naturel, 3-8 $/pi, durée 3-5 ans. 3) Plantes grimpantes sur treillis — lent mais gratuit à terme, lierre anglais ou de Boston en zone 5+. 4) Deuxième clôture intimité (bois, vinyle, composite) en parallèle. 5) Haie — cèdre ou if, planté à 60 cm de la clôture, écran complet en 4-6 ans.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Quelle est la différence entre une maille de chaîne galvanisée Classe 1 et Classe 2C?",
+      "answer": "Classe 1 et Classe 2C désignent le poids de zingage sur la maille de chaîne galvanisée selon ASTM A392. Classe 1 = 1,2 oz de zinc/pi² de surface de fil — standard résidentiel/commercial léger, durée 15-25 ans. Classe 2C = 2,0 oz/pi² — standard industriel, durée 35-50 ans. Classe 2C est recommandée en bord de mer (Halifax, Vancouver, St. John's), en cours industrielles, sur sites à fort épandage de sel et pour tout projet visant 25 ans de garantie. Écart de prix typique 15-25 % en fourniture seule."
+    },
+    {
+      "question": "Combien coûte 1 000 pi de clôture en maille de chaîne?",
+      "answer": "1 000 pi linéaires de maille de chaîne au Canada en 2026 reviennent typiquement à 15 000 $ à 35 000 $ en fourniture et 25 000 $ à 60 000 $ clé en main, selon hauteur, calibre et fini. Une course résidentielle 4 pi Classe 1 calibre 11,5 = bas de fourchette (~15-22 $/pi fourniture). Une course commerciale 6 pi Classe 2C calibre 9 avec rail supérieur, fil tendeur et bras-Y pour barbelé = haut de fourchette (~30-35 $/pi). Comptez ~100 poteaux de ligne (espacement 3 m), 8-12 poteaux terminaux, 3-6 portails."
+    },
+    {
+      "question": "Les lattes d'intimité valent-elles le coup sur une maille de chaîne?",
+      "answer": "Les lattes d'intimité transforment une maille de chaîne en écran visuel à 75-90 % pour environ 4 $ à 10 $ le pied linéaire en fourniture — une fraction du coût de remplacer la clôture. Elles sont rentables quand la maille existante est en bon état, qu'il faut un écran rapide, et que le site n'est pas très venteux. Elles ne le sont pas si la maille rouille en bas (les lattes cachent sans réparer), si le vent est fort (les lattes transforment la clôture en voilure) ou si vous voulez une vraie clôture d'intimité. Meilleurs choix : aluminium ou HDPE en insertion verticale verrouillable."
+    },
+    {
+      "question": "Comment transformer ma maille de chaîne en clôture d'intimité?",
+      "answer": "Trois options pour transformer une maille de chaîne en clôture d'intimité, du moins cher au plus cher : 1) Insérer des lattes d'intimité — bandes verticales aluminium ou HDPE qui se verrouillent dans la maille, écran 75-90 % à 4-10 $/pi en fourniture. 2) Ajouter une toile pare-vue — polyester enduit vinyle ou maille HDPE en vert/noir/beige, écran 85-95 % à 2-5 $/pi mais durée 5-7 ans aux UV. 3) Construire une nouvelle clôture intimité (bois, vinyle, composite) en parallèle à la maille à 30-70 $/pi."
+    },
+    {
+      "question": "Comment installer des lattes d'intimité dans une maille de chaîne?",
+      "answer": "L'installation des lattes d'intimité est un projet bricolage d'une journée pour une course résidentielle. Étape 1 : mesurer la hauteur et commander des lattes 15 cm plus longues que la clôture. Étape 2 : à partir d'un poteau terminal, glisser les lattes en diagonale dans les losanges de la maille. Étape 3 : fixer le canal de verrouillage au rail inférieur pour empêcher la marche par le vent. Étape 4 : tailler les hauts à la cisaille. Outils : ruban à mesurer, cisaille, perceuse sans fil. Pour 30 m, comptez 4-6 heures à une personne."
+    },
+    {
+      "question": "Quelles sont les alternatives aux lattes d'intimité pour maille de chaîne?",
+      "answer": "Alternatives aux lattes d'intimité : 1) Toile pare-vue — polyester enduit vinyle en rouleaux de 2-4 m, écran 85-95 %, 2-5 $/pi, durée 5-7 ans. 2) Bambou ou roseau en rouleaux — aspect naturel, 3-8 $/pi, durée 3-5 ans. 3) Plantes grimpantes sur treillis — lent mais gratuit à terme, lierre anglais ou de Boston en zone 5+. 4) Deuxième clôture intimité (bois, vinyle, composite) en parallèle. 5) Haie — cèdre ou if, planté à 60 cm de la clôture, écran complet en 4-6 ans."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Sujet traité: frost fence — spécifications, options et choix typiques pour le marché canadien.",
+    "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet.",
+    "Vente, location et installation disponibles partout au Canada — devis sous 24 h.",
+    "Voir aussi : frost fence, frost fence canada, frost fence prix."
+  ]
+}

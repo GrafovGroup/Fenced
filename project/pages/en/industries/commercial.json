@@ -1,0 +1,351 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/industries",
+      "link_2": "Industries",
+      "label_2": "·",
+      "label_3": "Commercial"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can Fenced.ca handle commercial RFP and CCDC contracts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — Fenced.ca handles public-tender RFPs and CCDC-2, CCDC-5A, and CCDC-14 contracts for commercial, institutional, and government work. We carry $5M general liability and $2M professional, are WSIB / CNESST / WorkSafeBC compliant in our operating provinces, and we register on MERX, BidsAndTenders, SEAO (Quebec), and BC Bid for active solicitation. Submission package includes itemized BOM, CSA-compliant material spec sheets (ASTM A392 for chain-link, AAMA 2604 for aluminum, ASTM F2589 for security palisade), shop drawings, schedule with milestones, performance and labour-and-material bond capacity to $10M, and a project closeout package with as-builts and warranty registry. Typical commercial timelines: 4-8 weeks from PO to substantial completion on projects under $500K, 12-20 weeks on larger jobs.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Does Fenced.ca supply fences across all of Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between supply, rental, and installation through Fenced.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a fence cost in Canada in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Fenced.ca",
+        "url": "https://fenced.ca",
+        "logo": "https://fenced.ca/og-image.jpg",
+        "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "postalCode": "M5V",
+          "addressCountry": "CA",
+          "@context": "https://schema.org"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-833-362-3555",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        },
+        "sameAs": []
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Fence supply, rental, and installation",
+        "name": "Fenced.ca — Canada-wide fence supplier",
+        "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://fenced.ca/quote",
+          "servicePhone": "+1-833-362-3555",
+          "@context": "https://schema.org"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Fence categories",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "position": 1,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Chain-link fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 2,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wood fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 3,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Vinyl fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 4,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Aluminum fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 5,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wrought-iron fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 6,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Steel fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 7,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Privacy fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 8,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Picket fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 9,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Split-rail fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 10,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Pool fence (glass + aluminum)",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 11,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Temporary fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 12,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Security fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 13,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Farm fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 14,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Dog fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 15,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Electric fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 16,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Garden fence and trellis",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 17,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gabion baskets",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 18,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Snow fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 19,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Silt fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 20,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Driveway gates",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ],
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://fenced.ca/industries",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Commercial",
+            "item": "https://fenced.ca/industries/commercial",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

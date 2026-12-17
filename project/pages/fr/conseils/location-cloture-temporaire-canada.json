@@ -1,0 +1,152 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/conseils",
+      "link_2": "Conseils",
+      "label_2": "·",
+      "label_3": "Location de clôture temporaire au Canada"
+    },
+    "hero": {
+      "label_1": "Guide",
+      "h1_1": "Location de clôture temporaire au Canada",
+      "paragraph_1": "Guide complet sur temporary fence rental pour propriétaires et entrepreneurs au Canada."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la meilleure option de clôture temporaire pour un chantier?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Meilleure clôture temporaire pour chantier au Canada : panneaux de maille de chaîne 1,8 m sur bases libres en béton ou polyéthylène (parfois appelés systèmes « Mojo » ou « Panel »). Chaque panneau fait 1,8 × 3,0 m, pèse 27-36 kg, et s'attache au suivant par coupleurs d'acier; les bases pèsent 14-45 kg et résistent au vent sans ancrage. Sites à plus haute sécurité : panneaux 2,4 m avec habillage anti-grimpe ou film plein périmètre. Zones piétonnes (trottoirs, commerces, événements) : panneaux qualité piétonne 1,8 m avec roulettes ou hauteurs réduites (1,2 m). Ajoutez portails véhicule (3,6 m) et piéton (1,2 m). Location à la semaine, livraison-cueillette incluses; Fenced.ca loue à l'échelle nationale avec livraison 48-72 h en métropole.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Comment obtenir de l'intimité sans installer une clôture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Intimité sans clôture — approches pratiques : 1) Plantation de haie — cèdre (Thuja occidentalis) ou épinette de Serbie colonnaire planté à 60 cm de la limite donne 1,8-2,4 m d'écran en 4-6 ans, peu d'entretien après l'établissement. 2) Bordure d'arbustes mixtes — cornouiller, physocarpe, viorne, amélanchier — soutient les pollinisateurs, écran 1,2 m en 2-3 ans. 3) Treillis avec grimpantes — cèdre ou câble d'acier + clématite, hortensia grimpant, vigne vierge ou vigne fruitière; écran complet en 3 ans. 4) Placement stratégique d'arbres — lilas du Japon, chênes colonnaires, conifères en couches. 5) Pergola avec lames sur les côtés au-dessus du coin assis. 6) Mur végétal modulaire en logement ou commercial.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Que peut-on utiliser comme clôture temporaire à la maison ou pour un événement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Options de clôture temporaire pour usage résidentiel court ou événementiel : 1) Panneaux de maille de chaîne sur bases libres — même produit qu'en chantier, location à la semaine, 1,8 m, sécurisé. 2) Barricades de contrôle de foule (acier emboîté) — 1 m, 2-2,5 m de large, événements, files, couloirs piétons. 3) Clôture à neige plastique orange sur piquets en T — option la moins chère, 1 m, barrière visuelle seulement, 40-100 $ pour 30 m. 4) Treillis quincaillerie ou grillage à poules sur piquets de jardin — DIY potager temporaire. 5) Bandes, poteaux et cordes, ou bornes à sangle rétractable — événement intérieur ou devant-scène. 6) Maille type clôture à neige sur T en polypropylène noir ou vert.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Que faire comme limite de cour à la place d'une clôture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alternatives à la clôture comme limite de cour : 1) Haie — cèdre, if ou buis pour formel, physocarpe ou cornouiller pour naturaliste; écran complet en 3-6 ans. 2) Bordure de plantation mixte avec hauteurs étagées — petits arbres, arbustes, vivaces — définit la limite comme une bordure plantée plutôt qu'une ligne dure. 3) Mur de soutènement en pierre ou bois sur terrain en pente. 4) Mur de jardinière surélevé 60-90 cm en cèdre ou acier à la limite. 5) Alignement de bornes — bois, acier ou pierre, sans panneaux entre, courant en milieu rural et au bord des lacs. 6) Sentier en gravier ou pierre le long de la limite. 7) Berme basse plantée de graminées ou arbustes.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Comment s'appelle officiellement une clôture de chantier?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dans les documents de construction et règlements municipaux canadiens, une clôture de chantier porte plusieurs appellations : « palissade de chantier » ou « clôture de chantier » (termes courants au Québec, utilisés pour les panneaux pleins en contreplaqué le long des trottoirs), « clôture temporaire de chantier » ou « clôture de périmètre » (termes génériques de cahier de charges couvrant maille de chaîne, barricades de contrôle de foule, palissade contreplaqué), « hoarding » en anglais (clôture pleine de plus de 1,8 m exigée par le CNB autour des démolitions et excavations). La clôture plastique orange à mailles sur piquets est techniquement une « clôture de sécurité » ou « clôture à neige » selon l'usage.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quels sont les quatre principaux types de clôtures?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les quatre types fonctionnels de clôture : 1) Clôture de limite/intimité — définit la limite de propriété et bloque la vue; matériaux : bois lattes, vinyle, composite, aluminium piquet, maçonnerie. 2) Clôture de sécurité — empêche entrée ou sortie de personnes ou véhicules; matériaux : maille de chaîne avec couronnement barbelé, palissage acier, treillis anti-grimpe, métal déployé, béton. 3) Clôture de confinement — animaux (animaux de compagnie, bétail, faune); matériaux : maille de chaîne, treillis soudé, treillis tissé, haute traction électrique, électronique invisible. 4) Clôture décorative/ornementale — définit la bordure sans écran, principalement esthétique; matériaux : demi-rondins, piquet, aluminium ornemental, fer forgé, bordure de jardin basse. Les catégories se recoupent souvent.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Conseils",
+            "item": "https://fenced.ca/fr/conseils",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Location de clôture temporaire au Canada",
+            "item": "https://fenced.ca/fr/conseils/location-cloture-temporaire-canada",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Location de clôture temporaire au Canada",
+        "description": "La location de clôture temporaire couvre quatre cas d'usage au Canada : périmètre de chantier de construction, contrôle de foule événementiel, barrière de zone de travail piétonne, et confinement résidentiel court terme. Cette page couvre les types de panneaux, les prix, les délais de livraison et c",
+        "url": "https://fenced.ca/fr/conseils/location-cloture-temporaire-canada",
+        "datePublished": "2026-01-01",
+        "dateModified": "2026-01-01",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/conseils/location-cloture-temporaire-canada",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

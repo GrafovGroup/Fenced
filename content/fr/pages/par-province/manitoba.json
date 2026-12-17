@@ -1,0 +1,1777 @@
+{
+  "url": "https://fenced.ca/fr/par-province/manitoba",
+  "path": "/fr/par-province/manitoba",
+  "lang": "fr",
+  "template": "region",
+  "original": "site/fr/par-province/manitoba/index.html",
+  "originalSHA256": "4ec3fba33be1d29bff2d722d9e40e093a3e0688b4a6517bf4f24cee5ce7e8543",
+  "seo": {
+    "title": "Clôtures au Manitoba | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Vente, location et installation de clôtures au Manitoba — maille, bois, vinyle, aluminium, piscine. Livraison partout au Canada. Soumission 24 h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôtures au Manitoba | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Vente, location et installation de clôtures au Manitoba — maille, bois, vinyle, aluminium, piscine. Livraison partout au Canada. Soumission 24 h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/par-province/manitoba"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôtures au Manitoba | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Vente, location et installation de clôtures au Manitoba — maille, bois, vinyle, aluminium, piscine. Livraison partout au Canada. Soumission 24 h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/par-province/manitoba"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/par-province/manitoba",
+      "en-CA": "https://fenced.ca/by-province/manitoba",
+      "x-default": "https://fenced.ca/by-province/manitoba"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/par-province/manitoba"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/par-province/manitoba"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/by-province/manitoba"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/by-province/manitoba"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/par-province/%5Bprovince%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Clôtures au Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Profondeur de gel et ingénierie des poteaux au Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Loi sur les clôtures de piscine au Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Climat et adaptation des matériaux au Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux les mieux adaptés au Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Manitoba — permis et fourchette de prix",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Exigences de permis",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fourchette de prix",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Comment nous desservons le Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "3 villes desservies au Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WinnipegMB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BrandonMB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "ThompsonMB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions courantes sur le Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Obtenez une soumission Manitoba en 24 heures",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ce dont nous avons besoin",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ce que vous recevez",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Démarrer la soumission",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Villes Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux courants",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Par province",
+              "item": "https://fenced.cahttps://fenced.ca/fr/par-province",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Manitoba",
+              "item": "https://fenced.cahttps://fenced.ca/fr/par-province/manitoba",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Province"
+        ],
+        [
+          "h1",
+          "Clôtures au Manitoba"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Manitoba. 3 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Ingénierie"
+        ],
+        [
+          "h2",
+          "Profondeur de gel et ingénierie des poteaux au Manitoba"
+        ],
+        [
+          "p",
+          "Profondeur de gel : 1.8 m (Winnipeg, southern MB) – 2.4 m (Thompson, northern MB)"
+        ],
+        [
+          "p",
+          "Le Manitoba partage les plus grandes profondeurs de gel au Canada avec la Saskatchewan. Winnipeg, Brandon : 1,8 m. Manitoba du nord (Thompson, Flin Flon) : 2,4 m+."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Règlement piscine"
+        ],
+        [
+          "h2",
+          "Loi sur les clôtures de piscine au Manitoba"
+        ],
+        [
+          "p",
+          "Le Manitoba suit le Code national du bâtiment — barrière minimum 1,2 m, portail à fermeture automatique. Winnipeg et Brandon exigent des permis et inspections."
+        ],
+        [
+          "p",
+          "Source : National Building Code adopted by Manitoba; Winnipeg By-law 4555/87"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Adaptation au climat"
+        ],
+        [
+          "h2",
+          "Climat et adaptation des matériaux au Manitoba"
+        ],
+        [
+          "p",
+          "Continental froid — Winnipeg 195 jours de gel/an (plus de toute grande ville canadienne). Charge de vent sur sites de prairies favorise maille lourde et poteaux d'angle renforcés. Charge de neige 1,5–2,0 kPa typique."
+        ],
+        [
+          "h3",
+          "Matériaux les mieux adaptés au Manitoba"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "p",
+          "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Permis et prix"
+        ],
+        [
+          "h2",
+          "Manitoba — permis et fourchette de prix"
+        ],
+        [
+          "h3",
+          "Exigences de permis"
+        ],
+        [
+          "p",
+          "Winnipeg exige un permis au-dessus de 1,83 m résidentiel. Municipalités rurales varient — Springfield, Tache, Headingley généralement plus légères."
+        ],
+        [
+          "h3",
+          "Fourchette de prix"
+        ],
+        [
+          "p",
+          "Installation poteaux profonds : cèdre résidentiel 6′ : 55–75 $/pi; maille commerciale 8′ : 60–90 $/pi."
+        ],
+        [
+          "p",
+          "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Manitoba en 24 heures →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Couverture"
+        ],
+        [
+          "h2",
+          "Comment nous desservons le Manitoba"
+        ],
+        [
+          "p",
+          "Nous livrons partout au Manitoba — typiquement 3–4 jours ouvrables à Winnipeg par fardier, 5–7 jours aux communautés du nord. Les commandes plus volumineuses sont expédiées par la route au transit le plus rapide."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Villes desservies"
+        ],
+        [
+          "h2",
+          "3 villes desservies au Manitoba"
+        ],
+        [
+          "h3",
+          "WinnipegMB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 750k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "BrandonMB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 51k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "ThompsonMB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 350 cm · pop. 13k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "p",
+          "→ Voir toutes les villes desservies au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Questions courantes sur le Manitoba"
+        ],
+        [
+          "summary",
+          "Pourquoi Winnipeg a-t-elle la plus grande profondeur de gel ?"
+        ],
+        [
+          "div",
+          "Winnipeg est dans la zone froide des prairies, avec températures hivernales soutenues à –30 °C et peu d'influence modératrice. Le gel pénètre régulièrement 1,8 m et peut dépasser 2,0 m. La profondeur code n'est pas négociable."
+        ],
+        [
+          "summary",
+          "Qu'y a-t-il de spécial avec la charge de vent des prairies ?"
+        ],
+        [
+          "div",
+          "La prairie ouverte du Manitoba subit des vents soutenus de 60–80 km/h avec rafales de plus de 100 km/h, surtout au sud. Clôtures pleines (cèdre, vinyle) font office de voile — renforcement des poteaux d'angle et portail est structurel. Nous spécifions semelles 8″–10″, 12″ pour portails."
+        ],
+        [
+          "summary",
+          "À quelle vitesse livrez-vous à Winnipeg ?"
+        ],
+        [
+          "div",
+          "Fourniture standard de maille atteint Winnipeg en 3–5 jours ouvrables. Équipes d'installation se planifient 4–6 semaines à l'avance en été. Installation hivernale possible jusqu'à environ –15 °C avec tentes de cure chauffées."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Prochaine étape"
+        ],
+        [
+          "h2",
+          "Obtenez une soumission Manitoba en 24 heures"
+        ],
+        [
+          "h3",
+          "Ce dont nous avons besoin"
+        ],
+        [
+          "li",
+          "Pieds linéaires et hauteur"
+        ],
+        [
+          "li",
+          "Code postal (nous confirmons gel + code local)"
+        ],
+        [
+          "li",
+          "Préférence matériau (ou nous spécifions)"
+        ],
+        [
+          "li",
+          "Nombre et type de portails"
+        ],
+        [
+          "h3",
+          "Ce que vous recevez"
+        ],
+        [
+          "li",
+          "Liste détaillée de matériaux"
+        ],
+        [
+          "li",
+          "Option prix installé (avec garantie)"
+        ],
+        [
+          "li",
+          "Confirmation du délai"
+        ],
+        [
+          "li",
+          "Coût de coordination du permis (si requis)"
+        ],
+        [
+          "h3",
+          "Démarrer la soumission"
+        ],
+        [
+          "p",
+          "Formulaire de 2 minutes. Soumission bilingue retournée en 24 heures."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Villes Manitoba"
+        ],
+        [
+          "li",
+          "Winnipeg"
+        ],
+        [
+          "li",
+          "Brandon"
+        ],
+        [
+          "li",
+          "Thompson"
+        ],
+        [
+          "h3",
+          "Matériaux courants"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "h3",
+          "Guides"
+        ],
+        [
+          "li",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "li",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "li",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "li",
+          "Réparation de poteaux de clôture au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province/manitoba",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province/manitoba",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Soumission Manitoba en 24 heures →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/winnipeg",
+      "text": "WinnipegMB Profondeur de gel 240 cm · pop. 750k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/brandon",
+      "text": "BrandonMB Profondeur de gel 240 cm · pop. 51k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/thompson",
+      "text": "ThompsonMB Profondeur de gel 350 cm · pop. 13k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes",
+      "text": "→ Voir toutes les villes desservies au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/winnipeg",
+      "text": "Winnipeg"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/brandon",
+      "text": "Brandon"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/thompson",
+      "text": "Thompson"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "Prix d'une clôture en maille de chaîne au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "Réglementations sur les clôtures de piscine au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reparation-poteau-cloture",
+      "text": "Réparation de poteaux de clôture au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Pourquoi Winnipeg a-t-elle la plus grande profondeur de gel ?",
+      "answer": "Winnipeg est dans la zone froide des prairies, avec températures hivernales soutenues à –30 °C et peu d'influence modératrice. Le gel pénètre régulièrement 1,8 m et peut dépasser 2,0 m. La profondeur code n'est pas négociable.",
+      "expanded": false
+    },
+    {
+      "question": "Qu'y a-t-il de spécial avec la charge de vent des prairies ?",
+      "answer": "La prairie ouverte du Manitoba subit des vents soutenus de 60–80 km/h avec rafales de plus de 100 km/h, surtout au sud. Clôtures pleines (cèdre, vinyle) font office de voile — renforcement des poteaux d'angle et portail est structurel. Nous spécifions semelles 8″–10″, 12″ pour portails.",
+      "expanded": false
+    },
+    {
+      "question": "À quelle vitesse livrez-vous à Winnipeg ?",
+      "answer": "Fourniture standard de maille atteint Winnipeg en 3–5 jours ouvrables. Équipes d'installation se planifient 4–6 semaines à l'avance en été. Installation hivernale possible jusqu'à environ –15 °C avec tentes de cure chauffées.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

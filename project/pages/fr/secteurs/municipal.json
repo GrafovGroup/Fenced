@@ -1,0 +1,341 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/secteurs",
+      "link_2": "Secteurs",
+      "label_2": "·",
+      "label_3": "Municipal et gouvernemental"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Combien coûte une clôture au Canada en 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Au Canada en 2026, le prix d'une clôture varie d'environ 15 $ le pied linéaire pour une maille de chaîne de base à plus de 120 $ le pied linéaire pour de l'aluminium ou du fer forgé haut de gamme avec portails sur mesure. Les matériaux milieu de gamme — bois traité, vinyle, aluminium standard — se situent entre 30 $ et 70 $ le pied linéaire installé. Les principaux facteurs après le matériau : profondeur des poteaux (la ligne de gel varie de 4 pi à 8 pi selon la région), nombre de portails, terrain (pente, roc, racines) et taux de main-d'œuvre — RGT, Vancouver et Calgary sont plus chers que les centres plus petits.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Fenced.ca",
+        "url": "https://fenced.ca",
+        "logo": "https://fenced.ca/og-image.jpg",
+        "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "postalCode": "M5V",
+          "addressCountry": "CA",
+          "@context": "https://schema.org"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-833-362-3555",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        },
+        "sameAs": []
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Fence supply, rental, and installation",
+        "name": "Fenced.ca — Canada-wide fence supplier",
+        "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://fenced.ca/quote",
+          "servicePhone": "+1-833-362-3555",
+          "@context": "https://schema.org"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Fence categories",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "position": 1,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Chain-link fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 2,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wood fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 3,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Vinyl fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 4,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Aluminum fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 5,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Wrought-iron fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 6,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Steel fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 7,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Privacy fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 8,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Picket fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 9,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Split-rail fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 10,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Pool fence (glass + aluminum)",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 11,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Temporary fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 12,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Security fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 13,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Farm fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 14,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Dog fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 15,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Electric fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 16,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Garden fence and trellis",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 17,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gabion baskets",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 18,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Snow fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 19,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Silt fence",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "position": 20,
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Driveway gates",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ],
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Secteurs",
+            "item": "https://fenced.ca/fr/secteurs",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Municipal et gouvernemental",
+            "item": "https://fenced.ca/fr/secteurs/municipal",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

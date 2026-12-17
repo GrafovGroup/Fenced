@@ -1,0 +1,27 @@
+{
+  "blocks": {},
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Politique de confidentialité",
+            "item": "https://fenced.ca/fr/confidentialite",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

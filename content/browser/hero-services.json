@@ -1,0 +1,12 @@
+[
+  {
+    "value": "supply",
+    "labelEn": "Supply only",
+    "labelFr": "Vente seulement"
+  },
+  {
+    "value": "rental",
+    "labelEn": "Rental",
+    "labelFr": "Location"
+  }
+]

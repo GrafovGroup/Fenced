@@ -1,0 +1,232 @@
+{
+  "blocks": {
+    "breadcrumb-4": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "href_3": "/fences/wrought-iron",
+      "link_3": "Wrought-Iron Fence",
+      "label_3": "·",
+      "label_4": "Supply"
+    },
+    "hero": {
+      "label_1": "Wrought-Iron Fence · Supply",
+      "h1_1": "Wrought-Iron Fence — Supply across Canada",
+      "paragraph_1": "Mill-test-certified wrought-iron fence, supply shipped Canada-wide. Quote in 24 hours."
+    },
+    "service-intent": {
+      "label_1": "What this means",
+      "h2_1": "What supply of wrought-iron fence means with Fenced.ca",
+      "paragraph_1": "Supply means we deliver the materials — your crew (or you) handles installation. Mill-test-certified wrought-iron fence components, bundled with the hardware and accessories needed for a complete run, shipped Canada-wide to your site. Suitable for established contractors, DIYers with the right tools, and procurement teams sourcing for in-house build crews."
+    },
+    "service-pricing": {
+      "label_1": "Pricing & lead time",
+      "h2_1": "Wrought-Iron Fence supply — pricing & lead time",
+      "h3_1": "Pricing band",
+      "paragraph_1": "Most residential supply runs $12–35 per linear foot. Commercial supply runs $20–60 LF. Quote required for accurate per-project pricing.",
+      "paragraph_2": "Final pricing is project-specific — terrain, gate count, hardware grade, and material colour all move the number. ",
+      "href_1": "/quote",
+      "link_1": "Get an itemized quote in 24 hours →",
+      "h3_2": "Lead time by region",
+      "column_1": "Region",
+      "column_2": "Lead time",
+      "cell_1": "Toronto / GTA",
+      "cell_2": "Next business day (in-stock)",
+      "cell_3": "Montreal / Quebec",
+      "cell_4": "Next business day",
+      "cell_5": "Calgary / Edmonton",
+      "cell_6": "1–2 business days",
+      "cell_7": "Vancouver / Lower Mainland",
+      "cell_8": "Next business day",
+      "cell_9": "Atlantic Canada",
+      "cell_10": "3–5 business days",
+      "cell_11": "Prairies (rural)",
+      "cell_12": "3–5 business days",
+      "cell_13": "Custom SKUs",
+      "cell_14": "5–10 business days"
+    },
+    "service-faq": {
+      "label_1": "FAQ",
+      "h2_1": "Common questions — Wrought-Iron Fence supply",
+      "question_1": "Do I need to pay for delivery on wrought-iron fence supply?",
+      "answer_1": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders.",
+      "question_2": "Can I order partial bundles or do I have to buy full rolls?",
+      "answer_2": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For wrought-iron fence, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories.",
+      "question_3": "What's the difference between supply and installed pricing?",
+      "answer_3": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work.",
+      "question_4": "Do you supply across all of Canada?",
+      "answer_4": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fences",
+            "item": "https://fenced.cahttps://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Wrought-Iron Fence",
+            "item": "https://fenced.cahttps://fenced.ca/fences/wrought-iron",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Supply",
+            "item": "https://fenced.cahttps://fenced.ca/fences/wrought-iron/supply",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need to pay for delivery on wrought-iron fence supply?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Can I order partial bundles or do I have to buy full rolls?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For wrought-iron fence, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What's the difference between supply and installed pricing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Do you supply across all of Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Wrought-Iron Fence — Supply",
+        "description": "True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern.",
+        "serviceType": "Fence supply",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Ontario",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Quebec",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "British Columbia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Manitoba",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Saskatchewan",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Nova Scotia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "New Brunswick",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Newfoundland and Labrador",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Prince Edward Island",
+            "@context": "https://schema.org"
+          }
+        ],
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Homeowners, contractors, commercial, municipal",
+          "@context": "https://schema.org"
+        },
+        "category": "ornamental",
+        "url": "https://fenced.ca/fences/wrought-iron/supply",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://fenced.ca/quote",
+          "servicePhone": "+1-833-362-3555",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

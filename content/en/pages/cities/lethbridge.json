@@ -1,0 +1,1898 @@
+{
+  "url": "https://fenced.ca/cities/lethbridge",
+  "path": "/cities/lethbridge",
+  "lang": "en",
+  "template": "city",
+  "original": "site/cities/lethbridge/index.html",
+  "originalSHA256": "98b61b0bf52afc61591254d6e8dba0ca4beaf08821323f1b997932acd79ce10f",
+  "seo": {
+    "title": "Fences in Lethbridge, AB | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence supply, rental, and installation in Lethbridge, Alberta. Frost depth 210 cm-rated. Canada-wide shipping. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences in Lethbridge, AB | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence supply, rental, and installation in Lethbridge, Alberta. Frost depth 210 cm-rated. Canada-wide shipping. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/cities/lethbridge"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences in Lethbridge, AB | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence supply, rental, and installation in Lethbridge, Alberta. Frost depth 210 cm-rated. Canada-wide shipping. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/cities/lethbridge"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/cities/lethbridge",
+      "fr-CA": "https://fenced.ca/fr/villes/lethbridge",
+      "x-default": "https://fenced.ca/cities/lethbridge"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=3840&q=75 3840w",
+        "imagesizes": "100vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/cities/lethbridge"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/cities/lethbridge"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/villes/lethbridge"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/cities/lethbridge"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/cities/%5Bcity%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fences in Lethbridge",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Fence supply, rental and installation in Lethbridge",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pool-fence compliance",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installing fences in Lethbridge",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Top materials in Lethbridge",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Chain-Link Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Wood Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vinyl Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Farm & Agricultural Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Aluminum Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Wrought-Iron Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Steel Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Privacy Fence",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related cities",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CalgaryAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Red DeerAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "EdmontonAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "KelownaBC",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Other Alberta cities",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Popular materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Alberta resources",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Cities",
+              "item": "https://fenced.ca/cities",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Lethbridge",
+              "item": "https://fenced.ca/cities/lethbridge",
+              "@context": "https://schema.org"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Fence supply, rental, and installation",
+          "name": "Fenced.ca — fences in Lethbridge",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Lethbridge",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Alberta",
+              "containedInPlace": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "url": "https://fenced.ca/cities/lethbridge"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "City",
+          "name": "Lethbridge",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "Alberta",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 49.6956,
+            "longitude": -112.8451,
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Cities·"
+        ],
+        [
+          "span",
+          "Lethbridge"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero  has-image",
+      "blocks": [
+        [
+          "span",
+          "Alberta · AB"
+        ],
+        [
+          "h1",
+          "Fences in Lethbridge"
+        ],
+        [
+          "p",
+          "Lethbridge, Alberta sits in climate zone Zone 7A with 210 cm frost depth and 98 cm average annual snowfall. Fenced.ca ships Canada-wide — with frost-rated post footings and powder-coat finishes graded for -6.3°C average winter. 98,406 residents, ≈ 500 housing starts/yr, pool-ownership rate ≈ 5% of single-family homes."
+        ],
+        [
+          "p",
+          "★ AB Pool Code"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Lethbridge frost depth: 210 cm — post foundations specified for Zone 7A climate."
+        ],
+        [
+          "li",
+          "Annual snowfall 98 cm; avg winter temperature -6.3 °C — materials rated for Canadian winters."
+        ],
+        [
+          "li",
+          "Pool-fence compliance: AB Pool Code."
+        ],
+        [
+          "li",
+          "Popular materials in Lethbridge: chain-link, wood board, vinyl, farm woven wire."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Frost depth"
+        ],
+        [
+          "span",
+          "210 cm"
+        ],
+        [
+          "span",
+          "Population"
+        ],
+        [
+          "span",
+          "98k"
+        ],
+        [
+          "span",
+          "Housing starts / yr"
+        ],
+        [
+          "span",
+          "500"
+        ],
+        [
+          "span",
+          "labels.province"
+        ],
+        [
+          "span",
+          "AB"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "AB · service area"
+        ],
+        [
+          "h2",
+          "Fence supply, rental and installation in Lethbridge"
+        ],
+        [
+          "p",
+          "Lethbridge sits on the coulees of southern Alberta, anchored by the University of Lethbridge perched on the riverbank and the federal Agriculture Canada research centre. Irrigation-district agriculture drives the largest farm-fence market in the province — pasture, feed-lot, and equine perimeter. Wind-power infrastructure across the corridor (Castle River, Pincher Creek wind farms) means turbine-perimeter fencing is a regional specialty. Old Lethbridge heritage downtown plus West Lethbridge residential expansion carry suburban vinyl and chain-link. Strongest sustained wind loads in Canada — gates and panels are spec'd for 60 km/h sustained gusts and 100 km/h chinook spikes."
+        ],
+        [
+          "p",
+          "Lethbridge, Alberta sits in climate zone Zone 7A with 210 cm frost depth and 98 cm average annual snowfall. Fenced.ca ships Canada-wide — with frost-rated post footings and powder-coat finishes graded for -6.3°C average winter. 98,406 residents, ≈ 500 housing starts/yr, pool-ownership rate ≈ 5% of single-family homes."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Pool-fence compliance"
+        ],
+        [
+          "p",
+          "Alberta Safety Codes Act + municipal by-law (Calgary 8M2017, Edmonton 18900): 1.2 m min height, lockable gate, no climbable surface within 1 m."
+        ],
+        [
+          "p",
+          "★ AB Pool Code"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Local installation specs"
+        ],
+        [
+          "h2",
+          "Installing fences in Lethbridge"
+        ],
+        [
+          "span",
+          "Labour rate"
+        ],
+        [
+          "span",
+          "$65-95/hr"
+        ],
+        [
+          "span",
+          "Permit fee"
+        ],
+        [
+          "span",
+          "$130-380"
+        ],
+        [
+          "span",
+          "Building season"
+        ],
+        [
+          "span",
+          "May-October (frozen ground Nov-Apr)"
+        ],
+        [
+          "span",
+          "Freeze–thaw cycles"
+        ],
+        [
+          "span",
+          "80-140/year (frequent shoulder-season cycling)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Top materials in Lethbridge"
+        ],
+        [
+          "h3",
+          "Chain-Link Fence"
+        ],
+        [
+          "p",
+          "Spec'd for Lethbridge's 210 cm frost depth; salt-tolerant local-winter finishes."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Wood Fence"
+        ],
+        [
+          "p",
+          "Suited to Lethbridge's Zone 7A climate; freeze-thaw cycling accounted for."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Vinyl Fence"
+        ],
+        [
+          "p",
+          "Spec'd for Lethbridge's 210 cm frost depth; AB Pool Code-compliant."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Farm & Agricultural Fence"
+        ],
+        [
+          "p",
+          "Available in Lethbridge with may-october (frozen ground nov-apr) regional delivery."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Aluminum Fence"
+        ],
+        [
+          "p",
+          "Spec'd for Lethbridge's 210 cm frost depth; AB Pool Code-compliant."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "p",
+          "Spec'd for Lethbridge's 210 cm frost depth; salt-tolerant local-winter finishes."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Steel Fence"
+        ],
+        [
+          "p",
+          "Spec'd for Lethbridge's 210 cm frost depth; salt-tolerant local-winter finishes."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Privacy Fence"
+        ],
+        [
+          "p",
+          "Suited to Lethbridge's Zone 7A climate; freeze-thaw cycling accounted for."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Related cities"
+        ],
+        [
+          "h3",
+          "CalgaryAB"
+        ],
+        [
+          "p",
+          "Pop. 1307k · AB"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Red DeerAB"
+        ],
+        [
+          "p",
+          "Pop. 101k · AB"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "EdmontonAB"
+        ],
+        [
+          "p",
+          "Pop. 1011k · AB"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "KelownaBC"
+        ],
+        [
+          "p",
+          "Pop. 145k · BC"
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Other Alberta cities"
+        ],
+        [
+          "li",
+          "Calgary"
+        ],
+        [
+          "li",
+          "Edmonton"
+        ],
+        [
+          "li",
+          "Red Deer"
+        ],
+        [
+          "h3",
+          "Popular materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "h3",
+          "Alberta resources"
+        ],
+        [
+          "li",
+          "Alberta — frost, code, climate"
+        ],
+        [
+          "li",
+          "Fence cost estimator"
+        ],
+        [
+          "li",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/lethbridge",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/lethbridge",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence Spec'd for Lethbridge's 210 cm frost depth; salt-tolerant local-winter finishes. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence Suited to Lethbridge's Zone 7A climate; freeze-thaw cycling accounted for. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence Spec'd for Lethbridge's 210 cm frost depth; AB Pool Code-compliant. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/farm",
+      "text": "Farm & Agricultural Fence Available in Lethbridge with may-october (frozen ground nov-apr) regional delivery. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence Spec'd for Lethbridge's 210 cm frost depth; AB Pool Code-compliant. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence Spec'd for Lethbridge's 210 cm frost depth; salt-tolerant local-winter finishes. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/steel",
+      "text": "Steel Fence Spec'd for Lethbridge's 210 cm frost depth; salt-tolerant local-winter finishes. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/privacy",
+      "text": "Privacy Fence Suited to Lethbridge's Zone 7A climate; freeze-thaw cycling accounted for. →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/calgary",
+      "text": "CalgaryAB Pop. 1307k · AB →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/red-deer",
+      "text": "Red DeerAB Pop. 101k · AB →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/edmonton",
+      "text": "EdmontonAB Pop. 1011k · AB →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/kelowna",
+      "text": "KelownaBC Pop. 145k · BC →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/calgary",
+      "text": "Calgary"
+    },
+    {
+      "area": "main",
+      "href": "/cities/edmonton",
+      "text": "Edmonton"
+    },
+    {
+      "area": "main",
+      "href": "/cities/red-deer",
+      "text": "Red Deer"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum)"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/alberta",
+      "text": "Alberta — frost, code, climate"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "Fence cost estimator"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Skyline of Lethbridge, Alberta, Canada — fence supply, rental and installation by Fenced.ca",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;z-index:0",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Flethbridge.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Skyline of Lethbridge, Alberta, Canada — fence supply, rental and installation by Fenced.ca"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "trust-grid",
+      "class": "trust-grid",
+      "label": "",
+      "rows": [
+        [
+          "Frost depth",
+          "210 cm"
+        ],
+        [
+          "Population",
+          "98k"
+        ],
+        [
+          "Housing starts / yr",
+          "500"
+        ],
+        [
+          "labels.province",
+          "AB"
+        ]
+      ]
+    },
+    {
+      "kind": "trust-grid",
+      "class": "trust-grid",
+      "label": "",
+      "rows": [
+        [
+          "Labour rate",
+          "$65-95/hr"
+        ],
+        [
+          "Permit fee",
+          "$130-380"
+        ],
+        [
+          "Building season",
+          "May-October (frozen ground Nov-Apr)"
+        ],
+        [
+          "Freeze–thaw cycles",
+          "80-140/year (frequent shoulder-season cycling)"
+        ]
+      ]
+    }
+  ],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": [
+    "Lethbridge frost depth: 210 cm — post foundations specified for Zone 7A climate.",
+    "Annual snowfall 98 cm; avg winter temperature -6.3 °C — materials rated for Canadian winters.",
+    "Pool-fence compliance: AB Pool Code.",
+    "Popular materials in Lethbridge: chain-link, wood board, vinyl, farm woven wire."
+  ]
+}

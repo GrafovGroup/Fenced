@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "label_3": "Split-Rail Fence"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long are rails on a typical split-rail fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard split-rail fence rails in Canada are 10 or 11 feet long for two-rail and three-rail residential and rural fence, with 8-foot rails common in older Eastern Canadian heritage patterns. The 10-11 foot length puts posts at roughly 10-foot centres, which suits standard auger and post-hole spacing. Heavier ranch and farm split-rail can run 12-16 foot rails on cedar or locust posts at wider spacing where rail strength permits. Rail dimensions: split-cedar rails are typically 4-5 inches wide and 2.5-3 inches thick at the centre, tapering at the ends to fit into post mortises. Hand-split rails (less common) are irregular by design. Pressure-treated and plastic-composite rails are dimensionally uniform. When ordering, count posts at (length / rail-length) + 1 for terminals; e.g., 100 ft of 10-ft rails = 11 posts.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How deep should split-rail fence posts be set?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Split-rail fence posts should be set 30-40% of the post height below grade, with the minimum overriding rule being depth below the local frost line. For a typical 4-foot above-grade split-rail fence, that's a 2-3 foot post-hole depth in southern Canada (where the frost line is 1.2 m / 4 ft); in Prairie or northern installs where frost reaches 1.5-2.0 m, the practical post is buried 3-5 feet — meaning the rail-height portion is shorter or you buy longer posts. Bell-out concrete footings (flared base) resist frost heave; straight cylinders don't. For most residential split-rail, gravel-tamped posts with no concrete also work because the rails are lightweight and the fence isn't structural — but in clay soils or high-frost-heave sites concrete with a wider belled base prevents leaning. Always call utility-locate before digging.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Is a split-rail fence a cheap fence option?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Split-rail is one of the most economical rural and decorative fence options in Canada. Supply cost for cedar two-rail split-rail runs $8-15 per linear foot supply, three-rail $12-20 per linear foot — well below wood board fence ($25-45/ft), vinyl ($25-50/ft), or aluminum picket ($35-70/ft). What makes it cheap: simple post-and-rail joinery (no fasteners, just mortise-and-tenon), lightweight rails (cheap to ship), wider post spacing than picket fence (~10 ft vs 6 ft, so fewer posts per length), and no fasteners or hardware. Trade-off: split-rail is not a containment fence (large dogs walk through, small dogs walk under), not a security fence, and not a privacy fence. It's a visual boundary marker and a rural / heritage aesthetic. Pressure-treated and plastic-composite split-rail kits cost slightly more but last longer than cedar in wet zones.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How do you split logs into fence rails the traditional way?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Traditional log-splitting for fence rails uses iron wedges and a sledgehammer (\"go-devil\") on straight-grained green cedar, locust, oak, or chestnut logs typically 8-11 feet long and 8-14 inches in diameter. Process: 1) Score the end-grain along the desired split line with an axe. 2) Drive a steel wedge into the score until the split begins. 3) Drive successive wedges along the split line to extend the crack down the length of the log. 4) Once split into halves, repeat to split into quarters; cedar splits cleanly into 4 rails per log, locust and oak into 4-8 depending on diameter. 5) Trim ends to a tapered tenon that fits the post mortise. Green wood splits cleaner than seasoned wood. Most commercial \"split-rail\" today is sawn-and-shaped to mimic the look — actual hand-splitting is largely heritage / hobby work. We supply both mill-cut and traditional split styles.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is another name for a split-rail fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Split-rail fence goes by several regional names in North America: \"zig-zag fence\" or \"snake fence\" or \"Virginia fence\" (when laid without posts in a zig-zag pattern, an early colonial style), \"worm fence\" (same zig-zag style, name used in the US Midwest), \"buck fence\" (when X-frame posts are used instead of vertical posts, common in mountain regions), \"post-and-rail\" (the generic term that includes split-rail and milled-rail variants), \"ranch rail\" (the milled-rail style used on horse and cattle ranches), and in heritage Canadian contexts \"cedar-rail fence\" because eastern white cedar was the most common rail wood from Ontario eastward. The French Canadian heritage term is clôture de perche or clôture en perches (perch fence). All describe the same general construction: horizontal rails between vertical or X-shaped posts.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Why is it called a split-rail fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The name describes how the rails are made: full logs were historically split lengthwise into halves or quarters using iron wedges and a sledgehammer, producing roughly triangular or trapezoidal rails with bark on one face. Splitting was faster than sawing on a homestead — a settler with a wedge and hammer could produce rails from a felled cedar without a sawmill — and a split rail follows the wood's natural grain so it's stronger than a sawn rail of the same dimension. The English term \"split-rail\" is a literal description of the rail-making process; in French Canadian heritage the construction is called clôture en perches (perch fence) describing the rails rather than the splitting. Modern commercial \"split-rail\" is usually mill-cut and bandsaw-shaped to mimic the historical look — actual hand-split rails are now heritage / specialty.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Split-Rail Fence",
+        "description": "Cedar and locust split-rail. 2-rail and 3-rail. Rural property lines, farm aesthetics, large-acreage perimeters. Optional wire-mesh backing for livestock.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "rural",
+        "url": "https://fenced.ca/fences/split-rail"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Split-Rail Fence",
+        "description": "Cedar and locust split-rail. 2-rail and 3-rail. Rural property lines, farm aesthetics, large-acreage perimeters. Optional wire-mesh backing for livestock.",
+        "category": "rural",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fences/split-rail",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Split-Rail Fence — Supply",
+            "url": "https://fenced.ca/fences/split-rail/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Split-Rail Fence — Installation",
+            "url": "https://fenced.ca/fences/split-rail/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fences",
+            "item": "https://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Split-Rail Fence",
+            "item": "https://fenced.ca/fences/split-rail",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

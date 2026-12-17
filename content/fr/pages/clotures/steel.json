@@ -1,0 +1,2408 @@
+{
+  "url": "https://fenced.ca/fr/clotures/steel",
+  "path": "/fr/clotures/steel",
+  "lang": "fr",
+  "template": "product",
+  "original": "site/fr/clotures/steel/index.html",
+  "originalSHA256": "79533faab4722d4a0674763970f70a8f5ddc3592efb7e27ac030243d90647623",
+  "seo": {
+    "title": "Clôture en acier au Canada | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Treillis d'acier soudé (358, 656, métal déployé), piquets tubulaires, panneaux galvanisés à chaud. Vente et installation partout au Canada. Soumission en 24 h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôture en acier au Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Treillis d'acier soudé (358, 656, métal déployé), piquets tubulaires, panneaux galvanisés à chaud. Vente et installation partout au Canada. Soumission en 24 h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/clotures/acier"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôture en acier au Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Treillis d'acier soudé (358, 656, métal déployé), piquets tubulaires, panneaux galvanisés à chaud. Vente et installation partout au Canada. Soumission en 24 h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/clotures/acier",
+      "https://fenced.ca/fr/clotures/acier"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/clotures/acier",
+      "en-CA": "https://fenced.ca/fences/steel",
+      "x-default": "https://fenced.ca/fences/steel"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/clotures/acier"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/clotures/acier"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/acier"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/steel"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/steel"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/clotures/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Clôture en acier. Qualité industrielle, certifiée ASTM.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Aperçu",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Spécifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Revêtements & finis",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Galvanisé",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Noir poudré",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vert forêt",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Bronze",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Comparer les types de clôture",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Implantation & permis",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Poteaux terminaux",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Poteaux de ligne",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Rail supérieur",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension du tissu",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fil de tension & portails",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Notes régionales",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantique",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Québec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "C.-B. & Nord",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installations courantes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Vente, location, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vente",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Donnez-nous l’adresse. On vous revient demain.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries utilisant clôture en acier",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Villes desservies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides reliés",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Les piquets en T en acier sont-ils meilleurs que les poteaux en bois pour la maille et la clôture agricole?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Piquets en T en acier vs poteaux en bois, chacun a sa place. Le T gagne sur : vitesse d'installation (enfoncé en 30 secondes au refouloir manuel, pas de cure de béton), durée (T galvanisé ou peint dure 25-40 ans dans la plupart des sols), coût (8-12 $ chacun vs 20-40 $ pour un cèdre ou bois traité comparable installé), et uniformité. Le bois gagne sur : résistance latérale (un 4×4 traité bétonné tient mieux les portails et coins de tension), esthétique (plus chaud en résidentiel), réparation (les lattes se vissent dans le bois), et durée en certains sols (T en sol acide humide se corrode à la ligne du sol en 10-15 ans). Pratique standard : T sur la ligne, bois ou tuyau d'acier aux coins et portails.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "À quelle profondeur enfoncer un piquet en T en acier?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les piquets en T en acier doivent être enfoncés de sorte que l'ancre (l'aile soudée près du bas) soit complètement enterrée plus 10-15 cm de piquet au-dessus de l'aile encore dans le sol. Pour un piquet standard de 1,8 m, ça donne ~1,2 m hors sol et ~60 cm enterré; pour un 2,1 m, ~1,4-1,5 m hors sol et 60-75 cm enterré. Plus profond n'apporte plus rien et risque de plier le piquet sur une roche. Outil : refouloir manuel (manchon d'acier lourd avec poignées). En sol rocheux, passer au poteau bois bétonné; en sable lâche ou tourbe, enfoncer plus profond ou poteau plus long. Soulèvement par le gel : ajouter un fil d'ancrage ou un collier de béton.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quels sont les problèmes courants avec les piquets en T en acier?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Problèmes courants des piquets en T et solutions : 1) Pliage à l'impact — un piquet calibre 12,5 plie sous un véhicule ou un tracteur; passer en calibre 14 cranté ou tuyau acier annexe 40 aux accès. 2) Soulèvement par le gel — le gel-dégel répété soulève les piquets en sol argileux; ajouter une ancre enterrée ou un collier béton. 3) Corrosion à la ligne du sol — interface sol/air où l'humidité cycle; 25-40 ans dans la plupart des sols, 10-15 en sol acide humide; étanchéifier la ligne avec bitume. 4) Glissement des attaches — fils ou anneaux se déplacent sous le vent; utiliser des clips dédiés. 5) Hauts coupants dangereux — installer capuchons plastiques. 6) Corrosion galvanique au contact d'aluminium en milieu salin — isoler avec bagues caoutchouc.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Lequel est plus fort, un piquet en U ou un piquet en T?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le T gagne sur la résistance pour presque toutes les applications de clôture. Un piquet en T cranté standard 1,33 lb/pi a une résistance au pliage substantiellement plus élevée dans les deux axes qu'un piquet en U de calibre similaire, parce que le profil T (trois ailes perpendiculaires) résiste dans toutes les directions tandis que le U (deux ailes parallèles) résiste bien dans un axe et mal dans l'autre. Les T s'enfoncent aussi plus droit grâce à l'ancre près de la base. Le U a sa niche : moins cher, plus léger, plus facile à enfoncer en sol peu profond, donc utile pour clôtures de jardin temporaires, cadres de clôture à neige, signalisation. Pour toute clôture permanente sous tension, spécifier le T.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Clôture en acier",
+          "description": "Treillis d'acier soudé (358, 656, métal déployé), piquets tubulaires, panneaux galvanisés à chaud. Commercial, industriel, anti-escalade.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "perimeter",
+          "url": "https://fenced.ca/fr/clotures/acier"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Clôture en acier",
+          "description": "Treillis d'acier soudé (358, 656, métal déployé), piquets tubulaires, panneaux galvanisés à chaud. Commercial, industriel, anti-escalade.",
+          "category": "perimeter",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fr/clotures/acier",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Clôture en acier — Vente",
+              "url": "https://fenced.ca/fr/clotures/acier/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Clôture en acier — Installation",
+              "url": "https://fenced.ca/fr/clotures/acier/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Clôtures",
+              "item": "https://fenced.ca/fr/clotures",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Clôture en acier",
+              "item": "https://fenced.ca/fr/clotures/acier",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Clôtures·"
+        ],
+        [
+          "span",
+          "Clôture en acier"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Clôtures · perimeter"
+        ],
+        [
+          "h1",
+          "Clôture en acier. Qualité industrielle, certifiée ASTM."
+        ],
+        [
+          "p",
+          "Treillis d'acier soudé (358, 656, métal déployé), piquets tubulaires, panneaux galvanisés à chaud. Commercial, industriel, anti-escalade."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces couvertes"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territoires"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "délai devis"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "voies"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "Sur cette page"
+        ],
+        [
+          "li",
+          "Aperçu"
+        ],
+        [
+          "li",
+          "Spécifications"
+        ],
+        [
+          "li",
+          "Revêtements & finis"
+        ],
+        [
+          "li",
+          "Comparaison"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Notes régionales"
+        ],
+        [
+          "li",
+          "Vente · Location · Installation"
+        ],
+        [
+          "li",
+          "Questions fréquentes"
+        ],
+        [
+          "p",
+          "Besoin de cette clôture?"
+        ],
+        [
+          "a",
+          "Demander un devis →"
+        ],
+        [
+          "p",
+          "Ou appelez (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Aperçu"
+        ],
+        [
+          "p",
+          "Points clés"
+        ],
+        [
+          "li",
+          "Treillis soudé 358 (3″ × 0,5″ × calibre 8) est le standard commercial anti-escalade canadien."
+        ],
+        [
+          "li",
+          "Aussi disponible : treillis soudé 656 (plus lourd, niveau pénitencier), métal déployé, piquets tubulaires d'acier, panneaux galvanisés à chaud."
+        ],
+        [
+          "li",
+          "Utilisé pour périmètre commercial, cours industrielles, sécurité anti-escalade, centres de données, postes électriques, terrains d'école (gradé CPTED)."
+        ],
+        [
+          "li",
+          "Toujours galvanisé à chaud; thermolaqué optionnel en jaune sécurité, noir, vert foncé."
+        ],
+        [
+          "p",
+          "La clôture d'acier est le cheval de trait commercial au-delà de la maille de chaîne. Où la maille marque un périmètre, le treillis et les profils tubulaires d'acier sont des barrières de sécurité — conçus pour résister à l'escalade, à la coupe et à l'impact. 358 est le standard commercial équivalent résidentiel, largement spécifié pour périmètre scolaire et postes électriques."
+        ],
+        [
+          "p",
+          "656 est niveau pénitencier. Métal déployé offre une apparence plus architecturale. Piquets tubulaires en section carrée 1″ ou 1-1/2″ sont l'équivalent commercial-budget de l'aluminium ornemental."
+        ],
+        [
+          "p",
+          "Galvanisé vs poudré : L'acier galvanisé par immersion à chaud offre 40+ ans de service en environnement intérieur et 25+ ans en côtier. Le revêtement poudré ajoute la couleur esthétique mais une fissure démarre la rouille. Meilleure pratique : galvaniser PUIS poudrer (finition duplex)."
+        ],
+        [
+          "p",
+          "Périmètre commercial : Mesh acier, ornemental, palissade et combinaisons de sécurité dominent les cours industrielles, centres de données, postes électriques."
+        ],
+        [
+          "p",
+          "Prix et délais : Prix de clôture acier : mesh fil soudé commercial à 45–85 $/pi installé, palissade sécurité 2,4 m à 120–200 $/pi, embout anti-escalade ajoute 15–30 $/pi, panneaux ornementaux acier à 90–160 $/pi. Expérience contrat CCDC-3 pour projets capitaux. Dessins P.Eng inclus pour hauteurs au-dessus de 2,4 m. Délai 3–8 semaines."
+        ],
+        [
+          "p",
+          "Spécifications industrielles canadiennes : Tous nos acier de périmètre commercial respectent les normes canadiennes CSA W59 (soudage), CSA G164 (galvanisation par immersion), et NBC 9.20 (semelles). Pour les installations critiques (centres de données, sous-stations électriques, terminaux GNL), nous fournissons les dessins P.Eng estampillés et les calculs de charge de vent spécifiques à votre zone climatique. Expérience confirmée des appels d'offres provinciaux et fédéraux. Pour magasiner les options disponibles ou recevoir une soumission détaillée par courriel, contactez notre équipe pancanadienne bilingue."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Spécifications"
+        ],
+        [
+          "div",
+          "Catégorie"
+        ],
+        [
+          "div",
+          "perimeter"
+        ],
+        [
+          "div",
+          "Hauteurs"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finis"
+        ],
+        [
+          "div",
+          "Galvanisé · thermolaqué · vinyle"
+        ],
+        [
+          "div",
+          "Couleurs"
+        ],
+        [
+          "div",
+          "Noir · bronze · blanc · vert · brun"
+        ],
+        [
+          "div",
+          "Normes"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Délai"
+        ],
+        [
+          "div",
+          "En stock : expédié sous 48 h · sur mesure : 5–10 jours ouvrables"
+        ],
+        [
+          "div",
+          "Garantie"
+        ],
+        [
+          "div",
+          "10–20 ans selon le fini"
+        ],
+        [
+          "div",
+          "Voies"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "finishes",
+      "blocks": [
+        [
+          "h2",
+          "Revêtements & finis"
+        ],
+        [
+          "p",
+          "GAL"
+        ],
+        [
+          "h3",
+          "Galvanisé"
+        ],
+        [
+          "p",
+          "Trempé zinc, résiste 30 ans à la corrosion."
+        ],
+        [
+          "p",
+          "BLK-PC"
+        ],
+        [
+          "h3",
+          "Noir poudré"
+        ],
+        [
+          "p",
+          "Finition mate architecturale. Courante en commercial."
+        ],
+        [
+          "p",
+          "GRN"
+        ],
+        [
+          "h3",
+          "Vert forêt"
+        ],
+        [
+          "p",
+          "Standard municipal et parcs."
+        ],
+        [
+          "p",
+          "BRZ"
+        ],
+        [
+          "h3",
+          "Bronze"
+        ],
+        [
+          "p",
+          "Finition haut de gamme pour projets institutionnels."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Comparer les types de clôture"
+        ],
+        [
+          "p",
+          "Comment clôture en acier se compare aux alternatives — à hauteur résidentielle de 1,8 m, dans les marchés canadiens médians."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Coût /pi installé"
+        ],
+        [
+          "div",
+          "Durée de vie"
+        ],
+        [
+          "div",
+          "Entretien"
+        ],
+        [
+          "div",
+          "Intimité"
+        ],
+        [
+          "div",
+          "Maille de chaîne (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 ans"
+        ],
+        [
+          "div",
+          "Très faible"
+        ],
+        [
+          "div",
+          "Aucune"
+        ],
+        [
+          "div",
+          "Bois (cèdre)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 ans"
+        ],
+        [
+          "div",
+          "Moyenne"
+        ],
+        [
+          "div",
+          "Complète"
+        ],
+        [
+          "div",
+          "Vinyle (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 ans"
+        ],
+        [
+          "div",
+          "Aucune"
+        ],
+        [
+          "div",
+          "Complète"
+        ],
+        [
+          "div",
+          "Aluminium"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 ans"
+        ],
+        [
+          "div",
+          "Très faible"
+        ],
+        [
+          "div",
+          "Aucune"
+        ],
+        [
+          "div",
+          "Fer forgé"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ ans"
+        ],
+        [
+          "div",
+          "Faible (retouches)"
+        ],
+        [
+          "div",
+          "Aucune"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Implantation & permis Piqueter la ligne, vérifier les retraits avec la municipalité, localiser les services (Info-Excavation au Québec, Ontario One Call ailleurs)."
+        ],
+        [
+          "li",
+          "02 Poteaux terminaux Coins, extrémités, portails. Semelles de béton sous la ligne de gel — 1,2 m dans la plupart du pays, 1,8 m dans le nord de l'Alberta et les territoires."
+        ],
+        [
+          "li",
+          "03 Poteaux de ligne Espacement 3 m d'entraxe. Vérifier l'aplomb de chaque poteau avant que le béton ne prenne."
+        ],
+        [
+          "li",
+          "04 Rail supérieur Tuyau galvanisé 1⅝” glissé dans les capuchons-anneaux des poteaux."
+        ],
+        [
+          "li",
+          "05 Tension du tissu Tendre le long du rail avec un tendeur, anneaux de cochon au rail tous les 60 cm. Fil d'attache à chaque poteau de ligne."
+        ],
+        [
+          "li",
+          "06 Fil de tension & portails Fil de tension inférieur, charnières de portail, loquets. Capuchonner les extrémités exposées."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Notes régionales"
+        ],
+        [
+          "h3",
+          "Atlantique"
+        ],
+        [
+          "p",
+          "Corrosion par air salin : spécifier galvanisé-après-tissage ou enduit vinyle. Ligne de gel 1,2 m."
+        ],
+        [
+          "h3",
+          "Québec"
+        ],
+        [
+          "p",
+          "Permis obligatoire dans la plupart des municipalités. PDF de devis bilingues standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "CBO §9.10 pour les périmètres de piscine. Règles d'office de protection le long de la moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Ligne de gel 1,4–1,5 m. Panneaux évalués vent pour les remplacements de brise-vent."
+        ],
+        [
+          "h3",
+          "C.-B. & Nord"
+        ],
+        [
+          "p",
+          "Côtier : enduit vinyle. Nord : gel 1,8 m, tuyau annexe 40 pour la charge de neige."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Installations courantes"
+        ],
+        [
+          "span",
+          "Périmètre commercial"
+        ],
+        [
+          "span",
+          "industrial perimeter"
+        ],
+        [
+          "span",
+          "anti-climb security"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Vente, location, installation"
+        ],
+        [
+          "h3",
+          "Vente"
+        ],
+        [
+          "p",
+          "Panneaux, rouleaux, palettes. Clôture en acier expédié dans tous les codes postaux canadiens, avec devis itémisé en 24 heures."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Réseau régional d'installateurs, conçu pour la ligne de gel et le climat. Permis et inspections coordonnés."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Les piquets en T en acier sont-ils meilleurs que les poteaux en bois pour la maille et la clôture agricole?+"
+        ],
+        [
+          "p",
+          "Piquets en T en acier vs poteaux en bois, chacun a sa place. Le T gagne sur : vitesse d'installation (enfoncé en 30 secondes au refouloir manuel, pas de cure de béton), durée (T galvanisé ou peint dure 25-40 ans dans la plupart des sols), coût (8-12 $ chacun vs 20-40 $ pour un cèdre ou bois traité comparable installé), et uniformité. Le bois gagne sur : résistance latérale (un 4×4 traité bétonné tient mieux les portails et coins de tension), esthétique (plus chaud en résidentiel), réparation (les lattes se vissent dans le bois), et durée en certains sols (T en sol acide humide se corrode à la ligne du sol en 10-15 ans). Pratique standard : T sur la ligne, bois ou tuyau d'acier aux coins et portails."
+        ],
+        [
+          "summary",
+          "À quelle profondeur enfoncer un piquet en T en acier?+"
+        ],
+        [
+          "p",
+          "Les piquets en T en acier doivent être enfoncés de sorte que l'ancre (l'aile soudée près du bas) soit complètement enterrée plus 10-15 cm de piquet au-dessus de l'aile encore dans le sol. Pour un piquet standard de 1,8 m, ça donne ~1,2 m hors sol et ~60 cm enterré; pour un 2,1 m, ~1,4-1,5 m hors sol et 60-75 cm enterré. Plus profond n'apporte plus rien et risque de plier le piquet sur une roche. Outil : refouloir manuel (manchon d'acier lourd avec poignées). En sol rocheux, passer au poteau bois bétonné; en sable lâche ou tourbe, enfoncer plus profond ou poteau plus long. Soulèvement par le gel : ajouter un fil d'ancrage ou un collier de béton."
+        ],
+        [
+          "summary",
+          "Quels sont les problèmes courants avec les piquets en T en acier?+"
+        ],
+        [
+          "p",
+          "Problèmes courants des piquets en T et solutions : 1) Pliage à l'impact — un piquet calibre 12,5 plie sous un véhicule ou un tracteur; passer en calibre 14 cranté ou tuyau acier annexe 40 aux accès. 2) Soulèvement par le gel — le gel-dégel répété soulève les piquets en sol argileux; ajouter une ancre enterrée ou un collier béton. 3) Corrosion à la ligne du sol — interface sol/air où l'humidité cycle; 25-40 ans dans la plupart des sols, 10-15 en sol acide humide; étanchéifier la ligne avec bitume. 4) Glissement des attaches — fils ou anneaux se déplacent sous le vent; utiliser des clips dédiés. 5) Hauts coupants dangereux — installer capuchons plastiques. 6) Corrosion galvanique au contact d'aluminium en milieu salin — isoler avec bagues caoutchouc."
+        ],
+        [
+          "summary",
+          "Lequel est plus fort, un piquet en U ou un piquet en T?+"
+        ],
+        [
+          "p",
+          "Le T gagne sur la résistance pour presque toutes les applications de clôture. Un piquet en T cranté standard 1,33 lb/pi a une résistance au pliage substantiellement plus élevée dans les deux axes qu'un piquet en U de calibre similaire, parce que le profil T (trois ailes perpendiculaires) résiste dans toutes les directions tandis que le U (deux ailes parallèles) résiste bien dans un axe et mal dans l'autre. Les T s'enfoncent aussi plus droit grâce à l'ancre près de la base. Le U a sa niche : moins cher, plus léger, plus facile à enfoncer en sol peu profond, donc utile pour clôtures de jardin temporaires, cadres de clôture à neige, signalisation. Pour toute clôture permanente sous tension, spécifier le T."
+        ],
+        [
+          "summary",
+          "Fenced.ca livre-t-il des clôtures partout au Canada?+"
+        ],
+        [
+          "p",
+          "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+        ],
+        [
+          "summary",
+          "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?+"
+        ],
+        [
+          "p",
+          "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Prêt à spécifier?"
+        ],
+        [
+          "h2",
+          "Donnez-nous l’adresse. On vous revient demain."
+        ],
+        [
+          "a",
+          "Devis clôture en acier →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Industries utilisant clôture en acier"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "h3",
+          "Villes desservies"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Guides reliés"
+        ],
+        [
+          "li",
+          "Estimateur de coût de clôture pour le Canada"
+        ],
+        [
+          "li",
+          "Portails de cour automatiques au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/acier",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/acier",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Aperçu"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Spécifications"
+    },
+    {
+      "area": "main",
+      "href": "#finishes",
+      "text": "Revêtements & finis"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Comparaison"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Notes régionales"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Vente · Location · Installation"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Questions fréquentes"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Demander un devis →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/acier/supply",
+      "text": "Vente Panneaux, rouleaux, palettes. Clôture en acier expédié dans tous les codes postaux canadiens, avec devis itémisé en 24 heures."
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/acier/installation",
+      "text": "Installation Réseau régional d'installateurs, conçu pour la ligne de gel et le climat. Permis et inspections coordonnés."
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Devis clôture en acier →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "main",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/estimateur-cout-cloture-canada",
+      "text": "Estimateur de coût de clôture pour le Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/portails-de-cour-automatiques",
+      "text": "Portails de cour automatiques au Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Clôture en acier — vente, location et installation par Fenced.ca partout au Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Clôture en acier — vente, location et installation par Fenced.ca partout au Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Spécifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Spécifications",
+      "rows": [
+        [
+          "Catégorie",
+          "perimeter"
+        ],
+        [
+          "Hauteurs",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finis",
+          "Galvanisé · thermolaqué · vinyle"
+        ],
+        [
+          "Couleurs",
+          "Noir · bronze · blanc · vert · brun"
+        ],
+        [
+          "Normes",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Délai",
+          "En stock : expédié sous 48 h · sur mesure : 5–10 jours ouvrables"
+        ],
+        [
+          "Garantie",
+          "10–20 ans selon le fini"
+        ],
+        [
+          "Voies",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Coût /pi installé",
+          "Durée de vie",
+          "Entretien",
+          "Intimité"
+        ],
+        [
+          "Maille de chaîne (galv.)",
+          "$28–42",
+          "30 ans",
+          "Très faible",
+          "Aucune"
+        ],
+        [
+          "Bois (cèdre)",
+          "$48–80",
+          "12–20 ans",
+          "Moyenne",
+          "Complète"
+        ],
+        [
+          "Vinyle (PVC)",
+          "$55–90",
+          "25–30 ans",
+          "Aucune",
+          "Complète"
+        ],
+        [
+          "Aluminium",
+          "$65–110",
+          "30–40 ans",
+          "Très faible",
+          "Aucune"
+        ],
+        [
+          "Fer forgé",
+          "$90–180",
+          "50+ ans",
+          "Faible (retouches)",
+          "Aucune"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Les piquets en T en acier sont-ils meilleurs que les poteaux en bois pour la maille et la clôture agricole?",
+      "answer": "Piquets en T en acier vs poteaux en bois, chacun a sa place. Le T gagne sur : vitesse d'installation (enfoncé en 30 secondes au refouloir manuel, pas de cure de béton), durée (T galvanisé ou peint dure 25-40 ans dans la plupart des sols), coût (8-12 $ chacun vs 20-40 $ pour un cèdre ou bois traité comparable installé), et uniformité. Le bois gagne sur : résistance latérale (un 4×4 traité bétonné tient mieux les portails et coins de tension), esthétique (plus chaud en résidentiel), réparation (les lattes se vissent dans le bois), et durée en certains sols (T en sol acide humide se corrode à la ligne du sol en 10-15 ans). Pratique standard : T sur la ligne, bois ou tuyau d'acier aux coins et portails.",
+      "expanded": true
+    },
+    {
+      "question": "À quelle profondeur enfoncer un piquet en T en acier?",
+      "answer": "Les piquets en T en acier doivent être enfoncés de sorte que l'ancre (l'aile soudée près du bas) soit complètement enterrée plus 10-15 cm de piquet au-dessus de l'aile encore dans le sol. Pour un piquet standard de 1,8 m, ça donne ~1,2 m hors sol et ~60 cm enterré; pour un 2,1 m, ~1,4-1,5 m hors sol et 60-75 cm enterré. Plus profond n'apporte plus rien et risque de plier le piquet sur une roche. Outil : refouloir manuel (manchon d'acier lourd avec poignées). En sol rocheux, passer au poteau bois bétonné; en sable lâche ou tourbe, enfoncer plus profond ou poteau plus long. Soulèvement par le gel : ajouter un fil d'ancrage ou un collier de béton.",
+      "expanded": false
+    },
+    {
+      "question": "Quels sont les problèmes courants avec les piquets en T en acier?",
+      "answer": "Problèmes courants des piquets en T et solutions : 1) Pliage à l'impact — un piquet calibre 12,5 plie sous un véhicule ou un tracteur; passer en calibre 14 cranté ou tuyau acier annexe 40 aux accès. 2) Soulèvement par le gel — le gel-dégel répété soulève les piquets en sol argileux; ajouter une ancre enterrée ou un collier béton. 3) Corrosion à la ligne du sol — interface sol/air où l'humidité cycle; 25-40 ans dans la plupart des sols, 10-15 en sol acide humide; étanchéifier la ligne avec bitume. 4) Glissement des attaches — fils ou anneaux se déplacent sous le vent; utiliser des clips dédiés. 5) Hauts coupants dangereux — installer capuchons plastiques. 6) Corrosion galvanique au contact d'aluminium en milieu salin — isoler avec bagues caoutchouc.",
+      "expanded": false
+    },
+    {
+      "question": "Lequel est plus fort, un piquet en U ou un piquet en T?",
+      "answer": "Le T gagne sur la résistance pour presque toutes les applications de clôture. Un piquet en T cranté standard 1,33 lb/pi a une résistance au pliage substantiellement plus élevée dans les deux axes qu'un piquet en U de calibre similaire, parce que le profil T (trois ailes perpendiculaires) résiste dans toutes les directions tandis que le U (deux ailes parallèles) résiste bien dans un axe et mal dans l'autre. Les T s'enfoncent aussi plus droit grâce à l'ancre près de la base. Le U a sa niche : moins cher, plus léger, plus facile à enfoncer en sol peu profond, donc utile pour clôtures de jardin temporaires, cadres de clôture à neige, signalisation. Pour toute clôture permanente sous tension, spécifier le T.",
+      "expanded": false
+    },
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+      "expanded": false
+    },
+    {
+      "question": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+      "answer": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Les piquets en T en acier sont-ils meilleurs que les poteaux en bois pour la maille et la clôture agricole?",
+      "answer": "Piquets en T en acier vs poteaux en bois, chacun a sa place. Le T gagne sur : vitesse d'installation (enfoncé en 30 secondes au refouloir manuel, pas de cure de béton), durée (T galvanisé ou peint dure 25-40 ans dans la plupart des sols), coût (8-12 $ chacun vs 20-40 $ pour un cèdre ou bois traité comparable installé), et uniformité. Le bois gagne sur : résistance latérale (un 4×4 traité bétonné tient mieux les portails et coins de tension), esthétique (plus chaud en résidentiel), réparation (les lattes se vissent dans le bois), et durée en certains sols (T en sol acide humide se corrode à la ligne du sol en 10-15 ans). Pratique standard : T sur la ligne, bois ou tuyau d'acier aux coins et portails."
+    },
+    {
+      "question": "À quelle profondeur enfoncer un piquet en T en acier?",
+      "answer": "Les piquets en T en acier doivent être enfoncés de sorte que l'ancre (l'aile soudée près du bas) soit complètement enterrée plus 10-15 cm de piquet au-dessus de l'aile encore dans le sol. Pour un piquet standard de 1,8 m, ça donne ~1,2 m hors sol et ~60 cm enterré; pour un 2,1 m, ~1,4-1,5 m hors sol et 60-75 cm enterré. Plus profond n'apporte plus rien et risque de plier le piquet sur une roche. Outil : refouloir manuel (manchon d'acier lourd avec poignées). En sol rocheux, passer au poteau bois bétonné; en sable lâche ou tourbe, enfoncer plus profond ou poteau plus long. Soulèvement par le gel : ajouter un fil d'ancrage ou un collier de béton."
+    },
+    {
+      "question": "Quels sont les problèmes courants avec les piquets en T en acier?",
+      "answer": "Problèmes courants des piquets en T et solutions : 1) Pliage à l'impact — un piquet calibre 12,5 plie sous un véhicule ou un tracteur; passer en calibre 14 cranté ou tuyau acier annexe 40 aux accès. 2) Soulèvement par le gel — le gel-dégel répété soulève les piquets en sol argileux; ajouter une ancre enterrée ou un collier béton. 3) Corrosion à la ligne du sol — interface sol/air où l'humidité cycle; 25-40 ans dans la plupart des sols, 10-15 en sol acide humide; étanchéifier la ligne avec bitume. 4) Glissement des attaches — fils ou anneaux se déplacent sous le vent; utiliser des clips dédiés. 5) Hauts coupants dangereux — installer capuchons plastiques. 6) Corrosion galvanique au contact d'aluminium en milieu salin — isoler avec bagues caoutchouc."
+    },
+    {
+      "question": "Lequel est plus fort, un piquet en U ou un piquet en T?",
+      "answer": "Le T gagne sur la résistance pour presque toutes les applications de clôture. Un piquet en T cranté standard 1,33 lb/pi a une résistance au pliage substantiellement plus élevée dans les deux axes qu'un piquet en U de calibre similaire, parce que le profil T (trois ailes perpendiculaires) résiste dans toutes les directions tandis que le U (deux ailes parallèles) résiste bien dans un axe et mal dans l'autre. Les T s'enfoncent aussi plus droit grâce à l'ancre près de la base. Le U a sa niche : moins cher, plus léger, plus facile à enfoncer en sol peu profond, donc utile pour clôtures de jardin temporaires, cadres de clôture à neige, signalisation. Pour toute clôture permanente sous tension, spécifier le T."
+    },
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+    },
+    {
+      "question": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+      "answer": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

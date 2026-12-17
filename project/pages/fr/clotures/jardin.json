@@ -1,0 +1,176 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Clôture de jardin et treillis"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la meilleure clôture pour un jardin de cour arrière?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La meilleure clôture pour un jardin de cour dépend de ce contre quoi on protège. Écran visuel et dissuasion lapins / ratons : cèdre piquet 1,2 m, ou vinyle piquet sans entretien, 25-50 $/pi en fourniture. Pression cervidés : minimum 2,1 m, idéalement 2,4 m, treillis tissé ou filet anti-cervidés sur piquets en T. Petits animaux : treillis soudé ou grillage 1-1,2 m avec tablier enterré de 30 cm vers l'extérieur, 5-12 $/pi. Décoratif pur : piquet fer forgé ou aluminium, 35-70 $/pi. Erreur courante : acheter du 1,2 m et découvrir que les cervidés ou grands chiens passent dessus. Diagnostiquez d'abord la menace.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est l'option la moins chère pour clôturer une cour arrière?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clôture de cour la moins chère en fourniture : 1) Treillis soudé utilitaire sur piquets en T enfoncés — 4-10 $/pi, installation en un week-end, durée 8-15 ans. 2) Maille de chaîne galvanisée 1,2 m résidentielle — 12-20 $/pi, durée 15-25 ans, la clôture économique la plus répandue au Canada. 3) Cèdre demi-rondin 2 ou 3 lattes — 15-25 $/pi, plus belle, valeur de confinement marginale. 4) Bois traité piquet — 20-30 $/pi, aspect solide. Évitez la clôture à neige plastique en option permanente — elle se déchire en une saison.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la façon la moins chère de clôturer un potager?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clôture potager la moins chère : treillis soudé utilitaire de 1,2 m (maille 5×10 cm) sur piquets en T enfoncés de 1,8 m, avec tablier de 30 cm du même treillis posé à plat vers l'extérieur, agrafé. Matériaux pour 30 m : 80-150 $ pour 30 m de rouleau, 100-180 $ pour 10-12 piquets, 30 $ d'agrafes, 40 $ de location d'enfonceur. Total 250-400 $ en fourniture pour 30 m. Le tablier est le détail essentiel — il bloque lapins, marmottes et mouffettes. Ajoutez un fil électrique en haut contre les ratons; passez au filet anti-cervidés 2,1 m pour la pression chevreuil.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la tendance couleur pour les clôtures en 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La tendance dominante des clôtures au Canada en 2026 est le noir mat — aluminium piquet noir, maille de chaîne thermolaquée noire, cèdre teint noir, vinyle noir. Aspect architectural, masque le sel et la saleté hivernale, s'agence au moderne comme au traditionnel. Deuxième tendance : tons cèdre naturel chauds (teintures claires sur cèdre, vinyle cèdre imprimé) — réaction à la décennie tout-gris. Troisième : bronze et vert foncé sur l'aluminium ornemental et le palissage de sécurité. En recul : le vinyle blanc vif (daté), le bois traité non fini (gris en 2 ans) et les teintures beige ranch.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Que peut-on utiliser à la place d'une clôture comme limite de jardin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alternatives à une clôture pour délimiter un jardin : 1) Haie — cèdre (Thuja occidentalis) zones 3-7, if zones 5+, troène zones 5+; écran de 1,8 m en 3-5 ans. 2) Bordure d'arbustes mixtes — cornouillers, physocarpe, viorne, amélanchier — aspect naturel, soutient les pollinisateurs. 3) Treillis avec grimpantes — cèdre ou câble tendu + clématite, hortensia grimpant, vigne vierge. 4) Mur jardinière surélevé 60-90 cm en cèdre ou acier. 5) Bornes en pierre ou bois avec sentier en gravier. La clôture reste gagnante pour le confinement animal, la sécurité et la conformité piscine.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la clôture la moins chère que je peux installer moi-même?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clôture la moins chère installable soi-même : treillis soudé utilitaire de 1,2 m sur piquets en T enfoncés. Pour 30 m : rouleau de 30 m de treillis 80-150 $, 10-12 piquets en T 8-12 $ chacun, location d'enfonceur 40 $, attaches 10 $. Total 250-400 $ en fourniture, installation 4-6 h une personne. Niveau suivant : kit DIY de maille de chaîne galvanisée 1,2 m à 400-700 $ pour 30 m, installation en un long week-end. À éviter : la clôture à neige orange (1 saison), le grillage à poules sur piquets de jardin, les kits « sans creuser » qui penchent vite.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture de jardin et treillis",
+        "description": "Clôture décorative, périmètre pour potager surélevé, panneaux de treillis, écrans de treillis, protections lapins et chevreuils. Bois, vinyle, acier thermolaqué.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "decorative",
+        "url": "https://fenced.ca/fr/clotures/jardin"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Clôture de jardin et treillis",
+        "description": "Clôture décorative, périmètre pour potager surélevé, panneaux de treillis, écrans de treillis, protections lapins et chevreuils. Bois, vinyle, acier thermolaqué.",
+        "category": "decorative",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/jardin",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Clôture de jardin et treillis — Vente",
+            "url": "https://fenced.ca/fr/clotures/jardin/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture de jardin et treillis",
+            "item": "https://fenced.ca/fr/clotures/jardin",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

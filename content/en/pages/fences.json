@@ -1,0 +1,1916 @@
+{
+  "url": "https://fenced.ca/fences",
+  "path": "/fences",
+  "lang": "en",
+  "template": "product-directory",
+  "original": "site/fences/index.html",
+  "originalSHA256": "d561e6022c952281d7b85230905b88f81e3ab2a82958b8d0fa36b5304f9748cc",
+  "seo": {
+    "title": "Fences — Every category, Canada-wide | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Twenty fence categories. Canada-wide supply, rental, installation. Chain-link, wood, vinyl, aluminum, pool, farm, temporary, security and more."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences — Every category, Canada-wide | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Twenty fence categories. Canada-wide supply, rental, installation. Chain-link, wood, vinyl, aluminum, pool, farm, temporary, security and more."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences — Every category, Canada-wide | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Twenty fence categories. Canada-wide supply, rental, installation. Chain-link, wood, vinyl, aluminum, pool, farm, temporary, security and more."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences",
+      "fr-CA": "https://fenced.ca/fr/clotures",
+      "x-default": "https://fenced.ca/fences"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/page-f307d0bdd58480fb.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Twenty categories. One supplier.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Chain-Link Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Wood Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vinyl Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Aluminum Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Wrought-Iron Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Steel Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Privacy Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Picket Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Split-Rail Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pool Fence (Glass + Aluminum)",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Temporary Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Security & Palisade Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Farm & Agricultural Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Dog Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Electric Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Garden Fence & Trellis",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Gabion Baskets & Walls",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Snow Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Silt Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Driveway Gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Fences"
+        ],
+        [
+          "h1",
+          "Twenty categories. One supplier."
+        ],
+        [
+          "p",
+          "From chain-link by the pallet to glass pool fence by the panel — every fence category sold in Canada, stocked in our Canada-wide network, shipped Canada-wide."
+        ],
+        [
+          "p",
+          "★ 20 categories"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h3",
+          "Chain-Link Fence"
+        ],
+        [
+          "p",
+          "Galvanized and vinyl-coated chain-link in 3', 4', 5', 6', 8', 10', 12'. 9 to 11.5 gauge. Class 1 / Class 2C / vinyl colours black, green, brown."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Wood Fence"
+        ],
+        [
+          "p",
+          "Pressure-treated pine, western red cedar, and spruce. Board-on-board, dog-ear, lattice-top, horizontal modern, shadowbox. Pre-stained or unfinished."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Vinyl Fence"
+        ],
+        [
+          "p",
+          "PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Aluminum Fence"
+        ],
+        [
+          "p",
+          "Powder-coated aluminum in 3', 4', 5', 6'. Black, bronze, white. Ornamental, pool-code (self-closing gates), commercial. Rust-proof, low-maintenance."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "p",
+          "True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Steel Fence"
+        ],
+        [
+          "p",
+          "Welded steel mesh (358, 656, expanded metal), tubular steel pickets, hot-dip galvanized panels. Commercial, industrial, anti-climb security-rated."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Privacy Fence"
+        ],
+        [
+          "p",
+          "6' and 8' privacy in wood, vinyl, composite, and steel-look louvered panels. Wind-rated, snow-load-rated for Canadian climates. Pre-built panel or build-on-site."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Picket Fence"
+        ],
+        [
+          "p",
+          "Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Split-Rail Fence"
+        ],
+        [
+          "p",
+          "Cedar and locust split-rail. 2-rail and 3-rail. Rural property lines, farm aesthetics, large-acreage perimeters. Optional wire-mesh backing for livestock."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "p",
+          "Frameless glass, semi-frameless glass, and aluminum pool fences. Code-compliant for every Canadian province. Self-closing self-latching gates. 4' minimum height."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Temporary Fence"
+        ],
+        [
+          "p",
+          "Free-standing chain-link panels with concrete blocks, mesh hoarding, crowd-control barricades. 6' or 8' height. Buy or rent — 1-week / 1-month / 3+ month tiers."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Security & Palisade Fence"
+        ],
+        [
+          "p",
+          "Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. CPTED-compliant, Crime Prevention Through Environmental Design."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Farm & Agricultural Fence"
+        ],
+        [
+          "p",
+          "Woven wire (page wire), barbed wire, cattle panels, sheep & goat fence, horse-rail vinyl, high-tensile smooth wire, T-posts. Bulk rolls + pallet pricing."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Dog Fence"
+        ],
+        [
+          "p",
+          "Chain-link runs, welded-wire kennel panels, picket-style yard fence, in-ground invisible fence kits. Pet-safe height + dig-guard options."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Electric Fence"
+        ],
+        [
+          "p",
+          "Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Permanent and portable kits. Livestock + wildlife deterrent. Joule ratings for every herd size."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Garden Fence & Trellis"
+        ],
+        [
+          "p",
+          "Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer guards. Wood, vinyl, powder-coat steel."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Gabion Baskets & Walls"
+        ],
+        [
+          "p",
+          "Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Galvanized + PVC-coated. Retaining walls, erosion control, decorative architectural."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Snow Fence"
+        ],
+        [
+          "p",
+          "Plastic mesh and wood-slat snow fence rolls. 4' standard height. Drift control on highways, driveways, rural property. Reusable seasonal install."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Silt Fence"
+        ],
+        [
+          "p",
+          "Geotextile silt fence for erosion and sediment control on construction sites. 36\" standard height, wire-backed heavy-duty. SWPPP / ECP compliance."
+        ],
+        [
+          "span",
+          "View options →"
+        ],
+        [
+          "h3",
+          "Driveway Gates"
+        ],
+        [
+          "p",
+          "Swing and sliding driveway gates in aluminum, steel, wrought iron, wood. Manual or automatic (BFT, Nice, LiftMaster operators). Intercom + keypad + cellular access."
+        ],
+        [
+          "span",
+          "View options →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence Galvanized and vinyl-coated chain-link in 3', 4', 5', 6', 8', 10', 12'. 9 to 11.5 gauge. Class 1 / Class 2C / vinyl colours black, green, brown. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence Pressure-treated pine, western red cedar, and spruce. Board-on-board, dog-ear, lattice-top, horizontal modern, shadowbox. Pre-stained or unfinished. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence Powder-coated aluminum in 3', 4', 5', 6'. Black, bronze, white. Ornamental, pool-code (self-closing gates), commercial. Rust-proof, low-maintenance. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/steel",
+      "text": "Steel Fence Welded steel mesh (358, 656, expanded metal), tubular steel pickets, hot-dip galvanized panels. Commercial, industrial, anti-climb security-rated. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/privacy",
+      "text": "Privacy Fence 6' and 8' privacy in wood, vinyl, composite, and steel-look louvered panels. Wind-rated, snow-load-rated for Canadian climates. Pre-built panel or build-on-site. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/picket",
+      "text": "Picket Fence Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/split-rail",
+      "text": "Split-Rail Fence Cedar and locust split-rail. 2-rail and 3-rail. Rural property lines, farm aesthetics, large-acreage perimeters. Optional wire-mesh backing for livestock. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum) Frameless glass, semi-frameless glass, and aluminum pool fences. Code-compliant for every Canadian province. Self-closing self-latching gates. 4' minimum height. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence Free-standing chain-link panels with concrete blocks, mesh hoarding, crowd-control barricades. 6' or 8' height. Buy or rent — 1-week / 1-month / 3+ month tiers. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/security",
+      "text": "Security & Palisade Fence Anti-climb 358 welded mesh, palisade with W-pale or D-pale, expanded metal, razor-wire toppings. CPTED-compliant, Crime Prevention Through Environmental Design. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/farm",
+      "text": "Farm & Agricultural Fence Woven wire (page wire), barbed wire, cattle panels, sheep & goat fence, horse-rail vinyl, high-tensile smooth wire, T-posts. Bulk rolls + pallet pricing. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/dog",
+      "text": "Dog Fence Chain-link runs, welded-wire kennel panels, picket-style yard fence, in-ground invisible fence kits. Pet-safe height + dig-guard options. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/electric",
+      "text": "Electric Fence Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Permanent and portable kits. Livestock + wildlife deterrent. Joule ratings for every herd size. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/garden",
+      "text": "Garden Fence & Trellis Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer guards. Wood, vinyl, powder-coat steel. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/gabion",
+      "text": "Gabion Baskets & Walls Welded-mesh and twisted-mesh gabion baskets, mattresses, sack gabions. Galvanized + PVC-coated. Retaining walls, erosion control, decorative architectural. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/snow",
+      "text": "Snow Fence Plastic mesh and wood-slat snow fence rolls. 4' standard height. Drift control on highways, driveways, rural property. Reusable seasonal install. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/silt",
+      "text": "Silt Fence Geotextile silt fence for erosion and sediment control on construction sites. 36\" standard height, wire-backed heavy-duty. SWPPP / ECP compliance. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/driveway-gates",
+      "text": "Driveway Gates Swing and sliding driveway gates in aluminum, steel, wrought iron, wood. Manual or automatic (BFT, Nice, LiftMaster operators). Intercom + keypad + cellular access. View options →"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Chain-Link Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Wood Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Vinyl Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Aluminum Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Wrought-Iron Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Steel Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsteel.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Privacy Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fprivacy.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Picket Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fpicket.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Split-Rail Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsplit-rail.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Pool Fence (Glass + Aluminum) — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fpool-glass.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Temporary Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Security & Palisade Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsecurity.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Farm & Agricultural Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Ffarm.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Dog Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fdog.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Electric Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Garden Fence & Trellis — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fgarden.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Gabion Baskets & Walls — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fgabion.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Snow Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsnow.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Silt Fence — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsilt.webp&w=3840&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Driveway Gates — Fenced.ca",
+        "loading": "lazy",
+        "decoding": "async",
+        "data-nimg": "fill",
+        "style": "position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;object-fit:cover;color:transparent",
+        "sizes": "(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 25vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=256&q=75 256w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fdriveway-gates.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "img",
+      "alt": "Chain-Link Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Wood Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Vinyl Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Aluminum Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Wrought-Iron Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Steel Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Privacy Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Picket Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Split-Rail Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Pool Fence (Glass + Aluminum) — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Temporary Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Security & Palisade Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Farm & Agricultural Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Dog Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Electric Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Garden Fence & Trellis — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Gabion Baskets & Walls — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Snow Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Silt Fence — Fenced.ca"
+    },
+    {
+      "tag": "img",
+      "alt": "Driveway Gates — Fenced.ca"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

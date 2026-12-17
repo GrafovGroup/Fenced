@@ -1,0 +1,10 @@
+{
+  "blocks": {
+    "hero": {
+      "label_1": "404",
+      "h1_1": "Page not found",
+      "paragraph_1": "That page doesn't exist. Try the materials index, cities list, or the quote form."
+    }
+  },
+  "schemas": []
+}

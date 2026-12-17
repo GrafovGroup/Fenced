@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Gabions"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la durée de vie d'un mur en gabions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Un mur en gabions bien construit dure 50 à 100 ans dans le climat canadien, le fil du panier étant le facteur limitant. Le treillis soudé galvanisé enduit PVC — standard résidentiel et décoratif — a une durée de conception de 50-60 ans. Le galvanisé seul dure 30-50 ans, accéléré par le sel de voirie ou les embruns marins. Galfan ou inox marin atteint 75-100+ ans. Le remplissage dure indéfiniment — c'est le panier qui cède. Exigez treillis soudé (pas tissé) pour les applications de retenue, base en gravier compacté avec géotextile, fils de tension internes pour murs de plus de 1,5 m.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Un mur en gabions est-il moins cher qu'un mur de soutènement en béton coulé?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les murs en gabions coûtent généralement 30-50 % de moins qu'un mur de soutènement en béton coulé pour la même hauteur retenue, l'écart s'élargissant sur les murs hauts. Fourniture et installation gabions : 40-90 $/pi² de face. Mur de béton coulé : 80-180 $/pi² de face, plus avec semelles d'ingénierie. Avantages additionnels du gabion : pas de coffrage, installation rapide, pas de cure, drainage intégré par le remplissage. Le béton gagne sur l'empreinte au sol (mur plus mince), l'esthétique architecturale haut de gamme et les murs très hauts (4 m+).",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Faut-il une fondation sous un mur de gabion?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Un mur de gabions exige une base préparée, pas une fondation béton conventionnelle. Base standard : excaver jusqu'au sol portant (typiquement 200-400 mm sous le niveau et sous la ligne de gel au Canada), niveler, installer un géotextile tissé ou un filtre non-tissé pour bloquer la migration des fines, et poser 150-300 mm de granulaire A compacté ou pierre nette 19 mm. Murs de soutènement de plus de 1,5 m : base élargie par marche du premier rang. Murs décoratifs sous 1 m : peuvent reposer sur sol décapé avec géotextile et 100 mm de gravier.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quels sont les inconvénients d'un mur en gabions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Inconvénients d'un mur de gabions : 1) Empreinte — un gabion de soutènement exige 0,5-0,7× sa hauteur en largeur de base, soit 1,0-1,4 m d'emprise pour un mur de 2 m. 2) Esthétique — aspect industriel qui ne convient pas aux styles patrimoniaux ou haut de gamme. 3) Végétation — graines coincées dans les vides, mousses et petites plantes apparaissent après 3-5 ans. 4) Corrosion à long terme du panier aux points de soudure, même avec enduit PVC. 5) Approvisionnement en pierre — la pierre nette de bon calibre peut être chère loin des carrières. 6) Abri pour petits animaux dans les vides.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le prix d'un mur en gabions rempli au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le prix d'un mur de gabions rempli au Canada en 2026 va de 40 $ à 90 $/pi² de face installé pour les applications résidentielles et paysagères, 90 $ à 180 $/pi² pour les murs de soutènement d'ingénierie. Un mur résidentiel décoratif de 9 m × 1,2 m (~12 m² de face) revient à 5 000 $ - 11 000 $ installé. Décomposition : paniers soudés PVC 8-22 $/pi² de face, pierre nette livrée 15-30 $/vg³, géotextile 1-3 $/pi², préparation et excavation 10-25 $/pi², main-d'œuvre 10-25 $/pi². Le remplissage est la variable : la pierre de carrière locale est économique, la pierre architecturale spécifiée double facilement le coût.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "C'est quoi un gabion exactement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Un gabion est une cage en treillis métallique remplie de pierre, utilisée comme élément structural ou paysager. Le nom vient de l'italien gabbione, « grande cage ». Les gabions modernes sont des boîtes en treillis soudé préfabriquées — typiquement 0,5×0,5×1,0 m ou 1×1×2 m — assemblées sur place et remplies de pierre nette (granit, calcaire, basalte, béton recyclé, galets). Applications : murs de soutènement, contrôle d'érosion sur berges, murs décoratifs, écrans antibruit, fortification, parements de clôture industrielle. La résistance vient de la masse et de l'engrenage des pierres; le treillis ne fait que les retenir. Plus durable que la maçonnerie mortier car l'eau passe et le gel ne fissure pas.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Gabions",
+        "description": "Gabions à mailles soudées et torsadées, matelas, gabions sacs. Galvanisé + plastifié. Murs de soutènement, contrôle d'érosion, architectural décoratif.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "structural",
+        "url": "https://fenced.ca/fr/clotures/gabion"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Gabions",
+        "description": "Gabions à mailles soudées et torsadées, matelas, gabions sacs. Galvanisé + plastifié. Murs de soutènement, contrôle d'érosion, architectural décoratif.",
+        "category": "structural",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/gabion",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Gabions — Vente",
+            "url": "https://fenced.ca/fr/clotures/gabion/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Gabions — Installation",
+            "url": "https://fenced.ca/fr/clotures/gabion/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Gabions",
+            "item": "https://fenced.ca/fr/clotures/gabion",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

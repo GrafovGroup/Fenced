@@ -1,0 +1,1674 @@
+{
+  "url": "https://fenced.ca/fr/conseils/garde-corps-aluminium",
+  "path": "/fr/conseils/garde-corps-aluminium",
+  "lang": "fr",
+  "template": "guide",
+  "original": "site/fr/conseils/garde-corps-aluminium/index.html",
+  "originalSHA256": "736444a0cf3d4c8626dfe7cb6bea5c1bec4bb67ddc43c96ed2739f600ff2f5b0",
+  "seo": {
+    "title": "Garde-corps en aluminium au Canada — Thermolaqué",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Le garde-corps en aluminium est l'un des trois meilleurs matériaux pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Cette"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Garde-corps en aluminium au Canada — Thermolaqué"
+      },
+      {
+        "property": "og:description",
+        "content": "Le garde-corps en aluminium est l'un des trois meilleurs matériaux pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Cette"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/conseils/garde-corps-aluminium"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Garde-corps en aluminium au Canada — Thermolaqué"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Le garde-corps en aluminium est l'un des trois meilleurs matériaux pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Cette"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/conseils/garde-corps-aluminium"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/conseils/garde-corps-aluminium",
+      "en-CA": "https://fenced.ca/guides/aluminum-deck-railing",
+      "x-default": "https://fenced.ca/guides/aluminum-deck-railing"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/conseils/garde-corps-aluminium"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/garde-corps-aluminium"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/aluminum-deck-railing"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/aluminum-deck-railing"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/conseils/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Garde-corps en aluminium au Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pourquoi l'aluminium pour les terrasses canadiennes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Spec d'alliage et de fini",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Choix de remplissage",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Avertissement corrosion galvanique",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Achat et installation chez Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides reliés",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prochaine étape",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Combien coûte une clôture en aluminium de 4 pi par 350 pi linéaires avec deux portails?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pour cette portée — 350 pi linéaires de clôture en aluminium piquet résidentiel de 4 pi avec deux portillons — comptez 11 000 $ à 22 000 $ clé en main au Canada en 2026. En fourniture seule : 6 000 $ à 11 000 $. Décomposition : panneaux 35 $ à 70 $ le pied linéaire, poteaux 45 $ à 90 $ chacun (selon ligne de gel), portillons 400 $ à 900 $ chacun, quincaillerie et transport 8-12 % des matériaux, installation 10 $ à 40 $ le pied. Les deux plus grosses variables : qualité de fini (résidentiel vs commercial AAMA 2604) et profondeur de poteaux.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la durée de vie d'une clôture en aluminium?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Une clôture en aluminium thermolaqué a une durée de vie de 30 à 50 ans dans le climat canadien avec entretien minimal — la plus longue de nos matériaux après le fer forgé sur acier. L'aluminium ne rouille pas, ne pourrit pas, et le fini thermolaqué AAMA 2604 est garanti 10 ans contre le farinage. Les éléments d'usure sont les charnières, loquets et quincaillerie des portails, à lubrifier chaque année. Pour les sites en bord de mer (Halifax, île de Vancouver) ou très exposés au sel, spécifier l'aluminium qualité marine 6005-T5 ou 6063-T6.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Une clôture en aluminium est-elle moins chère qu'une clôture en bois?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "L'aluminium coûte typiquement 20-50 % de plus que le bois à l'installation, mais revient moins cher sur 25 ans car le bois exige une teinture tous les 3-5 ans et un remplacement des panneaux vers l'an 15-20. Fourniture : bois traité 20 $ à 40 $/pi, cèdre 30 $ à 50 $, aluminium piquet 35 $ à 70 $. Sur 25 ans, une clôture cèdre à 30 $/pi revient à environ 65 $/pi tout compris; une clôture aluminium à 50 $/pi reste à environ 52 $/pi. Choisissez le bois pour l'aspect chaleureux et l'écran visuel, l'aluminium pour l'entretien minimal.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Une clôture en aluminium est-elle un bon choix au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "L'aluminium est l'un des meilleurs choix pour le résidentiel canadien lorsqu'on cherche aspect ornemental, entretien minimal et longue durée — mais ce n'est pas un matériau d'intimité. Avantages : ne rouille pas au gel-dégel, ne pourrit pas, ne se voile pas, thermolaquage qui résiste au sel et aux UV, durée 30-50 ans, portails qui restent alignés. Inconvénients : pas écran visuel, plus mou que l'acier, coût initial supérieur au bois ou à la maille de chaîne. Idéal pour enceintes de piscine (conformes Québec 2025 et PSWA Ontario 2015), cours avant et limites en bordure de ravin.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quels sont les inconvénients d'une clôture en aluminium?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Inconvénients principaux d'une clôture en aluminium : pas d'intimité (on voit à travers, espacement piquets ~10 cm), mollesse mécanique vs acier ou fer forgé (un choc de véhicule cabosse), coût initial supérieur au bois ou à la maille, abrasion du fini plus visible en teintes foncées, et l'aluminium n'arrête pas le bruit. Limitations : pas adapté en clôture de sécurité haut risque (privilégiez l'acier palissé) et les alliages résidentiels peuvent fléchir sous une charge de neige importante sur une longue portée non contreventée.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "L'aluminium convient-il aux garde-corps de terrasse en climat froid?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — l'aluminium est l'un des trois meilleurs matériaux de garde-corps pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Il tient de -40 °C à +35 °C sans mouvement, ne se soude pas en gel comme le bois, le thermolaquage résiste aux chlorures de sel de déglaçage et il rencontre les exigences CNB / CCQ de 42 po de hauteur et 100 mm d'écart entre barreaux. Évitez le contact direct avec le bois traité (corrosion galvanique); utilisez des isolants nylon aux fixations.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Conseils",
+              "item": "https://fenced.ca/fr/conseils",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Garde-corps en aluminium au Canada",
+              "item": "https://fenced.ca/fr/conseils/garde-corps-aluminium",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Garde-corps en aluminium au Canada",
+          "description": "Le garde-corps en aluminium est l'un des trois meilleurs matériaux pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Cette page couvre la conformité aux codes, la spec d'alliage, la qualité de fini et le choix entre piquet, câble et remplissage en verre. Pourquo",
+          "url": "https://fenced.ca/fr/conseils/garde-corps-aluminium",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/fr/conseils/garde-corps-aluminium",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Conseils·"
+        ],
+        [
+          "span",
+          "Garde-corps en aluminium au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Garde-corps en aluminium au Canada"
+        ],
+        [
+          "p",
+          "Guide complet sur aluminum railing pour propriétaires et entrepreneurs au Canada."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "À retenir"
+        ],
+        [
+          "li",
+          "Sujet traité: aluminum railing — spécifications, options et choix typiques pour le marché canadien."
+        ],
+        [
+          "li",
+          "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet."
+        ],
+        [
+          "li",
+          "Vente, location et installation disponibles partout au Canada — devis sous 24 h."
+        ],
+        [
+          "li",
+          "Voir aussi : aluminum railing, aluminum deck railing, metal deck railing."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Le garde-corps en aluminium est l'un des trois meilleurs matériaux pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Cette page couvre la conformité aux codes, la spec d'alliage, la qualité de fini et le choix entre piquet, câble et remplissage en verre."
+        ],
+        [
+          "h2",
+          "Pourquoi l'aluminium pour les terrasses canadiennes"
+        ],
+        [
+          "p",
+          "L'aluminium tient -40 °C à +35 °C sans mouvement dimensionnel, ne se soude pas en gel comme le bois, ne rouille pas au gel-dégel, le thermolaquage résiste aux chlorures des sels de déglaçage, et les systèmes modernes rencontrent le Code de construction du Québec, le Code du bâtiment de l'Ontario, le Code national et le Code de la C.-B. en hauteur (1,07 m / 42 po) et espacement de barreaux (≤ 100 mm). Durée 30-50 ans sans peinture; garanties de fini typiques 10-25 ans contre farinage et décoloration."
+        ],
+        [
+          "h2",
+          "Spec d'alliage et de fini"
+        ],
+        [
+          "p",
+          "Pour terrasses résidentielles, spécifier alliage 6063-T6 pour poteaux et lisses — le standard de l'aluminium extrudé architectural. Pour terrasses commerciales (balcons multi-résidentiels, terrasses de restaurants) ou sites côtiers (Halifax, île de Vancouver, St. John's) passer en 6005-T5 qualité marine avec apprêt chromate sous le thermolaquage. Thermolaquage AAMA 2604 (garantie 10 ans) résidentiel; AAMA 2605 (garantie 20 ans) commercial. Éviter les systèmes peinture liquide."
+        ],
+        [
+          "h2",
+          "Choix de remplissage"
+        ],
+        [
+          "p",
+          "1) Aluminium piquet — barreaux verticaux, remplissage résidentiel le plus courant, 50-100 $/pi installé. Convient à 95 % des terrasses. 2) Verre sur poteaux aluminium — panneaux trempés 6 ou 10 mm entre poteaux, ouvre la vue, 120-220 $/pi installé. Utilisé en bord de lac, en montagne et toits-terrasses urbains. 3) Câble inox — câbles horizontaux sous tension, présence visuelle minimale, 90-160 $/pi installé. Vérifier la municipalité — certains règlements limitent l'écart de câbles pour le code d'escalade enfant. 4) Maille / panneau décoratif aluminium — panneaux découpés au laser ou perforés, 100-180 $/pi."
+        ],
+        [
+          "h2",
+          "Avertissement corrosion galvanique"
+        ],
+        [
+          "p",
+          "L'aluminium en contact direct avec le bois traité se corrode — le préservatif au cuivre alcalin du bois traité moderne (ACQ, MCA) réagit avec l'aluminium dans le temps. À chaque interface de fixation entre garde-corps aluminium et solive, planche de terrasse ou poteau en bois traité, utiliser rondelles d'isolation plastique ou nylon, ou spécifier fixations en inox avec manchons isolants. C'est le mode de défaillance le plus courant des garde-corps de terrasse au Canada — les installateurs l'oublient et le garde-corps cède aux fixations en l'an 8-12."
+        ],
+        [
+          "h2",
+          "Achat et installation chez Fenced.ca"
+        ],
+        [
+          "p",
+          "Fenced.ca fournit des systèmes de garde-corps en aluminium des grands fabricants canadiens et américains (résidentiel jusqu'au commercial AAMA 2605) dans nos réseau national. Couleurs standard : noir, bronze, blanc, sable, RAL sur commande. Installation par notre réseau régional là où la couverture existe; fourniture seule à l'échelle nationale avec livraison 5-10 jours dans la plupart des grandes villes."
+        ],
+        [
+          "p",
+          "Voir aussi: demander un devis, parcourir toutes les catégories, ou détails complets sur la page produit liée."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Combien coûte une clôture en aluminium de 4 pi par 350 pi linéaires avec deux portails?+"
+        ],
+        [
+          "div",
+          "Pour cette portée — 350 pi linéaires de clôture en aluminium piquet résidentiel de 4 pi avec deux portillons — comptez 11 000 $ à 22 000 $ clé en main au Canada en 2026. En fourniture seule : 6 000 $ à 11 000 $. Décomposition : panneaux 35 $ à 70 $ le pied linéaire, poteaux 45 $ à 90 $ chacun (selon ligne de gel), portillons 400 $ à 900 $ chacun, quincaillerie et transport 8-12 % des matériaux, installation 10 $ à 40 $ le pied. Les deux plus grosses variables : qualité de fini (résidentiel vs commercial AAMA 2604) et profondeur de poteaux."
+        ],
+        [
+          "summary",
+          "Quelle est la durée de vie d'une clôture en aluminium?+"
+        ],
+        [
+          "div",
+          "Une clôture en aluminium thermolaqué a une durée de vie de 30 à 50 ans dans le climat canadien avec entretien minimal — la plus longue de nos matériaux après le fer forgé sur acier. L'aluminium ne rouille pas, ne pourrit pas, et le fini thermolaqué AAMA 2604 est garanti 10 ans contre le farinage. Les éléments d'usure sont les charnières, loquets et quincaillerie des portails, à lubrifier chaque année. Pour les sites en bord de mer (Halifax, île de Vancouver) ou très exposés au sel, spécifier l'aluminium qualité marine 6005-T5 ou 6063-T6."
+        ],
+        [
+          "summary",
+          "Une clôture en aluminium est-elle moins chère qu'une clôture en bois?+"
+        ],
+        [
+          "div",
+          "L'aluminium coûte typiquement 20-50 % de plus que le bois à l'installation, mais revient moins cher sur 25 ans car le bois exige une teinture tous les 3-5 ans et un remplacement des panneaux vers l'an 15-20. Fourniture : bois traité 20 $ à 40 $/pi, cèdre 30 $ à 50 $, aluminium piquet 35 $ à 70 $. Sur 25 ans, une clôture cèdre à 30 $/pi revient à environ 65 $/pi tout compris; une clôture aluminium à 50 $/pi reste à environ 52 $/pi. Choisissez le bois pour l'aspect chaleureux et l'écran visuel, l'aluminium pour l'entretien minimal."
+        ],
+        [
+          "summary",
+          "Une clôture en aluminium est-elle un bon choix au Canada?+"
+        ],
+        [
+          "div",
+          "L'aluminium est l'un des meilleurs choix pour le résidentiel canadien lorsqu'on cherche aspect ornemental, entretien minimal et longue durée — mais ce n'est pas un matériau d'intimité. Avantages : ne rouille pas au gel-dégel, ne pourrit pas, ne se voile pas, thermolaquage qui résiste au sel et aux UV, durée 30-50 ans, portails qui restent alignés. Inconvénients : pas écran visuel, plus mou que l'acier, coût initial supérieur au bois ou à la maille de chaîne. Idéal pour enceintes de piscine (conformes Québec 2025 et PSWA Ontario 2015), cours avant et limites en bordure de ravin."
+        ],
+        [
+          "summary",
+          "Quels sont les inconvénients d'une clôture en aluminium?+"
+        ],
+        [
+          "div",
+          "Inconvénients principaux d'une clôture en aluminium : pas d'intimité (on voit à travers, espacement piquets ~10 cm), mollesse mécanique vs acier ou fer forgé (un choc de véhicule cabosse), coût initial supérieur au bois ou à la maille, abrasion du fini plus visible en teintes foncées, et l'aluminium n'arrête pas le bruit. Limitations : pas adapté en clôture de sécurité haut risque (privilégiez l'acier palissé) et les alliages résidentiels peuvent fléchir sous une charge de neige importante sur une longue portée non contreventée."
+        ],
+        [
+          "summary",
+          "L'aluminium convient-il aux garde-corps de terrasse en climat froid?+"
+        ],
+        [
+          "div",
+          "Oui — l'aluminium est l'un des trois meilleurs matériaux de garde-corps pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Il tient de -40 °C à +35 °C sans mouvement, ne se soude pas en gel comme le bois, le thermolaquage résiste aux chlorures de sel de déglaçage et il rencontre les exigences CNB / CCQ de 42 po de hauteur et 100 mm d'écart entre barreaux. Évitez le contact direct avec le bois traité (corrosion galvanique); utilisez des isolants nylon aux fixations."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Guides reliés"
+        ],
+        [
+          "li",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "li",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "li",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "li",
+          "Réparation de poteaux de clôture au Canada"
+        ],
+        [
+          "li",
+          "Portails de cour automatiques au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture de piscine"
+        ],
+        [
+          "h3",
+          "Prochaine étape"
+        ],
+        [
+          "li",
+          "Obtenir une soumission"
+        ],
+        [
+          "li",
+          "Parcourir par province"
+        ],
+        [
+          "li",
+          "Parcourir les villes"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/garde-corps-aluminium",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/garde-corps-aluminium",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "demander un devis"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "parcourir toutes les catégories"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminum",
+      "text": "détails complets sur la page produit liée"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "Prix d'une clôture en maille de chaîne au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "Réglementations sur les clôtures de piscine au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reparation-poteau-cloture",
+      "text": "Réparation de poteaux de clôture au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/portails-de-cour-automatiques",
+      "text": "Portails de cour automatiques au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piscine",
+      "text": "Clôture de piscine"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/par-province",
+      "text": "Parcourir par province"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes",
+      "text": "Parcourir les villes"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Combien coûte une clôture en aluminium de 4 pi par 350 pi linéaires avec deux portails?",
+      "answer": "Pour cette portée — 350 pi linéaires de clôture en aluminium piquet résidentiel de 4 pi avec deux portillons — comptez 11 000 $ à 22 000 $ clé en main au Canada en 2026. En fourniture seule : 6 000 $ à 11 000 $. Décomposition : panneaux 35 $ à 70 $ le pied linéaire, poteaux 45 $ à 90 $ chacun (selon ligne de gel), portillons 400 $ à 900 $ chacun, quincaillerie et transport 8-12 % des matériaux, installation 10 $ à 40 $ le pied. Les deux plus grosses variables : qualité de fini (résidentiel vs commercial AAMA 2604) et profondeur de poteaux.",
+      "expanded": false
+    },
+    {
+      "question": "Quelle est la durée de vie d'une clôture en aluminium?",
+      "answer": "Une clôture en aluminium thermolaqué a une durée de vie de 30 à 50 ans dans le climat canadien avec entretien minimal — la plus longue de nos matériaux après le fer forgé sur acier. L'aluminium ne rouille pas, ne pourrit pas, et le fini thermolaqué AAMA 2604 est garanti 10 ans contre le farinage. Les éléments d'usure sont les charnières, loquets et quincaillerie des portails, à lubrifier chaque année. Pour les sites en bord de mer (Halifax, île de Vancouver) ou très exposés au sel, spécifier l'aluminium qualité marine 6005-T5 ou 6063-T6.",
+      "expanded": false
+    },
+    {
+      "question": "Une clôture en aluminium est-elle moins chère qu'une clôture en bois?",
+      "answer": "L'aluminium coûte typiquement 20-50 % de plus que le bois à l'installation, mais revient moins cher sur 25 ans car le bois exige une teinture tous les 3-5 ans et un remplacement des panneaux vers l'an 15-20. Fourniture : bois traité 20 $ à 40 $/pi, cèdre 30 $ à 50 $, aluminium piquet 35 $ à 70 $. Sur 25 ans, une clôture cèdre à 30 $/pi revient à environ 65 $/pi tout compris; une clôture aluminium à 50 $/pi reste à environ 52 $/pi. Choisissez le bois pour l'aspect chaleureux et l'écran visuel, l'aluminium pour l'entretien minimal.",
+      "expanded": false
+    },
+    {
+      "question": "Une clôture en aluminium est-elle un bon choix au Canada?",
+      "answer": "L'aluminium est l'un des meilleurs choix pour le résidentiel canadien lorsqu'on cherche aspect ornemental, entretien minimal et longue durée — mais ce n'est pas un matériau d'intimité. Avantages : ne rouille pas au gel-dégel, ne pourrit pas, ne se voile pas, thermolaquage qui résiste au sel et aux UV, durée 30-50 ans, portails qui restent alignés. Inconvénients : pas écran visuel, plus mou que l'acier, coût initial supérieur au bois ou à la maille de chaîne. Idéal pour enceintes de piscine (conformes Québec 2025 et PSWA Ontario 2015), cours avant et limites en bordure de ravin.",
+      "expanded": false
+    },
+    {
+      "question": "Quels sont les inconvénients d'une clôture en aluminium?",
+      "answer": "Inconvénients principaux d'une clôture en aluminium : pas d'intimité (on voit à travers, espacement piquets ~10 cm), mollesse mécanique vs acier ou fer forgé (un choc de véhicule cabosse), coût initial supérieur au bois ou à la maille, abrasion du fini plus visible en teintes foncées, et l'aluminium n'arrête pas le bruit. Limitations : pas adapté en clôture de sécurité haut risque (privilégiez l'acier palissé) et les alliages résidentiels peuvent fléchir sous une charge de neige importante sur une longue portée non contreventée.",
+      "expanded": false
+    },
+    {
+      "question": "L'aluminium convient-il aux garde-corps de terrasse en climat froid?",
+      "answer": "Oui — l'aluminium est l'un des trois meilleurs matériaux de garde-corps pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Il tient de -40 °C à +35 °C sans mouvement, ne se soude pas en gel comme le bois, le thermolaquage résiste aux chlorures de sel de déglaçage et il rencontre les exigences CNB / CCQ de 42 po de hauteur et 100 mm d'écart entre barreaux. Évitez le contact direct avec le bois traité (corrosion galvanique); utilisez des isolants nylon aux fixations.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Combien coûte une clôture en aluminium de 4 pi par 350 pi linéaires avec deux portails?",
+      "answer": "Pour cette portée — 350 pi linéaires de clôture en aluminium piquet résidentiel de 4 pi avec deux portillons — comptez 11 000 $ à 22 000 $ clé en main au Canada en 2026. En fourniture seule : 6 000 $ à 11 000 $. Décomposition : panneaux 35 $ à 70 $ le pied linéaire, poteaux 45 $ à 90 $ chacun (selon ligne de gel), portillons 400 $ à 900 $ chacun, quincaillerie et transport 8-12 % des matériaux, installation 10 $ à 40 $ le pied. Les deux plus grosses variables : qualité de fini (résidentiel vs commercial AAMA 2604) et profondeur de poteaux."
+    },
+    {
+      "question": "Quelle est la durée de vie d'une clôture en aluminium?",
+      "answer": "Une clôture en aluminium thermolaqué a une durée de vie de 30 à 50 ans dans le climat canadien avec entretien minimal — la plus longue de nos matériaux après le fer forgé sur acier. L'aluminium ne rouille pas, ne pourrit pas, et le fini thermolaqué AAMA 2604 est garanti 10 ans contre le farinage. Les éléments d'usure sont les charnières, loquets et quincaillerie des portails, à lubrifier chaque année. Pour les sites en bord de mer (Halifax, île de Vancouver) ou très exposés au sel, spécifier l'aluminium qualité marine 6005-T5 ou 6063-T6."
+    },
+    {
+      "question": "Une clôture en aluminium est-elle moins chère qu'une clôture en bois?",
+      "answer": "L'aluminium coûte typiquement 20-50 % de plus que le bois à l'installation, mais revient moins cher sur 25 ans car le bois exige une teinture tous les 3-5 ans et un remplacement des panneaux vers l'an 15-20. Fourniture : bois traité 20 $ à 40 $/pi, cèdre 30 $ à 50 $, aluminium piquet 35 $ à 70 $. Sur 25 ans, une clôture cèdre à 30 $/pi revient à environ 65 $/pi tout compris; une clôture aluminium à 50 $/pi reste à environ 52 $/pi. Choisissez le bois pour l'aspect chaleureux et l'écran visuel, l'aluminium pour l'entretien minimal."
+    },
+    {
+      "question": "Une clôture en aluminium est-elle un bon choix au Canada?",
+      "answer": "L'aluminium est l'un des meilleurs choix pour le résidentiel canadien lorsqu'on cherche aspect ornemental, entretien minimal et longue durée — mais ce n'est pas un matériau d'intimité. Avantages : ne rouille pas au gel-dégel, ne pourrit pas, ne se voile pas, thermolaquage qui résiste au sel et aux UV, durée 30-50 ans, portails qui restent alignés. Inconvénients : pas écran visuel, plus mou que l'acier, coût initial supérieur au bois ou à la maille de chaîne. Idéal pour enceintes de piscine (conformes Québec 2025 et PSWA Ontario 2015), cours avant et limites en bordure de ravin."
+    },
+    {
+      "question": "Quels sont les inconvénients d'une clôture en aluminium?",
+      "answer": "Inconvénients principaux d'une clôture en aluminium : pas d'intimité (on voit à travers, espacement piquets ~10 cm), mollesse mécanique vs acier ou fer forgé (un choc de véhicule cabosse), coût initial supérieur au bois ou à la maille, abrasion du fini plus visible en teintes foncées, et l'aluminium n'arrête pas le bruit. Limitations : pas adapté en clôture de sécurité haut risque (privilégiez l'acier palissé) et les alliages résidentiels peuvent fléchir sous une charge de neige importante sur une longue portée non contreventée."
+    },
+    {
+      "question": "L'aluminium convient-il aux garde-corps de terrasse en climat froid?",
+      "answer": "Oui — l'aluminium est l'un des trois meilleurs matériaux de garde-corps pour terrasses au Canada, avec l'acier thermolaqué et le verre sur poteaux d'aluminium. Il tient de -40 °C à +35 °C sans mouvement, ne se soude pas en gel comme le bois, le thermolaquage résiste aux chlorures de sel de déglaçage et il rencontre les exigences CNB / CCQ de 42 po de hauteur et 100 mm d'écart entre barreaux. Évitez le contact direct avec le bois traité (corrosion galvanique); utilisez des isolants nylon aux fixations."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Sujet traité: aluminum railing — spécifications, options et choix typiques pour le marché canadien.",
+    "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet.",
+    "Vente, location et installation disponibles partout au Canada — devis sous 24 h.",
+    "Voir aussi : aluminum railing, aluminum deck railing, metal deck railing."
+  ]
+}

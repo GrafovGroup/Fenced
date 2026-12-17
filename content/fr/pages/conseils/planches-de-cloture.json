@@ -1,0 +1,1698 @@
+{
+  "url": "https://fenced.ca/fr/conseils/planches-de-cloture",
+  "path": "/fr/conseils/planches-de-cloture",
+  "lang": "fr",
+  "template": "guide",
+  "original": "site/fr/conseils/planches-de-cloture/index.html",
+  "originalSHA256": "272a7917272fa3f84e618f8df2cec05d23aed05af8f58268c84cf0624ebe47a8",
+  "seo": {
+    "title": "Planches de clôture Canada — cèdre, traité, composite",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vissées verticalement"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Planches de clôture Canada — cèdre, traité, composite"
+      },
+      {
+        "property": "og:description",
+        "content": "Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vissées verticalement"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/conseils/planches-de-cloture"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Planches de clôture Canada — cèdre, traité, composite"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vissées verticalement"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/conseils/planches-de-cloture"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/conseils/planches-de-cloture",
+      "en-CA": "https://fenced.ca/guides/fence-boards",
+      "x-default": "https://fenced.ca/guides/fence-boards"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/conseils/planches-de-cloture"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/planches-de-cloture"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/fence-boards"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/fence-boards"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/conseils/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Planches de clôture au Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Essences et durée de vie",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Dimensions qui comptent",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Attaches — le détail sous-estimé",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Coût installé au pied",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Acheter chez Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides reliés",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prochaine étape",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Combien coûte 10 mètres de clôture en bois?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "10 mètres (environ 33 pi linéaires) de clôture en bois au Canada en 2026 reviennent typiquement à 800 $ - 1 800 $ en fourniture et 1 400 $ - 3 500 $ installé, selon la hauteur, le bois et le fini. Bois traité lattes 1,8 m : 25-40 $/pi fourniture (~830-1 320 $ pour 33 pi), 40-60 $/pi installé (~1 320-1 980 $ clé en main). Cèdre lattes 1,8 m : 30-50 $/pi fourniture, 50-75 $/pi installé (~1 650-2 475 $). Cèdre piquet 1,2 m : 20-35 $/pi fourniture, 30-50 $/pi installé. Pour 10 m, comptez 6-7 poteaux à entraxe 1,8 m plus un terminal. Portillon : 300-700 $ en fourniture.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quel est le bois le moins cher pour une clôture?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bois le moins cher pour une clôture au Canada en 2026 : pin jaune du sud traité ou SPF (épinette-pin-sapin) à 25-40 $/pi linéaire en fourniture pour une clôture lattes 1,8 m. Le bois traité est le standard budget : produit en masse, traité au séchoir à la cote contact-sol (UC4A pour poteaux), résistant à la pourriture en sol humide. Compromis : plus lourd que le cèdre, teinte verdâtre/jaune qui vieillit gris argenté, parfois nœuds visibles, contient des préservatifs au cuivre qui peuvent corroder l'aluminium nu (utiliser isolants plastique en mélange). Suivants : cèdre scié brut de scierie locale (souvent moins cher que cèdre dimensionné en quincaillerie à 25-35 $/pi), pin blanc 20-35 $/pi mais durée plus courte. Évitez le pin non traité pour les poteaux.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Combien coûte 300 pi de clôture en bois?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "300 pi linéaires (90 m) de clôture en bois au Canada en 2026 reviennent typiquement à 7 500 $ - 15 000 $ en fourniture et 13 000 $ - 25 000 $ installé, mise à l'échelle directe du prix au pied. Bois traité lattes 1,8 m : 7 500-12 000 $ fourniture, 12 000-18 000 $ installé. Cèdre lattes 1,8 m : 9 000-15 000 $ fourniture, 15 000-22 500 $ installé. Cèdre piquet 1,2 m : 6 000-10 500 $ fourniture, 9 000-15 000 $ installé. Pour 300 pi, comptez environ 50 poteaux à entraxe 1,8 m plus 4-6 terminaux et 1-3 portails. À 300 pi, le transport devient une ligne significative — achat dans un rayon de 100 km économise 200-800 $ vs livraison transcontinentale.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quel est le coût moyen d'une clôture en bois de 1,8 m au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Coût moyen d'une clôture en bois de 1,8 m au Canada en 2026 : 40-65 $/pi linéaire installé clé en main, le bois traité au bas et le cèdre clair au haut. Moyennes fourniture seule : bois traité lattes 25-40 $/pi, cèdre lattes 30-50 $/pi, cèdre rainure-languette ou planche-sur-planche 40-60 $/pi. Installé ajoute 15-25 $/pi pour main-d'œuvre, béton et quincaillerie. Une cour résidentielle typique de 45 m au taux médian (bois traité lattes, 50 $/pi installé) revient à environ 7 500 $ clé en main. Facteurs à la hausse : cèdre clair ou scié brut premium, planche-sur-planche, RGT/Vancouver/Calgary, terrain en pente ou rocheux, plusieurs portails.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la clôture la moins chère que je peux installer avec un budget serré?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Clôture la moins chère par budget croissant : 1) Treillis soudé utilitaire sur piquets en T enfoncés — 4-10 $/pi fourniture, installation DIY en week-end, durée 8-15 ans. 2) Maille de chaîne galvanisée 1,2 m résidentielle — 12-20 $/pi fourniture, 25-40 $/pi installée, la clôture budget de volume au Canada. 3) Cèdre demi-rondin 2 lattes — 8-15 $/pi fourniture, 20-35 $/pi installée, marqueur visuel seulement. 4) Bois traité piquet 1,2 m — 15-25 $/pi fourniture, 25-40 $/pi installé. 5) Bois traité lattes 1,8 m — 25-40 $/pi fourniture, 40-60 $/pi installé. Le projet le moins cher dépend de la fonction : marqueur = demi-rondin, confinement = maille, intimité = bois traité.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Conseils",
+              "item": "https://fenced.ca/fr/conseils",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Planches de clôture au Canada",
+              "item": "https://fenced.ca/fr/conseils/planches-de-cloture",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Planches de clôture au Canada",
+          "description": "Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vissées verticalement (ou horizontalement pour design moderne) sur des rails entre poteaux. Ce guide couvre les essences, dimensions, choix d'attaches, et coûts i",
+          "url": "https://fenced.ca/fr/conseils/planches-de-cloture",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/fr/conseils/planches-de-cloture",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Conseils·"
+        ],
+        [
+          "span",
+          "Planches de clôture au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Planches de clôture au Canada"
+        ],
+        [
+          "p",
+          "Guide complet sur fence boards pour propriétaires et entrepreneurs au Canada."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "À retenir"
+        ],
+        [
+          "li",
+          "Sujet traité: fence boards — spécifications, options et choix typiques pour le marché canadien."
+        ],
+        [
+          "li",
+          "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet."
+        ],
+        [
+          "li",
+          "Vente, location et installation disponibles partout au Canada — devis sous 24 h."
+        ],
+        [
+          "li",
+          "Voir aussi : fence boards, fence board, cedar fence boards."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vissées verticalement (ou horizontalement pour design moderne) sur des rails entre poteaux. Ce guide couvre les essences, dimensions, choix d'attaches, et coûts installés au pied pour la construction en bois la plus commune."
+        ],
+        [
+          "h2",
+          "Essences et durée de vie"
+        ],
+        [
+          "p",
+          "Cèdre rouge de l'Ouest — le choix premium. 4-7 $ par planche 1×6 de 1,8 m en détail, 3-5 $ en cour à bois en volume. Naturellement résistant à la pourriture et aux insectes; dure 15-25 ans non traité, 25-35 avec teinture. Le grade cœur résiste mieux aux intempéries; l'aubier est moins cher mais grisonne plus vite."
+        ],
+        [
+          "p",
+          "Pin ou épinette traité sous pression — 2,50-5 $ par planche 1×6 de 1,8 m. Le bois traité ACQ ou MCA résiste à la pourriture et aux insectes mais bouge plus que le cèdre (cuvettes, gauchissement la première année). 12-20 ans avec teinture périodique. Le défaut économique pour clôtures utilitaires."
+        ],
+        [
+          "p",
+          "Cèdre blanc (thuya occidental) — courant au Québec et en Ontario, légèrement moins durable que le cèdre rouge mais moins cher et local. 3-5 $ par planche."
+        ],
+        [
+          "p",
+          "Composite ou polymère-bois — 7-14 $ par planche. Pas d'éclats, pas de peinture, pas de pourriture. L'option premium pour pourtour de piscine ou périmètre à fort toucher."
+        ],
+        [
+          "h2",
+          "Dimensions qui comptent"
+        ],
+        [
+          "p",
+          "Planches de clôture standard : 1×6 (19 mm × 140 mm réel) et 5/4×6 (25 mm × 140 mm réel). La 5/4 est nettement plus rigide et résiste au gauchissement — la prime vaut la peine en planche sur planche ou shadowbox."
+        ],
+        [
+          "p",
+          "Longueurs : 1,5 m (clôture résidentielle 1,2 m avec 30 cm de poteau au-dessus), 1,8 m (résidentiel standard), 2,1 m (intimité avec 30 cm de poteau), 2,4 m (intimité pleine hauteur). Commander 15 cm de plus par planche pour permettre la coupe au niveau du sol."
+        ],
+        [
+          "h2",
+          "Attaches — le détail sous-estimé"
+        ],
+        [
+          "p",
+          "Le cèdre réagit avec le fer et tache au contact des clous non galvanisés — ces traînées noires sur une clôture sont des saignements de clous. Spécifier galvanisé à chaud, inoxydable ou vis de terrasse à revêtement polymère. Utiliser clous à anneau ou vis extérieur 40 mm pour planches 1×6 sur rails 2×4 standard."
+        ],
+        [
+          "p",
+          "Deux attaches par planche par rail. Trois rails pour une planche de 1,8 m (haut, milieu, bas). Pré-percer le cèdre près des extrémités pour éviter le fendage."
+        ],
+        [
+          "h2",
+          "Coût installé au pied"
+        ],
+        [
+          "p",
+          "Clôture en cèdre 1×6 installée par entrepreneur dans les métropoles canadiennes : 35-55 $ par pied linéaire vente + installation pour une clôture de 1,2 m, 50-80 $ par pied pour une intimité de 1,8 m. Équivalent en bois traité : 25-45 $ (1,2 m) ou 40-60 $ (1,8 m)."
+        ],
+        [
+          "p",
+          "Coût matériel seul DIY : environ 10-18 $/pi pour cèdre intimité 1,8 m, 7-12 $/pi pour bois traité."
+        ],
+        [
+          "h2",
+          "Acheter chez Fenced.ca"
+        ],
+        [
+          "p",
+          "Cèdre, bois traité, et composite en 1×6 et 5/4×6, longueurs 1,5/1,8/2,1/2,4 m, tous en stock avec fret pancanadien. Prix entrepreneurs sur commandes de plus de 300 m linéaires."
+        ],
+        [
+          "p",
+          "Voir aussi: aperçu clôtures de bois, demander un devis, ou estimateur de coût."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Combien coûte 10 mètres de clôture en bois?+"
+        ],
+        [
+          "div",
+          "10 mètres (environ 33 pi linéaires) de clôture en bois au Canada en 2026 reviennent typiquement à 800 $ - 1 800 $ en fourniture et 1 400 $ - 3 500 $ installé, selon la hauteur, le bois et le fini. Bois traité lattes 1,8 m : 25-40 $/pi fourniture (~830-1 320 $ pour 33 pi), 40-60 $/pi installé (~1 320-1 980 $ clé en main). Cèdre lattes 1,8 m : 30-50 $/pi fourniture, 50-75 $/pi installé (~1 650-2 475 $). Cèdre piquet 1,2 m : 20-35 $/pi fourniture, 30-50 $/pi installé. Pour 10 m, comptez 6-7 poteaux à entraxe 1,8 m plus un terminal. Portillon : 300-700 $ en fourniture."
+        ],
+        [
+          "summary",
+          "Quel est le bois le moins cher pour une clôture?+"
+        ],
+        [
+          "div",
+          "Bois le moins cher pour une clôture au Canada en 2026 : pin jaune du sud traité ou SPF (épinette-pin-sapin) à 25-40 $/pi linéaire en fourniture pour une clôture lattes 1,8 m. Le bois traité est le standard budget : produit en masse, traité au séchoir à la cote contact-sol (UC4A pour poteaux), résistant à la pourriture en sol humide. Compromis : plus lourd que le cèdre, teinte verdâtre/jaune qui vieillit gris argenté, parfois nœuds visibles, contient des préservatifs au cuivre qui peuvent corroder l'aluminium nu (utiliser isolants plastique en mélange). Suivants : cèdre scié brut de scierie locale (souvent moins cher que cèdre dimensionné en quincaillerie à 25-35 $/pi), pin blanc 20-35 $/pi mais durée plus courte. Évitez le pin non traité pour les poteaux."
+        ],
+        [
+          "summary",
+          "Combien coûte 300 pi de clôture en bois?+"
+        ],
+        [
+          "div",
+          "300 pi linéaires (90 m) de clôture en bois au Canada en 2026 reviennent typiquement à 7 500 $ - 15 000 $ en fourniture et 13 000 $ - 25 000 $ installé, mise à l'échelle directe du prix au pied. Bois traité lattes 1,8 m : 7 500-12 000 $ fourniture, 12 000-18 000 $ installé. Cèdre lattes 1,8 m : 9 000-15 000 $ fourniture, 15 000-22 500 $ installé. Cèdre piquet 1,2 m : 6 000-10 500 $ fourniture, 9 000-15 000 $ installé. Pour 300 pi, comptez environ 50 poteaux à entraxe 1,8 m plus 4-6 terminaux et 1-3 portails. À 300 pi, le transport devient une ligne significative — achat dans un rayon de 100 km économise 200-800 $ vs livraison transcontinentale."
+        ],
+        [
+          "summary",
+          "Quel est le coût moyen d'une clôture en bois de 1,8 m au Canada?+"
+        ],
+        [
+          "div",
+          "Coût moyen d'une clôture en bois de 1,8 m au Canada en 2026 : 40-65 $/pi linéaire installé clé en main, le bois traité au bas et le cèdre clair au haut. Moyennes fourniture seule : bois traité lattes 25-40 $/pi, cèdre lattes 30-50 $/pi, cèdre rainure-languette ou planche-sur-planche 40-60 $/pi. Installé ajoute 15-25 $/pi pour main-d'œuvre, béton et quincaillerie. Une cour résidentielle typique de 45 m au taux médian (bois traité lattes, 50 $/pi installé) revient à environ 7 500 $ clé en main. Facteurs à la hausse : cèdre clair ou scié brut premium, planche-sur-planche, RGT/Vancouver/Calgary, terrain en pente ou rocheux, plusieurs portails."
+        ],
+        [
+          "summary",
+          "Quelle est la clôture la moins chère que je peux installer avec un budget serré?+"
+        ],
+        [
+          "div",
+          "Clôture la moins chère par budget croissant : 1) Treillis soudé utilitaire sur piquets en T enfoncés — 4-10 $/pi fourniture, installation DIY en week-end, durée 8-15 ans. 2) Maille de chaîne galvanisée 1,2 m résidentielle — 12-20 $/pi fourniture, 25-40 $/pi installée, la clôture budget de volume au Canada. 3) Cèdre demi-rondin 2 lattes — 8-15 $/pi fourniture, 20-35 $/pi installée, marqueur visuel seulement. 4) Bois traité piquet 1,2 m — 15-25 $/pi fourniture, 25-40 $/pi installé. 5) Bois traité lattes 1,8 m — 25-40 $/pi fourniture, 40-60 $/pi installé. Le projet le moins cher dépend de la fonction : marqueur = demi-rondin, confinement = maille, intimité = bois traité."
+        ],
+        [
+          "summary",
+          "Fenced.ca livre-t-il des clôtures partout au Canada?+"
+        ],
+        [
+          "div",
+          "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Guides reliés"
+        ],
+        [
+          "li",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "li",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "li",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "li",
+          "Réparation de poteaux de clôture au Canada"
+        ],
+        [
+          "li",
+          "Garde-corps en aluminium au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture de piscine"
+        ],
+        [
+          "h3",
+          "Prochaine étape"
+        ],
+        [
+          "li",
+          "Obtenir une soumission"
+        ],
+        [
+          "li",
+          "Parcourir par province"
+        ],
+        [
+          "li",
+          "Parcourir les villes"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/planches-de-cloture",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/planches-de-cloture",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "aperçu clôtures de bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "demander un devis"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/estimateur-cout-cloture-canada",
+      "text": "estimateur de coût"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "Prix d'une clôture en maille de chaîne au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "Réglementations sur les clôtures de piscine au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reparation-poteau-cloture",
+      "text": "Réparation de poteaux de clôture au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/garde-corps-aluminium",
+      "text": "Garde-corps en aluminium au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piscine",
+      "text": "Clôture de piscine"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/par-province",
+      "text": "Parcourir par province"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes",
+      "text": "Parcourir les villes"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Combien coûte 10 mètres de clôture en bois?",
+      "answer": "10 mètres (environ 33 pi linéaires) de clôture en bois au Canada en 2026 reviennent typiquement à 800 $ - 1 800 $ en fourniture et 1 400 $ - 3 500 $ installé, selon la hauteur, le bois et le fini. Bois traité lattes 1,8 m : 25-40 $/pi fourniture (~830-1 320 $ pour 33 pi), 40-60 $/pi installé (~1 320-1 980 $ clé en main). Cèdre lattes 1,8 m : 30-50 $/pi fourniture, 50-75 $/pi installé (~1 650-2 475 $). Cèdre piquet 1,2 m : 20-35 $/pi fourniture, 30-50 $/pi installé. Pour 10 m, comptez 6-7 poteaux à entraxe 1,8 m plus un terminal. Portillon : 300-700 $ en fourniture.",
+      "expanded": false
+    },
+    {
+      "question": "Quel est le bois le moins cher pour une clôture?",
+      "answer": "Bois le moins cher pour une clôture au Canada en 2026 : pin jaune du sud traité ou SPF (épinette-pin-sapin) à 25-40 $/pi linéaire en fourniture pour une clôture lattes 1,8 m. Le bois traité est le standard budget : produit en masse, traité au séchoir à la cote contact-sol (UC4A pour poteaux), résistant à la pourriture en sol humide. Compromis : plus lourd que le cèdre, teinte verdâtre/jaune qui vieillit gris argenté, parfois nœuds visibles, contient des préservatifs au cuivre qui peuvent corroder l'aluminium nu (utiliser isolants plastique en mélange). Suivants : cèdre scié brut de scierie locale (souvent moins cher que cèdre dimensionné en quincaillerie à 25-35 $/pi), pin blanc 20-35 $/pi mais durée plus courte. Évitez le pin non traité pour les poteaux.",
+      "expanded": false
+    },
+    {
+      "question": "Combien coûte 300 pi de clôture en bois?",
+      "answer": "300 pi linéaires (90 m) de clôture en bois au Canada en 2026 reviennent typiquement à 7 500 $ - 15 000 $ en fourniture et 13 000 $ - 25 000 $ installé, mise à l'échelle directe du prix au pied. Bois traité lattes 1,8 m : 7 500-12 000 $ fourniture, 12 000-18 000 $ installé. Cèdre lattes 1,8 m : 9 000-15 000 $ fourniture, 15 000-22 500 $ installé. Cèdre piquet 1,2 m : 6 000-10 500 $ fourniture, 9 000-15 000 $ installé. Pour 300 pi, comptez environ 50 poteaux à entraxe 1,8 m plus 4-6 terminaux et 1-3 portails. À 300 pi, le transport devient une ligne significative — achat dans un rayon de 100 km économise 200-800 $ vs livraison transcontinentale.",
+      "expanded": false
+    },
+    {
+      "question": "Quel est le coût moyen d'une clôture en bois de 1,8 m au Canada?",
+      "answer": "Coût moyen d'une clôture en bois de 1,8 m au Canada en 2026 : 40-65 $/pi linéaire installé clé en main, le bois traité au bas et le cèdre clair au haut. Moyennes fourniture seule : bois traité lattes 25-40 $/pi, cèdre lattes 30-50 $/pi, cèdre rainure-languette ou planche-sur-planche 40-60 $/pi. Installé ajoute 15-25 $/pi pour main-d'œuvre, béton et quincaillerie. Une cour résidentielle typique de 45 m au taux médian (bois traité lattes, 50 $/pi installé) revient à environ 7 500 $ clé en main. Facteurs à la hausse : cèdre clair ou scié brut premium, planche-sur-planche, RGT/Vancouver/Calgary, terrain en pente ou rocheux, plusieurs portails.",
+      "expanded": false
+    },
+    {
+      "question": "Quelle est la clôture la moins chère que je peux installer avec un budget serré?",
+      "answer": "Clôture la moins chère par budget croissant : 1) Treillis soudé utilitaire sur piquets en T enfoncés — 4-10 $/pi fourniture, installation DIY en week-end, durée 8-15 ans. 2) Maille de chaîne galvanisée 1,2 m résidentielle — 12-20 $/pi fourniture, 25-40 $/pi installée, la clôture budget de volume au Canada. 3) Cèdre demi-rondin 2 lattes — 8-15 $/pi fourniture, 20-35 $/pi installée, marqueur visuel seulement. 4) Bois traité piquet 1,2 m — 15-25 $/pi fourniture, 25-40 $/pi installé. 5) Bois traité lattes 1,8 m — 25-40 $/pi fourniture, 40-60 $/pi installé. Le projet le moins cher dépend de la fonction : marqueur = demi-rondin, confinement = maille, intimité = bois traité.",
+      "expanded": false
+    },
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Combien coûte 10 mètres de clôture en bois?",
+      "answer": "10 mètres (environ 33 pi linéaires) de clôture en bois au Canada en 2026 reviennent typiquement à 800 $ - 1 800 $ en fourniture et 1 400 $ - 3 500 $ installé, selon la hauteur, le bois et le fini. Bois traité lattes 1,8 m : 25-40 $/pi fourniture (~830-1 320 $ pour 33 pi), 40-60 $/pi installé (~1 320-1 980 $ clé en main). Cèdre lattes 1,8 m : 30-50 $/pi fourniture, 50-75 $/pi installé (~1 650-2 475 $). Cèdre piquet 1,2 m : 20-35 $/pi fourniture, 30-50 $/pi installé. Pour 10 m, comptez 6-7 poteaux à entraxe 1,8 m plus un terminal. Portillon : 300-700 $ en fourniture."
+    },
+    {
+      "question": "Quel est le bois le moins cher pour une clôture?",
+      "answer": "Bois le moins cher pour une clôture au Canada en 2026 : pin jaune du sud traité ou SPF (épinette-pin-sapin) à 25-40 $/pi linéaire en fourniture pour une clôture lattes 1,8 m. Le bois traité est le standard budget : produit en masse, traité au séchoir à la cote contact-sol (UC4A pour poteaux), résistant à la pourriture en sol humide. Compromis : plus lourd que le cèdre, teinte verdâtre/jaune qui vieillit gris argenté, parfois nœuds visibles, contient des préservatifs au cuivre qui peuvent corroder l'aluminium nu (utiliser isolants plastique en mélange). Suivants : cèdre scié brut de scierie locale (souvent moins cher que cèdre dimensionné en quincaillerie à 25-35 $/pi), pin blanc 20-35 $/pi mais durée plus courte. Évitez le pin non traité pour les poteaux."
+    },
+    {
+      "question": "Combien coûte 300 pi de clôture en bois?",
+      "answer": "300 pi linéaires (90 m) de clôture en bois au Canada en 2026 reviennent typiquement à 7 500 $ - 15 000 $ en fourniture et 13 000 $ - 25 000 $ installé, mise à l'échelle directe du prix au pied. Bois traité lattes 1,8 m : 7 500-12 000 $ fourniture, 12 000-18 000 $ installé. Cèdre lattes 1,8 m : 9 000-15 000 $ fourniture, 15 000-22 500 $ installé. Cèdre piquet 1,2 m : 6 000-10 500 $ fourniture, 9 000-15 000 $ installé. Pour 300 pi, comptez environ 50 poteaux à entraxe 1,8 m plus 4-6 terminaux et 1-3 portails. À 300 pi, le transport devient une ligne significative — achat dans un rayon de 100 km économise 200-800 $ vs livraison transcontinentale."
+    },
+    {
+      "question": "Quel est le coût moyen d'une clôture en bois de 1,8 m au Canada?",
+      "answer": "Coût moyen d'une clôture en bois de 1,8 m au Canada en 2026 : 40-65 $/pi linéaire installé clé en main, le bois traité au bas et le cèdre clair au haut. Moyennes fourniture seule : bois traité lattes 25-40 $/pi, cèdre lattes 30-50 $/pi, cèdre rainure-languette ou planche-sur-planche 40-60 $/pi. Installé ajoute 15-25 $/pi pour main-d'œuvre, béton et quincaillerie. Une cour résidentielle typique de 45 m au taux médian (bois traité lattes, 50 $/pi installé) revient à environ 7 500 $ clé en main. Facteurs à la hausse : cèdre clair ou scié brut premium, planche-sur-planche, RGT/Vancouver/Calgary, terrain en pente ou rocheux, plusieurs portails."
+    },
+    {
+      "question": "Quelle est la clôture la moins chère que je peux installer avec un budget serré?",
+      "answer": "Clôture la moins chère par budget croissant : 1) Treillis soudé utilitaire sur piquets en T enfoncés — 4-10 $/pi fourniture, installation DIY en week-end, durée 8-15 ans. 2) Maille de chaîne galvanisée 1,2 m résidentielle — 12-20 $/pi fourniture, 25-40 $/pi installée, la clôture budget de volume au Canada. 3) Cèdre demi-rondin 2 lattes — 8-15 $/pi fourniture, 20-35 $/pi installée, marqueur visuel seulement. 4) Bois traité piquet 1,2 m — 15-25 $/pi fourniture, 25-40 $/pi installé. 5) Bois traité lattes 1,8 m — 25-40 $/pi fourniture, 40-60 $/pi installé. Le projet le moins cher dépend de la fonction : marqueur = demi-rondin, confinement = maille, intimité = bois traité."
+    },
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Sujet traité: fence boards — spécifications, options et choix typiques pour le marché canadien.",
+    "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet.",
+    "Vente, location et installation disponibles partout au Canada — devis sous 24 h.",
+    "Voir aussi : fence boards, fence board, cedar fence boards."
+  ]
+}

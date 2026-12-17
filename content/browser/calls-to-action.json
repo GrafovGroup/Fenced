@@ -1,0 +1,348 @@
+{
+  "primaryCta": {
+    "labelEn": "Get a Quote",
+    "labelFr": "Obtenir une soumission",
+    "destination": "/quote",
+    "destinationFr": "/fr/soumission",
+    "style": "primary"
+  },
+  "secondaryCta": {
+    "labelEn": "Rental Quote",
+    "labelFr": "Soumission location",
+    "destination": "/rental",
+    "destinationFr": "/fr/location",
+    "style": "secondary"
+  },
+  "tertiaryCta": {
+    "labelEn": "Call (833) 362 - 3555",
+    "labelFr": "Appeler (833) 362 - 3555",
+    "destination": "tel:18333623555",
+    "style": "ghost"
+  },
+  "stickyMobileCta": {
+    "callLabelEn": "Call",
+    "callLabelFr": "Appeler",
+    "quoteLabelEn": "Quote",
+    "quoteLabelFr": "Devis"
+  },
+  "trustIndicators": {
+    "indicators": [
+      {
+        "labelEn": "20 fence categories",
+        "labelFr": "20 catégories de clôtures",
+        "icon": "grid"
+      },
+      {
+        "labelEn": "4 Canadian dispatch hub",
+        "labelFr": "4 centre de dispatch canadiens",
+        "icon": "map-pin"
+      },
+      {
+        "labelEn": "10 provinces served",
+        "labelFr": "10 provinces desservies",
+        "icon": "globe"
+      },
+      {
+        "labelEn": "Supply · Rental · Installation",
+        "labelFr": "Vente · Location · Installation",
+        "icon": "tools"
+      },
+      {
+        "labelEn": "Quote response in 24 hours",
+        "labelFr": "Soumission en 24 heures",
+        "icon": "clock"
+      },
+      {
+        "labelEn": "Bilingual EN / FR support",
+        "labelFr": "Service bilingue EN / FR",
+        "icon": "translate"
+      },
+      {
+        "labelEn": "B2B NET-30 fast-track",
+        "labelFr": "Voie rapide B2B NET-30",
+        "icon": "briefcase"
+      },
+      {
+        "labelEn": "QC pool-code compliant",
+        "labelFr": "Conforme au règlement piscine QC",
+        "icon": "shield-check"
+      }
+    ]
+  },
+  "quoteForm": {
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "labelEn": "Full name",
+        "labelFr": "Nom complet",
+        "required": true
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "labelEn": "Email",
+        "labelFr": "Courriel",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "tel",
+        "labelEn": "Phone",
+        "labelFr": "Téléphone",
+        "required": true
+      },
+      {
+        "name": "company",
+        "type": "text",
+        "labelEn": "Company / Property (optional)",
+        "labelFr": "Entreprise / propriété (optionnel)",
+        "required": false
+      },
+      {
+        "name": "city",
+        "type": "text",
+        "labelEn": "City",
+        "labelFr": "Ville",
+        "required": true
+      },
+      {
+        "name": "postalCode",
+        "type": "text",
+        "labelEn": "Postal code",
+        "labelFr": "Code postal",
+        "required": true
+      },
+      {
+        "name": "material",
+        "type": "select-materials",
+        "labelEn": "Fence material / category",
+        "labelFr": "Matériau / catégorie de clôture",
+        "required": true
+      },
+      {
+        "name": "service",
+        "type": "radio",
+        "labelEn": "Service needed",
+        "labelFr": "Service requis",
+        "required": true,
+        "options": [
+          {
+            "value": "supply",
+            "labelEn": "Supply only",
+            "labelFr": "Vente seulement"
+          },
+          {
+            "value": "rental",
+            "labelEn": "Rental",
+            "labelFr": "Location"
+          },
+          {
+            "value": "installation",
+            "labelEn": "Supply + installation",
+            "labelFr": "Vente + installation"
+          },
+          {
+            "value": "not-sure",
+            "labelEn": "Not sure — help me decide",
+            "labelFr": "Incertain — aidez-moi à décider"
+          }
+        ]
+      },
+      {
+        "name": "projectSize",
+        "type": "select",
+        "labelEn": "Project size",
+        "labelFr": "Taille du projet",
+        "required": true,
+        "options": [
+          {
+            "value": "under-50ft",
+            "labelEn": "Under 50 linear feet",
+            "labelFr": "Moins de 50 pieds linéaires"
+          },
+          {
+            "value": "50-200ft",
+            "labelEn": "50 to 200 linear feet",
+            "labelFr": "50 à 200 pieds linéaires"
+          },
+          {
+            "value": "200-1000ft",
+            "labelEn": "200 to 1,000 linear feet",
+            "labelFr": "200 à 1 000 pieds linéaires"
+          },
+          {
+            "value": "over-1000ft",
+            "labelEn": "Over 1,000 linear feet",
+            "labelFr": "Plus de 1 000 pieds linéaires"
+          }
+        ]
+      },
+      {
+        "name": "timeline",
+        "type": "radio",
+        "labelEn": "Timeline",
+        "labelFr": "Échéancier",
+        "required": true,
+        "options": [
+          {
+            "value": "urgent",
+            "labelEn": "Urgent — within 2 weeks",
+            "labelFr": "Urgent — sous 2 semaines"
+          },
+          {
+            "value": "month",
+            "labelEn": "Within 1 month",
+            "labelFr": "Sous 1 mois"
+          },
+          {
+            "value": "season",
+            "labelEn": "This season",
+            "labelFr": "Cette saison"
+          },
+          {
+            "value": "planning",
+            "labelEn": "Just planning / quoting",
+            "labelFr": "Planification / soumission seulement"
+          }
+        ]
+      },
+      {
+        "name": "details",
+        "type": "textarea",
+        "labelEn": "Project details",
+        "labelFr": "Détails du projet",
+        "required": true,
+        "placeholderEn": "Linear feet, height, gates, terrain, site photos welcome",
+        "placeholderFr": "Pieds linéaires, hauteur, portails, terrain, photos bienvenues"
+      }
+    ],
+    "successMessageEn": "Thanks — we'll come back to you within 24 hours with pricing, lead time, and a local install or delivery slot.",
+    "successMessageFr": "Merci — nous reviendrons vers vous d'ici 24 heures avec prix, délais et créneau d'installation ou de livraison local."
+  },
+  "rentalQuoteForm": {
+    "_comment": "Distinct from supply quote form — rental ops handles separately",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "labelEn": "Full name",
+        "labelFr": "Nom complet",
+        "required": true
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "labelEn": "Email",
+        "labelFr": "Courriel",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "tel",
+        "labelEn": "Phone",
+        "labelFr": "Téléphone",
+        "required": true
+      },
+      {
+        "name": "company",
+        "type": "text",
+        "labelEn": "Company",
+        "labelFr": "Entreprise",
+        "required": true
+      },
+      {
+        "name": "projectType",
+        "type": "select",
+        "labelEn": "Project type",
+        "labelFr": "Type de projet",
+        "required": true,
+        "options": [
+          {
+            "value": "construction",
+            "labelEn": "Construction site",
+            "labelFr": "Chantier de construction"
+          },
+          {
+            "value": "event",
+            "labelEn": "Event / festival",
+            "labelFr": "Événement / festival"
+          },
+          {
+            "value": "hoarding",
+            "labelEn": "Hoarding / public-realm",
+            "labelFr": "Palissade / domaine public"
+          },
+          {
+            "value": "emergency",
+            "labelEn": "Emergency / damage perimeter",
+            "labelFr": "Urgence / périmètre dommages"
+          }
+        ]
+      },
+      {
+        "name": "linearFeet",
+        "type": "number",
+        "labelEn": "Linear feet needed",
+        "labelFr": "Pieds linéaires requis",
+        "required": true
+      },
+      {
+        "name": "startDate",
+        "type": "date",
+        "labelEn": "Start date",
+        "labelFr": "Date de début",
+        "required": true
+      },
+      {
+        "name": "duration",
+        "type": "radio",
+        "labelEn": "Duration",
+        "labelFr": "Durée",
+        "required": true,
+        "options": [
+          {
+            "value": "1-week",
+            "labelEn": "1 week or less",
+            "labelFr": "1 semaine ou moins"
+          },
+          {
+            "value": "1-month",
+            "labelEn": "1 month",
+            "labelFr": "1 mois"
+          },
+          {
+            "value": "3-plus-months",
+            "labelEn": "3+ months",
+            "labelFr": "3+ mois"
+          }
+        ]
+      },
+      {
+        "name": "postalCode",
+        "type": "text",
+        "labelEn": "Site postal code",
+        "labelFr": "Code postal du site",
+        "required": true
+      },
+      {
+        "name": "net30",
+        "type": "checkbox",
+        "labelEn": "Open a B2B NET-30 account with this quote",
+        "labelFr": "Ouvrir un compte B2B NET-30 avec cette soumission",
+        "required": false
+      }
+    ],
+    "successMessageEn": "Thanks — our rental ops team confirms availability within 4 business hours.",
+    "successMessageFr": "Merci — notre équipe de location confirme la disponibilité sous 4 heures ouvrables."
+  },
+  "phone": "+1-833-362-3555",
+  "phoneDisplay": "(833) 362 - 3555",
+  "phoneHours": {
+    "en": "Mon–Fri 7am–6pm, Sat 9am–3pm (Eastern)",
+    "fr": "Lun–ven 7 h–18 h, sam 9 h–15 h (Est)"
+  },
+  "email": "quote@fenced.ca",
+  "responseSlaHours": 24,
+  "responseSlaRentalHours": 4
+}

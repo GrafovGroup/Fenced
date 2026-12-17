@@ -1,0 +1,232 @@
+{
+  "blocks": {
+    "breadcrumb-4": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "href_3": "/fr/clotures/maille-de-chaine",
+      "link_3": "Clôture à maille de chaîne",
+      "label_3": "·",
+      "label_4": "Installation"
+    },
+    "hero": {
+      "label_1": "Clôture à maille de chaîne · Installation",
+      "h1_1": "Clôture à maille de chaîne — Installation partout au Canada",
+      "paragraph_1": "Clôture à maille de chaîne certifié sur essai d'usine, installation avec livraison partout au Canada. Soumission en 24 heures."
+    },
+    "service-intent": {
+      "label_1": "Ce que ça signifie",
+      "h2_1": "Ce que la installation de clôture à maille de chaîne signifie chez Fenced.ca",
+      "paragraph_1": "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    },
+    "service-pricing": {
+      "label_1": "Prix et délais",
+      "h2_1": "Clôture à maille de chaîne — prix et délais de installation",
+      "h3_1": "Fourchette de prix",
+      "paragraph_1": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+      "paragraph_2": "Le prix final est spécifique au projet — terrain, nombre de portails, qualité de quincaillerie et couleur de matériau influencent. ",
+      "href_1": "/fr/soumission",
+      "link_1": "Soumission détaillée en 24 heures →",
+      "h3_2": "Délais par région",
+      "column_1": "Région",
+      "column_2": "Délai",
+      "cell_1": "Toronto / RGT",
+      "cell_2": "2–4 semaines (résidentiel)",
+      "cell_3": "Montréal / Québec",
+      "cell_4": "2–4 semaines",
+      "cell_5": "Calgary / Edmonton",
+      "cell_6": "3–5 semaines",
+      "cell_7": "Vancouver / Lower Mainland",
+      "cell_8": "2–4 semaines",
+      "cell_9": "Canada atlantique",
+      "cell_10": "4–6 semaines",
+      "cell_11": "Prairies (rural)",
+      "cell_12": "4–8 semaines",
+      "cell_13": "Commercial / multi-phase",
+      "cell_14": "Selon calendrier de projet"
+    },
+    "service-faq": {
+      "label_1": "FAQ",
+      "h2_1": "Questions courantes — installation de clôture à maille de chaîne",
+      "question_1": "À quelle profondeur posez-vous les poteaux pour clôture à maille de chaîne ?",
+      "answer_1": "Nous posons les poteaux sous la profondeur de gel locale, qui varie de 1,2 m en Ontario du sud à 2,4 m en Saskatchewan et Manitoba du nord. La C.-B. côtière est typiquement 0,6–0,9 m. Semelles béton 8″–12″ de diamètre sur drainage gravier 4″. Profondeur confirmée au relevé.",
+      "question_2": "Vous occupez-vous du permis pour moi ?",
+      "answer_2": "La demande de permis est votre responsabilité (c'est le nom du propriétaire sur la demande). Toutefois nous offrons un service de coordination pour un forfait — nous préparons les plans, remplissons la demande et soumettons en votre nom. Coût varie par municipalité, typiquement 150–400 $.",
+      "question_3": "Que couvre la garantie de main-d'œuvre 5 ans ?",
+      "answer_3": "La garantie de main-d'œuvre couvre les défauts d'installation — poteaux qui s'enfoncent ou s'inclinent, maille qui se relâche d'une mauvaise tension, quincaillerie défaillante. Défauts de matériau couverts par garantie du fabricant (typiquement 10–20 ans pour clôture à maille de chaîne). Usure, vandalisme, dommages de véhicules et cas fortuits exclus.",
+      "question_4": "Combien de temps pour une installation résidentielle typique de clôture à maille de chaîne ?",
+      "answer_4": "La plupart des parcours 100–200 pi linéaire résidentiels prennent 2–3 jours sur place : jour 1 poteaux dans béton (durcit la nuit), jour 2 maille ou panneaux, jour 3 portails, quincaillerie et visite. Parcours plus longs ou complexes (portails multiples, pente, roche) s'allongent proportionnellement. Retards météo suivis au calendrier."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Clôtures",
+            "item": "https://fenced.cahttps://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôture à maille de chaîne",
+            "item": "https://fenced.cahttps://fenced.ca/fr/clotures/maille-de-chaine",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Installation",
+            "item": "https://fenced.cahttps://fenced.ca/fr/clotures/maille-de-chaine/installation",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture à maille de chaîne — Installation",
+        "description": "Maille de chaîne galvanisée et plastifiée en 3', 4', 5', 6', 8', 10', 12'. Calibres 9 à 11,5. Classe 1 / Classe 2C / couleurs vinyle noir, vert, brun.",
+        "serviceType": "Fence installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Ontario",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Quebec",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "British Columbia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Manitoba",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Saskatchewan",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Nova Scotia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "New Brunswick",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Newfoundland and Labrador",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Prince Edward Island",
+            "@context": "https://schema.org"
+          }
+        ],
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Particuliers, entrepreneurs, commercial, municipal",
+          "@context": "https://schema.org"
+        },
+        "category": "perimeter",
+        "url": "https://fenced.ca/fr/clotures/maille-de-chaine/installation",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://fenced.ca/quote",
+          "servicePhone": "+1-833-362-3555",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

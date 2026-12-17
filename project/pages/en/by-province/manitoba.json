@@ -1,0 +1,71 @@
+{
+  "blocks": {
+    "hero": {
+      "label_1": "Province",
+      "h1_1": "Fences in Manitoba",
+      "paragraph_1": "Supply, rental, and installation across Manitoba. 3 cities served, with frost-rated engineering and provincial pool-fence compliance."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "By Province",
+            "item": "https://fenced.cahttps://fenced.ca/by-province",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Manitoba",
+            "item": "https://fenced.cahttps://fenced.ca/by-province/manitoba",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does Winnipeg have the deepest frost in any major Canadian city?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Winnipeg sits in the cold-pool of the prairies, with sustained –30 °C winter temperatures and minimal moderating influence from large bodies of water or mountains. Frost penetration regularly reaches 1.8 m and can exceed 2.0 m in extreme winters. Going to code depth is non-negotiable.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What's special about prairie wind loading?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Manitoba's open prairie sees sustained winds 60–80 km/h with gusts over 100 km/h, especially southern MB. Solid privacy fences (cedar, vinyl) act as sails — bracing of corner and gate posts is structural, not optional. We spec 8″–10″ concrete footings on solid privacy runs, 12″ for gates.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How quickly can you deliver to Winnipeg?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Standard chain-link supply reaches Winnipeg in 3–5 business days. Installation crews schedule 4–6 weeks out in summer peak. Winter installs are possible to about –15 °C with heated post-curing tents.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

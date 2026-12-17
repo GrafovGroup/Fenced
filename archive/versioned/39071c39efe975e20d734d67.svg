@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Fenced.ca picket-F monogram. Brass pickets on ink background. -->
+  <rect width="32" height="32" fill="#1F2227"/>
+  <!-- Left spine (2 stacked pickets, full height) -->
+  <rect x="4"  y="5" width="2.5" height="22" fill="#E07A3B"/>
+  <rect x="7.5" y="5" width="2.5" height="22" fill="#E07A3B"/>
+  <!-- Top arm pickets — alternating tall/short fence-cap pattern -->
+  <rect x="11.5" y="8"  width="2.5" height="5" fill="#E07A3B"/>
+  <rect x="15"   y="5"  width="2.5" height="8" fill="#E07A3B"/>
+  <rect x="18.5" y="8"  width="2.5" height="5" fill="#E07A3B"/>
+  <rect x="22"   y="5"  width="2.5" height="8" fill="#E07A3B"/>
+  <!-- Middle arm pickets -->
+  <rect x="11.5" y="16" width="2.5" height="5" fill="#E07A3B"/>
+  <rect x="15"   y="16" width="2.5" height="5" fill="#E07A3B"/>
+</svg>

@@ -1,0 +1,2306 @@
+{
+  "url": "https://fenced.ca/fences/electric",
+  "path": "/fences/electric",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/electric/index.html",
+  "originalSHA256": "5d6144d7ee40aca66cd749455b98e729d56cb3bffc45804fc15d868ec13a2328",
+  "seo": {
+    "title": "Electric Fence | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Electric Fence | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/electric"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Electric Fence | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/electric",
+      "https://fenced.ca/fences/electric"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/electric",
+      "fr-CA": "https://fenced.ca/fr/clotures/electrique",
+      "x-default": "https://fenced.ca/fences/electric"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/electric"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/electric"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/electric"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/electrique"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/electric"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Electric Fence. Energized at the source.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Electric Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the average cost of an electric fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Electric fence cost in Canada in 2026 depends on application. Agricultural / pasture electric fence — high-tensile smooth wire on insulated posts with a low-impedance energizer — runs $1.50 to $4.00 per linear foot supply for 4-5 wire systems, plus $300-1,500 for the energizer (sized to total wire length and load). For 1,000 ft of perimeter expect $1,800-5,500 supply. Residential / security electric fence (used as a top-of-fence deterrent on industrial palisade or chain-link) runs $8-15 per linear foot supply plus the energizer, monitored or unmonitored. Pet containment electric fence is the cheapest at $400-1,500 supply for a typical residential lot, but that's a buried-wire signal system with collar receivers, not a charged perimeter. Installation labour adds $500-3,000 depending on length and terrain. Energizer choice — solar, plug-in 120V, battery — depends on power availability at the site.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Are electric fences legal in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — electric fences are legal in Canada for both agricultural and security use, but rules vary by province and municipality. Agricultural electric fence is unrestricted in rural and farm-zoned land in every province; standard practice is CSA-certified low-impedance energizers, warning signage every 50 metres (CAN/CSA C22.2 No. 65 reference), and a grounded perimeter. Security / perimeter electric fence on top of a primary fence is allowed in most provinces for commercial and industrial properties with signage and minimum 2.4 m total height (so the energized strands sit above human reach), but several large municipalities — Toronto, Vancouver, Montreal — restrict or prohibit them in residential zones. Pet containment systems (collar-and-buried-wire) are legal everywhere as low-voltage signal devices. Always check your municipal bylaw before installing — provincial law sets the floor, municipal bylaw adds restrictions.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Can I legally put an electric fence around my residential property?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on your municipality and zone. In most Canadian rural and small-town municipalities a low-impedance agricultural electric fence is allowed on residential acreage if the property is large enough to host livestock; in urban residential zones a perimeter electric fence is usually prohibited or restricted to a top-of-fence configuration on a primary fence at least 1.8 m tall. Toronto, Montreal, Vancouver, and Calgary bylaws all prohibit ground-level electric fence in residential zones. Pet containment systems (collar + buried signal wire) are not a regulated electric fence — those are legal everywhere as low-voltage signal devices. Before installing call your municipal building department and ask specifically about \"electrified fence\" or \"clôture électrifiée\" — language matters, since some bylaws regulate \"barbed wire\" separately. Signage and grounding to CSA standards are mandatory wherever electric fence is permitted.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Does an electric fence need to be a complete circuit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "An electric fence does not need to be a closed loop — it's not a complete circuit in the household-wiring sense. The current path is: energizer → fence wire → animal touches wire → animal's body → ground → grounding rods → back to energizer. A linear fence with a dead-end at each terminal works fine as long as the energizer terminal is connected to the wire and the ground terminal is connected to grounding rods (typically 3 galvanized rods, 6-8 ft long, driven 10 ft apart). Where layout matters: long fences need conductive loops at corners and gate jumpers under buried wire so the charge reaches every section equally. Dry ground and frozen soil reduce return current; in winter many farms add a second \"earth-return\" wire on the fence itself as a parallel ground path. A weak fence shock is almost always a grounding problem, not a wire problem.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Does Fenced.ca supply fences across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between supply, rental, and installation through Fenced.ca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Electric Fence",
+          "description": "Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Permanent and portable kits. Livestock + wildlife deterrent. Joule ratings for every herd size.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "agricultural",
+          "url": "https://fenced.ca/fences/electric"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Electric Fence",
+          "description": "Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Permanent and portable kits. Livestock + wildlife deterrent. Joule ratings for every herd size.",
+          "category": "agricultural",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/electric",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Electric Fence — Supply",
+              "url": "https://fenced.ca/fences/electric/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Electric Fence — Installation",
+              "url": "https://fenced.ca/fences/electric/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Electric Fence",
+              "item": "https://fenced.ca/fences/electric",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Electric Fence"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Fences · agricultural"
+        ],
+        [
+          "h1",
+          "Electric Fence. Energized at the source."
+        ],
+        [
+          "p",
+          "Solar and AC energizers, poly-wire, poly-rope, poly-tape, steel wire. Permanent and portable kits. Livestock + wildlife deterrent. Joule ratings for every herd size."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Solar and AC energizers sized by joule rating to herd and perimeter length."
+        ],
+        [
+          "li",
+          "Poly-wire, poly-rope, poly-tape, and bare 12.5-ga steel wire — visibility and conductivity for each species."
+        ],
+        [
+          "li",
+          "Permanent + portable kits; rotational-grazing kits with reel and stake systems."
+        ],
+        [
+          "li",
+          "Livestock containment, predator deterrent, wildlife exclusion (deer, bear, beaver), and rotational pasture management."
+        ],
+        [
+          "p",
+          "Electric fence is the highest-density containment tool in agricultural fence — short stored energy delivered as a pulsed shock teaches livestock to respect a fence that physically isn't strong enough to hold them. Fenced.ca supplies energizers (the \"fence charger\") in solar and AC variants sized by joule output: 0.1 J for paddock training and small portable; 1–4 J for permanent perimeter and moderate herd; 6–20 J for large ranch and predator deterrent; 40+ J for industrial wildlife exclusion. Energizer sizing follows wire length and \"fence load\" (vegetation contact, wet conditions, soil conductivity)."
+        ],
+        [
+          "p",
+          "Wire substrate: poly-wire (steel filaments in polyethylene strand — visible, light, the temporary-fence standard); poly-rope (thicker poly-wire, equine-grade visibility, the horse-paddock standard); poly-tape (flat ribbon, maximum visibility, often layered with poly-rope on multi-strand horse fence); bare 12.5-ga galvanized wire (the permanent high-tensile substrate, lowest cost per linear foot)."
+        ],
+        [
+          "p",
+          "Configuration: permanent perimeter typically 3–5 strands at 12″ vertical spacing for cattle, 6 strands for sheep/goat (more strands for smaller livestock), 2-strand offset on existing barbed-wire fence for predator deterrent. Portable kits use reel-and-stake systems for rotational grazing."
+        ],
+        [
+          "p",
+          "Charger sizing: 0.5 joule for <800 m of single-wire fence (backyard pet, small herd). 2–4 joules for 2-4 km (mid-size herds, multi-strand). 8–15 joules for 5+ km with 5–7 wire strands (large cattle ranches, deer exclusion). Gallagher, Premier 1, and Stafix are the dominant Canadian-distributed brands."
+        ],
+        [
+          "p",
+          "Wire and grounding: Galvanized smooth high-tensile wire (12.5 ga, 1300 lb tensile) on insulator-mounted posts. Grounding is critical — 3 × 2.4 m galvanized ground rods spaced 3 m apart, connected with insulated 10 AWG wire. Insufficient grounding is the #1 cause of weak shock complaints."
+        ],
+        [
+          "p",
+          "Safety + signage: Electric fence requires regulatory warning signs every 50 m visible from approach. Most Canadian provinces follow CSA C22.2 No. 25 for fence-energizer certification. Cannot be used on residential property lines facing public sidewalks."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Electric fence pricing (DIY supply): 0.5J charger + 800 m wire kit runs $300–500, 5J charger + 2 km kit at $700–1,200, 10J charger + 5 km kit at $1,500–2,500. Installation labour at $3–6 LF. Grounding hardware mandatory. Same-week shipping on stocked items; specialty chargers (e.g., bear protection) add 2 weeks."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "agricultural"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How electric fence stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "livestock containment"
+        ],
+        [
+          "span",
+          "predator deterrent"
+        ],
+        [
+          "span",
+          "wildlife exclusion"
+        ],
+        [
+          "span",
+          "rotational grazing"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Electric Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "What is the average cost of an electric fence?+"
+        ],
+        [
+          "p",
+          "Electric fence cost in Canada in 2026 depends on application. Agricultural / pasture electric fence — high-tensile smooth wire on insulated posts with a low-impedance energizer — runs $1.50 to $4.00 per linear foot supply for 4-5 wire systems, plus $300-1,500 for the energizer (sized to total wire length and load). For 1,000 ft of perimeter expect $1,800-5,500 supply. Residential / security electric fence (used as a top-of-fence deterrent on industrial palisade or chain-link) runs $8-15 per linear foot supply plus the energizer, monitored or unmonitored. Pet containment electric fence is the cheapest at $400-1,500 supply for a typical residential lot, but that's a buried-wire signal system with collar receivers, not a charged perimeter. Installation labour adds $500-3,000 depending on length and terrain. Energizer choice — solar, plug-in 120V, battery — depends on power availability at the site."
+        ],
+        [
+          "summary",
+          "Are electric fences legal in Canada?+"
+        ],
+        [
+          "p",
+          "Yes — electric fences are legal in Canada for both agricultural and security use, but rules vary by province and municipality. Agricultural electric fence is unrestricted in rural and farm-zoned land in every province; standard practice is CSA-certified low-impedance energizers, warning signage every 50 metres (CAN/CSA C22.2 No. 65 reference), and a grounded perimeter. Security / perimeter electric fence on top of a primary fence is allowed in most provinces for commercial and industrial properties with signage and minimum 2.4 m total height (so the energized strands sit above human reach), but several large municipalities — Toronto, Vancouver, Montreal — restrict or prohibit them in residential zones. Pet containment systems (collar-and-buried-wire) are legal everywhere as low-voltage signal devices. Always check your municipal bylaw before installing — provincial law sets the floor, municipal bylaw adds restrictions."
+        ],
+        [
+          "summary",
+          "Can I legally put an electric fence around my residential property?+"
+        ],
+        [
+          "p",
+          "It depends on your municipality and zone. In most Canadian rural and small-town municipalities a low-impedance agricultural electric fence is allowed on residential acreage if the property is large enough to host livestock; in urban residential zones a perimeter electric fence is usually prohibited or restricted to a top-of-fence configuration on a primary fence at least 1.8 m tall. Toronto, Montreal, Vancouver, and Calgary bylaws all prohibit ground-level electric fence in residential zones. Pet containment systems (collar + buried signal wire) are not a regulated electric fence — those are legal everywhere as low-voltage signal devices. Before installing call your municipal building department and ask specifically about \"electrified fence\" or \"clôture électrifiée\" — language matters, since some bylaws regulate \"barbed wire\" separately. Signage and grounding to CSA standards are mandatory wherever electric fence is permitted."
+        ],
+        [
+          "summary",
+          "Does an electric fence need to be a complete circuit?+"
+        ],
+        [
+          "p",
+          "An electric fence does not need to be a closed loop — it's not a complete circuit in the household-wiring sense. The current path is: energizer → fence wire → animal touches wire → animal's body → ground → grounding rods → back to energizer. A linear fence with a dead-end at each terminal works fine as long as the energizer terminal is connected to the wire and the ground terminal is connected to grounding rods (typically 3 galvanized rods, 6-8 ft long, driven 10 ft apart). Where layout matters: long fences need conductive loops at corners and gate jumpers under buried wire so the charge reaches every section equally. Dry ground and frozen soil reduce return current; in winter many farms add a second \"earth-return\" wire on the fence itself as a parallel ground path. A weak fence shock is almost always a grounding problem, not a wire problem."
+        ],
+        [
+          "summary",
+          "Does Fenced.ca supply fences across all of Canada?+"
+        ],
+        [
+          "p",
+          "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+        ],
+        [
+          "summary",
+          "What is the difference between supply, rental, and installation through Fenced.ca?+"
+        ],
+        [
+          "p",
+          "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote electric fence →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Electric Fence"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Fence Cost Estimator for Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/electric",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/electric",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/electric/supply",
+      "text": "Supply Panels, rolls, pallets. Electric Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/electric/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote electric fence →"
+    },
+    {
+      "area": "main",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-cost-estimator-canada",
+      "text": "Fence Cost Estimator for Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Electric Fence — supply, rental and installation by Fenced.ca across Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Felectric.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Electric Fence — supply, rental and installation by Fenced.ca across Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "agricultural"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the average cost of an electric fence?",
+      "answer": "Electric fence cost in Canada in 2026 depends on application. Agricultural / pasture electric fence — high-tensile smooth wire on insulated posts with a low-impedance energizer — runs $1.50 to $4.00 per linear foot supply for 4-5 wire systems, plus $300-1,500 for the energizer (sized to total wire length and load). For 1,000 ft of perimeter expect $1,800-5,500 supply. Residential / security electric fence (used as a top-of-fence deterrent on industrial palisade or chain-link) runs $8-15 per linear foot supply plus the energizer, monitored or unmonitored. Pet containment electric fence is the cheapest at $400-1,500 supply for a typical residential lot, but that's a buried-wire signal system with collar receivers, not a charged perimeter. Installation labour adds $500-3,000 depending on length and terrain. Energizer choice — solar, plug-in 120V, battery — depends on power availability at the site.",
+      "expanded": true
+    },
+    {
+      "question": "Are electric fences legal in Canada?",
+      "answer": "Yes — electric fences are legal in Canada for both agricultural and security use, but rules vary by province and municipality. Agricultural electric fence is unrestricted in rural and farm-zoned land in every province; standard practice is CSA-certified low-impedance energizers, warning signage every 50 metres (CAN/CSA C22.2 No. 65 reference), and a grounded perimeter. Security / perimeter electric fence on top of a primary fence is allowed in most provinces for commercial and industrial properties with signage and minimum 2.4 m total height (so the energized strands sit above human reach), but several large municipalities — Toronto, Vancouver, Montreal — restrict or prohibit them in residential zones. Pet containment systems (collar-and-buried-wire) are legal everywhere as low-voltage signal devices. Always check your municipal bylaw before installing — provincial law sets the floor, municipal bylaw adds restrictions.",
+      "expanded": false
+    },
+    {
+      "question": "Can I legally put an electric fence around my residential property?",
+      "answer": "It depends on your municipality and zone. In most Canadian rural and small-town municipalities a low-impedance agricultural electric fence is allowed on residential acreage if the property is large enough to host livestock; in urban residential zones a perimeter electric fence is usually prohibited or restricted to a top-of-fence configuration on a primary fence at least 1.8 m tall. Toronto, Montreal, Vancouver, and Calgary bylaws all prohibit ground-level electric fence in residential zones. Pet containment systems (collar + buried signal wire) are not a regulated electric fence — those are legal everywhere as low-voltage signal devices. Before installing call your municipal building department and ask specifically about \"electrified fence\" or \"clôture électrifiée\" — language matters, since some bylaws regulate \"barbed wire\" separately. Signage and grounding to CSA standards are mandatory wherever electric fence is permitted.",
+      "expanded": false
+    },
+    {
+      "question": "Does an electric fence need to be a complete circuit?",
+      "answer": "An electric fence does not need to be a closed loop — it's not a complete circuit in the household-wiring sense. The current path is: energizer → fence wire → animal touches wire → animal's body → ground → grounding rods → back to energizer. A linear fence with a dead-end at each terminal works fine as long as the energizer terminal is connected to the wire and the ground terminal is connected to grounding rods (typically 3 galvanized rods, 6-8 ft long, driven 10 ft apart). Where layout matters: long fences need conductive loops at corners and gate jumpers under buried wire so the charge reaches every section equally. Dry ground and frozen soil reduce return current; in winter many farms add a second \"earth-return\" wire on the fence itself as a parallel ground path. A weak fence shock is almost always a grounding problem, not a wire problem.",
+      "expanded": false
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+      "expanded": false
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What is the average cost of an electric fence?",
+      "answer": "Electric fence cost in Canada in 2026 depends on application. Agricultural / pasture electric fence — high-tensile smooth wire on insulated posts with a low-impedance energizer — runs $1.50 to $4.00 per linear foot supply for 4-5 wire systems, plus $300-1,500 for the energizer (sized to total wire length and load). For 1,000 ft of perimeter expect $1,800-5,500 supply. Residential / security electric fence (used as a top-of-fence deterrent on industrial palisade or chain-link) runs $8-15 per linear foot supply plus the energizer, monitored or unmonitored. Pet containment electric fence is the cheapest at $400-1,500 supply for a typical residential lot, but that's a buried-wire signal system with collar receivers, not a charged perimeter. Installation labour adds $500-3,000 depending on length and terrain. Energizer choice — solar, plug-in 120V, battery — depends on power availability at the site."
+    },
+    {
+      "question": "Are electric fences legal in Canada?",
+      "answer": "Yes — electric fences are legal in Canada for both agricultural and security use, but rules vary by province and municipality. Agricultural electric fence is unrestricted in rural and farm-zoned land in every province; standard practice is CSA-certified low-impedance energizers, warning signage every 50 metres (CAN/CSA C22.2 No. 65 reference), and a grounded perimeter. Security / perimeter electric fence on top of a primary fence is allowed in most provinces for commercial and industrial properties with signage and minimum 2.4 m total height (so the energized strands sit above human reach), but several large municipalities — Toronto, Vancouver, Montreal — restrict or prohibit them in residential zones. Pet containment systems (collar-and-buried-wire) are legal everywhere as low-voltage signal devices. Always check your municipal bylaw before installing — provincial law sets the floor, municipal bylaw adds restrictions."
+    },
+    {
+      "question": "Can I legally put an electric fence around my residential property?",
+      "answer": "It depends on your municipality and zone. In most Canadian rural and small-town municipalities a low-impedance agricultural electric fence is allowed on residential acreage if the property is large enough to host livestock; in urban residential zones a perimeter electric fence is usually prohibited or restricted to a top-of-fence configuration on a primary fence at least 1.8 m tall. Toronto, Montreal, Vancouver, and Calgary bylaws all prohibit ground-level electric fence in residential zones. Pet containment systems (collar + buried signal wire) are not a regulated electric fence — those are legal everywhere as low-voltage signal devices. Before installing call your municipal building department and ask specifically about \"electrified fence\" or \"clôture électrifiée\" — language matters, since some bylaws regulate \"barbed wire\" separately. Signage and grounding to CSA standards are mandatory wherever electric fence is permitted."
+    },
+    {
+      "question": "Does an electric fence need to be a complete circuit?",
+      "answer": "An electric fence does not need to be a closed loop — it's not a complete circuit in the household-wiring sense. The current path is: energizer → fence wire → animal touches wire → animal's body → ground → grounding rods → back to energizer. A linear fence with a dead-end at each terminal works fine as long as the energizer terminal is connected to the wire and the ground terminal is connected to grounding rods (typically 3 galvanized rods, 6-8 ft long, driven 10 ft apart). Where layout matters: long fences need conductive loops at corners and gate jumpers under buried wire so the charge reaches every section equally. Dry ground and frozen soil reduce return current; in winter many farms add a second \"earth-return\" wire on the fence itself as a parallel ground path. A weak fence shock is almost always a grounding problem, not a wire problem."
+    },
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

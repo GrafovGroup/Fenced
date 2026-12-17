@@ -1,0 +1,1674 @@
+{
+  "url": "https://fenced.ca/guides/temporary-fence-rental-canada",
+  "path": "/guides/temporary-fence-rental-canada",
+  "lang": "en",
+  "template": "guide",
+  "original": "site/guides/temporary-fence-rental-canada/index.html",
+  "originalSHA256": "91132231e09fb4d2d1f946108de9771513dbcab9da282228089ee53137be13ec",
+  "seo": {
+    "title": "Temporary fence rental Canada — site, event, crowd-control",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Temporary fence rental covers four main use cases in Canada: construction site perimeter, special-event crowd control, pedestrian work-zone barrier, and short-t"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Temporary fence rental Canada — site, event, crowd-control"
+      },
+      {
+        "property": "og:description",
+        "content": "Temporary fence rental covers four main use cases in Canada: construction site perimeter, special-event crowd control, pedestrian work-zone barrier, and short-t"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/guides/temporary-fence-rental-canada"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Temporary fence rental Canada — site, event, crowd-control"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Temporary fence rental covers four main use cases in Canada: construction site perimeter, special-event crowd control, pedestrian work-zone barrier, and short-t"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/guides/temporary-fence-rental-canada"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/guides/temporary-fence-rental-canada",
+      "fr-CA": "https://fenced.ca/fr/conseils/location-cloture-temporaire-canada",
+      "x-default": "https://fenced.ca/guides/temporary-fence-rental-canada"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/guides/temporary-fence-rental-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/temporary-fence-rental-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/location-cloture-temporaire-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/temporary-fence-rental-canada"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/guides/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Temporary Fence Rental in Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Panel types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pricing in Canada 2026",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Delivery timeline",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Sizing a rental",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Fenced.ca rental coverage",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Next step",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the best option for temporary fencing on a construction site?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Best temporary fence for a construction site in Canada: 6-ft chain-link panels on free-standing concrete or polyethylene feet (sometimes called \"Mojo\" or \"Panel\" systems). Each panel is 6 ft tall × 10 ft wide, weighs 60-80 lbs, and clamps to the next with steel couplers; feet weigh 30-100 lbs and resist wind without anchoring. For higher-security sites use 8-ft panels with anti-climb sheeting or full-perimeter shrink-wrap. For pedestrian work zones (sidewalks, retail, events) 6-ft pedestrian-grade panels with castors or shorter heights (typically 4 ft) are easier to reposition. For very short-term events or non-public sites, plastic orange snow-fence on T-posts works but provides no security. Add gates at vehicle access (typically 12-ft vehicle gate, 4-ft pedestrian gate), and consider privacy mesh windscreen on perimeter facing public roads. Rental terms are usually weekly with delivery and pickup; Fenced.ca rents panels nationally with 48-72 hour metro delivery.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How can I get privacy on my property without putting up a fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Privacy without a fence — practical approaches: 1) Hedge planting — cedar (Thuja occidentalis) or columnar Serbian spruce planted 60 cm off the property line gives 1.8-2.4 m screening in 4-6 years, no maintenance after establishment except annual trim. 2) Mixed shrub border — dogwoods, ninebark, viburnum, serviceberry — supports pollinators, 1.2 m screen in 2-3 years. 3) Trellis with climbers — cedar or steel cable trellis with clematis, climbing hydrangea, Virginia creeper, or grape; full screen in 3 years, looks intentional. 4) Strategic tree placement — Japanese tree lilac, columnar oaks, or layered conifers near patio sightlines. 5) Pergola or shade structure with louvred sides over the seating area you want to screen. 6) Living roof or green wall — apartments and commercial use modular green wall panels. For pure privacy with no fence, hedge + strategic plantings is the most reliable; for instant privacy you need temporary panels or screens.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What can be used as a temporary fence at home or for events?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Temporary fence options for short-term home or event use: 1) Chain-link panels on free-standing feet — same product as construction sites, rentable by the week, 6 ft tall, secure. 2) Crowd-control barricades (interlocking steel) — 1 m tall, 2-2.5 m wide, used for events, lines, and pedestrian channels. 3) Plastic orange snow fence on T-posts — cheapest option, 1 m tall, visual barrier only, $40-100 for 30 m. 4) Hardware mesh / chicken wire on driven garden stakes — DIY temporary garden enclosure. 5) Bunting, stanchion-and-rope, or retractable belt barriers — indoor or front-of-house event boundary. 6) Snow-fence-style mesh on T-posts — better-looking than orange plastic and stronger; black or green polypropylene. 7) Pop-up event panels with branded fabric covers. Choose by: security level needed, duration, public/private setting, and whether the fence will need to be moved during use.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What can I do as a yard boundary instead of installing a fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yard boundary alternatives to a fence: 1) Hedge — cedar, yew, or boxwood for formal, ninebark or dogwood for naturalistic; full screen in 3-6 years. 2) Mixed planting border with layered heights — small trees, shrubs, perennials — defines boundary as a planted edge instead of a hard line. 3) Stone or timber retaining wall — works on sloped lots, defines boundary plus changes grade. 4) Raised planter wall — 60-90 cm cedar or steel planter at the boundary line, defines without enclosing. 5) Bollard line — wooden, steel, or stone posts at intervals, no panels between, used for visual cue on rural and lake lots. 6) Gravel or stone path along the boundary — defines edge without enclosure. 7) Landform — low berm, planted with grasses or shrubs. Fence still wins when you need pet containment, security, pool code compliance, or rapid screening; alternatives win on lower maintenance, natural look, and softer property-line transitions.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is a construction fence officially called?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In Canadian construction documents and municipal bylaws, a construction site fence is referred to as: \"construction hoarding\" (most common in Ontario building permit and bylaw language, refers to solid hoarding boards along sidewalks for tall building work), \"temporary construction fencing\" or \"site fencing\" (generic spec-sheet term covering chain-link panels, crowd-control barricades, and plywood hoarding), \"perimeter site fencing\" (project management term in CCDC contracts), or \"clôture de chantier\" in French Quebec contracts. The bright orange plastic mesh on driven stakes is technically \"safety fence\" or \"snow fence\" (it's the same product) when used as a visual barrier; for actual site security and code compliance you need chain-link panels or hoarding. Municipal bylaws often distinguish between \"hoarding\" (solid sheeting over 1.8 m around demolition or excavation, often required by OBC / NBC) and \"site fencing\" (any perimeter barrier).",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What are the four main types of fences?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The four functional types of fence: 1) Boundary / privacy fence — defines property line and blocks sightlines; materials: wood board, vinyl, composite, aluminum picket, masonry. 2) Security fence — keeps people or vehicles out (or in); materials: chain-link with barbed-wire top, palisade steel, anti-climb mesh, expanded metal, concrete. 3) Containment fence — keeps animals in or out (pets, livestock, wildlife); materials: chain-link, welded wire, woven page wire, high-tensile electric, invisible electronic. 4) Decorative / ornamental fence — defines edge without screening, primarily aesthetic; materials: split-rail, picket, ornamental aluminum, wrought-iron, low garden border. Functional categories overlap: a 6-ft aluminum picket can serve as boundary and pool-code-compliant containment; a wood board fence covers boundary, privacy, and pet containment. Most residential projects need to satisfy 2-3 categories at once; specifying by category first and material second avoids the common mistake of picking the wrong material for the actual job.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://fenced.ca/guides",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Temporary Fence Rental in Canada",
+              "item": "https://fenced.ca/guides/temporary-fence-rental-canada",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Temporary Fence Rental in Canada",
+          "description": "Temporary fence rental covers four main use cases in Canada: construction site perimeter, special-event crowd control, pedestrian work-zone barrier, and short-term residential containment. This page covers panel types, pricing, delivery timelines, and how to size a rental. Panel types 1) 6-ft chain-",
+          "url": "https://fenced.ca/guides/temporary-fence-rental-canada",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "en-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/guides/temporary-fence-rental-canada",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Guides·"
+        ],
+        [
+          "span",
+          "Temporary Fence Rental in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Temporary Fence Rental in Canada"
+        ],
+        [
+          "p",
+          "Complete guide to temporary fence rental for Canadian homeowners and contractors."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Covered: temporary fence rental — specifications, options, and typical choices for the Canadian market."
+        ],
+        [
+          "li",
+          "Technical distinctions, provincial code notes, and cost ranges so you can plan the project."
+        ],
+        [
+          "li",
+          "Supply, rental, and installation available Canada-wide — quote in 24 hours."
+        ],
+        [
+          "li",
+          "Related: temporary fence, temporary fencing, construction fence rental."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Temporary fence rental covers four main use cases in Canada: construction site perimeter, special-event crowd control, pedestrian work-zone barrier, and short-term residential containment. This page covers panel types, pricing, delivery timelines, and how to size a rental."
+        ],
+        [
+          "h2",
+          "Panel types"
+        ],
+        [
+          "p",
+          "1) 6-ft chain-link panels on free-standing feet — the construction-site standard. Each panel is 6 ft tall × 10 ft wide, 60-80 lbs, clamps to next with steel couplers; feet weigh 30-100 lbs and resist wind without ground anchoring. Used on residential renovation, commercial construction, and demolition sites. 2) 8-ft panels with anti-climb sheeting — higher-security sites, exterior storage yards, sensitive material handling. 3) Crowd-control barricades — interlocking steel barriers, 1 m tall × 2-2.5 m wide, used for events, lines, pedestrian channels, and police-line work. 4) 6-ft pedestrian panels with castors — easier to reposition, used in retail and event-front-of-house. 5) Privacy mesh windscreen — green or black polyester mesh in 6 ft and 8 ft heights, zip-tied to chain-link panels for sightline blocking and dust control on construction sites near public roads."
+        ],
+        [
+          "h2",
+          "Pricing in Canada 2026"
+        ],
+        [
+          "p",
+          "Weekly rental rate per panel: $12-22 for standard 6-ft chain-link, $20-35 for 8-ft anti-climb, $8-15 for crowd-control barricade, $25-45 for pedestrian-grade with castors. Add delivery $150-450 in metro, $450-1,500 outside metro. Add pickup at the same rate. Add windscreen $4-10 per linear foot per month. Add pedestrian gate $25-50 per week, vehicle gate $80-150 per week. Minimum rental is typically one week; multi-month and multi-site rates discount 15-40%. Event-rental rates often quote 2-3 day minimums at 60-80% of weekly rate."
+        ],
+        [
+          "h2",
+          "Delivery timeline"
+        ],
+        [
+          "p",
+          "Standard delivery in major Canadian metros (GTA, Montreal, Calgary, Edmonton, Vancouver, Ottawa) is 48-72 hours from quote acceptance. Smaller centres are 5-7 business days. Rush 24-hour delivery available in GTA, Montreal, and Calgary for an expedite fee. The fastest path is to send dimensions and a site plan with the quote request — we can pre-stage panels on the truck instead of picking them after PO."
+        ],
+        [
+          "h2",
+          "Sizing a rental"
+        ],
+        [
+          "p",
+          "Measure linear footage of perimeter, divide by 10 ft per panel, round up. Add 10% for couplers and end caps. Count gates separately. Example: a 200-ft construction site perimeter with one vehicle gate and one pedestrian gate = 20 chain-link panels + 1 vehicle gate panel + 1 pedestrian gate panel + 22 feet. For irregular sites with corners, add 2-4 panels for layout flexibility."
+        ],
+        [
+          "h2",
+          "Fenced.ca rental coverage"
+        ],
+        [
+          "p",
+          "Fenced.ca rents temporary fence panels nationally with our Canada-wide network serving the GTA, Montreal, Calgary, and Vancouver. Same brand of panels, gates, and feet across all dispatch hub. Multi-site, multi-month, and emergency / weekend rates available. Quote includes delivery, pickup, panel count, gate count, and any windscreen / hoarding additions."
+        ],
+        [
+          "p",
+          "Related: see start a quote, browse all fence categories, or full transactional details on the linked product page."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "What is the best option for temporary fencing on a construction site?+"
+        ],
+        [
+          "div",
+          "Best temporary fence for a construction site in Canada: 6-ft chain-link panels on free-standing concrete or polyethylene feet (sometimes called \"Mojo\" or \"Panel\" systems). Each panel is 6 ft tall × 10 ft wide, weighs 60-80 lbs, and clamps to the next with steel couplers; feet weigh 30-100 lbs and resist wind without anchoring. For higher-security sites use 8-ft panels with anti-climb sheeting or full-perimeter shrink-wrap. For pedestrian work zones (sidewalks, retail, events) 6-ft pedestrian-grade panels with castors or shorter heights (typically 4 ft) are easier to reposition. For very short-term events or non-public sites, plastic orange snow-fence on T-posts works but provides no security. Add gates at vehicle access (typically 12-ft vehicle gate, 4-ft pedestrian gate), and consider privacy mesh windscreen on perimeter facing public roads. Rental terms are usually weekly with delivery and pickup; Fenced.ca rents panels nationally with 48-72 hour metro delivery."
+        ],
+        [
+          "summary",
+          "How can I get privacy on my property without putting up a fence?+"
+        ],
+        [
+          "div",
+          "Privacy without a fence — practical approaches: 1) Hedge planting — cedar (Thuja occidentalis) or columnar Serbian spruce planted 60 cm off the property line gives 1.8-2.4 m screening in 4-6 years, no maintenance after establishment except annual trim. 2) Mixed shrub border — dogwoods, ninebark, viburnum, serviceberry — supports pollinators, 1.2 m screen in 2-3 years. 3) Trellis with climbers — cedar or steel cable trellis with clematis, climbing hydrangea, Virginia creeper, or grape; full screen in 3 years, looks intentional. 4) Strategic tree placement — Japanese tree lilac, columnar oaks, or layered conifers near patio sightlines. 5) Pergola or shade structure with louvred sides over the seating area you want to screen. 6) Living roof or green wall — apartments and commercial use modular green wall panels. For pure privacy with no fence, hedge + strategic plantings is the most reliable; for instant privacy you need temporary panels or screens."
+        ],
+        [
+          "summary",
+          "What can be used as a temporary fence at home or for events?+"
+        ],
+        [
+          "div",
+          "Temporary fence options for short-term home or event use: 1) Chain-link panels on free-standing feet — same product as construction sites, rentable by the week, 6 ft tall, secure. 2) Crowd-control barricades (interlocking steel) — 1 m tall, 2-2.5 m wide, used for events, lines, and pedestrian channels. 3) Plastic orange snow fence on T-posts — cheapest option, 1 m tall, visual barrier only, $40-100 for 30 m. 4) Hardware mesh / chicken wire on driven garden stakes — DIY temporary garden enclosure. 5) Bunting, stanchion-and-rope, or retractable belt barriers — indoor or front-of-house event boundary. 6) Snow-fence-style mesh on T-posts — better-looking than orange plastic and stronger; black or green polypropylene. 7) Pop-up event panels with branded fabric covers. Choose by: security level needed, duration, public/private setting, and whether the fence will need to be moved during use."
+        ],
+        [
+          "summary",
+          "What can I do as a yard boundary instead of installing a fence?+"
+        ],
+        [
+          "div",
+          "Yard boundary alternatives to a fence: 1) Hedge — cedar, yew, or boxwood for formal, ninebark or dogwood for naturalistic; full screen in 3-6 years. 2) Mixed planting border with layered heights — small trees, shrubs, perennials — defines boundary as a planted edge instead of a hard line. 3) Stone or timber retaining wall — works on sloped lots, defines boundary plus changes grade. 4) Raised planter wall — 60-90 cm cedar or steel planter at the boundary line, defines without enclosing. 5) Bollard line — wooden, steel, or stone posts at intervals, no panels between, used for visual cue on rural and lake lots. 6) Gravel or stone path along the boundary — defines edge without enclosure. 7) Landform — low berm, planted with grasses or shrubs. Fence still wins when you need pet containment, security, pool code compliance, or rapid screening; alternatives win on lower maintenance, natural look, and softer property-line transitions."
+        ],
+        [
+          "summary",
+          "What is a construction fence officially called?+"
+        ],
+        [
+          "div",
+          "In Canadian construction documents and municipal bylaws, a construction site fence is referred to as: \"construction hoarding\" (most common in Ontario building permit and bylaw language, refers to solid hoarding boards along sidewalks for tall building work), \"temporary construction fencing\" or \"site fencing\" (generic spec-sheet term covering chain-link panels, crowd-control barricades, and plywood hoarding), \"perimeter site fencing\" (project management term in CCDC contracts), or \"clôture de chantier\" in French Quebec contracts. The bright orange plastic mesh on driven stakes is technically \"safety fence\" or \"snow fence\" (it's the same product) when used as a visual barrier; for actual site security and code compliance you need chain-link panels or hoarding. Municipal bylaws often distinguish between \"hoarding\" (solid sheeting over 1.8 m around demolition or excavation, often required by OBC / NBC) and \"site fencing\" (any perimeter barrier)."
+        ],
+        [
+          "summary",
+          "What are the four main types of fences?+"
+        ],
+        [
+          "div",
+          "The four functional types of fence: 1) Boundary / privacy fence — defines property line and blocks sightlines; materials: wood board, vinyl, composite, aluminum picket, masonry. 2) Security fence — keeps people or vehicles out (or in); materials: chain-link with barbed-wire top, palisade steel, anti-climb mesh, expanded metal, concrete. 3) Containment fence — keeps animals in or out (pets, livestock, wildlife); materials: chain-link, welded wire, woven page wire, high-tensile electric, invisible electronic. 4) Decorative / ornamental fence — defines edge without screening, primarily aesthetic; materials: split-rail, picket, ornamental aluminum, wrought-iron, low garden border. Functional categories overlap: a 6-ft aluminum picket can serve as boundary and pool-code-compliant containment; a wood board fence covers boundary, privacy, and pet containment. Most residential projects need to satisfy 2-3 categories at once; specifying by category first and material second avoids the common mistake of picking the wrong material for the actual job."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ],
+        [
+          "li",
+          "Aluminum Deck Railing in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "h3",
+          "Next step"
+        ],
+        [
+          "li",
+          "Get a quote"
+        ],
+        [
+          "li",
+          "Browse by province"
+        ],
+        [
+          "li",
+          "Browse cities"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/temporary-fence-rental-canada",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/temporary-fence-rental-canada",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "start a quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "browse all fence categories"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "full transactional details on the linked product page"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/aluminum-deck-railing",
+      "text": "Aluminum Deck Railing in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum)"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/by-province",
+      "text": "Browse by province"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "Browse cities"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the best option for temporary fencing on a construction site?",
+      "answer": "Best temporary fence for a construction site in Canada: 6-ft chain-link panels on free-standing concrete or polyethylene feet (sometimes called \"Mojo\" or \"Panel\" systems). Each panel is 6 ft tall × 10 ft wide, weighs 60-80 lbs, and clamps to the next with steel couplers; feet weigh 30-100 lbs and resist wind without anchoring. For higher-security sites use 8-ft panels with anti-climb sheeting or full-perimeter shrink-wrap. For pedestrian work zones (sidewalks, retail, events) 6-ft pedestrian-grade panels with castors or shorter heights (typically 4 ft) are easier to reposition. For very short-term events or non-public sites, plastic orange snow-fence on T-posts works but provides no security. Add gates at vehicle access (typically 12-ft vehicle gate, 4-ft pedestrian gate), and consider privacy mesh windscreen on perimeter facing public roads. Rental terms are usually weekly with delivery and pickup; Fenced.ca rents panels nationally with 48-72 hour metro delivery.",
+      "expanded": false
+    },
+    {
+      "question": "How can I get privacy on my property without putting up a fence?",
+      "answer": "Privacy without a fence — practical approaches: 1) Hedge planting — cedar (Thuja occidentalis) or columnar Serbian spruce planted 60 cm off the property line gives 1.8-2.4 m screening in 4-6 years, no maintenance after establishment except annual trim. 2) Mixed shrub border — dogwoods, ninebark, viburnum, serviceberry — supports pollinators, 1.2 m screen in 2-3 years. 3) Trellis with climbers — cedar or steel cable trellis with clematis, climbing hydrangea, Virginia creeper, or grape; full screen in 3 years, looks intentional. 4) Strategic tree placement — Japanese tree lilac, columnar oaks, or layered conifers near patio sightlines. 5) Pergola or shade structure with louvred sides over the seating area you want to screen. 6) Living roof or green wall — apartments and commercial use modular green wall panels. For pure privacy with no fence, hedge + strategic plantings is the most reliable; for instant privacy you need temporary panels or screens.",
+      "expanded": false
+    },
+    {
+      "question": "What can be used as a temporary fence at home or for events?",
+      "answer": "Temporary fence options for short-term home or event use: 1) Chain-link panels on free-standing feet — same product as construction sites, rentable by the week, 6 ft tall, secure. 2) Crowd-control barricades (interlocking steel) — 1 m tall, 2-2.5 m wide, used for events, lines, and pedestrian channels. 3) Plastic orange snow fence on T-posts — cheapest option, 1 m tall, visual barrier only, $40-100 for 30 m. 4) Hardware mesh / chicken wire on driven garden stakes — DIY temporary garden enclosure. 5) Bunting, stanchion-and-rope, or retractable belt barriers — indoor or front-of-house event boundary. 6) Snow-fence-style mesh on T-posts — better-looking than orange plastic and stronger; black or green polypropylene. 7) Pop-up event panels with branded fabric covers. Choose by: security level needed, duration, public/private setting, and whether the fence will need to be moved during use.",
+      "expanded": false
+    },
+    {
+      "question": "What can I do as a yard boundary instead of installing a fence?",
+      "answer": "Yard boundary alternatives to a fence: 1) Hedge — cedar, yew, or boxwood for formal, ninebark or dogwood for naturalistic; full screen in 3-6 years. 2) Mixed planting border with layered heights — small trees, shrubs, perennials — defines boundary as a planted edge instead of a hard line. 3) Stone or timber retaining wall — works on sloped lots, defines boundary plus changes grade. 4) Raised planter wall — 60-90 cm cedar or steel planter at the boundary line, defines without enclosing. 5) Bollard line — wooden, steel, or stone posts at intervals, no panels between, used for visual cue on rural and lake lots. 6) Gravel or stone path along the boundary — defines edge without enclosure. 7) Landform — low berm, planted with grasses or shrubs. Fence still wins when you need pet containment, security, pool code compliance, or rapid screening; alternatives win on lower maintenance, natural look, and softer property-line transitions.",
+      "expanded": false
+    },
+    {
+      "question": "What is a construction fence officially called?",
+      "answer": "In Canadian construction documents and municipal bylaws, a construction site fence is referred to as: \"construction hoarding\" (most common in Ontario building permit and bylaw language, refers to solid hoarding boards along sidewalks for tall building work), \"temporary construction fencing\" or \"site fencing\" (generic spec-sheet term covering chain-link panels, crowd-control barricades, and plywood hoarding), \"perimeter site fencing\" (project management term in CCDC contracts), or \"clôture de chantier\" in French Quebec contracts. The bright orange plastic mesh on driven stakes is technically \"safety fence\" or \"snow fence\" (it's the same product) when used as a visual barrier; for actual site security and code compliance you need chain-link panels or hoarding. Municipal bylaws often distinguish between \"hoarding\" (solid sheeting over 1.8 m around demolition or excavation, often required by OBC / NBC) and \"site fencing\" (any perimeter barrier).",
+      "expanded": false
+    },
+    {
+      "question": "What are the four main types of fences?",
+      "answer": "The four functional types of fence: 1) Boundary / privacy fence — defines property line and blocks sightlines; materials: wood board, vinyl, composite, aluminum picket, masonry. 2) Security fence — keeps people or vehicles out (or in); materials: chain-link with barbed-wire top, palisade steel, anti-climb mesh, expanded metal, concrete. 3) Containment fence — keeps animals in or out (pets, livestock, wildlife); materials: chain-link, welded wire, woven page wire, high-tensile electric, invisible electronic. 4) Decorative / ornamental fence — defines edge without screening, primarily aesthetic; materials: split-rail, picket, ornamental aluminum, wrought-iron, low garden border. Functional categories overlap: a 6-ft aluminum picket can serve as boundary and pool-code-compliant containment; a wood board fence covers boundary, privacy, and pet containment. Most residential projects need to satisfy 2-3 categories at once; specifying by category first and material second avoids the common mistake of picking the wrong material for the actual job.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What is the best option for temporary fencing on a construction site?",
+      "answer": "Best temporary fence for a construction site in Canada: 6-ft chain-link panels on free-standing concrete or polyethylene feet (sometimes called \"Mojo\" or \"Panel\" systems). Each panel is 6 ft tall × 10 ft wide, weighs 60-80 lbs, and clamps to the next with steel couplers; feet weigh 30-100 lbs and resist wind without anchoring. For higher-security sites use 8-ft panels with anti-climb sheeting or full-perimeter shrink-wrap. For pedestrian work zones (sidewalks, retail, events) 6-ft pedestrian-grade panels with castors or shorter heights (typically 4 ft) are easier to reposition. For very short-term events or non-public sites, plastic orange snow-fence on T-posts works but provides no security. Add gates at vehicle access (typically 12-ft vehicle gate, 4-ft pedestrian gate), and consider privacy mesh windscreen on perimeter facing public roads. Rental terms are usually weekly with delivery and pickup; Fenced.ca rents panels nationally with 48-72 hour metro delivery."
+    },
+    {
+      "question": "How can I get privacy on my property without putting up a fence?",
+      "answer": "Privacy without a fence — practical approaches: 1) Hedge planting — cedar (Thuja occidentalis) or columnar Serbian spruce planted 60 cm off the property line gives 1.8-2.4 m screening in 4-6 years, no maintenance after establishment except annual trim. 2) Mixed shrub border — dogwoods, ninebark, viburnum, serviceberry — supports pollinators, 1.2 m screen in 2-3 years. 3) Trellis with climbers — cedar or steel cable trellis with clematis, climbing hydrangea, Virginia creeper, or grape; full screen in 3 years, looks intentional. 4) Strategic tree placement — Japanese tree lilac, columnar oaks, or layered conifers near patio sightlines. 5) Pergola or shade structure with louvred sides over the seating area you want to screen. 6) Living roof or green wall — apartments and commercial use modular green wall panels. For pure privacy with no fence, hedge + strategic plantings is the most reliable; for instant privacy you need temporary panels or screens."
+    },
+    {
+      "question": "What can be used as a temporary fence at home or for events?",
+      "answer": "Temporary fence options for short-term home or event use: 1) Chain-link panels on free-standing feet — same product as construction sites, rentable by the week, 6 ft tall, secure. 2) Crowd-control barricades (interlocking steel) — 1 m tall, 2-2.5 m wide, used for events, lines, and pedestrian channels. 3) Plastic orange snow fence on T-posts — cheapest option, 1 m tall, visual barrier only, $40-100 for 30 m. 4) Hardware mesh / chicken wire on driven garden stakes — DIY temporary garden enclosure. 5) Bunting, stanchion-and-rope, or retractable belt barriers — indoor or front-of-house event boundary. 6) Snow-fence-style mesh on T-posts — better-looking than orange plastic and stronger; black or green polypropylene. 7) Pop-up event panels with branded fabric covers. Choose by: security level needed, duration, public/private setting, and whether the fence will need to be moved during use."
+    },
+    {
+      "question": "What can I do as a yard boundary instead of installing a fence?",
+      "answer": "Yard boundary alternatives to a fence: 1) Hedge — cedar, yew, or boxwood for formal, ninebark or dogwood for naturalistic; full screen in 3-6 years. 2) Mixed planting border with layered heights — small trees, shrubs, perennials — defines boundary as a planted edge instead of a hard line. 3) Stone or timber retaining wall — works on sloped lots, defines boundary plus changes grade. 4) Raised planter wall — 60-90 cm cedar or steel planter at the boundary line, defines without enclosing. 5) Bollard line — wooden, steel, or stone posts at intervals, no panels between, used for visual cue on rural and lake lots. 6) Gravel or stone path along the boundary — defines edge without enclosure. 7) Landform — low berm, planted with grasses or shrubs. Fence still wins when you need pet containment, security, pool code compliance, or rapid screening; alternatives win on lower maintenance, natural look, and softer property-line transitions."
+    },
+    {
+      "question": "What is a construction fence officially called?",
+      "answer": "In Canadian construction documents and municipal bylaws, a construction site fence is referred to as: \"construction hoarding\" (most common in Ontario building permit and bylaw language, refers to solid hoarding boards along sidewalks for tall building work), \"temporary construction fencing\" or \"site fencing\" (generic spec-sheet term covering chain-link panels, crowd-control barricades, and plywood hoarding), \"perimeter site fencing\" (project management term in CCDC contracts), or \"clôture de chantier\" in French Quebec contracts. The bright orange plastic mesh on driven stakes is technically \"safety fence\" or \"snow fence\" (it's the same product) when used as a visual barrier; for actual site security and code compliance you need chain-link panels or hoarding. Municipal bylaws often distinguish between \"hoarding\" (solid sheeting over 1.8 m around demolition or excavation, often required by OBC / NBC) and \"site fencing\" (any perimeter barrier)."
+    },
+    {
+      "question": "What are the four main types of fences?",
+      "answer": "The four functional types of fence: 1) Boundary / privacy fence — defines property line and blocks sightlines; materials: wood board, vinyl, composite, aluminum picket, masonry. 2) Security fence — keeps people or vehicles out (or in); materials: chain-link with barbed-wire top, palisade steel, anti-climb mesh, expanded metal, concrete. 3) Containment fence — keeps animals in or out (pets, livestock, wildlife); materials: chain-link, welded wire, woven page wire, high-tensile electric, invisible electronic. 4) Decorative / ornamental fence — defines edge without screening, primarily aesthetic; materials: split-rail, picket, ornamental aluminum, wrought-iron, low garden border. Functional categories overlap: a 6-ft aluminum picket can serve as boundary and pool-code-compliant containment; a wood board fence covers boundary, privacy, and pet containment. Most residential projects need to satisfy 2-3 categories at once; specifying by category first and material second avoids the common mistake of picking the wrong material for the actual job."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Covered: temporary fence rental — specifications, options, and typical choices for the Canadian market.",
+    "Technical distinctions, provincial code notes, and cost ranges so you can plan the project.",
+    "Supply, rental, and installation available Canada-wide — quote in 24 hours.",
+    "Related: temporary fence, temporary fencing, construction fence rental."
+  ]
+}

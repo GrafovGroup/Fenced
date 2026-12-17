@@ -1,0 +1,16 @@
+{
+  "name": "Fenced.ca",
+  "short_name": "Fenced",
+  "description": "Canada-wide fence supplier — supply, rental, installation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1F2227",
+  "theme_color": "#1F2227",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

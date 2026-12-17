@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "label_3": "Picket Fence"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is a white picket fence still desirable for Canadian homes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "White picket fence is still a recognized residential look in Canada, but the dominant 2026 trend is matte black aluminum or vinyl picket and natural cedar — see the colour question for context. White picket still works on: heritage homes (Victorian, Cape Cod, Farmhouse styles), front yards where the house is in a contrasting dark colour, and beach / cottage builds. White picket reads dated on: contemporary builds (the architectural shorthand is wrong), homes with bold exterior colour where white competes, and suburbs where every house has one. Material matters: white vinyl picket holds white for 15+ years with no maintenance, white-painted wood needs repainting every 4-7 years and discolours from road salt and tree sap. If you want the white-picket aesthetic with longevity, spec vinyl with a UV-stabilized white pigment, not painted wood.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Is it cheaper to make your own picket fence than to buy panels?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DIY-cutting your own pickets from raw cedar 1×4 lumber is cheaper than buying preassembled picket panels — typically 25-40% less in materials. For 100 linear feet of 4-ft picket fence: raw cedar lumber for pickets plus 2×4 rails runs $400-700, preassembled panels run $700-1,200. But DIY adds labour: you'll spend 8-15 hours cutting picket tops, drilling pilot holes, and assembling against a stretched string. Where DIY wins: long runs (the per-foot savings scale), specific historic profiles, and projects where the post setting is the same labour either way. Where preassembled wins: gates and corners where alignment matters, time-constrained installs, and any case where you'd otherwise hire a contractor (their margin on panels is lower than their margin on cutting). Vinyl picket is always preassembled — DIY cutting isn't an option.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What does \"picket fence\" actually mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A picket fence is a fence made of vertical boards (\"pickets\") attached to horizontal rails, with visible gaps between the pickets. The pickets are typically 3 to 4 inches wide, spaced 2 to 3 inches apart, and 3 to 4 feet tall. The horizontal rails run top and bottom (sometimes a middle rail on taller fences). Picket tops can be flat, dog-eared, gothic (peaked), French gothic, or scalloped — the profile is most of the aesthetic. Historically the picket fence was a low-cost residential boundary fence in 18th and 19th century North America; the white-painted wood picket became a cultural shorthand for the idealized suburban home. Modern picket fences are sold in wood (cedar, pine, pressure-treated), vinyl (PVC), aluminum, and steel — same silhouette, different materials. It's a visual / decorative fence, not a privacy or security fence.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Why is it called a picket fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The name comes from the French piquet, meaning \"pointed stake\" or \"sharpened post,\" originally referring to wooden stakes driven into the ground for military encampments — pointed at the top so they could be planted spike-up as a low defensive barrier. By the 1700s the term had migrated to North America and shifted to describe any pointed vertical board in a residential fence. The pointed (gothic) top on traditional pickets is the etymological link to the original meaning, though most modern pickets use flat or dog-ear tops for cost and safety. In French, the same word survives as piquet de clôture — and the structure is la clôture à piquets. Fenced.ca uses \"picket\" in English and \"piquet\" in French for product names; both reference the same vertical-board-with-rail construction whether the top is pointed or flat.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is a modern alternative to a picket fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Modern alternatives to the traditional picket fence that keep the boundary-defining role: 1) Horizontal slat fence — 1×4 or 1×6 boards run horizontal instead of vertical, contemporary look, $35-65 per foot supply in cedar or thermally modified ash. 2) Aluminum picket in matte black or bronze — same silhouette as wood picket, low maintenance, $35-70/ft. 3) Steel cable rail on cedar or steel posts — minimal visual weight, $40-90/ft, common on lakeside and ravine lots. 4) Cor-Ten weathering steel panel — solid sheet, rust-patina finish, architectural, $80-150/ft. 5) Black chain-link with privacy slats — utilitarian budget version of the modern look at $20-40/ft. 6) Hedge as boundary (no fence) — cedar, yew, or hornbeam. Each trades cost, maintenance, screening, and style. For a heritage home, traditional picket still reads correct.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What does the \"white picket fence mentality\" mean as a phrase?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "\"White picket fence mentality\" is an English-language cultural idiom referring to the idealized vision of post-war suburban domestic life — single-family home, two-car garage, lawn, white picket fence, nuclear family — that became the aspirational template in 1950s North America. The phrase is used both nostalgically (positive association with stability and ownership) and critically (limiting, exclusionary, or naive view of a homogenized ideal). It's not a property concept and isn't relevant to actual fence-buying decisions, but it shows up in real-estate copy and lifestyle writing. From a practical fencing standpoint we just note that the actual white picket fence remains a viable residential boundary fence in 2026, with vinyl now the dominant material because painted wood requires constant upkeep. See our white-picket and picket-meaning questions for the practical details.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Picket Fence",
+        "description": "Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "decorative",
+        "url": "https://fenced.ca/fences/picket"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Picket Fence",
+        "description": "Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour.",
+        "category": "decorative",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fences/picket",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Picket Fence — Supply",
+            "url": "https://fenced.ca/fences/picket/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Picket Fence — Installation",
+            "url": "https://fenced.ca/fences/picket/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fences",
+            "item": "https://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Picket Fence",
+            "item": "https://fenced.ca/fences/picket",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

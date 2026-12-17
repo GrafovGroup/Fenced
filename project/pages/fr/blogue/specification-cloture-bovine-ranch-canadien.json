@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/blogue",
+      "link_2": "Blogue",
+      "label_2": "·",
+      "label_3": "Spécification clôture bovine ranch canadien : 4 systèmes"
+    },
+    "city-hero": {
+      "alt_1": "Spécification clôture bovine ranch canadien : 4 systèmes — Fenced.ca fournisseur canadien de clôtures",
+      "srcSet_1": "/responsive/products/farm-640-q75.webp 640w, /responsive/products/farm-750-q75.webp 750w, /responsive/products/farm-828-q75.webp 828w, /responsive/products/farm-1080-q75.webp 1080w, /responsive/products/farm-1200-q75.webp 1200w, /responsive/products/farm-1920-q75.webp 1920w, /responsive/products/farm-2048-q75.webp 2048w, /responsive/products/farm-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/farm-3840-q75.webp",
+      "label_1": "agricultural-guide",
+      "h1_1": "Spécification clôture bovine ranch canadien : 4 systèmes",
+      "paragraph_1": "Spécification de clôture pour bovin au Canada : opérations vache-veau, parc d'engraissement, laitier. Treillis (page wire) pour périmètre permanent, barbelé pour cloisonnement, haute tension électrique pour pâturage rotationnel, planches pour parcs de manutention. La Classe 3 de galvanisation est le standard agricole — la Classe 1 se corrode dans les conditions de pâturage en 5-7 ans. Voir aussi : [parcourir clôture agricole](/fr/clotures/agricole), [demander un devis](/fr/soumission), [autres guides](/fr/conseils)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Spécification clôture bovine ranch canadien : 4 systèmes",
+        "description": "Spécification de clôture pour bovin au Canada : opérations vache-veau, parc d'engraissement, laitier. Treillis (page wire) pour périmètre permanent, barbelé pour cloisonnement, haute tension électrique pour pâturage rotationnel, planches pour parcs de manutention. La Classe 3 de galvanisation est le",
+        "url": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+        "datePublished": "2026-04-15",
+        "dateModified": "2026-04-15",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/farm.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blogue",
+            "item": "https://fenced.ca/fr/blogue",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Spécification clôture bovine ranch canadien : 4 systèmes",
+            "item": "https://fenced.ca/fr/blogue/specification-cloture-bovine-ranch-canadien",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la clôture à bovins la plus commune au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le fil barbelé 4 brins sur poteaux T à 4,9 m de centre est encore la base de coût pour le périmètre de pâturage. Les exploitations modernes passent de plus en plus au fil lisse haute-tension 6 brins énergisé à 4–6 J, qui a une pression de retenue comparable à coût long terme inférieur et moins de risque de blessure pour le bétail.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "La galvanisation Classe 1 suffit-elle pour clôture de ranch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non — la Classe 1 (0,30 oz/pi² de zinc) est de grade résidentiel et montre de la rouille en 5–8 ans en conditions de contact bétail. La Classe 3 (0,80 oz/pi² minimum) est le standard agricole, avec 20+ ans de durée de vie en conditions de ranch. Confirmez Classe 3 via certificat de fabricant, pas allégation de vendeur.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est l'espacement correct des poteaux?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Centres de 4,9 m pour bétail standard sur pâturage plat; 3,7 m pour parcs d'engraissement haute densité ou sites en pente. Le contreventement de coin et de bout est critique peu importe l'espacement : l'H-brace (deux poteaux plus rail horizontal et fil de tension diagonal) est le standard universel canadien.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

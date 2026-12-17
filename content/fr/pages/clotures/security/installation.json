@@ -1,0 +1,2027 @@
+{
+  "url": "https://fenced.ca/fr/clotures/security/installation",
+  "path": "/fr/clotures/security/installation",
+  "lang": "fr",
+  "template": "service",
+  "original": "site/fr/clotures/security/installation/index.html",
+  "originalSHA256": "820b7f88e9aa0980e63afeb747a21d556518812e7df5a3d4bba784bf0717c47e",
+  "seo": {
+    "title": "Clôture de sécurité et palissade installation au Canada | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Installation pour Clôture de sécurité et palissade partout au Canada. Treillis soudé 358 anti-escalade, palissade W-pale ou D-pale, métal déployé, surmontants barbelés. Soumission en 24 h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôture de sécurité et palissade installation au Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Installation pour Clôture de sécurité et palissade partout au Canada. Treillis soudé 358 anti-escalade, palissade W-pale ou D-pale, métal déployé, surmontants barbelés. Soumission en 24 h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/clotures/securite/installation"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôture de sécurité et palissade installation au Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Installation pour Clôture de sécurité et palissade partout au Canada. Treillis soudé 358 anti-escalade, palissade W-pale ou D-pale, métal déployé, surmontants barbelés. Soumission en 24 h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/clotures/securite/installation"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/clotures/securite/installation",
+      "en-CA": "https://fenced.ca/fences/security/installation",
+      "x-default": "https://fenced.ca/fences/security/installation"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/clotures/securite/installation"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/securite/installation"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/security/installation"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/security/installation"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/clotures/%5Bslug%5D/%5Bservice%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Clôture de sécurité et palissade — Installation partout au Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce que la installation de clôture de sécurité et palissade signifie chez Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce qui est inclus dans la installation de clôture de sécurité et palissade",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Clôture de sécurité et palissade — ce que nous tenons",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Applications courantes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Comment fonctionne la installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Visite et relevé",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Soumission détaillée",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Permis et localisations",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Semaine de construction",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Visite finale et garantie",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Clôture de sécurité et palissade — prix et délais de installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fourchette de prix",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Délais par région",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions courantes — installation de clôture de sécurité et palissade",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Prochaines étapes et pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Autres services pour Clôture de sécurité et palissade",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guide parent",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prêt à commencer ?",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Clôtures",
+              "item": "https://fenced.cahttps://fenced.ca/fr/clotures",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Clôture de sécurité et palissade",
+              "item": "https://fenced.cahttps://fenced.ca/fr/clotures/securite",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Installation",
+              "item": "https://fenced.cahttps://fenced.ca/fr/clotures/securite/installation",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Clôture de sécurité et palissade — Installation",
+          "description": "Treillis soudé 358 anti-escalade, palissade W-pale ou D-pale, métal déployé, surmontants barbelés. Conforme à la prévention du crime par l'aménagement (CPTED).",
+          "serviceType": "Fence installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Ontario",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Quebec",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "British Columbia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Alberta",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Manitoba",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Saskatchewan",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Nova Scotia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "New Brunswick",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Newfoundland and Labrador",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Prince Edward Island",
+              "@context": "https://schema.org"
+            }
+          ],
+          "audience": {
+            "@type": "Audience",
+            "audienceType": "Particuliers, entrepreneurs, commercial, municipal",
+            "@context": "https://schema.org"
+          },
+          "category": "perimeter",
+          "url": "https://fenced.ca/fr/clotures/securite/installation",
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Clôtures·"
+        ],
+        [
+          "span",
+          "Clôture de sécurité et palissade·"
+        ],
+        [
+          "span",
+          "Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Clôture de sécurité et palissade · Installation"
+        ],
+        [
+          "h1",
+          "Clôture de sécurité et palissade — Installation partout au Canada"
+        ],
+        [
+          "p",
+          "Clôture de sécurité et palissade certifié sur essai d'usine, installation avec livraison partout au Canada. Soumission en 24 heures."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--intent",
+      "blocks": [
+        [
+          "span",
+          "Ce que ça signifie"
+        ],
+        [
+          "h2",
+          "Ce que la installation de clôture de sécurité et palissade signifie chez Fenced.ca"
+        ],
+        [
+          "p",
+          "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Portée"
+        ],
+        [
+          "h2",
+          "Ce qui est inclus dans la installation de clôture de sécurité et palissade"
+        ],
+        [
+          "p",
+          "Une portée claire évite les surprises. Voici ce que chaque soumission de installation de clôture de sécurité et palissade couvre et ne couvre pas."
+        ],
+        [
+          "th",
+          "Élément"
+        ],
+        [
+          "th",
+          "Inclus"
+        ],
+        [
+          "th",
+          "Notes"
+        ],
+        [
+          "td",
+          "Relevé et tracé du site"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Tous matériaux et quincaillerie"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Selon votre projet"
+        ],
+        [
+          "td",
+          "Forage des trous de poteaux"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "À la profondeur de gel locale"
+        ],
+        [
+          "td",
+          "Semelles en béton"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "8″–12″ diamètre standard"
+        ],
+        [
+          "td",
+          "Installation de la maille/panneaux"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Quincaillerie au couple"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Nettoyage du chantier"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Garantie de main-d'œuvre (5 ans)"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Garantie matériau par fabricant"
+        ],
+        [
+          "td",
+          "Demande de permis"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Soutien à la coordination"
+        ],
+        [
+          "td",
+          "Service de localisation (Info-Excavation)"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Nous initions"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--specs",
+      "blocks": [
+        [
+          "span",
+          "Spécifications"
+        ],
+        [
+          "h2",
+          "Clôture de sécurité et palissade — ce que nous tenons"
+        ],
+        [
+          "p",
+          "Points clés"
+        ],
+        [
+          "li",
+          "Treillis soudé 358 anti-escalade, palissade W-pale ou D-pale, métal déployé, surmontants barbelés."
+        ],
+        [
+          "li",
+          "Conforme CPTED — Prévention du crime par l'aménagement — le standard canadien de sécurité commerciale."
+        ],
+        [
+          "li",
+          "Utilisé pour sites industriels, postes électriques, centres de données, infrastructure critique, installations fédérales, périmètre scolaire, arrière-cour commerciale."
+        ],
+        [
+          "li",
+          "Toujours accompagné d'ingénierie estampillée, fiches anti-escalade et (pour le fédéral) documentation ITAR / Biens contrôlés au besoin."
+        ],
+        [
+          "p",
+          "La clôture de sécurité est le périmètre commercial réglementé. Quatre substrats : treillis soudé 358, palissade W-pale ou D-pale, métal déployé, surmontants barbelés. Conformité CPTED : hauteur de clôture ≥ 2,4 m pour périmètre industriel; aucune aide à l'escalade à moins de 0,6 m de la face extérieure; intervisibilité maintenue; éclairage et surveillance appropriés."
+        ],
+        [
+          "p",
+          "Procurement fédéral : les travaux SPAC et CDC exigent documentation de chaîne d'approvisionnement conforme ITAR pour certains sites sensibles."
+        ],
+        [
+          "p",
+          "Niveaux de menace : Classe 1 dissuasion (maille de chaîne 1,8 m, résidentiel) vs Classe 2 moyen (palissade 2,4 m, commercial) vs Classe 3 élevé (palissade 3,0 m + barbelé rasoir, industriel) vs Classe 4 critique (bornes anti-béliers + périmètre multicouche)."
+        ],
+        [
+          "p",
+          "Spécificités palissade : Pales verticales en section W, section D ou pales triple-pointe avec embouts anti-escalade. Hauteur 3,0 m est le standard industriel commercial."
+        ],
+        [
+          "p",
+          "Prix et délais : Prix de clôture sécurité : Classe 1 maille de chaîne 1,8 m à 25–40 $/pi installé, Classe 2 palissade 2,4 m à 120–200 $/pi, Classe 3 palissade 3,0 m + barbelé rasoir à 180–280 $/pi, Classe 4 haute sécurité multicouche à 350–600 $/pi. Dessins P.Eng inclus pour projets spécifiés CCDC-3. Délai 5–10 semaines pour fabrication palissade."
+        ],
+        [
+          "p",
+          "Infrastructure critique canadienne : Nous fournissons les périmètres de sécurité pour les centres de données canadiens (Toronto, Montréal, Vancouver), les sous-stations Hydro-Québec et Hydro One, les terminaux portuaires de Halifax et Vancouver, et les installations militaires à travers le Canada. Habilitation de sécurité Niveau Secret disponible pour les projets fédéraux sensibles. Documentation conforme aux normes CSA Z246.1 (sécurité des installations énergétiques)."
+        ],
+        [
+          "p",
+          "Pour commander : Visitez fenced.ca/soumission pour obtenir une soumission gratuite en 24 heures avec ventilation détaillée des matériaux, main-d'œuvre, livraison et options de garantie. Notre équipe bilingue répond aux courriels et appels téléphoniques du lundi au vendredi, 7 h à 19 h heure de l'Est. Pour les projets commerciaux et institutionnels au-dessus de 50 000 $, un chargé de compte dédié vous accompagne du devis à l'inspection finale, avec soutien technique en français au Québec et au Nouveau-Brunswick."
+        ],
+        [
+          "p",
+          "Nous expédions partout au Canada — des grandes métropoles comme Toronto, Montréal, Vancouver, Calgary et Edmonton, jusqu'aux régions plus éloignées comme Yellowknife, Whitehorse, Iqaluit et Thompson. Tous les prix indiqués sont des fourchettes typiques 2026 en dollars canadiens avant taxes et permis municipaux. Les promotions saisonnières (printemps, automne) peuvent réduire les prix de 5 à 15 % sur certaines catégories."
+        ],
+        [
+          "h3",
+          "Applications courantes"
+        ],
+        [
+          "li",
+          "industrial site"
+        ],
+        [
+          "li",
+          "utility substation"
+        ],
+        [
+          "li",
+          "data centre"
+        ],
+        [
+          "li",
+          "critical infrastructure"
+        ],
+        [
+          "li",
+          "school perimeter"
+        ],
+        [
+          "p",
+          "→ Voir le guide complet Clôture de sécurité et palissade (spécifications, calibres, finis, description complète)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--process",
+      "blocks": [
+        [
+          "span",
+          "Processus"
+        ],
+        [
+          "h2",
+          "Comment fonctionne la installation"
+        ],
+        [
+          "li",
+          "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage)."
+        ],
+        [
+          "li",
+          "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial."
+        ],
+        [
+          "li",
+          "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait)."
+        ],
+        [
+          "li",
+          "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard."
+        ],
+        [
+          "li",
+          "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Prix et délais"
+        ],
+        [
+          "h2",
+          "Clôture de sécurité et palissade — prix et délais de installation"
+        ],
+        [
+          "h3",
+          "Fourchette de prix"
+        ],
+        [
+          "p",
+          "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard."
+        ],
+        [
+          "p",
+          "Le prix final est spécifique au projet — terrain, nombre de portails, qualité de quincaillerie et couleur de matériau influencent. Soumission détaillée en 24 heures →"
+        ],
+        [
+          "h3",
+          "Délais par région"
+        ],
+        [
+          "th",
+          "Région"
+        ],
+        [
+          "th",
+          "Délai"
+        ],
+        [
+          "td",
+          "Toronto / RGT"
+        ],
+        [
+          "td",
+          "2–4 semaines (résidentiel)"
+        ],
+        [
+          "td",
+          "Montréal / Québec"
+        ],
+        [
+          "td",
+          "2–4 semaines"
+        ],
+        [
+          "td",
+          "Calgary / Edmonton"
+        ],
+        [
+          "td",
+          "3–5 semaines"
+        ],
+        [
+          "td",
+          "Vancouver / Lower Mainland"
+        ],
+        [
+          "td",
+          "2–4 semaines"
+        ],
+        [
+          "td",
+          "Canada atlantique"
+        ],
+        [
+          "td",
+          "4–6 semaines"
+        ],
+        [
+          "td",
+          "Prairies (rural)"
+        ],
+        [
+          "td",
+          "4–8 semaines"
+        ],
+        [
+          "td",
+          "Commercial / multi-phase"
+        ],
+        [
+          "td",
+          "Selon calendrier de projet"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--faq",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Questions courantes — installation de clôture de sécurité et palissade"
+        ],
+        [
+          "summary",
+          "À quelle profondeur posez-vous les poteaux pour clôture de sécurité et palissade ?"
+        ],
+        [
+          "div",
+          "Nous posons les poteaux sous la profondeur de gel locale, qui varie de 1,2 m en Ontario du sud à 2,4 m en Saskatchewan et Manitoba du nord. La C.-B. côtière est typiquement 0,6–0,9 m. Semelles béton 8″–12″ de diamètre sur drainage gravier 4″. Profondeur confirmée au relevé."
+        ],
+        [
+          "summary",
+          "Vous occupez-vous du permis pour moi ?"
+        ],
+        [
+          "div",
+          "La demande de permis est votre responsabilité (c'est le nom du propriétaire sur la demande). Toutefois nous offrons un service de coordination pour un forfait — nous préparons les plans, remplissons la demande et soumettons en votre nom. Coût varie par municipalité, typiquement 150–400 $."
+        ],
+        [
+          "summary",
+          "Que couvre la garantie de main-d'œuvre 5 ans ?"
+        ],
+        [
+          "div",
+          "La garantie de main-d'œuvre couvre les défauts d'installation — poteaux qui s'enfoncent ou s'inclinent, maille qui se relâche d'une mauvaise tension, quincaillerie défaillante. Défauts de matériau couverts par garantie du fabricant (typiquement 10–20 ans pour clôture de sécurité et palissade). Usure, vandalisme, dommages de véhicules et cas fortuits exclus."
+        ],
+        [
+          "summary",
+          "Combien de temps pour une installation résidentielle typique de clôture de sécurité et palissade ?"
+        ],
+        [
+          "div",
+          "La plupart des parcours 100–200 pi linéaire résidentiels prennent 2–3 jours sur place : jour 1 poteaux dans béton (durcit la nuit), jour 2 maille ou panneaux, jour 3 portails, quincaillerie et visite. Parcours plus longs ou complexes (portails multiples, pente, roche) s'allongent proportionnellement. Retards météo suivis au calendrier."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Pages reliées"
+        ],
+        [
+          "h2",
+          "Prochaines étapes et pages reliées"
+        ],
+        [
+          "h3",
+          "Autres services pour Clôture de sécurité et palissade"
+        ],
+        [
+          "li",
+          "Clôture de sécurité et palissade · Vente"
+        ],
+        [
+          "h3",
+          "Guide parent"
+        ],
+        [
+          "li",
+          "Clôture de sécurité et palissade — guide complet"
+        ],
+        [
+          "h3",
+          "Prêt à commencer ?"
+        ],
+        [
+          "p",
+          "Envoyez-nous les détails — code postal, pieds linéaires, hauteur. Nous répondons avec une soumission détaillée en 24 heures."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/securite/installation",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/securite/installation",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/securite",
+      "text": "Clôture de sécurité et palissade"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/securite",
+      "text": "→ Voir le guide complet Clôture de sécurité et palissade (spécifications, calibres, finis, description complète)"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Soumission détaillée en 24 heures →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/securite/supply",
+      "text": "Clôture de sécurité et palissade · Vente"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/securite",
+      "text": "Clôture de sécurité et palissade — guide complet"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "table",
+      "class": "msp-table",
+      "label": "",
+      "rows": [
+        [
+          "Élément",
+          "Inclus",
+          "Notes"
+        ],
+        [
+          "Relevé et tracé du site",
+          "✓",
+          ""
+        ],
+        [
+          "Tous matériaux et quincaillerie",
+          "✓",
+          "Selon votre projet"
+        ],
+        [
+          "Forage des trous de poteaux",
+          "✓",
+          "À la profondeur de gel locale"
+        ],
+        [
+          "Semelles en béton",
+          "✓",
+          "8″–12″ diamètre standard"
+        ],
+        [
+          "Installation de la maille/panneaux",
+          "✓",
+          ""
+        ],
+        [
+          "Quincaillerie au couple",
+          "✓",
+          ""
+        ],
+        [
+          "Nettoyage du chantier",
+          "✓",
+          ""
+        ],
+        [
+          "Garantie de main-d'œuvre (5 ans)",
+          "✓",
+          "Garantie matériau par fabricant"
+        ],
+        [
+          "Demande de permis",
+          "—",
+          "Soutien à la coordination"
+        ],
+        [
+          "Service de localisation (Info-Excavation)",
+          "✓",
+          "Nous initions"
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "class": "msp-table msp-table--lead",
+      "label": "",
+      "rows": [
+        [
+          "Région",
+          "Délai"
+        ],
+        [
+          "Toronto / RGT",
+          "2–4 semaines (résidentiel)"
+        ],
+        [
+          "Montréal / Québec",
+          "2–4 semaines"
+        ],
+        [
+          "Calgary / Edmonton",
+          "3–5 semaines"
+        ],
+        [
+          "Vancouver / Lower Mainland",
+          "2–4 semaines"
+        ],
+        [
+          "Canada atlantique",
+          "4–6 semaines"
+        ],
+        [
+          "Prairies (rural)",
+          "4–8 semaines"
+        ],
+        [
+          "Commercial / multi-phase",
+          "Selon calendrier de projet"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "À quelle profondeur posez-vous les poteaux pour clôture de sécurité et palissade ?",
+      "answer": "Nous posons les poteaux sous la profondeur de gel locale, qui varie de 1,2 m en Ontario du sud à 2,4 m en Saskatchewan et Manitoba du nord. La C.-B. côtière est typiquement 0,6–0,9 m. Semelles béton 8″–12″ de diamètre sur drainage gravier 4″. Profondeur confirmée au relevé.",
+      "expanded": false
+    },
+    {
+      "question": "Vous occupez-vous du permis pour moi ?",
+      "answer": "La demande de permis est votre responsabilité (c'est le nom du propriétaire sur la demande). Toutefois nous offrons un service de coordination pour un forfait — nous préparons les plans, remplissons la demande et soumettons en votre nom. Coût varie par municipalité, typiquement 150–400 $.",
+      "expanded": false
+    },
+    {
+      "question": "Que couvre la garantie de main-d'œuvre 5 ans ?",
+      "answer": "La garantie de main-d'œuvre couvre les défauts d'installation — poteaux qui s'enfoncent ou s'inclinent, maille qui se relâche d'une mauvaise tension, quincaillerie défaillante. Défauts de matériau couverts par garantie du fabricant (typiquement 10–20 ans pour clôture de sécurité et palissade). Usure, vandalisme, dommages de véhicules et cas fortuits exclus.",
+      "expanded": false
+    },
+    {
+      "question": "Combien de temps pour une installation résidentielle typique de clôture de sécurité et palissade ?",
+      "answer": "La plupart des parcours 100–200 pi linéaire résidentiels prennent 2–3 jours sur place : jour 1 poteaux dans béton (durcit la nuit), jour 2 maille ou panneaux, jour 3 portails, quincaillerie et visite. Parcours plus longs ou complexes (portails multiples, pente, roche) s'allongent proportionnellement. Retards météo suivis au calendrier.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    },
+    {
+      "question": "",
+      "answer": ""
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

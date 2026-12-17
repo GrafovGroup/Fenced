@@ -1,0 +1,2308 @@
+{
+  "url": "https://fenced.ca/fr/villes",
+  "path": "/fr/villes",
+  "lang": "fr",
+  "template": "city-directory",
+  "original": "site/fr/villes/index.html",
+  "originalSHA256": "1159a6d43f5b023db402663195e5308be3bc863b5850f2666350eb4c6acb79a0",
+  "seo": {
+    "title": "Villes — Fenced.ca dessert 48 villes canadiennes",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Vente, location et installation de clôtures dans 48 villes canadiennes sur 10 provinces. Ingénierie anti-gel, conformité piscine, soumission en 24 h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Villes — Fenced.ca dessert 48 villes canadiennes"
+      },
+      {
+        "property": "og:description",
+        "content": "Vente, location et installation de clôtures dans 48 villes canadiennes sur 10 provinces. Ingénierie anti-gel, conformité piscine, soumission en 24 h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/villes"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Villes — Fenced.ca dessert 48 villes canadiennes"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Vente, location et installation de clôtures dans 48 villes canadiennes sur 10 provinces. Ingénierie anti-gel, conformité piscine, soumission en 24 h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/villes"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/villes",
+      "en-CA": "https://fenced.ca/cities",
+      "x-default": "https://fenced.ca/cities"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/villes"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/villes"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/cities"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/cities"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/villes/page-f307d0bdd58480fb.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Quarante-huit villes. Dix provinces.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "TorontoON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "OttawaON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "MississaugaON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BramptonON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "HamiltonON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LondonON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "KitchenerON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WindsorON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "OshawaON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SudburyON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Thunder BayON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CambridgeON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BarrieON",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "MontréalQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ville de QuébecQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LavalQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "GatineauQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LongueuilQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SherbrookeQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Trois-RivièresQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SaguenayQC",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "VancouverBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SurreyBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BurnabyBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "VictoriaBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "KelownaBC",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Alberta",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CalgaryAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "EdmontonAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Red DeerAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "LethbridgeAB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Saskatchewan",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SaskatoonSK",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "ReginaSK",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prince AlbertSK",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Manitoba",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WinnipegMB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BrandonMB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "ThompsonMB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Nova Scotia",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "HalifaxNS",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SydneyNS",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "TruroNS",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "MonctonNB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Saint JohnNB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "FrederictonNB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Newfoundland and Labrador",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Saint-Jean (T.-N.-L.)NL",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Corner BrookNL",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Prince Edward Island",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CharlottetownPE",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Yukon",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WhitehorseYT",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Northwest Territories",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "YellowknifeNT",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Nunavut",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "IqaluitNU",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Villes",
+              "item": "https://fenced.ca/fr/villes",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Villes"
+        ],
+        [
+          "h1",
+          "Quarante-huit villes. Dix provinces."
+        ],
+        [
+          "p",
+          "Fondations de poteaux résistantes au gel, finis adaptés au climat, conformité provinciale aux règlements piscine — chaque page de ville porte le signal d'ingénierie local."
+        ],
+        [
+          "p",
+          "★ 48 villes"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Ontario"
+        ],
+        [
+          "h3",
+          "TorontoON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 2794k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "OttawaON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 1017k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "MississaugaON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 718k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "BramptonON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 656k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "HamiltonON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 569k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "LondonON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 130 cm · pop. 422k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "KitchenerON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 130 cm · pop. 257k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "WindsorON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 100 cm · pop. 230k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "OshawaON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 130 cm · pop. 175k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "SudburyON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 180 cm · pop. 166k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "Thunder BayON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 210 cm · pop. 109k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "CambridgeON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 130 cm · pop. 138k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "BarrieON"
+        ],
+        [
+          "p",
+          "Profondeur de gel 140 cm · pop. 150k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Quebec"
+        ],
+        [
+          "h3",
+          "MontréalQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 1763k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "Ville de QuébecQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 160 cm · pop. 549k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "LavalQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 438k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "GatineauQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 291k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "LongueuilQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 254k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "SherbrookeQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 173k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "Trois-RivièresQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 139k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "SaguenayQC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 180 cm · pop. 146k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "British Columbia"
+        ],
+        [
+          "h3",
+          "VancouverBC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 45 cm · pop. 662k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "SurreyBC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 45 cm · pop. 568k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "BurnabyBC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 45 cm · pop. 249k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "VictoriaBC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 30 cm · pop. 92k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "KelownaBC"
+        ],
+        [
+          "p",
+          "Profondeur de gel 90 cm · pop. 145k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Alberta"
+        ],
+        [
+          "h3",
+          "CalgaryAB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 1307k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "EdmontonAB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 1011k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "Red DeerAB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 101k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "LethbridgeAB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 210 cm · pop. 98k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Saskatchewan"
+        ],
+        [
+          "h3",
+          "SaskatoonSK"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 266k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "ReginaSK"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 226k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "Prince AlbertSK"
+        ],
+        [
+          "p",
+          "Profondeur de gel 270 cm · pop. 38k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Manitoba"
+        ],
+        [
+          "h3",
+          "WinnipegMB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 750k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "BrandonMB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 240 cm · pop. 51k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "ThompsonMB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 350 cm · pop. 13k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Nova Scotia"
+        ],
+        [
+          "h3",
+          "HalifaxNS"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 440k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "SydneyNS"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 30k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "TruroNS"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 13k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "New Brunswick"
+        ],
+        [
+          "h3",
+          "MonctonNB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 79k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "Saint JohnNB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 70k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "FrederictonNB"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 63k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Newfoundland and Labrador"
+        ],
+        [
+          "h3",
+          "Saint-Jean (T.-N.-L.)NL"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 111k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h3",
+          "Corner BrookNL"
+        ],
+        [
+          "p",
+          "Profondeur de gel 150 cm · pop. 19k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Prince Edward Island"
+        ],
+        [
+          "h3",
+          "CharlottetownPE"
+        ],
+        [
+          "p",
+          "Profondeur de gel 120 cm · pop. 39k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Yukon"
+        ],
+        [
+          "h3",
+          "WhitehorseYT"
+        ],
+        [
+          "p",
+          "Profondeur de gel 300 cm · pop. 28k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Northwest Territories"
+        ],
+        [
+          "h3",
+          "YellowknifeNT"
+        ],
+        [
+          "p",
+          "Profondeur de gel 450 cm · pop. 20k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ],
+        [
+          "h2",
+          "Nunavut"
+        ],
+        [
+          "h3",
+          "IqaluitNU"
+        ],
+        [
+          "p",
+          "Profondeur de gel 600 cm · pop. 7k"
+        ],
+        [
+          "span",
+          "Page de la ville →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/toronto",
+      "text": "TorontoON Profondeur de gel 120 cm · pop. 2794k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/ottawa",
+      "text": "OttawaON Profondeur de gel 150 cm · pop. 1017k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/mississauga",
+      "text": "MississaugaON Profondeur de gel 120 cm · pop. 718k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/brampton",
+      "text": "BramptonON Profondeur de gel 120 cm · pop. 656k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/hamilton",
+      "text": "HamiltonON Profondeur de gel 120 cm · pop. 569k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/london",
+      "text": "LondonON Profondeur de gel 130 cm · pop. 422k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/kitchener",
+      "text": "KitchenerON Profondeur de gel 130 cm · pop. 257k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/windsor",
+      "text": "WindsorON Profondeur de gel 100 cm · pop. 230k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/oshawa",
+      "text": "OshawaON Profondeur de gel 130 cm · pop. 175k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/sudbury",
+      "text": "SudburyON Profondeur de gel 180 cm · pop. 166k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/thunder-bay",
+      "text": "Thunder BayON Profondeur de gel 210 cm · pop. 109k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/cambridge-on",
+      "text": "CambridgeON Profondeur de gel 130 cm · pop. 138k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/barrie",
+      "text": "BarrieON Profondeur de gel 140 cm · pop. 150k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/montreal",
+      "text": "MontréalQC Profondeur de gel 150 cm · pop. 1763k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/quebec-city",
+      "text": "Ville de QuébecQC Profondeur de gel 160 cm · pop. 549k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/laval",
+      "text": "LavalQC Profondeur de gel 150 cm · pop. 438k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/gatineau",
+      "text": "GatineauQC Profondeur de gel 150 cm · pop. 291k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/longueuil",
+      "text": "LongueuilQC Profondeur de gel 150 cm · pop. 254k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/sherbrooke",
+      "text": "SherbrookeQC Profondeur de gel 150 cm · pop. 173k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/trois-rivieres",
+      "text": "Trois-RivièresQC Profondeur de gel 150 cm · pop. 139k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/saguenay",
+      "text": "SaguenayQC Profondeur de gel 180 cm · pop. 146k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/vancouver",
+      "text": "VancouverBC Profondeur de gel 45 cm · pop. 662k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/surrey",
+      "text": "SurreyBC Profondeur de gel 45 cm · pop. 568k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/burnaby",
+      "text": "BurnabyBC Profondeur de gel 45 cm · pop. 249k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/victoria",
+      "text": "VictoriaBC Profondeur de gel 30 cm · pop. 92k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/kelowna",
+      "text": "KelownaBC Profondeur de gel 90 cm · pop. 145k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/calgary",
+      "text": "CalgaryAB Profondeur de gel 240 cm · pop. 1307k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/edmonton",
+      "text": "EdmontonAB Profondeur de gel 240 cm · pop. 1011k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/red-deer",
+      "text": "Red DeerAB Profondeur de gel 240 cm · pop. 101k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/lethbridge",
+      "text": "LethbridgeAB Profondeur de gel 210 cm · pop. 98k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/saskatoon",
+      "text": "SaskatoonSK Profondeur de gel 240 cm · pop. 266k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/regina",
+      "text": "ReginaSK Profondeur de gel 240 cm · pop. 226k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/prince-albert",
+      "text": "Prince AlbertSK Profondeur de gel 270 cm · pop. 38k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/winnipeg",
+      "text": "WinnipegMB Profondeur de gel 240 cm · pop. 750k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/brandon",
+      "text": "BrandonMB Profondeur de gel 240 cm · pop. 51k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/thompson",
+      "text": "ThompsonMB Profondeur de gel 350 cm · pop. 13k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/halifax",
+      "text": "HalifaxNS Profondeur de gel 120 cm · pop. 440k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/sydney-ns",
+      "text": "SydneyNS Profondeur de gel 120 cm · pop. 30k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/truro",
+      "text": "TruroNS Profondeur de gel 120 cm · pop. 13k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/moncton",
+      "text": "MonctonNB Profondeur de gel 150 cm · pop. 79k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/saint-john",
+      "text": "Saint JohnNB Profondeur de gel 150 cm · pop. 70k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/fredericton",
+      "text": "FrederictonNB Profondeur de gel 150 cm · pop. 63k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/st-johns",
+      "text": "Saint-Jean (T.-N.-L.)NL Profondeur de gel 120 cm · pop. 111k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/corner-brook",
+      "text": "Corner BrookNL Profondeur de gel 150 cm · pop. 19k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/charlottetown",
+      "text": "CharlottetownPE Profondeur de gel 120 cm · pop. 39k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/whitehorse",
+      "text": "WhitehorseYT Profondeur de gel 300 cm · pop. 28k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/yellowknife",
+      "text": "YellowknifeNT Profondeur de gel 450 cm · pop. 20k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/iqaluit",
+      "text": "IqaluitNU Profondeur de gel 600 cm · pop. 7k Page de la ville →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

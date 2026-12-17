@@ -1,0 +1,2412 @@
+{
+  "url": "https://fenced.ca/fences/wrought-iron",
+  "path": "/fences/wrought-iron",
+  "lang": "en",
+  "template": "product",
+  "original": "site/fences/wrought-iron/index.html",
+  "originalSHA256": "1f4288ff5225937daf83218aa09faa415d2a19887b87606fc09f4ea8d7b43962",
+  "seo": {
+    "title": "Wrought-Iron Fence | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "True wrought-iron and steel-tube ornamental. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Wrought-Iron Fence | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "True wrought-iron and steel-tube ornamental. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/wrought-iron"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Wrought-Iron Fence | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "True wrought-iron and steel-tube ornamental. Canada-wide supply, install, rental. Volume-tier pricing. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/wrought-iron",
+      "https://fenced.ca/fences/wrought-iron"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/wrought-iron",
+      "fr-CA": "https://fenced.ca/fr/clotures/fer-forge",
+      "x-default": "https://fenced.ca/fences/wrought-iron"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75 3840w",
+        "imagesizes": "(max-width: 900px) 100vw, 50vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/wrought-iron"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/wrought-iron"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/wrought-iron"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/fer-forge"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/wrought-iron"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Wrought-Iron Fence. Heritage you can lock.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Overview",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Specifications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Coatings & finishes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Black powder-coat",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Antique bronze",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pewter",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Gloss white",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compare fence types",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Layout & permits",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set terminal posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Set line posts",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Hang top rail",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Stretch fabric",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tension wire & gates",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Regional notes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quebec",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ontario",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairies",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BC & North",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common installations",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Supply, rental, installation",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Supply",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Tell us the property. We’ll quote it by tomorrow.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Industries using Wrought-Iron Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the average cost of a wrought-iron fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Wrought-iron fence cost in Canada in 2026 averages $50-120 per linear foot supply and $80-180 per linear foot installed turnkey. By tier: residential ornamental tubular steel (often sold as \"wrought-iron-style\") $35-65/ft supply, true forged wrought-iron / custom architectural $80-180/ft supply, heavy commercial palisade with forged elements $100-220/ft. \"Wrought-iron\" in modern usage typically means powder-coated tubular steel formed in the wrought-iron silhouette — true hand-forged wrought iron is largely a heritage and high-end residential category at $150-400/ft. A 100-foot residential decorative run with one walk gate at the average runs $10,000-18,000 turnkey. Cost variables: panel height (4-ft, 5-ft, 6-ft, 8-ft), spear-top and finial detail, custom pattern work, post-and-base detail (surface-mount vs. core-drill vs. set-in-concrete), and powder-coat colour / finish quality.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Can I install a wrought-iron fence myself?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DIY-installing a wrought-iron / tubular-steel fence is realistic for an experienced DIYer with two helpers, but harder than vinyl or chain-link. Critical points: panels are heavy (50-120 lbs each for a 6-ft × 6-ft panel), posts must be precisely plumb because tubular-steel panels have rigid pre-set bracket spacing (off by 1 inch and the panel won't bolt up), post depth must be below frost line with concrete bell footing (1.2-2.4 m by city), and gate posts need an oversized footing or core-drilled steel sleeve to take the operating load. Time: 100 ft of decorative panel runs 2-3 weekends for two people. Tools beyond standard: rotary hammer or auger for posts, panel jack or scaffold to hold panels during install, levels and string-line, anti-corrosion touch-up paint. What's not DIY: anything automated (operator install requires CSA-certified electrical), heritage forged work, and any commercial install with structural engineering requirements.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Is a wrought-iron fence cheaper than a wood fence over the long term?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Wrought-iron costs 50-150% more than wood at install but is roughly comparable or cheaper over 30 years because wood requires periodic re-stain, board replacement, and full rebuild around year 20-25 while iron lasts 30-50+ years with only touch-up paint. Comparison at 100 ft over 30 years: cedar board fence at $40/ft installed = $4,000 build + $1,500 in stain cycles (4-6 times) + $1,800 mid-life board replacement + $4,000 rebuild at year 25 = ~$11,300 total, less salvage value. Tubular-steel \"wrought-iron-style\" fence at $80/ft installed = $8,000 build + $200-500 in touch-up paint over 30 years + maybe a gate hinge service = ~$8,500-9,000 total. True hand-forged wrought-iron is more expensive on every horizon and is bought for the heritage / aesthetic, not the budget math. Wrought-iron also wins on resale value — it reads as a permanent house upgrade where a wood fence reads as maintenance.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What are the disadvantages of a wrought-iron fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Disadvantages of wrought-iron / tubular-steel fence: 1) No privacy — open picket pattern means clear sightlines through; not a privacy fence. 2) Higher upfront cost than vinyl, wood, or chain-link — $50-120/ft supply vs. $25-50 for the others. 3) Heavier panels — install is harder DIY, freight costs more. 4) Rust risk if powder-coat fails — scratches and chips need touch-up paint or the steel oxidizes underneath; coastal and road-salt environments accelerate this. 5) Replacement panel cost — if a panel is damaged by a vehicle or tree fall, replacement is $300-1,500 per panel installed, much higher than a wood section. 6) Sound transmission — open metal doesn't block sound, unlike solid privacy fence. 7) Pattern lock-in — once you commit to a specific picket spacing and finial style, matching repairs in 15 years requires specifying the original manufacturer's profile. Wrought-iron wins on durability and aesthetics, loses on privacy and cost.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Why is true wrought iron not used as widely anymore?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "True hand-forged wrought iron — the material historically used for fences, gates, railings, and ornamental work through the 19th century — is rarely used today because: 1) Production economics — wrought iron is a labour-intensive metallurgical process (iron heated in a forge, hammered to expel slag, formed at the anvil) that doesn't scale; mild steel and tubular steel are factory-produced at a fraction of the cost. 2) The original Old World wrought-iron suppliers shut down in the early 20th century; most modern \"wrought iron\" sold today is welded mild steel formed in the wrought-iron silhouette. 3) Powder-coat finishes on tubular steel give similar long-term durability to wrought iron without the cost. 4) Wrought iron is technically softer than mild steel — its corrosion resistance is good but its tensile strength is lower. True hand-forged wrought iron survives in heritage restoration, sculptural work, and high-end residential where the look and material authenticity are the point.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Can you still buy true wrought iron in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — true hand-forged wrought iron is still available in Canada, but as a specialty product. Heritage-trade blacksmiths and architectural metalworkers produce hand-forged wrought-iron fence panels, gates, and railings on commission for restoration projects, high-end custom homes, and sculpture. Typical sources: independent blacksmiths in Quebec (clustered around Old Quebec and Eastern Townships), heritage restoration shops in Ontario (Toronto, Kingston, Niagara), and a small number of architectural ironworks across the country. Pricing is project-based and runs $150-400+ per linear foot installed for hand-forged work versus $50-120 for tubular-steel \"wrought-iron-style.\" Lead times are 8-20 weeks. For most residential and commercial projects, the practical answer is tubular steel powder-coated to match a wrought-iron pattern — virtually all of what's sold under the name \"wrought iron\" in Canadian fence retail today is in fact welded mild-steel tubular.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Wrought-Iron Fence",
+          "description": "True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern.",
+          "serviceType": "Fence supply, rental, and installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "category": "ornamental",
+          "url": "https://fenced.ca/fences/wrought-iron"
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Wrought-Iron Fence",
+          "description": "True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern.",
+          "category": "ornamental",
+          "brand": {
+            "@type": "Brand",
+            "name": "Fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "url": "https://fenced.ca/fences/wrought-iron",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Wrought-Iron Fence — Supply",
+              "url": "https://fenced.ca/fences/wrought-iron/supply",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Offer",
+              "name": "Wrought-Iron Fence — Installation",
+              "url": "https://fenced.ca/fences/wrought-iron/installation",
+              "areaServed": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "seller": {
+                "@type": "Organization",
+                "name": "Fenced.ca",
+                "url": "https://fenced.ca",
+                "@context": "https://schema.org"
+              },
+              "priceCurrency": "CAD",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD",
+                "description": "Per-project quote in 24 hours",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Fences",
+              "item": "https://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Wrought-Iron Fence",
+              "item": "https://fenced.ca/fences/wrought-iron",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Wrought-Iron Fence"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-hero pillar-hero--with-image",
+      "blocks": [
+        [
+          "p",
+          "Fences · ornamental"
+        ],
+        [
+          "h1",
+          "Wrought-Iron Fence. Heritage you can lock."
+        ],
+        [
+          "p",
+          "True wrought-iron and steel-tube ornamental. Custom scrollwork, finials, double-arch gates. Powder-coat or hot-dip galvanized + paint. Heritage and modern."
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "provinces covered"
+        ],
+        [
+          "span",
+          "3"
+        ],
+        [
+          "span",
+          "territories"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "quote turnaround"
+        ],
+        [
+          "span",
+          "2"
+        ],
+        [
+          "span",
+          "service lines"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "p",
+          "On this page"
+        ],
+        [
+          "li",
+          "Overview"
+        ],
+        [
+          "li",
+          "Specifications"
+        ],
+        [
+          "li",
+          "Coatings & finishes"
+        ],
+        [
+          "li",
+          "Compare types"
+        ],
+        [
+          "li",
+          "Installation"
+        ],
+        [
+          "li",
+          "Regional notes"
+        ],
+        [
+          "li",
+          "Supply · Rental · Install"
+        ],
+        [
+          "li",
+          "Frequently asked questions"
+        ],
+        [
+          "p",
+          "Need this fenced?"
+        ],
+        [
+          "a",
+          "Get a quote →"
+        ],
+        [
+          "p",
+          "Or call (833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "overview",
+      "blocks": [
+        [
+          "h2",
+          "Overview"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Custom scrollwork, finials, double-arch gates — fabricated in Canada to architectural drawings."
+        ],
+        [
+          "li",
+          "True wrought-iron vs steel-tube ornamental vs cast-iron decorative — three categories sold at very different price points."
+        ],
+        [
+          "li",
+          "Hot-dip galvanized + powder-coat for coastal applications; powder-coat-only acceptable inland."
+        ],
+        [
+          "li",
+          "Heritage residential and high-end estate market; also used for commercial entrances, parks, and municipal heritage districts."
+        ],
+        [
+          "p",
+          "Wrought-iron is the heritage fence — the architectural statement, the curb-appeal multiplier, the material that frames Toronto's Rosedale, Montreal's Westmount, and Vancouver's Shaughnessy. True wrought-iron (hand-forged from low-carbon iron with slag inclusions) is rare in modern fabrication; most \"wrought-iron\" sold today is steel-tube ornamental with welded ornament and a wrought aesthetic. Fenced.ca supplies all three: true wrought (custom-order, fabricated by Canadian artisan blacksmiths on 6–12 week lead time), steel-tube ornamental (in-stock in standard profiles plus 4-week custom), and cast-iron decorative (heritage replica panels for restoration work)."
+        ],
+        [
+          "p",
+          "Profiles: spear-top, ball-cap, fleur-de-lis finials, scrollwork inserts, double-arch and curved-arch gates, monogram inserts for estate gates. Custom drawings welcome — submit a CAD or hand sketch and we'll quote with sample shop-drawings before fabrication."
+        ],
+        [
+          "p",
+          "Finish: powder-coat is the standard for inland applications. For coastal (within 50 km of saltwater) or urban de-icing exposure, specify hot-dip galvanized + powder-coat — the galvanized substrate sacrifices itself for any coating breach, dramatically extending service life at coastal sites where steel without galvanizing pits and rusts within 8–12 years."
+        ],
+        [
+          "p",
+          "Real iron vs aluminum: True wrought iron is hand-forged or hot-rolled steel, weighing 3× more than aluminum, with decade-scale rust risk unless properly maintained. Best for estate gates, heritage restorations, and security applications where mass and presence matter. Canadian fabricators include Amazing Gates (Calgary), Iron Eagle (Ontario), and Forges du Saint-Maurice (Quebec)."
+        ],
+        [
+          "p",
+          "Maintenance cycle: Annual visual inspection for rust spots. Touch up with rust-converter primer + oil enamel every 3–5 years. Full sandblast and repaint every 15–20 years (~$15–30 per linear foot). Galvanized core stock cuts maintenance by half."
+        ],
+        [
+          "p",
+          "Custom fabrication: Wrought iron is often drawing-to-spec for residential gates. Standard residential designs include spear-and-scroll, knuckle-and-quatrefoil, and basket-twist. Commercial palisade in steel uses W-section vertical pales with shear-resistant horizontal rails — ASTM F2781 PL2 rated."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Wrought iron pricing: standard 1.5 m spear-top runs $80–140 LF installed, custom designs at $150–280 LF, estate gates (1 leaf 3 m wide) at $3,500–8,000 each. 6–8 week lead time for custom Canadian-fabricated work. Quote includes shop drawings, hot-dip galvanizing, and powder coat in your colour. Lifetime structural warranty when properly maintained."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "specs",
+      "blocks": [
+        [
+          "h2",
+          "Specifications"
+        ],
+        [
+          "div",
+          "Category"
+        ],
+        [
+          "div",
+          "ornamental"
+        ],
+        [
+          "div",
+          "Heights"
+        ],
+        [
+          "div",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "div",
+          "Finishes"
+        ],
+        [
+          "div",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "div",
+          "Colours"
+        ],
+        [
+          "div",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "div",
+          "Standards"
+        ],
+        [
+          "div",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "div",
+          "Lead time"
+        ],
+        [
+          "div",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "div",
+          "Warranty"
+        ],
+        [
+          "div",
+          "10–20 years depending on finish"
+        ],
+        [
+          "div",
+          "Service lines"
+        ],
+        [
+          "div",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "finishes",
+      "blocks": [
+        [
+          "h2",
+          "Coatings & finishes"
+        ],
+        [
+          "p",
+          "BLK-PC"
+        ],
+        [
+          "h3",
+          "Black powder-coat"
+        ],
+        [
+          "p",
+          "Standard finish. Re-coatable on-site every 15-20 years."
+        ],
+        [
+          "p",
+          "BRZ-AT"
+        ],
+        [
+          "h3",
+          "Antique bronze"
+        ],
+        [
+          "p",
+          "Hand-rubbed look. Highlights forged scrollwork."
+        ],
+        [
+          "p",
+          "PWT"
+        ],
+        [
+          "h3",
+          "Pewter"
+        ],
+        [
+          "p",
+          "Cool grey-silver. Modern alternative to black."
+        ],
+        [
+          "p",
+          "WHT-GL"
+        ],
+        [
+          "h3",
+          "Gloss white"
+        ],
+        [
+          "p",
+          "Heritage spec for Victorian and colonial properties."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "compare",
+      "blocks": [
+        [
+          "h2",
+          "Compare fence types"
+        ],
+        [
+          "p",
+          "How wrought-iron fence stacks up against the alternatives — at a residential height of six feet, in median Canadian markets."
+        ],
+        [
+          "div",
+          "Type"
+        ],
+        [
+          "div",
+          "Cost /ft installed"
+        ],
+        [
+          "div",
+          "Lifespan"
+        ],
+        [
+          "div",
+          "Maintenance"
+        ],
+        [
+          "div",
+          "Privacy"
+        ],
+        [
+          "div",
+          "Chain-link (galv.)"
+        ],
+        [
+          "div",
+          "$28–42"
+        ],
+        [
+          "div",
+          "30 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wood (cedar)"
+        ],
+        [
+          "div",
+          "$48–80"
+        ],
+        [
+          "div",
+          "12–20 yrs"
+        ],
+        [
+          "div",
+          "Medium"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Vinyl (PVC)"
+        ],
+        [
+          "div",
+          "$55–90"
+        ],
+        [
+          "div",
+          "25–30 yrs"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Full"
+        ],
+        [
+          "div",
+          "Aluminum"
+        ],
+        [
+          "div",
+          "$65–110"
+        ],
+        [
+          "div",
+          "30–40 yrs"
+        ],
+        [
+          "div",
+          "Very low"
+        ],
+        [
+          "div",
+          "None"
+        ],
+        [
+          "div",
+          "Wrought iron"
+        ],
+        [
+          "div",
+          "$90–180"
+        ],
+        [
+          "div",
+          "50+ yrs"
+        ],
+        [
+          "div",
+          "Low (rust touch-ups)"
+        ],
+        [
+          "div",
+          "None"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "install",
+      "blocks": [
+        [
+          "h2",
+          "Installation"
+        ],
+        [
+          "li",
+          "01 Layout & permits Stake the line, check setback rules with the municipality, locate utilities (Info-Excavation in QC, Ontario One Call elsewhere)."
+        ],
+        [
+          "li",
+          "02 Set terminal posts End, corner, and gate posts. Concrete footings to frost depth — 1.2m in most of the country, 1.8m in northern Alberta and the territories."
+        ],
+        [
+          "li",
+          "03 Set line posts Spaced 10' on centre. Plumb each one before the concrete sets."
+        ],
+        [
+          "li",
+          "04 Hang top rail 1⅝” galvanized pipe, slipped through line-post loop caps."
+        ],
+        [
+          "li",
+          "05 Stretch fabric Tension along the top rail with a come-along, hog-ring to the rail every 24”. Tie wire every line post."
+        ],
+        [
+          "li",
+          "06 Tension wire & gates Bottom tension wire, gate hinges, latch hardware. Cap exposed wire ends."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "regions",
+      "blocks": [
+        [
+          "h2",
+          "Regional notes"
+        ],
+        [
+          "h3",
+          "Atlantic"
+        ],
+        [
+          "p",
+          "Salt-air corrosion: spec galvanized-after-weave or vinyl coat. Frost line 1.2m."
+        ],
+        [
+          "h3",
+          "Quebec"
+        ],
+        [
+          "p",
+          "Permis obligatoire in most municipalities. Bilingual quote PDFs standard."
+        ],
+        [
+          "h3",
+          "Ontario"
+        ],
+        [
+          "p",
+          "OBC §9.10 for pool perimeters. Conservation Authority rules along the moraine."
+        ],
+        [
+          "h3",
+          "Prairies"
+        ],
+        [
+          "p",
+          "Frost line 1.4–1.5m. Wind-rated panels for the shelterbelt swap-outs."
+        ],
+        [
+          "h3",
+          "BC & North"
+        ],
+        [
+          "p",
+          "Coastal: vinyl coat. North: 1.8m frost, schedule-40 pipe for snow load."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "use-cases",
+      "blocks": [
+        [
+          "h2",
+          "Common installations"
+        ],
+        [
+          "span",
+          "heritage residential"
+        ],
+        [
+          "span",
+          "ornamental commercial"
+        ],
+        [
+          "span",
+          "high-end estates"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "services",
+      "blocks": [
+        [
+          "h2",
+          "Supply, rental, installation"
+        ],
+        [
+          "h3",
+          "Supply"
+        ],
+        [
+          "p",
+          "Panels, rolls, pallets. Wrought-Iron Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+        ],
+        [
+          "h3",
+          "Installation"
+        ],
+        [
+          "p",
+          "Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "faq",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "What is the average cost of a wrought-iron fence?+"
+        ],
+        [
+          "p",
+          "Wrought-iron fence cost in Canada in 2026 averages $50-120 per linear foot supply and $80-180 per linear foot installed turnkey. By tier: residential ornamental tubular steel (often sold as \"wrought-iron-style\") $35-65/ft supply, true forged wrought-iron / custom architectural $80-180/ft supply, heavy commercial palisade with forged elements $100-220/ft. \"Wrought-iron\" in modern usage typically means powder-coated tubular steel formed in the wrought-iron silhouette — true hand-forged wrought iron is largely a heritage and high-end residential category at $150-400/ft. A 100-foot residential decorative run with one walk gate at the average runs $10,000-18,000 turnkey. Cost variables: panel height (4-ft, 5-ft, 6-ft, 8-ft), spear-top and finial detail, custom pattern work, post-and-base detail (surface-mount vs. core-drill vs. set-in-concrete), and powder-coat colour / finish quality."
+        ],
+        [
+          "summary",
+          "Can I install a wrought-iron fence myself?+"
+        ],
+        [
+          "p",
+          "DIY-installing a wrought-iron / tubular-steel fence is realistic for an experienced DIYer with two helpers, but harder than vinyl or chain-link. Critical points: panels are heavy (50-120 lbs each for a 6-ft × 6-ft panel), posts must be precisely plumb because tubular-steel panels have rigid pre-set bracket spacing (off by 1 inch and the panel won't bolt up), post depth must be below frost line with concrete bell footing (1.2-2.4 m by city), and gate posts need an oversized footing or core-drilled steel sleeve to take the operating load. Time: 100 ft of decorative panel runs 2-3 weekends for two people. Tools beyond standard: rotary hammer or auger for posts, panel jack or scaffold to hold panels during install, levels and string-line, anti-corrosion touch-up paint. What's not DIY: anything automated (operator install requires CSA-certified electrical), heritage forged work, and any commercial install with structural engineering requirements."
+        ],
+        [
+          "summary",
+          "Is a wrought-iron fence cheaper than a wood fence over the long term?+"
+        ],
+        [
+          "p",
+          "Wrought-iron costs 50-150% more than wood at install but is roughly comparable or cheaper over 30 years because wood requires periodic re-stain, board replacement, and full rebuild around year 20-25 while iron lasts 30-50+ years with only touch-up paint. Comparison at 100 ft over 30 years: cedar board fence at $40/ft installed = $4,000 build + $1,500 in stain cycles (4-6 times) + $1,800 mid-life board replacement + $4,000 rebuild at year 25 = ~$11,300 total, less salvage value. Tubular-steel \"wrought-iron-style\" fence at $80/ft installed = $8,000 build + $200-500 in touch-up paint over 30 years + maybe a gate hinge service = ~$8,500-9,000 total. True hand-forged wrought-iron is more expensive on every horizon and is bought for the heritage / aesthetic, not the budget math. Wrought-iron also wins on resale value — it reads as a permanent house upgrade where a wood fence reads as maintenance."
+        ],
+        [
+          "summary",
+          "What are the disadvantages of a wrought-iron fence?+"
+        ],
+        [
+          "p",
+          "Disadvantages of wrought-iron / tubular-steel fence: 1) No privacy — open picket pattern means clear sightlines through; not a privacy fence. 2) Higher upfront cost than vinyl, wood, or chain-link — $50-120/ft supply vs. $25-50 for the others. 3) Heavier panels — install is harder DIY, freight costs more. 4) Rust risk if powder-coat fails — scratches and chips need touch-up paint or the steel oxidizes underneath; coastal and road-salt environments accelerate this. 5) Replacement panel cost — if a panel is damaged by a vehicle or tree fall, replacement is $300-1,500 per panel installed, much higher than a wood section. 6) Sound transmission — open metal doesn't block sound, unlike solid privacy fence. 7) Pattern lock-in — once you commit to a specific picket spacing and finial style, matching repairs in 15 years requires specifying the original manufacturer's profile. Wrought-iron wins on durability and aesthetics, loses on privacy and cost."
+        ],
+        [
+          "summary",
+          "Why is true wrought iron not used as widely anymore?+"
+        ],
+        [
+          "p",
+          "True hand-forged wrought iron — the material historically used for fences, gates, railings, and ornamental work through the 19th century — is rarely used today because: 1) Production economics — wrought iron is a labour-intensive metallurgical process (iron heated in a forge, hammered to expel slag, formed at the anvil) that doesn't scale; mild steel and tubular steel are factory-produced at a fraction of the cost. 2) The original Old World wrought-iron suppliers shut down in the early 20th century; most modern \"wrought iron\" sold today is welded mild steel formed in the wrought-iron silhouette. 3) Powder-coat finishes on tubular steel give similar long-term durability to wrought iron without the cost. 4) Wrought iron is technically softer than mild steel — its corrosion resistance is good but its tensile strength is lower. True hand-forged wrought iron survives in heritage restoration, sculptural work, and high-end residential where the look and material authenticity are the point."
+        ],
+        [
+          "summary",
+          "Can you still buy true wrought iron in Canada?+"
+        ],
+        [
+          "p",
+          "Yes — true hand-forged wrought iron is still available in Canada, but as a specialty product. Heritage-trade blacksmiths and architectural metalworkers produce hand-forged wrought-iron fence panels, gates, and railings on commission for restoration projects, high-end custom homes, and sculpture. Typical sources: independent blacksmiths in Quebec (clustered around Old Quebec and Eastern Townships), heritage restoration shops in Ontario (Toronto, Kingston, Niagara), and a small number of architectural ironworks across the country. Pricing is project-based and runs $150-400+ per linear foot installed for hand-forged work versus $50-120 for tubular-steel \"wrought-iron-style.\" Lead times are 8-20 weeks. For most residential and commercial projects, the practical answer is tubular steel powder-coated to match a wrought-iron pattern — virtually all of what's sold under the name \"wrought iron\" in Canadian fence retail today is in fact welded mild-steel tubular."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "pillar-cta",
+      "blocks": [
+        [
+          "p",
+          "Ready to spec it?"
+        ],
+        [
+          "h2",
+          "Tell us the property. We’ll quote it by tomorrow."
+        ],
+        [
+          "a",
+          "Quote wrought-iron fence →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Industries using Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Education & Campus"
+        ],
+        [
+          "li",
+          "Hospitality & Resorts"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "li",
+          "LondonON"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Automatic Driveway Gates in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/wrought-iron",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/wrought-iron",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "#overview",
+      "text": "Overview"
+    },
+    {
+      "area": "main",
+      "href": "#specs",
+      "text": "Specifications"
+    },
+    {
+      "area": "main",
+      "href": "#finishes",
+      "text": "Coatings & finishes"
+    },
+    {
+      "area": "main",
+      "href": "#compare",
+      "text": "Compare types"
+    },
+    {
+      "area": "main",
+      "href": "#install",
+      "text": "Installation"
+    },
+    {
+      "area": "main",
+      "href": "#regions",
+      "text": "Regional notes"
+    },
+    {
+      "area": "main",
+      "href": "#services",
+      "text": "Supply · Rental · Install"
+    },
+    {
+      "area": "main",
+      "href": "#faq",
+      "text": "Frequently asked questions"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote →"
+    },
+    {
+      "area": "main",
+      "href": "tel:+18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wrought-iron/supply",
+      "text": "Supply Panels, rolls, pallets. Wrought-Iron Fence shipped to every Canadian postal code, with itemized 24-hour quotes."
+    },
+    {
+      "area": "main",
+      "href": "/fences/wrought-iron/installation",
+      "text": "Installation Regional installer network, frost-line and climate-spec engineered. Permits and inspection coordinated."
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Quote wrought-iron fence →"
+    },
+    {
+      "area": "main",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "main",
+      "href": "/industries/education",
+      "text": "Education & Campus"
+    },
+    {
+      "area": "main",
+      "href": "/industries/hospitality",
+      "text": "Hospitality & Resorts"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/london",
+      "text": "LondonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/automatic-driveway-gates",
+      "text": "Automatic Driveway Gates in Canada"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Wrought-Iron Fence — supply, rental and installation by Fenced.ca across Canada",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;width:100%;height:auto;display:block",
+        "sizes": "(max-width: 900px) 100vw, 50vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=384&q=75 384w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Wrought-Iron Fence — supply, rental and installation by Fenced.ca across Canada"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Specifications"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "spec-table",
+      "class": "spec-table",
+      "label": "Specifications",
+      "rows": [
+        [
+          "Category",
+          "ornamental"
+        ],
+        [
+          "Heights",
+          "3' · 4' · 5' · 6' · 8' · custom"
+        ],
+        [
+          "Finishes",
+          "Galvanized · powder-coat · vinyl"
+        ],
+        [
+          "Colours",
+          "Black · bronze · white · green · brown"
+        ],
+        [
+          "Standards",
+          "ASTM · CSA · BNQ"
+        ],
+        [
+          "Lead time",
+          "In-stock SKUs: 48h dispatch · Custom: 5–10 business days"
+        ],
+        [
+          "Warranty",
+          "10–20 years depending on finish"
+        ],
+        [
+          "Service lines",
+          "Supply · Installation"
+        ]
+      ]
+    },
+    {
+      "kind": "cmp-table",
+      "class": "cmp-table",
+      "label": "",
+      "rows": [
+        [
+          "Type",
+          "Cost /ft installed",
+          "Lifespan",
+          "Maintenance",
+          "Privacy"
+        ],
+        [
+          "Chain-link (galv.)",
+          "$28–42",
+          "30 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wood (cedar)",
+          "$48–80",
+          "12–20 yrs",
+          "Medium",
+          "Full"
+        ],
+        [
+          "Vinyl (PVC)",
+          "$55–90",
+          "25–30 yrs",
+          "None",
+          "Full"
+        ],
+        [
+          "Aluminum",
+          "$65–110",
+          "30–40 yrs",
+          "Very low",
+          "None"
+        ],
+        [
+          "Wrought iron",
+          "$90–180",
+          "50+ yrs",
+          "Low (rust touch-ups)",
+          "None"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the average cost of a wrought-iron fence?",
+      "answer": "Wrought-iron fence cost in Canada in 2026 averages $50-120 per linear foot supply and $80-180 per linear foot installed turnkey. By tier: residential ornamental tubular steel (often sold as \"wrought-iron-style\") $35-65/ft supply, true forged wrought-iron / custom architectural $80-180/ft supply, heavy commercial palisade with forged elements $100-220/ft. \"Wrought-iron\" in modern usage typically means powder-coated tubular steel formed in the wrought-iron silhouette — true hand-forged wrought iron is largely a heritage and high-end residential category at $150-400/ft. A 100-foot residential decorative run with one walk gate at the average runs $10,000-18,000 turnkey. Cost variables: panel height (4-ft, 5-ft, 6-ft, 8-ft), spear-top and finial detail, custom pattern work, post-and-base detail (surface-mount vs. core-drill vs. set-in-concrete), and powder-coat colour / finish quality.",
+      "expanded": true
+    },
+    {
+      "question": "Can I install a wrought-iron fence myself?",
+      "answer": "DIY-installing a wrought-iron / tubular-steel fence is realistic for an experienced DIYer with two helpers, but harder than vinyl or chain-link. Critical points: panels are heavy (50-120 lbs each for a 6-ft × 6-ft panel), posts must be precisely plumb because tubular-steel panels have rigid pre-set bracket spacing (off by 1 inch and the panel won't bolt up), post depth must be below frost line with concrete bell footing (1.2-2.4 m by city), and gate posts need an oversized footing or core-drilled steel sleeve to take the operating load. Time: 100 ft of decorative panel runs 2-3 weekends for two people. Tools beyond standard: rotary hammer or auger for posts, panel jack or scaffold to hold panels during install, levels and string-line, anti-corrosion touch-up paint. What's not DIY: anything automated (operator install requires CSA-certified electrical), heritage forged work, and any commercial install with structural engineering requirements.",
+      "expanded": false
+    },
+    {
+      "question": "Is a wrought-iron fence cheaper than a wood fence over the long term?",
+      "answer": "Wrought-iron costs 50-150% more than wood at install but is roughly comparable or cheaper over 30 years because wood requires periodic re-stain, board replacement, and full rebuild around year 20-25 while iron lasts 30-50+ years with only touch-up paint. Comparison at 100 ft over 30 years: cedar board fence at $40/ft installed = $4,000 build + $1,500 in stain cycles (4-6 times) + $1,800 mid-life board replacement + $4,000 rebuild at year 25 = ~$11,300 total, less salvage value. Tubular-steel \"wrought-iron-style\" fence at $80/ft installed = $8,000 build + $200-500 in touch-up paint over 30 years + maybe a gate hinge service = ~$8,500-9,000 total. True hand-forged wrought-iron is more expensive on every horizon and is bought for the heritage / aesthetic, not the budget math. Wrought-iron also wins on resale value — it reads as a permanent house upgrade where a wood fence reads as maintenance.",
+      "expanded": false
+    },
+    {
+      "question": "What are the disadvantages of a wrought-iron fence?",
+      "answer": "Disadvantages of wrought-iron / tubular-steel fence: 1) No privacy — open picket pattern means clear sightlines through; not a privacy fence. 2) Higher upfront cost than vinyl, wood, or chain-link — $50-120/ft supply vs. $25-50 for the others. 3) Heavier panels — install is harder DIY, freight costs more. 4) Rust risk if powder-coat fails — scratches and chips need touch-up paint or the steel oxidizes underneath; coastal and road-salt environments accelerate this. 5) Replacement panel cost — if a panel is damaged by a vehicle or tree fall, replacement is $300-1,500 per panel installed, much higher than a wood section. 6) Sound transmission — open metal doesn't block sound, unlike solid privacy fence. 7) Pattern lock-in — once you commit to a specific picket spacing and finial style, matching repairs in 15 years requires specifying the original manufacturer's profile. Wrought-iron wins on durability and aesthetics, loses on privacy and cost.",
+      "expanded": false
+    },
+    {
+      "question": "Why is true wrought iron not used as widely anymore?",
+      "answer": "True hand-forged wrought iron — the material historically used for fences, gates, railings, and ornamental work through the 19th century — is rarely used today because: 1) Production economics — wrought iron is a labour-intensive metallurgical process (iron heated in a forge, hammered to expel slag, formed at the anvil) that doesn't scale; mild steel and tubular steel are factory-produced at a fraction of the cost. 2) The original Old World wrought-iron suppliers shut down in the early 20th century; most modern \"wrought iron\" sold today is welded mild steel formed in the wrought-iron silhouette. 3) Powder-coat finishes on tubular steel give similar long-term durability to wrought iron without the cost. 4) Wrought iron is technically softer than mild steel — its corrosion resistance is good but its tensile strength is lower. True hand-forged wrought iron survives in heritage restoration, sculptural work, and high-end residential where the look and material authenticity are the point.",
+      "expanded": false
+    },
+    {
+      "question": "Can you still buy true wrought iron in Canada?",
+      "answer": "Yes — true hand-forged wrought iron is still available in Canada, but as a specialty product. Heritage-trade blacksmiths and architectural metalworkers produce hand-forged wrought-iron fence panels, gates, and railings on commission for restoration projects, high-end custom homes, and sculpture. Typical sources: independent blacksmiths in Quebec (clustered around Old Quebec and Eastern Townships), heritage restoration shops in Ontario (Toronto, Kingston, Niagara), and a small number of architectural ironworks across the country. Pricing is project-based and runs $150-400+ per linear foot installed for hand-forged work versus $50-120 for tubular-steel \"wrought-iron-style.\" Lead times are 8-20 weeks. For most residential and commercial projects, the practical answer is tubular steel powder-coated to match a wrought-iron pattern — virtually all of what's sold under the name \"wrought iron\" in Canadian fence retail today is in fact welded mild-steel tubular.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What is the average cost of a wrought-iron fence?",
+      "answer": "Wrought-iron fence cost in Canada in 2026 averages $50-120 per linear foot supply and $80-180 per linear foot installed turnkey. By tier: residential ornamental tubular steel (often sold as \"wrought-iron-style\") $35-65/ft supply, true forged wrought-iron / custom architectural $80-180/ft supply, heavy commercial palisade with forged elements $100-220/ft. \"Wrought-iron\" in modern usage typically means powder-coated tubular steel formed in the wrought-iron silhouette — true hand-forged wrought iron is largely a heritage and high-end residential category at $150-400/ft. A 100-foot residential decorative run with one walk gate at the average runs $10,000-18,000 turnkey. Cost variables: panel height (4-ft, 5-ft, 6-ft, 8-ft), spear-top and finial detail, custom pattern work, post-and-base detail (surface-mount vs. core-drill vs. set-in-concrete), and powder-coat colour / finish quality."
+    },
+    {
+      "question": "Can I install a wrought-iron fence myself?",
+      "answer": "DIY-installing a wrought-iron / tubular-steel fence is realistic for an experienced DIYer with two helpers, but harder than vinyl or chain-link. Critical points: panels are heavy (50-120 lbs each for a 6-ft × 6-ft panel), posts must be precisely plumb because tubular-steel panels have rigid pre-set bracket spacing (off by 1 inch and the panel won't bolt up), post depth must be below frost line with concrete bell footing (1.2-2.4 m by city), and gate posts need an oversized footing or core-drilled steel sleeve to take the operating load. Time: 100 ft of decorative panel runs 2-3 weekends for two people. Tools beyond standard: rotary hammer or auger for posts, panel jack or scaffold to hold panels during install, levels and string-line, anti-corrosion touch-up paint. What's not DIY: anything automated (operator install requires CSA-certified electrical), heritage forged work, and any commercial install with structural engineering requirements."
+    },
+    {
+      "question": "Is a wrought-iron fence cheaper than a wood fence over the long term?",
+      "answer": "Wrought-iron costs 50-150% more than wood at install but is roughly comparable or cheaper over 30 years because wood requires periodic re-stain, board replacement, and full rebuild around year 20-25 while iron lasts 30-50+ years with only touch-up paint. Comparison at 100 ft over 30 years: cedar board fence at $40/ft installed = $4,000 build + $1,500 in stain cycles (4-6 times) + $1,800 mid-life board replacement + $4,000 rebuild at year 25 = ~$11,300 total, less salvage value. Tubular-steel \"wrought-iron-style\" fence at $80/ft installed = $8,000 build + $200-500 in touch-up paint over 30 years + maybe a gate hinge service = ~$8,500-9,000 total. True hand-forged wrought-iron is more expensive on every horizon and is bought for the heritage / aesthetic, not the budget math. Wrought-iron also wins on resale value — it reads as a permanent house upgrade where a wood fence reads as maintenance."
+    },
+    {
+      "question": "What are the disadvantages of a wrought-iron fence?",
+      "answer": "Disadvantages of wrought-iron / tubular-steel fence: 1) No privacy — open picket pattern means clear sightlines through; not a privacy fence. 2) Higher upfront cost than vinyl, wood, or chain-link — $50-120/ft supply vs. $25-50 for the others. 3) Heavier panels — install is harder DIY, freight costs more. 4) Rust risk if powder-coat fails — scratches and chips need touch-up paint or the steel oxidizes underneath; coastal and road-salt environments accelerate this. 5) Replacement panel cost — if a panel is damaged by a vehicle or tree fall, replacement is $300-1,500 per panel installed, much higher than a wood section. 6) Sound transmission — open metal doesn't block sound, unlike solid privacy fence. 7) Pattern lock-in — once you commit to a specific picket spacing and finial style, matching repairs in 15 years requires specifying the original manufacturer's profile. Wrought-iron wins on durability and aesthetics, loses on privacy and cost."
+    },
+    {
+      "question": "Why is true wrought iron not used as widely anymore?",
+      "answer": "True hand-forged wrought iron — the material historically used for fences, gates, railings, and ornamental work through the 19th century — is rarely used today because: 1) Production economics — wrought iron is a labour-intensive metallurgical process (iron heated in a forge, hammered to expel slag, formed at the anvil) that doesn't scale; mild steel and tubular steel are factory-produced at a fraction of the cost. 2) The original Old World wrought-iron suppliers shut down in the early 20th century; most modern \"wrought iron\" sold today is welded mild steel formed in the wrought-iron silhouette. 3) Powder-coat finishes on tubular steel give similar long-term durability to wrought iron without the cost. 4) Wrought iron is technically softer than mild steel — its corrosion resistance is good but its tensile strength is lower. True hand-forged wrought iron survives in heritage restoration, sculptural work, and high-end residential where the look and material authenticity are the point."
+    },
+    {
+      "question": "Can you still buy true wrought iron in Canada?",
+      "answer": "Yes — true hand-forged wrought iron is still available in Canada, but as a specialty product. Heritage-trade blacksmiths and architectural metalworkers produce hand-forged wrought-iron fence panels, gates, and railings on commission for restoration projects, high-end custom homes, and sculpture. Typical sources: independent blacksmiths in Quebec (clustered around Old Quebec and Eastern Townships), heritage restoration shops in Ontario (Toronto, Kingston, Niagara), and a small number of architectural ironworks across the country. Pricing is project-based and runs $150-400+ per linear foot installed for hand-forged work versus $50-120 for tubular-steel \"wrought-iron-style.\" Lead times are 8-20 weeks. For most residential and commercial projects, the practical answer is tubular steel powder-coated to match a wrought-iron pattern — virtually all of what's sold under the name \"wrought iron\" in Canadian fence retail today is in fact welded mild-steel tubular."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

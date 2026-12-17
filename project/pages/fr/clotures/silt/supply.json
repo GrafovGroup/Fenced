@@ -1,0 +1,232 @@
+{
+  "blocks": {
+    "breadcrumb-4": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "href_3": "/fr/clotures/silt",
+      "link_3": "Clôture à silt",
+      "label_3": "·",
+      "label_4": "Vente"
+    },
+    "hero": {
+      "label_1": "Clôture à silt · Vente",
+      "h1_1": "Clôture à silt — Vente partout au Canada",
+      "paragraph_1": "Clôture à silt certifié sur essai d'usine, vente avec livraison partout au Canada. Soumission en 24 heures."
+    },
+    "service-intent": {
+      "label_1": "Ce que ça signifie",
+      "h2_1": "Ce que la vente de clôture à silt signifie chez Fenced.ca",
+      "paragraph_1": "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture à silt certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    },
+    "service-pricing": {
+      "label_1": "Prix et délais",
+      "h2_1": "Clôture à silt — prix et délais de vente",
+      "h3_1": "Fourchette de prix",
+      "paragraph_1": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+      "paragraph_2": "Le prix final est spécifique au projet — terrain, nombre de portails, qualité de quincaillerie et couleur de matériau influencent. ",
+      "href_1": "/fr/soumission",
+      "link_1": "Soumission détaillée en 24 heures →",
+      "h3_2": "Délais par région",
+      "column_1": "Région",
+      "column_2": "Délai",
+      "cell_1": "Toronto / RGT",
+      "cell_2": "Jour ouvrable suivant (en stock)",
+      "cell_3": "Montréal / Québec",
+      "cell_4": "Jour ouvrable suivant",
+      "cell_5": "Calgary / Edmonton",
+      "cell_6": "1–2 jours ouvrables",
+      "cell_7": "Vancouver / Lower Mainland",
+      "cell_8": "Jour ouvrable suivant",
+      "cell_9": "Canada atlantique",
+      "cell_10": "3–5 jours ouvrables",
+      "cell_11": "Prairies (rural)",
+      "cell_12": "3–5 jours ouvrables",
+      "cell_13": "SKUs sur mesure",
+      "cell_14": "5–10 jours ouvrables"
+    },
+    "service-faq": {
+      "label_1": "FAQ",
+      "h2_1": "Questions courantes — vente de clôture à silt",
+      "question_1": "Dois-je payer la livraison pour la vente de clôture à silt ?",
+      "answer_1": "La livraison standard est incluse pour les commandes de plus de 2 000 $ dans les grandes villes (Grand Toronto, Grand Montréal, Calgary, Edmonton, Grand Vancouver). En dehors des grandes villes, le transport est ajouté à la commande selon la distance et la route. Le déchargement est votre responsabilité — chariot élévateur recommandé pour palettes complètes.",
+      "question_2": "Puis-je commander des paquets partiels ou dois-je acheter des rouleaux complets ?",
+      "answer_2": "Nous vendons au pied linéaire et regroupons la quincaillerie en conséquence. Vous ne payez pas l'excédent. Pour clôture à silt, nous arrondissons à la longueur standard (typiquement rouleaux de 50′ ou 100′) et créditons les accessoires retournables non utilisés.",
+      "question_3": "Quelle est la différence entre prix de vente et prix installé ?",
+      "answer_3": "La vente est matériaux seulement — livrés à votre site, vous (ou votre équipe) installez. Le prix installé inclut relevé, forage des poteaux, semelles béton, installation, quincaillerie au couple, nettoyage et garantie 5 ans. Installé ajoute typiquement 25–40 $/pi linéaire en résidentiel.",
+      "question_4": "Vendez-vous partout au Canada ?",
+      "answer_4": "Vente d'un océan à l'autre, Halifax à Victoria, incluant Yukon et Territoires du Nord-Ouest. Le délai augmente avec la distance — 1–2 jours dans les grandes villes, 3–5 jours pour Maritimes et Prairies rurales, 7–14 jours pour le grand Nord."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Clôtures",
+            "item": "https://fenced.cahttps://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôture à silt",
+            "item": "https://fenced.cahttps://fenced.ca/fr/clotures/silt",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Vente",
+            "item": "https://fenced.cahttps://fenced.ca/fr/clotures/silt/supply",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture à silt — Vente",
+        "description": "Clôture en géotextile pour contrôle de l'érosion et du sédiment sur les chantiers. Hauteur standard 36 po, renforcée par treillis. Conforme aux plans de contrôle érosion-sédiment.",
+        "serviceType": "Fence vente",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Ontario",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Quebec",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "British Columbia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Manitoba",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Saskatchewan",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Nova Scotia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "New Brunswick",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Newfoundland and Labrador",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Prince Edward Island",
+            "@context": "https://schema.org"
+          }
+        ],
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Particuliers, entrepreneurs, commercial, municipal",
+          "@context": "https://schema.org"
+        },
+        "category": "site-services",
+        "url": "https://fenced.ca/fr/clotures/silt/supply",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://fenced.ca/quote",
+          "servicePhone": "+1-833-362-3555",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

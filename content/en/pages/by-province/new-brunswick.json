@@ -1,0 +1,1777 @@
+{
+  "url": "https://fenced.ca/by-province/new-brunswick",
+  "path": "/by-province/new-brunswick",
+  "lang": "en",
+  "template": "region",
+  "original": "site/by-province/new-brunswick/index.html",
+  "originalSHA256": "b752427b575e6d53d5fc4ac58655352bd2d6f9f81ccd551ac899b01b4e5fe1e1",
+  "seo": {
+    "title": "Fences in New Brunswick | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence supply, rental and installation across New Brunswick — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences in New Brunswick | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence supply, rental and installation across New Brunswick — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/by-province/new-brunswick"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences in New Brunswick | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence supply, rental and installation across New Brunswick — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/by-province/new-brunswick"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/by-province/new-brunswick",
+      "fr-CA": "https://fenced.ca/fr/par-province/new-brunswick",
+      "x-default": "https://fenced.ca/by-province/new-brunswick"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/by-province/new-brunswick"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/by-province/new-brunswick"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/par-province/new-brunswick"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/by-province/new-brunswick"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/by-province/%5Bprovince%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fences in New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frost depth & post engineering in New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pool-fence law in New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Climate and material fit for New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Best-fit materials for New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "New Brunswick — permits & pricing band",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Permit requirements",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pricing band",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How we serve New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "3 cities we serve in New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "MonctonNB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Saint JohnNB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "FrederictonNB",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common questions about New Brunswick",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Get a New Brunswick quote in 24 hours",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What we need to quote",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What you get back",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Start the quote",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "New Brunswick cities",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Common materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "By Province",
+              "item": "https://fenced.cahttps://fenced.ca/by-province",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "New Brunswick",
+              "item": "https://fenced.cahttps://fenced.ca/by-province/new-brunswick",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are bilingual quotes and contracts required in NB?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — New Brunswick is the only officially bilingual province, and public-sector contracts must be available in both French and English. We provide bilingual documentation by default for any NB project.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What's the Bay of Fundy wind exposure mean for fence design?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Properties facing the Bay of Fundy regularly see sustained 70 km/h winds with gusts over 100 km/h. We reduce post centres to 6′, brace all corners and gates, and recommend chain-link or aluminum over solid wood privacy on the most exposed sites.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How does freeze-thaw affect Saint John River valley installations?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Saint John River valley experiences spring flooding and ice scour — fences on flood-plain properties need posts set even deeper than code (often 1.8 m vs 1.5 m standard) to prevent ice-jacking during spring breakup.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Province"
+        ],
+        [
+          "h1",
+          "Fences in New Brunswick"
+        ],
+        [
+          "p",
+          "Supply, rental, and installation across New Brunswick. 3 cities served, with frost-rated engineering and provincial pool-fence compliance."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Engineering"
+        ],
+        [
+          "h2",
+          "Frost depth & post engineering in New Brunswick"
+        ],
+        [
+          "p",
+          "Frost-depth range: 1.2 m (Moncton, southern NB) – 1.5 m (Edmundston, northern NB)"
+        ],
+        [
+          "p",
+          "Frost depth ranges 1.2 m on the southern coast to 1.5 m inland and in the Saint John River valley. Northern NB (Edmundston, Bathurst): 1.5 m+."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Pool-fence regulation"
+        ],
+        [
+          "h2",
+          "Pool-fence law in New Brunswick"
+        ],
+        [
+          "p",
+          "New Brunswick uses the National Building Code (1.2 m enclosure). Bilingual (French/English) permit and inspection documents required throughout the province."
+        ],
+        [
+          "p",
+          "Source: National Building Code adopted by NB; Moncton By-law H-101"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Climate fit"
+        ],
+        [
+          "h2",
+          "Climate and material fit for New Brunswick"
+        ],
+        [
+          "p",
+          "Maritime with continental influence inland. Saint-Lawrence valley sees salt-spray and ice loading. Fundy coast experiences extreme tide-driven wind exposure. Winter snow load 1.5–2.5 kPa."
+        ],
+        [
+          "h3",
+          "Best-fit materials for New Brunswick"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "p",
+          "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Permits & pricing"
+        ],
+        [
+          "h2",
+          "New Brunswick — permits & pricing band"
+        ],
+        [
+          "h3",
+          "Permit requirements"
+        ],
+        [
+          "p",
+          "Most NB municipalities permit-required over 2.0 m residential. Pool enclosures always permitted. Bilingual documents standard."
+        ],
+        [
+          "h3",
+          "Pricing band"
+        ],
+        [
+          "p",
+          "Residential cedar 6′: $42–62 LF; PVC-coated chain-link 6′: $32–52 LF; commercial 8′: $50–80 LF."
+        ],
+        [
+          "p",
+          "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a New Brunswick quote in 24 hours →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Coverage"
+        ],
+        [
+          "h2",
+          "How we serve New Brunswick"
+        ],
+        [
+          "p",
+          "We deliver across New Brunswick in 3–5 business days. Moncton, Fredericton, and Saint John have the fastest turn-around; northern NB and rural counties add 1–2 days."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Cities served"
+        ],
+        [
+          "h2",
+          "3 cities we serve in New Brunswick"
+        ],
+        [
+          "h3",
+          "MonctonNB"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 79k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "Saint JohnNB"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 70k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "FrederictonNB"
+        ],
+        [
+          "p",
+          "Frost depth 150 cm · pop. 63k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "p",
+          "→ See all cities we serve across Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common questions about New Brunswick"
+        ],
+        [
+          "summary",
+          "Are bilingual quotes and contracts required in NB?"
+        ],
+        [
+          "div",
+          "Yes — New Brunswick is the only officially bilingual province, and public-sector contracts must be available in both French and English. We provide bilingual documentation by default for any NB project."
+        ],
+        [
+          "summary",
+          "What's the Bay of Fundy wind exposure mean for fence design?"
+        ],
+        [
+          "div",
+          "Properties facing the Bay of Fundy regularly see sustained 70 km/h winds with gusts over 100 km/h. We reduce post centres to 6′, brace all corners and gates, and recommend chain-link or aluminum over solid wood privacy on the most exposed sites."
+        ],
+        [
+          "summary",
+          "How does freeze-thaw affect Saint John River valley installations?"
+        ],
+        [
+          "div",
+          "The Saint John River valley experiences spring flooding and ice scour — fences on flood-plain properties need posts set even deeper than code (often 1.8 m vs 1.5 m standard) to prevent ice-jacking during spring breakup."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Next step"
+        ],
+        [
+          "h2",
+          "Get a New Brunswick quote in 24 hours"
+        ],
+        [
+          "h3",
+          "What we need to quote"
+        ],
+        [
+          "li",
+          "Linear feet and height"
+        ],
+        [
+          "li",
+          "Postal code (we confirm frost depth + local code)"
+        ],
+        [
+          "li",
+          "Material preference (or we'll spec)"
+        ],
+        [
+          "li",
+          "Gate count and type"
+        ],
+        [
+          "h3",
+          "What you get back"
+        ],
+        [
+          "li",
+          "Itemized material list"
+        ],
+        [
+          "li",
+          "Installed-price option (with warranty)"
+        ],
+        [
+          "li",
+          "Lead-time confirmation"
+        ],
+        [
+          "li",
+          "Permit-coordination cost (if needed)"
+        ],
+        [
+          "h3",
+          "Start the quote"
+        ],
+        [
+          "p",
+          "Two-minute form. Bilingual quote returned in 24 hours."
+        ],
+        [
+          "a",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "New Brunswick cities"
+        ],
+        [
+          "li",
+          "Moncton"
+        ],
+        [
+          "li",
+          "Saint John"
+        ],
+        [
+          "li",
+          "Fredericton"
+        ],
+        [
+          "h3",
+          "Common materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "h3",
+          "Guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/new-brunswick",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/new-brunswick",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a New Brunswick quote in 24 hours →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/moncton",
+      "text": "MonctonNB Frost depth 150 cm · pop. 79k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/saint-john",
+      "text": "Saint JohnNB Frost depth 150 cm · pop. 70k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/fredericton",
+      "text": "FrederictonNB Frost depth 150 cm · pop. 63k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "→ See all cities we serve across Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/cities/moncton",
+      "text": "Moncton"
+    },
+    {
+      "area": "main",
+      "href": "/cities/saint-john",
+      "text": "Saint John"
+    },
+    {
+      "area": "main",
+      "href": "/cities/fredericton",
+      "text": "Fredericton"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Are bilingual quotes and contracts required in NB?",
+      "answer": "Yes — New Brunswick is the only officially bilingual province, and public-sector contracts must be available in both French and English. We provide bilingual documentation by default for any NB project.",
+      "expanded": false
+    },
+    {
+      "question": "What's the Bay of Fundy wind exposure mean for fence design?",
+      "answer": "Properties facing the Bay of Fundy regularly see sustained 70 km/h winds with gusts over 100 km/h. We reduce post centres to 6′, brace all corners and gates, and recommend chain-link or aluminum over solid wood privacy on the most exposed sites.",
+      "expanded": false
+    },
+    {
+      "question": "How does freeze-thaw affect Saint John River valley installations?",
+      "answer": "The Saint John River valley experiences spring flooding and ice scour — fences on flood-plain properties need posts set even deeper than code (often 1.8 m vs 1.5 m standard) to prevent ice-jacking during spring breakup.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Are bilingual quotes and contracts required in NB?",
+      "answer": "Yes — New Brunswick is the only officially bilingual province, and public-sector contracts must be available in both French and English. We provide bilingual documentation by default for any NB project."
+    },
+    {
+      "question": "What's the Bay of Fundy wind exposure mean for fence design?",
+      "answer": "Properties facing the Bay of Fundy regularly see sustained 70 km/h winds with gusts over 100 km/h. We reduce post centres to 6′, brace all corners and gates, and recommend chain-link or aluminum over solid wood privacy on the most exposed sites."
+    },
+    {
+      "question": "How does freeze-thaw affect Saint John River valley installations?",
+      "answer": "The Saint John River valley experiences spring flooding and ice scour — fences on flood-plain properties need posts set even deeper than code (often 1.8 m vs 1.5 m standard) to prevent ice-jacking during spring breakup."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

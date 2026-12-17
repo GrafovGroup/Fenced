@@ -1,0 +1,69 @@
+/* Native replacement for JavaScript-injected styles and pin positions. */
+@keyframes drawer-in {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.pin-spacer { position: relative; }
+.pin-spacer > .scene { position: sticky; top: 0; }
+@media (prefers-reduced-motion: reduce) {
+  /* Production leaves both at opacity zero when animations are off. */
+  .scene-convergence .conv-grid, .scene-convergence .conv-copy { opacity: 1; }
+}
+#quote-preview {
+  padding: 32px;
+  border: 1px solid var(--brass);
+  color: var(--paper);
+  scroll-margin-top: 96px;
+  outline: none;
+}
+#quote-preview p:first-child {
+  font: 20px var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: .005em;
+  margin-bottom: 8px;
+}
+#quote-preview p:last-child { color: var(--paper-dim); line-height: 1.6; }
+
+/* Preserve the phone language target without the 14px hamburger overlap. */
+@media (max-width: 1024px) {
+  .mobile-lang-switch { transform: translateX(30px); }
+}
+/* Keep the original desktop controls at the narrow end of the header. */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .header-inner { gap: 12px; padding-inline: 12px; }
+  .site-header .nav-links { gap: 12px; }
+  .site-header .header-actions { gap: 8px !important; }
+}
+/* A long French word may otherwise run outside its heading or grid track. */
+h1, h2, h3, h4, .pillar-main, .page-hero, .section, .site-footer {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .pillar-body { grid-template-columns: minmax(0,1fr); }
+  .pillar-toc, .pillar-main { min-width: 0; overflow-wrap: anywhere; }
+  .pillar-body .btn { white-space: normal; }
+}
+@media (max-width: 380px) {
+  .spec-row { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .faq-item summary { padding-right: 10px; }
+}
+@media (prefers-reduced-motion: reduce) and (max-width: 400px) {
+  .scene-copy { padding-inline: 6vw; }
+}
+@media (prefers-reduced-motion: reduce) and (max-width: 365px) {
+  .scene-foot { flex-direction: column; gap: 8px; }
+  .scene-copy-inner .eyebrow { white-space: normal; }
+}
+@media (max-width: 389px) {
+  /* Let adjacent single-word crumbs wrap between spans. */
+  nav[aria-label="Breadcrumb"] .container > span {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Keep the original whole-word product titles at all widths. */
+.pillar-hero h1 { overflow-wrap: normal; }
+
+@media (min-width: 390px) { .hp .scene-h2 { overflow-wrap: normal; } }

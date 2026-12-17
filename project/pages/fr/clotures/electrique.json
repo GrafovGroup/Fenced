@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Clôture électrique"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quel est le coût moyen d'une clôture électrique?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coût d'une clôture électrique au Canada en 2026 selon l'application. Clôture agricole — fil à haute traction lisse sur piquets isolés avec énergiseur — 1,50 $ à 4,00 $/pi linéaire en fourniture pour 4-5 fils, plus 300-1 500 $ pour l'énergiseur dimensionné à la longueur. Pour 300 m de périmètre, comptez 1 800 $ à 5 500 $ en fourniture. Clôture sécurité périmétrale (en couronnement sur palissage ou maille) : 8 $ à 15 $/pi. Confinement canin (fil enterré + colliers) : 400 $ à 1 500 $. Main-d'œuvre 500 $ à 3 000 $ selon longueur et terrain.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Les clôtures électriques sont-elles légales au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — les clôtures électriques sont légales au Canada en usage agricole et sécuritaire, mais les règles varient par province et par municipalité. La clôture électrique agricole est sans restriction sur les terres rurales et agricoles dans toutes les provinces; pratique standard : énergiseur certifié CSA, panneaux d'avertissement tous les 50 m, périmètre mis à la terre. La clôture périmétrale en couronnement est permise sur les sites commerciaux et industriels avec signalisation et hauteur totale minimale de 2,4 m, mais plusieurs grandes villes — Toronto, Vancouver, Montréal — la restreignent en zonage résidentiel.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Puis-je légalement installer une clôture électrique autour de ma propriété résidentielle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cela dépend de votre municipalité et de votre zonage. En milieu rural ou en banlieue avec terrain assez grand pour héberger du bétail, une clôture électrique agricole à basse impédance est généralement permise. En zone résidentielle urbaine, la clôture électrique périmétrale est habituellement interdite ou limitée à une configuration en couronnement sur clôture principale d'au moins 1,8 m. Toronto, Montréal, Vancouver et Calgary interdisent la clôture électrique au sol en zone résidentielle. Les systèmes de confinement canin (fil enterré + collier) ne sont pas réglementés comme clôture électrique.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Une clôture électrique doit-elle former un circuit complet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Une clôture électrique ne doit pas être en boucle fermée — ce n'est pas un circuit complet au sens du câblage domestique. Le chemin du courant est : énergiseur → fil de clôture → animal touche le fil → corps de l'animal → sol → tiges de mise à la terre → retour à l'énergiseur. Une clôture linéaire avec terminaisons fonctionne tant que la borne de l'énergiseur est sur le fil et la borne de terre sur les tiges (typiquement 3 tiges galvanisées de 2 m enfoncées à 3 m d'écart). Sol sec ou gelé réduit le retour de courant; en hiver on ajoute souvent un fil de retour-terre comme chemin parallèle.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture électrique",
+        "description": "Énergisants solaires et CA, polyfil, polycorde, polyruban, fil d'acier. Kits permanents et portables. Bétail et faune. Joules pour chaque taille de troupeau.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "agricultural",
+        "url": "https://fenced.ca/fr/clotures/electrique"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Clôture électrique",
+        "description": "Énergisants solaires et CA, polyfil, polycorde, polyruban, fil d'acier. Kits permanents et portables. Bétail et faune. Joules pour chaque taille de troupeau.",
+        "category": "agricultural",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/electrique",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Clôture électrique — Vente",
+            "url": "https://fenced.ca/fr/clotures/electrique/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Clôture électrique — Installation",
+            "url": "https://fenced.ca/fr/clotures/electrique/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture électrique",
+            "item": "https://fenced.ca/fr/clotures/electrique",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

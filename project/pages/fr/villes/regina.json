@@ -1,0 +1,93 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/villes",
+      "link_2": "Villes",
+      "label_2": "·",
+      "label_3": "Regina"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Villes",
+            "item": "https://fenced.ca/fr/villes",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Regina",
+            "item": "https://fenced.ca/fr/villes/regina",
+            "@context": "https://schema.org"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Vente, location et installation de clôtures",
+        "name": "Fenced.ca — clôtures à Regina",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Regina",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "Saskatchewan",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "url": "https://fenced.ca/fr/villes/regina"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "City",
+        "name": "Regina",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Saskatchewan",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 50.4452,
+          "longitude": -104.6189,
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

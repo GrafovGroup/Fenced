@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "label_3": "Farm & Agricultural Fence"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is it cheaper to buy a prefab farm fence or build it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For farm fence, \"buy\" almost always wins — farm fencing is sold as rolls of high-tensile wire, woven wire, or page wire that you install on field-cut wood posts or driven steel T-posts. There's no meaningful prefab vs custom-build choice. The real cost decision is wire type: 4-strand barbed wire is the cheapest at $0.80-1.50/ft supply, high-tensile smooth wire (3-5 strands) runs $1.20-2.80/ft, woven page wire (typically 8-12-32 or 10-47-12 patterns) runs $1.80-4.00/ft, and welded-wire panels run $3.50-6.00/ft. Posts are the second cost: wood ranch posts $8-18 each, driven steel T-posts $8-12, pressure-treated 4x4 corner posts $20-40. For 100 acres of perimeter (roughly 5,300 ft) plan $12,000-25,000 supply for a 4-strand barbed system, $20,000-50,000 for woven wire suitable for cattle and goats.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best way to fence a farm?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The best farm fence depends on what you're containing. Cattle: 4-strand high-tensile smooth wire with one electrified strand, or woven page wire for tight rotational grazing. Sheep and goats: woven page wire with a smaller mesh size (4-inch maximum), often topped with one electric strand to stop climbing. Horses: 3-board oak or vinyl-coated polymer rail at 4-5 ft, visible to prevent run-through; never barbed wire (injury risk). Hog: woven hog panel or hot wire at snout and shoulder height. Cross-fencing for rotational paddocks: single-strand electric on insulated step-in posts, cheap and fast to move. Perimeter is permanent (woven or high-tensile), interior is portable (electric tape or polywire). Corner construction is the make-or-break detail — a properly braced H-corner holds wire tension for 25-40 years; a single post fails at year 5.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is the cheapest farm fence to build?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The cheapest farm fence by a wide margin is single-strand electric on step-in posts — under $0.50 per linear foot supply, ideal for temporary paddocks and rotational grazing on cattle. For permanent perimeter, 4-strand barbed wire on driven steel T-posts is the budget standard at $0.80-1.50 per foot supply, suits cattle in fenced ranchland with low predator pressure. Avoid barbed for horses (injury), avoid it for any property bordering recreational trails (liability), and check your municipal bylaw — some counties restrict barbed wire near roads or trails. The next tier up is high-tensile smooth wire 4-5 strand at $1.20-2.80 supply, which lasts longer and is safer around horses. Cheapest is rarely cheapest in 20-year terms: a $1.50/ft barbed perimeter that rusts and sags at year 10 needs full replacement, while a $2.50/ft high-tensile run will hold 25-40 years.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Does Fenced.ca supply fences across all of Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between supply, rental, and installation through Fenced.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a fence cost in Canada in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Farm & Agricultural Fence",
+        "description": "Woven wire (page wire), barbed wire, cattle panels, sheep & goat fence, horse-rail vinyl, high-tensile smooth wire, T-posts. Bulk rolls + pallet pricing.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "agricultural",
+        "url": "https://fenced.ca/fences/farm"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Farm & Agricultural Fence",
+        "description": "Woven wire (page wire), barbed wire, cattle panels, sheep & goat fence, horse-rail vinyl, high-tensile smooth wire, T-posts. Bulk rolls + pallet pricing.",
+        "category": "agricultural",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fences/farm",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Farm & Agricultural Fence — Supply",
+            "url": "https://fenced.ca/fences/farm/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Farm & Agricultural Fence — Installation",
+            "url": "https://fenced.ca/fences/farm/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fences",
+            "item": "https://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Farm & Agricultural Fence",
+            "item": "https://fenced.ca/fences/farm",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "site": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 178,
+      "endCharacterExclusive": 3221,
+      "literalSHA256": "af118a918243e34690bb0d143cb124fd557576070f32fe5a25303f9ac3558731"
+    }
+  ],
+  "products": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 3224,
+      "endCharacterExclusive": 153571,
+      "literalSHA256": "3ff14015d13ea0744b759650f6bc51d3a02b9366f775b8349a4a935a8f6ef31e"
+    }
+  ],
+  "industries": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 153574,
+      "endCharacterExclusive": 208349,
+      "literalSHA256": "85fc3b3dfe30cd96ff95a848b1cdd547adb956595f53f5665620f056295c169a"
+    }
+  ],
+  "cities": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 208352,
+      "endCharacterExclusive": 450475,
+      "literalSHA256": "0062bce58ec4b6ea0368854cab914020aa31193b0614242bca9ec726b5f5438b"
+    }
+  ],
+  "calls-to-action": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 450478,
+      "endCharacterExclusive": 456836,
+      "literalSHA256": "532e375e912b332346a55571425f21054fa6c8c528ce811b6aee6e451e3696e6"
+    }
+  ],
+  "en/strings": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 456839,
+      "endCharacterExclusive": 461436,
+      "literalSHA256": "bda8dbe2ef4d35972fda1f54e6bc1bf0e92f526e589616de4c313d250d4a37be"
+    }
+  ],
+  "fr/strings": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 461439,
+      "endCharacterExclusive": 466871,
+      "literalSHA256": "102bad81543d8df45c185c8efe3ca1e6710fba3dd20bb540ba6c18b911e80c5e"
+    }
+  ],
+  "featured-cities": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 468074,
+      "endCharacterExclusive": 468138,
+      "literalSHA256": "f73c145ef162e073ae337105ca2a856c719855cb8bd420e890e5b80f8129dc99"
+    }
+  ],
+  "featured-materials": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 468141,
+      "endCharacterExclusive": 468208,
+      "literalSHA256": "8b5c96293d74be11a62c823adfb753bab810e9af0baf9d14726e99d0b4e4f72d"
+    }
+  ],
+  "featured-industries": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 468211,
+      "endCharacterExclusive": 468307,
+      "literalSHA256": "90088094ad79258daffb8244b03e7ebe431e05f19f77ce984c4133328b2c8083"
+    }
+  ],
+  "hero-services": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 476082,
+      "endCharacterExclusive": 476201,
+      "literalSHA256": "73829d4a423b1acdcfe90412dcd29edf8770d23d45e5295374b7f3146cff4b20"
+    }
+  ],
+  "service-choices": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "file": "site/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "sourceSHA256": "23e6b022c1c0079d07d401c06fa4f367e347e185167cc4d00cd6b94e6ff06b6e",
+      "startCharacter": 476204,
+      "endCharacterExclusive": 476249,
+      "literalSHA256": "0a3d134d194264e02896942847f759a09a91c72a675e58e75b12244973b2844c"
+    }
+  ],
+  "testimonials": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 15859,
+      "endCharacterExclusive": 21054,
+      "literalSHA256": "a84b456fd373271f603ac4bb9a542bed99162a5001d4157ece41551af0c74705"
+    }
+  ],
+  "featured-testimonials": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 26180,
+      "endCharacterExclusive": 26249,
+      "literalSHA256": "24271542bad3972cc66f94229228dffeb005c21736a000e32b2cdd398cebe5b4"
+    }
+  ],
+  "hero-scenes": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 21735,
+      "endCharacterExclusive": 26177,
+      "literalSHA256": "7d2291284807a13bdfc5c6ad7496c0ab8d668688d71366746fd357dc809ec6fa"
+    }
+  ],
+  "hero-shortcuts": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 30921,
+      "endCharacterExclusive": 31324,
+      "literalSHA256": "4910d4832a51c308e8cc85d767350678159d33deb2aa7d1393c48afab25706d3"
+    }
+  ],
+  "map-pins": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 866,
+      "endCharacterExclusive": 1117,
+      "literalSHA256": "3b09bd35c6e2b4dea9ed495feda37246e503a1cc06531e45567261518d634aef"
+    }
+  ],
+  "trust-logos": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 38148,
+      "endCharacterExclusive": 38232,
+      "literalSHA256": "efd58d00ad1b55e6a1aac8cd1d624505dbe9b224840d62186cf880a6f4a99c0b"
+    }
+  ],
+  "en/promises": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 38688,
+      "endCharacterExclusive": 38937,
+      "literalSHA256": "7013401419438ea9ae8c063f469efb9b387ca9c93eb5b5a0012066fc1896948b"
+    }
+  ],
+  "fr/promises": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/4080-358b921da850a9f4.js",
+      "file": "site/_next/static/chunks/4080-358b921da850a9f4.js",
+      "sourceSHA256": "d54c23af6413d24bcf300f6f6ebef7726810349054cdc2f6362e836bb508dcdb",
+      "startCharacter": 38363,
+      "endCharacterExclusive": 38687,
+      "literalSHA256": "cc70c9089cc5c265205eb0a130b34b893f31ae45e8623be6cb5120cd485cd9dc"
+    }
+  ],
+  "attribution-keys": [
+    {
+      "url": "https://fenced.ca/_next/static/chunks/9412-24518db64486bf39.js",
+      "file": "site/_next/static/chunks/9412-24518db64486bf39.js",
+      "sourceSHA256": "6faa107e3d5d7cc066f25321bf5d6844409f95a1bf14ef574203fea23ef793f6",
+      "startCharacter": 15422,
+      "endCharacterExclusive": 15522,
+      "literalSHA256": "67057e4624e6ce202bb964213525e34365666a4761bec794e92c61cf81b3515f"
+    },
+    {
+      "url": "https://fenced.ca/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "file": "site/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "sourceSHA256": "513b5b51986aaa2e8644e4ec8a09f684e631ee655112dbb4e331357d112480b9",
+      "startCharacter": 321,
+      "endCharacterExclusive": 421,
+      "literalSHA256": "67057e4624e6ce202bb964213525e34365666a4761bec794e92c61cf81b3515f"
+    }
+  ]
+}

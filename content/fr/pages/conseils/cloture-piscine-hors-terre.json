@@ -1,0 +1,1678 @@
+{
+  "url": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre",
+  "path": "/fr/conseils/cloture-piscine-hors-terre",
+  "lang": "fr",
+  "template": "guide",
+  "original": "site/fr/conseils/cloture-piscine-hors-terre/index.html",
+  "originalSHA256": "7fe02802cfebece6e02d99b3c7b0402ca6c5ead294fc4f0c164c29023d4a4099",
+  "seo": {
+    "title": "Clôture piscine hors-terre Canada — terrasse ou sol",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Les exigences pour les clôtures de piscine hors-terre ont changé partout au Canada avec la mise à jour 2025 du règlement québécois sur la sécurité des piscines"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôture piscine hors-terre Canada — terrasse ou sol"
+      },
+      {
+        "property": "og:description",
+        "content": "Les exigences pour les clôtures de piscine hors-terre ont changé partout au Canada avec la mise à jour 2025 du règlement québécois sur la sécurité des piscines"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôture piscine hors-terre Canada — terrasse ou sol"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Les exigences pour les clôtures de piscine hors-terre ont changé partout au Canada avec la mise à jour 2025 du règlement québécois sur la sécurité des piscines"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre",
+      "en-CA": "https://fenced.ca/guides/above-ground-pool-fence",
+      "x-default": "https://fenced.ca/guides/above-ground-pool-fence"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/above-ground-pool-fence"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/above-ground-pool-fence"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/conseils/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Clôture pour piscine hors-terre",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Deux approches de pose",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "La paroi de la piscine comme partie de l'enceinte",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Piscines gonflables et à parois souples",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Permis et inspection",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Trousses Fenced.ca pour piscine hors-terre",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides reliés",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prochaine étape",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quelle est la réglementation Québec sur les clôtures de piscine en 2025?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le Règlement sur la sécurité des piscines résidentielles du Québec, mis à jour en 2025, exige que toute piscine résidentielle — creusée, hors-terre de plus de 60 cm, ou semi-creusée — soit entourée d'une enceinte d'au moins 1,2 m (4 pi). L'enceinte ne doit comporter aucun élément horizontal ni espace permettant l'escalade, et l'écart entre les piquets verticaux ne doit pas dépasser 10 cm. Les portails doivent être à fermeture et verrouillage automatiques, avec le loquet du côté piscine à au moins 1,5 m du sol. La mise à jour 2025 a rendu le règlement rétroactif : les piscines installées avant 2010 doivent maintenant se conformer. Verre, aluminium piquet et PVC sont tous conformes.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Combien coûte une clôture installée autour d'une piscine?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le coût d'une clôture de piscine installée au Canada en 2026 varie de 30 $ à 150 $/pi linéaire selon matériau et exigences réglementaires. Pour une piscine résidentielle typique avec 36-55 m de périmètre, comptez 4 000 $ à 25 000 $ clé en main. Aluminium piquet (le plus courant) : 40-80 $/pi installé. Verre sur poteaux aluminium ou inox : 90-180 $/pi — le haut de gamme. Vinyle piquet : 35-60 $/pi. Caractéristiques obligatoires : portails à fermeture et verrouillage automatiques (400-1 200 $ chacun), écart maximal 10 cm entre piquets, aucun élément horizontal escaladable sous 1,2 m, hauteur minimale 1,2 m (Québec, Ontario) ou 1,5 m (C.-B.). Permis municipal 150-400 $.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Suis-je légalement obligé d'avoir une clôture autour de ma piscine au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — toutes les provinces canadiennes ayant un parc résidentiel de piscines significatif ont une législation d'enceinte exigeant une barrière autour des piscines résidentielles. Ontario : Pool Enclosure Act et règlements municipaux — 1,2 m minimum, portails à fermeture/verrouillage automatique, écarts piquets max 10 cm. Québec : Règlement sur la sécurité des piscines résidentielles (mis à jour 2025) — 1,2 m minimum, rétroactif à toutes les piscines y compris avant 2010. C.-B. : Code du bâtiment Partie 9 + règlements municipaux — typiquement 1,5 m. Prairies : 1,5 m dans la majorité des grandes villes. Vérifiez toujours votre municipalité.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est l'option de clôture de piscine la moins chère qui respecte le code?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Clôture de piscine conforme la moins chère : aluminium piquet thermolaqué noir à 1,2 m, 35-50 $/pi en fourniture, 40-65 $/pi installé. L'aluminium est le produit de volume pour la piscine au Canada car il rencontre toutes les exigences du code (écart piquet, pas d'éléments horizontaux escaladables, compatibilité portail à fermeture automatique, résistance à la corrosion) sans le prix du verre. La maille de chaîne est le matériau le moins cher mais NE rencontre PAS le code piscine dans la plupart des municipalités canadiennes car les losanges sont escaladables. Le bois est admissible en règle mais le chlore + UV + gel le consomme en 8-10 ans. Portails à fermeture et verrouillage automatiques : 400-900 $ chacun.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelles sont les règles d'une clôture de piscine en Ontario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Règles de clôture de piscine en Ontario en 2026 : Pool Enclosure Act provincial + règlement municipal (Toronto, Mississauga, Ottawa, Hamilton ont leurs spécificités). Exigences fondamentales : hauteur minimale 1,2 m côté extérieur; aucun élément horizontal entre 100 mm et 900 mm au-dessus du sol; écart entre piquets ou maille ≤100 mm; espace au sol ≤100 mm; portails à fermeture et verrouillage automatiques, loquet côté piscine à au moins 1,5 m; portails s'ouvrant vers l'extérieur; permis et inspection finale municipale avant remplissage. La maille de chaîne est généralement refusée car escaladable. La maison peut servir d'un côté si toutes les portes sur la piscine sont à fermeture automatique avec alarme.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quel est le coût moyen d'une clôture autour d'une piscine?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Coût moyen d'une clôture autour d'une piscine au Canada en 2026 pour un périmètre résidentiel typique de 45 m : 7 500 $ - 15 000 $ clé en main en aluminium piquet, 13 000 $ - 27 000 $ en verre sur poteaux aluminium ou inox, 5 500 $ - 9 000 $ en vinyle piquet. Par pied linéaire installé : aluminium 50-100 $, verre 90-180 $, vinyle 35-60 $. Portails à fermeture/verrouillage automatique : 400-1 200 $ chacun. Permis et inspection : 150-400 $. Facteurs à la hausse : terrasses multi-niveaux nécessitant des sections étagées, finis sur mesure thermolaqués, verre sans cadre avec fixations point inox.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Conseils",
+              "item": "https://fenced.ca/fr/conseils",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Clôture pour piscine hors-terre",
+              "item": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Clôture pour piscine hors-terre",
+          "description": "Les exigences pour les clôtures de piscine hors-terre ont changé partout au Canada avec la mise à jour 2025 du règlement québécois sur la sécurité des piscines et les modifications municipales en cours. Les piscines hors-terre ne sont PAS exemptées — la plupart des municipalités les traitent comme l",
+          "url": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Conseils·"
+        ],
+        [
+          "span",
+          "Clôture pour piscine hors-terre"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Clôture pour piscine hors-terre"
+        ],
+        [
+          "p",
+          "Guide complet sur above ground pool fence pour propriétaires et entrepreneurs au Canada."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "À retenir"
+        ],
+        [
+          "li",
+          "Sujet traité: above ground pool fence — spécifications, options et choix typiques pour le marché canadien."
+        ],
+        [
+          "li",
+          "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet."
+        ],
+        [
+          "li",
+          "Vente, location et installation disponibles partout au Canada — devis sous 24 h."
+        ],
+        [
+          "li",
+          "Voir aussi : above ground pool fence, pool fence for above ground pool, above ground swimming pool fence."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Les exigences pour les clôtures de piscine hors-terre ont changé partout au Canada avec la mise à jour 2025 du règlement québécois sur la sécurité des piscines et les modifications municipales en cours. Les piscines hors-terre ne sont PAS exemptées — la plupart des municipalités les traitent comme les piscines creusées et exigent une enceinte si la profondeur d'eau ou la hauteur de paroi dépasse 60 cm. Cette page couvre les deux approches de pose pratiques et ce qui est conforme."
+        ],
+        [
+          "h2",
+          "Deux approches de pose"
+        ],
+        [
+          "p",
+          "1) Garde-corps sur terrasse. Si votre piscine hors-terre est entourée d'une terrasse, le garde-corps de la terrasse peut faire partie de l'enceinte de piscine. Exigences : garde-corps d'au moins 1,2 m (Québec, Ontario) ou 1,5 m (C.-B., la plupart des municipalités) au-dessus de la surface de marche; espacement des barreaux ≤ 100 mm; pas d'élément horizontal escaladable; portail à l'escalier d'accès à fermeture et verrouillage automatiques. Le garde-corps en aluminium piquet rencontre tout ceci d'emblée. Coût : 50-100 $/pi installé."
+        ],
+        [
+          "p",
+          "2) Clôture au sol autour de l'emprise de la piscine. Si la piscine est posée à même le sol ou sur un petit déniveler, installer une clôture périmétrale (typiquement à 1,5-2,5 m de la paroi pour éviter les prises de saisie). Mêmes 1,2-1,5 m de hauteur, ≤ 100 mm d'écart, portails à fermeture automatique. Aluminium piquet, vinyle piquet ou verre sur poteaux aluminium sont tous conformes."
+        ],
+        [
+          "h2",
+          "La paroi de la piscine comme partie de l'enceinte"
+        ],
+        [
+          "p",
+          "Certaines municipalités acceptent que la paroi de la piscine elle-même compte comme partie de l'enceinte à condition que l'échelle ou les marches soient amovibles et verrouillées hors usage, que la paroi soit à au moins 1,2 m du sol environnant, et qu'aucune aide à l'escalade fixe (chaises, jardinières, coffres) ne soit à moins de 1 m de la paroi. La mise à jour 2025 du Québec a spécifiquement resserré ceci — plusieurs municipalités exigent maintenant une clôture séparée autour de l'emprise quelle que soit la hauteur de paroi."
+        ],
+        [
+          "h2",
+          "Piscines gonflables et à parois souples"
+        ],
+        [
+          "p",
+          "Les piscines gonflables et à parois souples de plus de 60 cm de profondeur exigent typiquement une enceinte aussi — le seuil est la profondeur, pas le type de construction. Une piscine familiale gonflable de 76 cm sans enceinte viole les règlements du Québec, de l'Ontario et de la plupart des provinces même si elle est saisonnière. Vider la piscine sous 60 cm hors surveillance, ou la clôturer."
+        ],
+        [
+          "h2",
+          "Permis et inspection"
+        ],
+        [
+          "p",
+          "Permis municipaux typiquement exigés : permis de piscine (100-300 $) plus permis d'enceinte / clôture (50-200 $) plus inspection finale avant remplissage légal. Les assureurs de piscine exigent aussi typiquement une enceinte conforme — la plupart ne paient pas de réclamation sur piscine non enclose."
+        ],
+        [
+          "h2",
+          "Trousses Fenced.ca pour piscine hors-terre"
+        ],
+        [
+          "p",
+          "Fenced.ca fournit des systèmes de garde-corps en aluminium piquet et des trousses de clôture au sol en aluminium, vinyle et verre dimensionnées pour les piscines hors-terre typiques (24 pi, 27 pi, 30 pi rondes; 12×24, 15×30 ovales). Trousses incluent poteaux, panneaux, portails à fermeture/verrouillage automatiques conformes Québec 2025 et Ontario PSWA 2015, quincaillerie et instructions. Installation par notre réseau régional dans les grandes villes."
+        ],
+        [
+          "p",
+          "Voir aussi: demander un devis, parcourir toutes les catégories, ou détails complets sur la page produit liée."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Quelle est la réglementation Québec sur les clôtures de piscine en 2025?+"
+        ],
+        [
+          "div",
+          "Le Règlement sur la sécurité des piscines résidentielles du Québec, mis à jour en 2025, exige que toute piscine résidentielle — creusée, hors-terre de plus de 60 cm, ou semi-creusée — soit entourée d'une enceinte d'au moins 1,2 m (4 pi). L'enceinte ne doit comporter aucun élément horizontal ni espace permettant l'escalade, et l'écart entre les piquets verticaux ne doit pas dépasser 10 cm. Les portails doivent être à fermeture et verrouillage automatiques, avec le loquet du côté piscine à au moins 1,5 m du sol. La mise à jour 2025 a rendu le règlement rétroactif : les piscines installées avant 2010 doivent maintenant se conformer. Verre, aluminium piquet et PVC sont tous conformes."
+        ],
+        [
+          "summary",
+          "Combien coûte une clôture installée autour d'une piscine?+"
+        ],
+        [
+          "div",
+          "Le coût d'une clôture de piscine installée au Canada en 2026 varie de 30 $ à 150 $/pi linéaire selon matériau et exigences réglementaires. Pour une piscine résidentielle typique avec 36-55 m de périmètre, comptez 4 000 $ à 25 000 $ clé en main. Aluminium piquet (le plus courant) : 40-80 $/pi installé. Verre sur poteaux aluminium ou inox : 90-180 $/pi — le haut de gamme. Vinyle piquet : 35-60 $/pi. Caractéristiques obligatoires : portails à fermeture et verrouillage automatiques (400-1 200 $ chacun), écart maximal 10 cm entre piquets, aucun élément horizontal escaladable sous 1,2 m, hauteur minimale 1,2 m (Québec, Ontario) ou 1,5 m (C.-B.). Permis municipal 150-400 $."
+        ],
+        [
+          "summary",
+          "Suis-je légalement obligé d'avoir une clôture autour de ma piscine au Canada?+"
+        ],
+        [
+          "div",
+          "Oui — toutes les provinces canadiennes ayant un parc résidentiel de piscines significatif ont une législation d'enceinte exigeant une barrière autour des piscines résidentielles. Ontario : Pool Enclosure Act et règlements municipaux — 1,2 m minimum, portails à fermeture/verrouillage automatique, écarts piquets max 10 cm. Québec : Règlement sur la sécurité des piscines résidentielles (mis à jour 2025) — 1,2 m minimum, rétroactif à toutes les piscines y compris avant 2010. C.-B. : Code du bâtiment Partie 9 + règlements municipaux — typiquement 1,5 m. Prairies : 1,5 m dans la majorité des grandes villes. Vérifiez toujours votre municipalité."
+        ],
+        [
+          "summary",
+          "Quelle est l'option de clôture de piscine la moins chère qui respecte le code?+"
+        ],
+        [
+          "div",
+          "Clôture de piscine conforme la moins chère : aluminium piquet thermolaqué noir à 1,2 m, 35-50 $/pi en fourniture, 40-65 $/pi installé. L'aluminium est le produit de volume pour la piscine au Canada car il rencontre toutes les exigences du code (écart piquet, pas d'éléments horizontaux escaladables, compatibilité portail à fermeture automatique, résistance à la corrosion) sans le prix du verre. La maille de chaîne est le matériau le moins cher mais NE rencontre PAS le code piscine dans la plupart des municipalités canadiennes car les losanges sont escaladables. Le bois est admissible en règle mais le chlore + UV + gel le consomme en 8-10 ans. Portails à fermeture et verrouillage automatiques : 400-900 $ chacun."
+        ],
+        [
+          "summary",
+          "Quelles sont les règles d'une clôture de piscine en Ontario?+"
+        ],
+        [
+          "div",
+          "Règles de clôture de piscine en Ontario en 2026 : Pool Enclosure Act provincial + règlement municipal (Toronto, Mississauga, Ottawa, Hamilton ont leurs spécificités). Exigences fondamentales : hauteur minimale 1,2 m côté extérieur; aucun élément horizontal entre 100 mm et 900 mm au-dessus du sol; écart entre piquets ou maille ≤100 mm; espace au sol ≤100 mm; portails à fermeture et verrouillage automatiques, loquet côté piscine à au moins 1,5 m; portails s'ouvrant vers l'extérieur; permis et inspection finale municipale avant remplissage. La maille de chaîne est généralement refusée car escaladable. La maison peut servir d'un côté si toutes les portes sur la piscine sont à fermeture automatique avec alarme."
+        ],
+        [
+          "summary",
+          "Quel est le coût moyen d'une clôture autour d'une piscine?+"
+        ],
+        [
+          "div",
+          "Coût moyen d'une clôture autour d'une piscine au Canada en 2026 pour un périmètre résidentiel typique de 45 m : 7 500 $ - 15 000 $ clé en main en aluminium piquet, 13 000 $ - 27 000 $ en verre sur poteaux aluminium ou inox, 5 500 $ - 9 000 $ en vinyle piquet. Par pied linéaire installé : aluminium 50-100 $, verre 90-180 $, vinyle 35-60 $. Portails à fermeture/verrouillage automatique : 400-1 200 $ chacun. Permis et inspection : 150-400 $. Facteurs à la hausse : terrasses multi-niveaux nécessitant des sections étagées, finis sur mesure thermolaqués, verre sans cadre avec fixations point inox."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Guides reliés"
+        ],
+        [
+          "li",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "li",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "li",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "li",
+          "Réparation de poteaux de clôture au Canada"
+        ],
+        [
+          "li",
+          "Garde-corps en aluminium au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture de piscine"
+        ],
+        [
+          "h3",
+          "Prochaine étape"
+        ],
+        [
+          "li",
+          "Obtenir une soumission"
+        ],
+        [
+          "li",
+          "Parcourir par province"
+        ],
+        [
+          "li",
+          "Parcourir les villes"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/cloture-piscine-hors-terre",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/cloture-piscine-hors-terre",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "demander un devis"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "parcourir toutes les catégories"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/pool-glass",
+      "text": "détails complets sur la page produit liée"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "Prix d'une clôture en maille de chaîne au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "Réglementations sur les clôtures de piscine au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reparation-poteau-cloture",
+      "text": "Réparation de poteaux de clôture au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/garde-corps-aluminium",
+      "text": "Garde-corps en aluminium au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piscine",
+      "text": "Clôture de piscine"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/par-province",
+      "text": "Parcourir par province"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes",
+      "text": "Parcourir les villes"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quelle est la réglementation Québec sur les clôtures de piscine en 2025?",
+      "answer": "Le Règlement sur la sécurité des piscines résidentielles du Québec, mis à jour en 2025, exige que toute piscine résidentielle — creusée, hors-terre de plus de 60 cm, ou semi-creusée — soit entourée d'une enceinte d'au moins 1,2 m (4 pi). L'enceinte ne doit comporter aucun élément horizontal ni espace permettant l'escalade, et l'écart entre les piquets verticaux ne doit pas dépasser 10 cm. Les portails doivent être à fermeture et verrouillage automatiques, avec le loquet du côté piscine à au moins 1,5 m du sol. La mise à jour 2025 a rendu le règlement rétroactif : les piscines installées avant 2010 doivent maintenant se conformer. Verre, aluminium piquet et PVC sont tous conformes.",
+      "expanded": false
+    },
+    {
+      "question": "Combien coûte une clôture installée autour d'une piscine?",
+      "answer": "Le coût d'une clôture de piscine installée au Canada en 2026 varie de 30 $ à 150 $/pi linéaire selon matériau et exigences réglementaires. Pour une piscine résidentielle typique avec 36-55 m de périmètre, comptez 4 000 $ à 25 000 $ clé en main. Aluminium piquet (le plus courant) : 40-80 $/pi installé. Verre sur poteaux aluminium ou inox : 90-180 $/pi — le haut de gamme. Vinyle piquet : 35-60 $/pi. Caractéristiques obligatoires : portails à fermeture et verrouillage automatiques (400-1 200 $ chacun), écart maximal 10 cm entre piquets, aucun élément horizontal escaladable sous 1,2 m, hauteur minimale 1,2 m (Québec, Ontario) ou 1,5 m (C.-B.). Permis municipal 150-400 $.",
+      "expanded": false
+    },
+    {
+      "question": "Suis-je légalement obligé d'avoir une clôture autour de ma piscine au Canada?",
+      "answer": "Oui — toutes les provinces canadiennes ayant un parc résidentiel de piscines significatif ont une législation d'enceinte exigeant une barrière autour des piscines résidentielles. Ontario : Pool Enclosure Act et règlements municipaux — 1,2 m minimum, portails à fermeture/verrouillage automatique, écarts piquets max 10 cm. Québec : Règlement sur la sécurité des piscines résidentielles (mis à jour 2025) — 1,2 m minimum, rétroactif à toutes les piscines y compris avant 2010. C.-B. : Code du bâtiment Partie 9 + règlements municipaux — typiquement 1,5 m. Prairies : 1,5 m dans la majorité des grandes villes. Vérifiez toujours votre municipalité.",
+      "expanded": false
+    },
+    {
+      "question": "Quelle est l'option de clôture de piscine la moins chère qui respecte le code?",
+      "answer": "Clôture de piscine conforme la moins chère : aluminium piquet thermolaqué noir à 1,2 m, 35-50 $/pi en fourniture, 40-65 $/pi installé. L'aluminium est le produit de volume pour la piscine au Canada car il rencontre toutes les exigences du code (écart piquet, pas d'éléments horizontaux escaladables, compatibilité portail à fermeture automatique, résistance à la corrosion) sans le prix du verre. La maille de chaîne est le matériau le moins cher mais NE rencontre PAS le code piscine dans la plupart des municipalités canadiennes car les losanges sont escaladables. Le bois est admissible en règle mais le chlore + UV + gel le consomme en 8-10 ans. Portails à fermeture et verrouillage automatiques : 400-900 $ chacun.",
+      "expanded": false
+    },
+    {
+      "question": "Quelles sont les règles d'une clôture de piscine en Ontario?",
+      "answer": "Règles de clôture de piscine en Ontario en 2026 : Pool Enclosure Act provincial + règlement municipal (Toronto, Mississauga, Ottawa, Hamilton ont leurs spécificités). Exigences fondamentales : hauteur minimale 1,2 m côté extérieur; aucun élément horizontal entre 100 mm et 900 mm au-dessus du sol; écart entre piquets ou maille ≤100 mm; espace au sol ≤100 mm; portails à fermeture et verrouillage automatiques, loquet côté piscine à au moins 1,5 m; portails s'ouvrant vers l'extérieur; permis et inspection finale municipale avant remplissage. La maille de chaîne est généralement refusée car escaladable. La maison peut servir d'un côté si toutes les portes sur la piscine sont à fermeture automatique avec alarme.",
+      "expanded": false
+    },
+    {
+      "question": "Quel est le coût moyen d'une clôture autour d'une piscine?",
+      "answer": "Coût moyen d'une clôture autour d'une piscine au Canada en 2026 pour un périmètre résidentiel typique de 45 m : 7 500 $ - 15 000 $ clé en main en aluminium piquet, 13 000 $ - 27 000 $ en verre sur poteaux aluminium ou inox, 5 500 $ - 9 000 $ en vinyle piquet. Par pied linéaire installé : aluminium 50-100 $, verre 90-180 $, vinyle 35-60 $. Portails à fermeture/verrouillage automatique : 400-1 200 $ chacun. Permis et inspection : 150-400 $. Facteurs à la hausse : terrasses multi-niveaux nécessitant des sections étagées, finis sur mesure thermolaqués, verre sans cadre avec fixations point inox.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Quelle est la réglementation Québec sur les clôtures de piscine en 2025?",
+      "answer": "Le Règlement sur la sécurité des piscines résidentielles du Québec, mis à jour en 2025, exige que toute piscine résidentielle — creusée, hors-terre de plus de 60 cm, ou semi-creusée — soit entourée d'une enceinte d'au moins 1,2 m (4 pi). L'enceinte ne doit comporter aucun élément horizontal ni espace permettant l'escalade, et l'écart entre les piquets verticaux ne doit pas dépasser 10 cm. Les portails doivent être à fermeture et verrouillage automatiques, avec le loquet du côté piscine à au moins 1,5 m du sol. La mise à jour 2025 a rendu le règlement rétroactif : les piscines installées avant 2010 doivent maintenant se conformer. Verre, aluminium piquet et PVC sont tous conformes."
+    },
+    {
+      "question": "Combien coûte une clôture installée autour d'une piscine?",
+      "answer": "Le coût d'une clôture de piscine installée au Canada en 2026 varie de 30 $ à 150 $/pi linéaire selon matériau et exigences réglementaires. Pour une piscine résidentielle typique avec 36-55 m de périmètre, comptez 4 000 $ à 25 000 $ clé en main. Aluminium piquet (le plus courant) : 40-80 $/pi installé. Verre sur poteaux aluminium ou inox : 90-180 $/pi — le haut de gamme. Vinyle piquet : 35-60 $/pi. Caractéristiques obligatoires : portails à fermeture et verrouillage automatiques (400-1 200 $ chacun), écart maximal 10 cm entre piquets, aucun élément horizontal escaladable sous 1,2 m, hauteur minimale 1,2 m (Québec, Ontario) ou 1,5 m (C.-B.). Permis municipal 150-400 $."
+    },
+    {
+      "question": "Suis-je légalement obligé d'avoir une clôture autour de ma piscine au Canada?",
+      "answer": "Oui — toutes les provinces canadiennes ayant un parc résidentiel de piscines significatif ont une législation d'enceinte exigeant une barrière autour des piscines résidentielles. Ontario : Pool Enclosure Act et règlements municipaux — 1,2 m minimum, portails à fermeture/verrouillage automatique, écarts piquets max 10 cm. Québec : Règlement sur la sécurité des piscines résidentielles (mis à jour 2025) — 1,2 m minimum, rétroactif à toutes les piscines y compris avant 2010. C.-B. : Code du bâtiment Partie 9 + règlements municipaux — typiquement 1,5 m. Prairies : 1,5 m dans la majorité des grandes villes. Vérifiez toujours votre municipalité."
+    },
+    {
+      "question": "Quelle est l'option de clôture de piscine la moins chère qui respecte le code?",
+      "answer": "Clôture de piscine conforme la moins chère : aluminium piquet thermolaqué noir à 1,2 m, 35-50 $/pi en fourniture, 40-65 $/pi installé. L'aluminium est le produit de volume pour la piscine au Canada car il rencontre toutes les exigences du code (écart piquet, pas d'éléments horizontaux escaladables, compatibilité portail à fermeture automatique, résistance à la corrosion) sans le prix du verre. La maille de chaîne est le matériau le moins cher mais NE rencontre PAS le code piscine dans la plupart des municipalités canadiennes car les losanges sont escaladables. Le bois est admissible en règle mais le chlore + UV + gel le consomme en 8-10 ans. Portails à fermeture et verrouillage automatiques : 400-900 $ chacun."
+    },
+    {
+      "question": "Quelles sont les règles d'une clôture de piscine en Ontario?",
+      "answer": "Règles de clôture de piscine en Ontario en 2026 : Pool Enclosure Act provincial + règlement municipal (Toronto, Mississauga, Ottawa, Hamilton ont leurs spécificités). Exigences fondamentales : hauteur minimale 1,2 m côté extérieur; aucun élément horizontal entre 100 mm et 900 mm au-dessus du sol; écart entre piquets ou maille ≤100 mm; espace au sol ≤100 mm; portails à fermeture et verrouillage automatiques, loquet côté piscine à au moins 1,5 m; portails s'ouvrant vers l'extérieur; permis et inspection finale municipale avant remplissage. La maille de chaîne est généralement refusée car escaladable. La maison peut servir d'un côté si toutes les portes sur la piscine sont à fermeture automatique avec alarme."
+    },
+    {
+      "question": "Quel est le coût moyen d'une clôture autour d'une piscine?",
+      "answer": "Coût moyen d'une clôture autour d'une piscine au Canada en 2026 pour un périmètre résidentiel typique de 45 m : 7 500 $ - 15 000 $ clé en main en aluminium piquet, 13 000 $ - 27 000 $ en verre sur poteaux aluminium ou inox, 5 500 $ - 9 000 $ en vinyle piquet. Par pied linéaire installé : aluminium 50-100 $, verre 90-180 $, vinyle 35-60 $. Portails à fermeture/verrouillage automatique : 400-1 200 $ chacun. Permis et inspection : 150-400 $. Facteurs à la hausse : terrasses multi-niveaux nécessitant des sections étagées, finis sur mesure thermolaqués, verre sans cadre avec fixations point inox."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Sujet traité: above ground pool fence — spécifications, options et choix typiques pour le marché canadien.",
+    "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet.",
+    "Vente, location et installation disponibles partout au Canada — devis sous 24 h.",
+    "Voir aussi : above ground pool fence, pool fence for above ground pool, above ground swimming pool fence."
+  ]
+}

@@ -1,0 +1,2402 @@
+{
+  "url": "https://fenced.ca/fr?q=cloture",
+  "path": "/fr",
+  "lang": "fr",
+  "template": "home",
+  "original": "archive/query/b7c9dafadfa5a5228195d5de.html",
+  "originalSHA256": "5c5cf017f2680bddde0695022430ce858b72ad63f4f982583215cd33748bbcb8",
+  "seo": {
+    "title": "Fenced.ca — Toute clôture. D'un océan à l'autre.",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Vente, location et installation de clôtures partout au Canada — maille, bois, vinyle, aluminium, fer forgé, piscine, agricole, temporaire. Devis sous 24 h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fenced.ca — Toute clôture. D'un océan à l'autre."
+      },
+      {
+        "property": "og:description",
+        "content": "Vente, location et installation de clôtures partout au Canada — maille, bois, vinyle, aluminium, fer forgé, piscine, agricole, temporaire. Devis sous 24 h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fenced.ca — Toute clôture. D'un océan à l'autre."
+      },
+      {
+        "name": "twitter:description",
+        "content": "Vente, location et installation de clôtures partout au Canada — maille, bois, vinyle, aluminium, fer forgé, piscine, agricole, temporaire. Devis sous 24 h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr",
+      "en-CA": "https://fenced.ca",
+      "x-default": "https://fenced.ca"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/c15bf2b0-bfa95b308e62c6cc.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3016-0d6b8efb723b2e8e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "/_next/static/chunks/4080-358b921da850a9f4.js",
+      "/_next/static/chunks/app/fr/page-c87f4b929d0456f0.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/app/not-found-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "FENCED.CA — Fournisseur canadien de clôtures multi-catégories — vente, location et installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "La clôture de travail du Canada.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "L'intimité avec patine.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Sans entretien pendant 25 ans.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Un patrimoine qui se verrouille.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Conforme au code. D'un océan à l'autre.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "De la petite cour à la grande prairie.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Conçu selon les spécifications.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Au panneau ou au kilomètre.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "L'ingénierie rencontre les terrassements.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Un fournisseur. Toutes les clôtures. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "De vrais projets. Partout au Canada.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Devis en 24 h",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Expédié partout au pays",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Conçu pour le climat",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Dites-nous ce que vous clôturez. On vous donne un devis demain.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": "https://fenced.ca/og-image.jpg",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Toronto",
+            "addressRegion": "ON",
+            "postalCode": "M5V",
+            "addressCountry": "CA",
+            "@context": "https://schema.org"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-833-362-3555",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          },
+          "sameAs": []
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Fence supply, rental, and installation",
+          "name": "Fenced.ca — Canada-wide fence supplier",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "@context": "https://schema.org"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Fence categories",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "position": 1,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Chain-link fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 2,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wood fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 3,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vinyl fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 4,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Aluminum fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 5,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wrought-iron fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 6,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Steel fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 7,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Privacy fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 8,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Picket fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 9,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Split-rail fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 10,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Pool fence (glass + aluminum)",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 11,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Temporary fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 12,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Security fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 13,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Farm fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 14,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Dog fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 15,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Electric fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 16,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Garden fence and trellis",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 17,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Gabion baskets",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 18,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Snow fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 19,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Silt fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 20,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Driveway gates",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              }
+            ],
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "00 Hero",
+      "blocks": [
+        [
+          "span",
+          "Pancanadien · Multi-catégories"
+        ],
+        [
+          "p",
+          "Fenced.ca is a Canada-wide multi-category fence supplier serving every Canadian province and territory. We supply, rent, and install every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, pool glass, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates. Fournisseur canadien multi-catégories de clôtures — fournisseur, locateur et installateur partout au Canada. Notre catalogue de fournisseur couvre maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, verre piscine, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails. Fournisseur unique pour tout votre projet."
+        ],
+        [
+          "h1",
+          "FENCED.CA — Fournisseur canadien de clôtures multi-catégories — vente, location et installation"
+        ],
+        [
+          "p",
+          "Toute clôture dont le Canada a besoin — maille de chaîne, bois, vinyle, aluminium, piscine, agricole, temporaire. D'un océan à l'autre. Devis sous 24 h."
+        ],
+        [
+          "button",
+          "Demander un devis →"
+        ],
+        [
+          "a",
+          "Voir tous les matériaux"
+        ],
+        [
+          "span",
+          "Étape 1 sur 2"
+        ],
+        [
+          "p",
+          "Service requis"
+        ],
+        [
+          "button",
+          "Vente seulement"
+        ],
+        [
+          "button",
+          "Location"
+        ],
+        [
+          "a",
+          "Continuer →"
+        ],
+        [
+          "p",
+          "Soumission gratuite en 24 h"
+        ],
+        [
+          "span",
+          "20"
+        ],
+        [
+          "span",
+          "Matériaux"
+        ],
+        [
+          "span",
+          "48"
+        ],
+        [
+          "span",
+          "Villes"
+        ],
+        [
+          "span",
+          "10"
+        ],
+        [
+          "span",
+          "Provinces"
+        ],
+        [
+          "span",
+          "24h"
+        ],
+        [
+          "span",
+          "Délai devis"
+        ],
+        [
+          "a",
+          "Défiler"
+        ],
+        [
+          "span",
+          "Matériaux populaires"
+        ],
+        [
+          "a",
+          "Maille de chaîne"
+        ],
+        [
+          "a",
+          "Bois"
+        ],
+        [
+          "a",
+          "Vinyle"
+        ],
+        [
+          "a",
+          "Aluminium"
+        ],
+        [
+          "a",
+          "Fer forgé"
+        ],
+        [
+          "a",
+          "Temporaire"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "01 La clôture de travail du Canada",
+      "blocks": [
+        [
+          "p",
+          "001 — Maille de chaîne"
+        ],
+        [
+          "h2",
+          "La clôture de travail du Canada."
+        ],
+        [
+          "p",
+          "Galvanisée, plastifiée, tous les calibres, toutes les hauteurs — expédiée partout au Canada avec quincaillerie au pied linéaire."
+        ],
+        [
+          "a",
+          "Découvrir la maille →"
+        ],
+        [
+          "span",
+          "Calibre 9 · 11 · 11,5"
+        ],
+        [
+          "span",
+          "01"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "02 L'intimité avec patine",
+      "blocks": [
+        [
+          "p",
+          "002 — Bois"
+        ],
+        [
+          "h2",
+          "L'intimité avec patine."
+        ],
+        [
+          "p",
+          "Cèdre, pin, bois traité sous pression — coté pour les hivers canadiens et les vingt prochains."
+        ],
+        [
+          "a",
+          "Clôture en bois →"
+        ],
+        [
+          "span",
+          "Cèdre · Pin · Traité"
+        ],
+        [
+          "span",
+          "02"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "03 Sans entretien pendant 25 ans",
+      "blocks": [
+        [
+          "p",
+          "003 — Vinyle"
+        ],
+        [
+          "h2",
+          "Sans entretien pendant 25 ans."
+        ],
+        [
+          "p",
+          "PVC qui ne bronche pas à −40°C. Un boyau d'arrosage pour le nettoyage. C'est tout."
+        ],
+        [
+          "a",
+          "Clôture en vinyle →"
+        ],
+        [
+          "span",
+          "Coté −40°C"
+        ],
+        [
+          "span",
+          "03"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "04 Un patrimoine qui se verrouille",
+      "blocks": [
+        [
+          "p",
+          "004 — Fer forgé"
+        ],
+        [
+          "h2",
+          "Un patrimoine qui se verrouille."
+        ],
+        [
+          "p",
+          "Pointes de lance, boules, panneaux ornementaux — fabriqués au Canada selon vos plans."
+        ],
+        [
+          "a",
+          "Clôture en fer →"
+        ],
+        [
+          "span",
+          "Fabriqué au Canada"
+        ],
+        [
+          "span",
+          "04"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "05 Conforme au code",
+      "blocks": [
+        [
+          "p",
+          "005 — Clôture de piscine"
+        ],
+        [
+          "h2",
+          "Conforme au code. D'un océan à l'autre."
+        ],
+        [
+          "p",
+          "Loi 322 du Québec. OBC 9.10 de l'Ontario. Pool Safety Bylaw de la C.-B. On les connaît par cœur."
+        ],
+        [
+          "a",
+          "Clôture de piscine →"
+        ],
+        [
+          "span",
+          "Loi 322 · OBC 9.10"
+        ],
+        [
+          "span",
+          "05"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "06 De la petite cour à la grande prairie",
+      "blocks": [
+        [
+          "p",
+          "006 — Agricole"
+        ],
+        [
+          "h2",
+          "De la petite cour à la grande prairie."
+        ],
+        [
+          "p",
+          "Piquets en T, fil barbelé, treillis, électrique — calibré pour chaque troupeau, chaque culture, chaque saison."
+        ],
+        [
+          "a",
+          "Clôture agricole →"
+        ],
+        [
+          "span",
+          "Ouest · Est"
+        ],
+        [
+          "span",
+          "06"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "07 Conçu selon les spécifications",
+      "blocks": [
+        [
+          "p",
+          "007 — Sécurité"
+        ],
+        [
+          "h2",
+          "Conçu selon les spécifications."
+        ],
+        [
+          "p",
+          "Palissade, anti-escalade, métal déployé, certifié ASTM. On expédie selon les specs, pas selon les grandes surfaces."
+        ],
+        [
+          "a",
+          "Clôture de sécurité →"
+        ],
+        [
+          "span",
+          "ASTM F2781"
+        ],
+        [
+          "span",
+          "07"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "08 Au panneau ou au kilomètre",
+      "blocks": [
+        [
+          "p",
+          "008 — Temporaire"
+        ],
+        [
+          "h2",
+          "Au panneau ou au kilomètre."
+        ],
+        [
+          "p",
+          "Chantiers, événements, festivals — achat ou location, livré sur place en 48 heures."
+        ],
+        [
+          "a",
+          "Clôture temporaire →"
+        ],
+        [
+          "span",
+          "Louer ou acheter"
+        ],
+        [
+          "span",
+          "08"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "09 L'ingénierie rencontre les terrassements",
+      "blocks": [
+        [
+          "p",
+          "009 — Gabion"
+        ],
+        [
+          "h2",
+          "L'ingénierie rencontre les terrassements."
+        ],
+        [
+          "p",
+          "Des murs qui drainent, qui retiennent, et qui durent plus longtemps que l'ingénieur qui les a spécifiés."
+        ],
+        [
+          "a",
+          "Paniers gabion →"
+        ],
+        [
+          "span",
+          "Galfan · Zn-Al"
+        ],
+        [
+          "span",
+          "09"
+        ],
+        [
+          "span",
+          "09"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "10 Convergence",
+      "blocks": [
+        [
+          "p",
+          "Mur de clôtures"
+        ],
+        [
+          "h2",
+          "Un fournisseur. Toutes les clôtures. Toutes les provinces."
+        ],
+        [
+          "p",
+          "D'un jardin à Halifax à un parc d'engraissement à Calgary — Fenced.ca livre le bon matériau, le bon code, la bonne semaine."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "p",
+          "011 — Ce que nos clients expédient avec nous"
+        ],
+        [
+          "h2",
+          "De vrais projets. Partout au Canada."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Toronto"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "Nous avions besoin de 800 pieds linéaires de palissade 8 pieds pour un chantier de tour de 14 mois. Fenced.ca a livré les 200 premiers panneaux en 48 heures, remplacé les unités endommagées le jour même à deux reprises, et consolidé la location en une seule facture mensuelle NET-30."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Daniel Rousseau"
+        ],
+        [
+          "span",
+          "Project Superintendent · EllisDon — downtown Toronto residential tower"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Vancouver"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "Clôture d'intimité en cèdre, 80 pieds linéaires, terrain en pente. L'équipe de Fenced.ca est arrivée à 7 h 30 le lundi et a terminé jeudi à midi — y compris l'enlèvement de la vieille clôture. La soumission était à 200 $ près de la facture finale et les planches ont été pré-teintes dans notre couleur à l'entrepôt avant la livraison."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Vanessa Tran"
+        ],
+        [
+          "span",
+          "Property owner · Single-family home, East Vancouver"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Lethbridge"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "Quatorze kilomètres de fil haute tension + treillis de page, plus un énergisant solaire pour les pâturages en rotation. Le prix à la palette était 22 % sous la coopérative locale et ils ont géré la livraison camion + remorque jusqu'à la ligne de section. Quincaillerie aux normes — galvanisé classe 3, pas la classe 1 importée des grandes surfaces."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Lyle McGregor"
+        ],
+        [
+          "span",
+          "Ranch owner · 1,400 head cow-calf operation, southeast Alberta"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "tm-head",
+      "blocks": [
+        [
+          "span",
+          "★★★★★"
+        ],
+        [
+          "span",
+          "Calgary"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "11 Testimonials",
+      "blocks": [
+        [
+          "blockquote",
+          "“"
+        ],
+        [
+          "blockquote",
+          "Nous avons lancé un appel d'offres pour 12 remplacements de périmètres scolaires en 2025 — clôture à maille 6 pieds avec revêtement vinyle vert CBE. La soumission CCDC-2 de Fenced.ca était la plus propre des sept reçues, et ils ont séquencé les installations pendant l'été sans manquer une seule rentrée."
+        ],
+        [
+          "blockquote",
+          "”"
+        ],
+        [
+          "span",
+          "Karen Sutherland"
+        ],
+        [
+          "span",
+          "Facilities Director · Calgary Board of Education — 12 elementary schoolyards"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "12 Trust CTA",
+      "blocks": [
+        [
+          "p",
+          "Approuvé par"
+        ],
+        [
+          "span",
+          "Stelco"
+        ],
+        [
+          "span",
+          "Algoma"
+        ],
+        [
+          "span",
+          "Rio Tinto"
+        ],
+        [
+          "span",
+          "PCL"
+        ],
+        [
+          "span",
+          "EllisDon"
+        ],
+        [
+          "span",
+          "Saputo"
+        ],
+        [
+          "span",
+          "Maple Reinders"
+        ],
+        [
+          "span",
+          "Cargill"
+        ],
+        [
+          "h3",
+          "Devis en 24 h"
+        ],
+        [
+          "p",
+          "À partir d'une fiche technique, d'une photo ou d'un croquis."
+        ],
+        [
+          "h3",
+          "Expédié partout au pays"
+        ],
+        [
+          "p",
+          "Chaque code postal au Canada. La plupart des SKUs en deux semaines."
+        ],
+        [
+          "h3",
+          "Conçu pour le climat"
+        ],
+        [
+          "p",
+          "Semelles antigel, revêtements anti-sel, poteaux à charge de neige — spécifiés par région."
+        ],
+        [
+          "p",
+          "Prêt quand vous l'êtes"
+        ],
+        [
+          "h2",
+          "Dites-nous ce que vous clôturez. On vous donne un devis demain."
+        ],
+        [
+          "button",
+          "Demander un devis →"
+        ],
+        [
+          "p",
+          "Ou appelez (833) 362 - 3555 — lun–ven, 7h–19h heure de l'Est."
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Voir tous les matériaux"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Continuer →"
+    },
+    {
+      "area": "main",
+      "href": "#hero-next",
+      "text": "Défiler",
+      "aria-label": "Défiler"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Fer forgé"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures",
+      "text": "Temporaire"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Découvrir la maille →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piscine",
+      "text": "Clôture de piscine →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/agricole",
+      "text": "Clôture agricole →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/securite",
+      "text": "Clôture de sécurité →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/gabion",
+      "text": "Paniers gabion →"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fchain-link.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwood.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvinyl.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Faluminum.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Fwrought-iron.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "92",
+        "height": "62",
+        "decoding": "async",
+        "data-nimg": "1",
+        "class": "hero-thumb-img",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=96&q=75 1x, /_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=256&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fproducts%2Ftemporary.webp&w=256&q=75"
+      }
+    },
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "",
+        "aria-hidden": "true",
+        "loading": "lazy",
+        "width": "1200",
+        "height": "900",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent",
+        "srcset": "/_next/image?url=%2Fimages%2Fcanada-map.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fcanada-map.webp&w=3840&q=75 2x",
+        "src": "/_next/image?url=%2Fimages%2Fcanada-map.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Demander un devis →",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "button",
+      "text": "Vente seulement",
+      "area": "main",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Location",
+      "area": "main",
+      "attrs": {
+        "type": "button",
+        "aria-pressed": "false"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Demander un devis →",
+      "area": "main",
+      "attrs": {}
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Défiler"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Matériaux populaires"
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "img",
+      "alt": ""
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "span",
+      "aria-label": "5 out of 5"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [
+    {
+      "city": "Toronto",
+      "quote": "“Nous avions besoin de 800 pieds linéaires de palissade 8 pieds pour un chantier de tour de 14 mois. Fenced.ca a livré les 200 premiers panneaux en 48 heures, remplacé les unités endommagées le jour même à deux reprises, et consolidé la location en une seule facture mensuelle NET-30.”",
+      "name": "Daniel Rousseau",
+      "role": "Project Superintendent · EllisDon — downtown Toronto residential tower",
+      "rating": "5 out of 5"
+    },
+    {
+      "city": "Vancouver",
+      "quote": "“Clôture d'intimité en cèdre, 80 pieds linéaires, terrain en pente. L'équipe de Fenced.ca est arrivée à 7 h 30 le lundi et a terminé jeudi à midi — y compris l'enlèvement de la vieille clôture. La soumission était à 200 $ près de la facture finale et les planches ont été pré-teintes dans notre couleur à l'entrepôt avant la livraison.”",
+      "name": "Vanessa Tran",
+      "role": "Property owner · Single-family home, East Vancouver",
+      "rating": "5 out of 5"
+    },
+    {
+      "city": "Lethbridge",
+      "quote": "“Quatorze kilomètres de fil haute tension + treillis de page, plus un énergisant solaire pour les pâturages en rotation. Le prix à la palette était 22 % sous la coopérative locale et ils ont géré la livraison camion + remorque jusqu'à la ligne de section. Quincaillerie aux normes — galvanisé classe 3, pas la classe 1 importée des grandes surfaces.”",
+      "name": "Lyle McGregor",
+      "role": "Ranch owner · 1,400 head cow-calf operation, southeast Alberta",
+      "rating": "5 out of 5"
+    },
+    {
+      "city": "Calgary",
+      "quote": "“Nous avons lancé un appel d'offres pour 12 remplacements de périmètres scolaires en 2025 — clôture à maille 6 pieds avec revêtement vinyle vert CBE. La soumission CCDC-2 de Fenced.ca était la plus propre des sept reçues, et ils ont séquencé les installations pendant l'été sans manquer une seule rentrée.”",
+      "name": "Karen Sutherland",
+      "role": "Facilities Director · Calgary Board of Education — 12 elementary schoolyards",
+      "rating": "5 out of 5"
+    }
+  ],
+  "keyPoints": []
+}

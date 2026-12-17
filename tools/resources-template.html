@@ -1,0 +1,28 @@
+<!doctype html><html lang=en><meta charset=utf-8><title>Fenced.ca · Response inventory</title><meta name=viewport content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{background:#f8f8f5;color:#1f2227;font:16px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:0}header{color:white;background:#1f2227;border-bottom:4px solid #ba995a}header,main{padding:22px 4vw}a{color:#496472}header a{color:#ffd698;margin-right:18px}h1{font-size:clamp(22px,4vw,42px);margin:0 0 .2em;letter-spacing:-.03em}p{margin:4px 0 12px}form,nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center}input,select,button{background:white;color:inherit;border-radius:3px;font:inherit;padding:8px;border:1px solid #aaa}button{cursor:pointer}button:disabled{opacity:.45;cursor:auto}input{flex:1 1 320px;min-width:0}nav{margin:15px 0}article{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:14px 0;border-top:1px solid #c7c7c7;overflow-wrap:anywhere}code{font:13px/1.5 ui-monospace,monospace;color:#4d5767}strong{color:#226544}.bad{color:#90301f}b{font-size:16px}small{display:block;color:#465365}@media(max-width:680px){article{grid-template-columns:1fr;gap:4px}}
+</style>
+<header><h1>Fenced.ca &nbsp; / &nbsp; Response inventory</h1>
+<p>Search public addresses, filenames, redirect destinations, MIME types and SHA-256 hashes. Raw HTML and scripts are for inspection only.</p>
+<a href="../content/index.html">Page search</a><a href="../reference/index.html">Visual gallery</a><a href="resources.csv">CSV</a><a href="images.csv">Image dimensions</a></header>
+<main><form onsubmit="return false"><input id=q type=search aria-label="Search responses" placeholder="Find a URL, filename or checksum"><select id=kind aria-label="Type"><option value="">All response types</option></select><select id=statusCode aria-label="Status"><option value="">All status codes</option></select><button type=reset>Clear</button></form>
+<nav><button id=prev>Previous</button><button id=next>Next</button><output id=count></output></nav><section id=list></section></main>
+<script>
+const rows=/*RECORDS*/, $=id=>document.getElementById(id);
+for (const [id,i] of [['kind',1],['statusCode',2]])for(const v of [...new Set(rows.map(r=>r[i]))].sort())$(id).add(new Option(v,v));
+let start=0;const step=40;
+function render(){
+ const terms=$('q').value.toLowerCase().trim().split(/\s+/);
+ const out=rows.filter(r=>(!$('kind').value||$('kind').value===r[1])&&(!$('statusCode').value||$('statusCode').value==r[2])&&terms.every(t=>r.join(' ').toLowerCase().includes(t)));
+ $('prev').disabled=start===0;$('next').disabled=start+step>=out.length;
+ $('count').textContent=(out.length?start+1:0)+'–'+Math.min(start+step,out.length)+' of '+out.length;
+ $('list').replaceChildren();
+ function add(parent,tag,text){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+ for (const [url,kind,status,type,file,size,hash,local,loc] of out.slice(start,start+step)){
+ const row=add($('list'),'article',''), info=add(row,'div',''),body=add(row,'div','');
+ add(info,'strong',status+' · '+kind).className=status>=400?'bad':'';add(info,'small',type);add(info,'small',size.toLocaleString()+' bytes');
+ add(body,'b',url);if(loc)add(body,'small','Redirects to '+loc);add(body,'small',file);add(body,'code',hash);
+ if(local)add(body,'small','Export · '+local);
+ }}
+$('prev').onclick=()=>{start-=step;render()};$('next').onclick=()=>{start+=step;render()};document.querySelector('form').oninput=()=>{start=0;render()};document.querySelector('form').onreset=()=>setTimeout(()=>{start=0;render()},0);render()
+</script></html>

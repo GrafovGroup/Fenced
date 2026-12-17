@@ -1,0 +1,122 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/cities/winnipeg",
+      "link_2": "Winnipeg",
+      "label_2": "·",
+      "label_3": "Chain-Link Fence"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Winnipeg",
+            "item": "https://fenced.ca/cities/winnipeg",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Chain-Link Fence",
+            "item": "https://fenced.ca/winnipeg/chain-link-fence",
+            "@context": "https://schema.org"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Chain-Link Fence in Winnipeg",
+        "serviceType": "Chain-Link Fence",
+        "description": "Chain-Link Fence supply, rental and installation in Winnipeg, Manitoba. Frost depth 240 cm. 24-hour quote.",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Winnipeg",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "Manitoba",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "url": "https://fenced.ca/winnipeg/chain-link-fence"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "City",
+        "name": "Winnipeg",
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "Manitoba",
+          "containedInPlace": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 49.8951,
+          "longitude": -97.1384,
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Fenced.ca",
+        "url": "https://fenced.ca",
+        "logo": "https://fenced.ca/og-image.jpg",
+        "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "postalCode": "M5V",
+          "addressCountry": "CA",
+          "@context": "https://schema.org"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+1-833-362-3555",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        },
+        "sameAs": []
+      }
+    ]
+  ]
+}

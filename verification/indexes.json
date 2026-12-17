@@ -1,0 +1,30 @@
+{
+  "checks": [
+    [
+      390,
+      "bilingual search and pagination"
+    ],
+    [
+      390,
+      "response inventory and font filter"
+    ],
+    [
+      390,
+      "gallery filters, viewer and zoom"
+    ],
+    [
+      1440,
+      "bilingual search and pagination"
+    ],
+    [
+      1440,
+      "response inventory and font filter"
+    ],
+    [
+      1440,
+      "gallery filters, viewer and zoom"
+    ]
+  ],
+  "errors": [],
+  "ok": true
+}

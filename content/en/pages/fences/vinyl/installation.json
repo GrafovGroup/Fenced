@@ -1,0 +1,2019 @@
+{
+  "url": "https://fenced.ca/fences/vinyl/installation",
+  "path": "/fences/vinyl/installation",
+  "lang": "en",
+  "template": "service",
+  "original": "site/fences/vinyl/installation/index.html",
+  "originalSHA256": "1772c5df65c4dd992632017d79f825a1fa7108537c7a2a99d54778e81fb81183",
+  "seo": {
+    "title": "Vinyl Fence installation in Canada | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Installation for Vinyl Fence across Canada. PVC fence in white, almond, khaki, grey. Privacy, picket, ranch-rail. 25-yr warranty. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Vinyl Fence installation in Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Installation for Vinyl Fence across Canada. PVC fence in white, almond, khaki, grey. Privacy, picket, ranch-rail. 25-yr warranty. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/vinyl/installation"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Vinyl Fence installation in Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Installation for Vinyl Fence across Canada. PVC fence in white, almond, khaki, grey. Privacy, picket, ranch-rail. 25-yr warranty. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/vinyl/installation"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/vinyl/installation",
+      "fr-CA": "https://fenced.ca/fr/clotures/vinyle/installation",
+      "x-default": "https://fenced.ca/fences/vinyl/installation"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/vinyl/installation"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/vinyl/installation"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/vinyle/installation"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/vinyl/installation"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/%5Bservice%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Vinyl Fence — Installation across Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What installation of vinyl fence means with Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What's included in Vinyl Fence installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Vinyl Fence — what we stock",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Common applications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How installation works",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Site visit & survey",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Detailed quote",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Permits & locates",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Build week",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Walk-through & warranty",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Vinyl Fence installation — pricing & lead time",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pricing band",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Lead time by region",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common questions — Vinyl Fence installation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Next steps & related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Other Vinyl Fence services",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Parent guide",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ready to start?",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Fences",
+              "item": "https://fenced.cahttps://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vinyl Fence",
+              "item": "https://fenced.cahttps://fenced.ca/fences/vinyl",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Installation",
+              "item": "https://fenced.cahttps://fenced.ca/fences/vinyl/installation",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How deep do you set posts for vinyl fence?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We set posts below local frost depth, which varies from 1.2 m in southern Ontario to 2.4 m in northern Saskatchewan and Manitoba. Coastal BC is typically 0.6–0.9 m. Concrete footings are 8″–12″ diameter on a 4″ gravel drainage base. We confirm depth on the site survey.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Do you handle the permit for me?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Permit application is your responsibility (it's the property owner's name on the application). However we provide a coordination service for a flat fee — we'll prepare drawings, fill the application, and submit on your behalf. Cost varies by municipality but typically $150–400.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What's covered under the 5-year workmanship warranty?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Workmanship warranty covers installation defects — posts that settle or lean, mesh that loosens from poor tensioning, hardware that fails from torque error. Material defects are covered under the manufacturer warranty (typically 10–20 years for vinyl fence). Wear, vandalism, vehicle damage, and acts of God are excluded.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How long does a typical residential vinyl fence installation take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most 100–200 linear-foot residential runs are 2–3 days on-site: day 1 posts set in concrete (cures overnight), day 2 mesh or panels installed, day 3 gates, hardware and walk-through. Longer runs or complex layouts (multiple gates, slope work, rock) extend proportionally. Weather delays are tracked on the schedule.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Vinyl Fence — Installation",
+          "description": "PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options.",
+          "serviceType": "Fence installation",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Ontario",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Quebec",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "British Columbia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Alberta",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Manitoba",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Saskatchewan",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Nova Scotia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "New Brunswick",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Newfoundland and Labrador",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Prince Edward Island",
+              "@context": "https://schema.org"
+            }
+          ],
+          "audience": {
+            "@type": "Audience",
+            "audienceType": "Homeowners, contractors, commercial, municipal",
+            "@context": "https://schema.org"
+          },
+          "category": "privacy",
+          "url": "https://fenced.ca/fences/vinyl/installation",
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Vinyl Fence·"
+        ],
+        [
+          "span",
+          "Installation"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Vinyl Fence · Installation"
+        ],
+        [
+          "h1",
+          "Vinyl Fence — Installation across Canada"
+        ],
+        [
+          "p",
+          "Mill-test-certified vinyl fence, installation shipped Canada-wide. Quote in 24 hours."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--intent",
+      "blocks": [
+        [
+          "span",
+          "What this means"
+        ],
+        [
+          "h2",
+          "What installation of vinyl fence means with Fenced.ca"
+        ],
+        [
+          "p",
+          "Installation means we bring the crew, the materials, and the equipment. Site survey, posts set below local frost depth, mesh or panels tensioned to spec, hardware torqued, debris hauled, warranty registered. For homeowners, property managers, school boards, and commercial GCs who want a single-source quote covering everything from permit support through final walk-through."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Scope"
+        ],
+        [
+          "h2",
+          "What's included in Vinyl Fence installation"
+        ],
+        [
+          "p",
+          "A clear scope cuts surprises. Here's what every vinyl fence installation quote covers and what it doesn't."
+        ],
+        [
+          "th",
+          "Item"
+        ],
+        [
+          "th",
+          "Included"
+        ],
+        [
+          "th",
+          "Notes"
+        ],
+        [
+          "td",
+          "Site survey & layout"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Pre-build walk-through"
+        ],
+        [
+          "td",
+          "All materials & hardware"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Spec'd to your project"
+        ],
+        [
+          "td",
+          "Post-hole augering"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "To local frost depth"
+        ],
+        [
+          "td",
+          "Concrete footings"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "8″–12″ diameter standard"
+        ],
+        [
+          "td",
+          "Mesh / panel installation"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Hardware torqued to spec"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Job-site clean-up"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Workmanship warranty (5 yr)"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Material warranty per mfr."
+        ],
+        [
+          "td",
+          "Permit application"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Coordination support available"
+        ],
+        [
+          "td",
+          "Locate-service (call-before-dig)"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "We initiate"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--specs",
+      "blocks": [
+        [
+          "span",
+          "Specs at a glance"
+        ],
+        [
+          "h2",
+          "Vinyl Fence — what we stock"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "PVC vinyl is rated to –40 °C operating temperature — no cracking, fading, or warping in any Canadian winter."
+        ],
+        [
+          "li",
+          "Service life 25–40 years with a single hose-rinse maintenance schedule."
+        ],
+        [
+          "li",
+          "Profiles include privacy 6′, semi-privacy with lattice top, picket 4′, and ranch-rail 2/3/4 rail."
+        ],
+        [
+          "li",
+          "Standard colours: white, almond, khaki, grey. Custom-mould colours available on 50-skid minimum orders."
+        ],
+        [
+          "p",
+          "Vinyl fence is the maintenance-free Canadian winter choice. The PVC formulation includes UV stabilizers and impact modifiers that hold colour and surface finish for the warranty period (typically 20–25 years on residential profiles, 5–10 years against fading specifically). Fenced.ca stocks privacy 6′ with tongue-and-groove rail boards and routed-pocket posts (no exposed fasteners), semi-privacy with lattice top for partial sightline reduction, picket 4′ in classic and Gothic profiles, and ranch-rail in 2-rail, 3-rail, and 4-rail with optional welded-wire backing for livestock."
+        ],
+        [
+          "p",
+          "Installation: posts are PVC sleeve over a 4×4 pressure-treated wood core or hollow PVC with internal steel reinforcement at gate locations. Post settings follow the same frost-depth rules as wood. Rail boards lock into routed post pockets — no nails, no screws, just gravity and the routed slot. This makes vinyl unusually fast to install (a 100′ run takes a 2-person crew about 1.5 days vs 2.5 for wood)."
+        ],
+        [
+          "p",
+          "Trade-offs: vinyl looks less natural than wood up close — the surface is unmistakably plastic. Damage from impacts (lawn mower, hockey ball, vehicle) typically requires whole-board replacement vs the spot-repair possible on wood. Bulk colour selection is limited to the four standards unless you commit to a 50-skid custom-mould order. For Canadian climate and maintenance economics, vinyl wins on a 25-year cost-per-year basis against wood for most homeowners."
+        ],
+        [
+          "p",
+          "Cold-weather performance: Quality vinyl fence panels are UV-stabilized PVC with titanium dioxide impact modifiers that resist cracking down to −40°C. Cheap import vinyl (no titanium dioxide) becomes brittle below −20°C and snaps under snow load. CertainTeed, Bufftech, and Eastern Wholesale Fence are factory-warranty Canadian distributors we ship."
+        ],
+        [
+          "p",
+          "Panel styles: Solid privacy (no gaps) for backyards. Semi-private with lattice top for ornamental privacy. Picket for front-yard decorative. Two-rail ranch for pasture borders. All ship with routed posts so panels slide in without screws — no rust streaks, no annual refinishing."
+        ],
+        [
+          "p",
+          "Installation: Vinyl posts use internal aluminum stiffeners in gate frames and end posts where structural load matters. Standard panel spacing 6 or 8 feet on-centre. Gates need drop rods on double-gate setups. Lead time from order to delivery: 5–10 business days for standard heights/colours; custom heights or non-standard colours add 2 weeks."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Vinyl fence installed pricing: 6-foot privacy runs $50–80 LF, picket at $40–60 LF, semi-private lattice top at $60–90 LF, ranch rail at $25–40 LF. Higher heights and tan/almond/grey colours add 15–25%. Standard white/almond/tan ships in 5–10 business days; custom colours require 3–4 weeks. 20-year manufacturer warranty on the vinyl, 10-year fade warranty on coloured options."
+        ],
+        [
+          "h3",
+          "Common applications"
+        ],
+        [
+          "li",
+          "residential privacy"
+        ],
+        [
+          "li",
+          "low-maintenance"
+        ],
+        [
+          "li",
+          "decorative"
+        ],
+        [
+          "p",
+          "→ See the full Vinyl Fence guide (specs, gauges, finishes, full description)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--process",
+      "blocks": [
+        [
+          "span",
+          "Process"
+        ],
+        [
+          "h2",
+          "How installation works"
+        ],
+        [
+          "li",
+          "01 Site visit & survey Free measure-up. We confirm property lines, locate utilities, flag any obstacles (rock, slope, drainage)."
+        ],
+        [
+          "li",
+          "02 Detailed quote Material spec, installed price, schedule window, warranty terms. CCDC-2 format available for commercial."
+        ],
+        [
+          "li",
+          "03 Permits & locates We coordinate the call-before-dig locate. You handle the municipal permit (or we assist for a flat fee)."
+        ],
+        [
+          "li",
+          "04 Build week Posts set day 1 (concrete cures overnight), mesh/panels installed day 2, hardware and gates day 3 on standard residential runs."
+        ],
+        [
+          "li",
+          "05 Walk-through & warranty Site walk-through, deficiency list, sign-off. 5-year workmanship warranty registered on completion."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Pricing & lead time"
+        ],
+        [
+          "h2",
+          "Vinyl Fence installation — pricing & lead time"
+        ],
+        [
+          "h3",
+          "Pricing band"
+        ],
+        [
+          "p",
+          "Installed pricing typically runs $35–80 per linear foot residential, $50–120 LF commercial. Includes materials + labor + standard footings."
+        ],
+        [
+          "p",
+          "Final pricing is project-specific — terrain, gate count, hardware grade, and material colour all move the number. Get an itemized quote in 24 hours →"
+        ],
+        [
+          "h3",
+          "Lead time by region"
+        ],
+        [
+          "th",
+          "Region"
+        ],
+        [
+          "th",
+          "Lead time"
+        ],
+        [
+          "td",
+          "Toronto / GTA"
+        ],
+        [
+          "td",
+          "2–4 weeks (residential)"
+        ],
+        [
+          "td",
+          "Montreal / Quebec"
+        ],
+        [
+          "td",
+          "2–4 weeks"
+        ],
+        [
+          "td",
+          "Calgary / Edmonton"
+        ],
+        [
+          "td",
+          "3–5 weeks"
+        ],
+        [
+          "td",
+          "Vancouver / Lower Mainland"
+        ],
+        [
+          "td",
+          "2–4 weeks"
+        ],
+        [
+          "td",
+          "Atlantic Canada"
+        ],
+        [
+          "td",
+          "4–6 weeks"
+        ],
+        [
+          "td",
+          "Prairies (rural)"
+        ],
+        [
+          "td",
+          "4–8 weeks"
+        ],
+        [
+          "td",
+          "Commercial / multi-phase"
+        ],
+        [
+          "td",
+          "Per project schedule"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--faq",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common questions — Vinyl Fence installation"
+        ],
+        [
+          "summary",
+          "How deep do you set posts for vinyl fence?"
+        ],
+        [
+          "div",
+          "We set posts below local frost depth, which varies from 1.2 m in southern Ontario to 2.4 m in northern Saskatchewan and Manitoba. Coastal BC is typically 0.6–0.9 m. Concrete footings are 8″–12″ diameter on a 4″ gravel drainage base. We confirm depth on the site survey."
+        ],
+        [
+          "summary",
+          "Do you handle the permit for me?"
+        ],
+        [
+          "div",
+          "Permit application is your responsibility (it's the property owner's name on the application). However we provide a coordination service for a flat fee — we'll prepare drawings, fill the application, and submit on your behalf. Cost varies by municipality but typically $150–400."
+        ],
+        [
+          "summary",
+          "What's covered under the 5-year workmanship warranty?"
+        ],
+        [
+          "div",
+          "Workmanship warranty covers installation defects — posts that settle or lean, mesh that loosens from poor tensioning, hardware that fails from torque error. Material defects are covered under the manufacturer warranty (typically 10–20 years for vinyl fence). Wear, vandalism, vehicle damage, and acts of God are excluded."
+        ],
+        [
+          "summary",
+          "How long does a typical residential vinyl fence installation take?"
+        ],
+        [
+          "div",
+          "Most 100–200 linear-foot residential runs are 2–3 days on-site: day 1 posts set in concrete (cures overnight), day 2 mesh or panels installed, day 3 gates, hardware and walk-through. Longer runs or complex layouts (multiple gates, slope work, rock) extend proportionally. Weather delays are tracked on the schedule."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Related"
+        ],
+        [
+          "h2",
+          "Next steps & related pages"
+        ],
+        [
+          "h3",
+          "Other Vinyl Fence services"
+        ],
+        [
+          "li",
+          "Vinyl Fence · Supply"
+        ],
+        [
+          "h3",
+          "Parent guide"
+        ],
+        [
+          "li",
+          "Vinyl Fence — full guide"
+        ],
+        [
+          "h3",
+          "Ready to start?"
+        ],
+        [
+          "p",
+          "Send us your project details — postal code, linear feet, height. We respond with an itemized quote in 24 hours."
+        ],
+        [
+          "a",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyl/installation",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyl/installation",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "→ See the full Vinyl Fence guide (specs, gauges, finishes, full description)"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get an itemized quote in 24 hours →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl/supply",
+      "text": "Vinyl Fence · Supply"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence — full guide"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "table",
+      "class": "msp-table",
+      "label": "",
+      "rows": [
+        [
+          "Item",
+          "Included",
+          "Notes"
+        ],
+        [
+          "Site survey & layout",
+          "✓",
+          "Pre-build walk-through"
+        ],
+        [
+          "All materials & hardware",
+          "✓",
+          "Spec'd to your project"
+        ],
+        [
+          "Post-hole augering",
+          "✓",
+          "To local frost depth"
+        ],
+        [
+          "Concrete footings",
+          "✓",
+          "8″–12″ diameter standard"
+        ],
+        [
+          "Mesh / panel installation",
+          "✓",
+          ""
+        ],
+        [
+          "Hardware torqued to spec",
+          "✓",
+          ""
+        ],
+        [
+          "Job-site clean-up",
+          "✓",
+          ""
+        ],
+        [
+          "Workmanship warranty (5 yr)",
+          "✓",
+          "Material warranty per mfr."
+        ],
+        [
+          "Permit application",
+          "—",
+          "Coordination support available"
+        ],
+        [
+          "Locate-service (call-before-dig)",
+          "✓",
+          "We initiate"
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "class": "msp-table msp-table--lead",
+      "label": "",
+      "rows": [
+        [
+          "Region",
+          "Lead time"
+        ],
+        [
+          "Toronto / GTA",
+          "2–4 weeks (residential)"
+        ],
+        [
+          "Montreal / Quebec",
+          "2–4 weeks"
+        ],
+        [
+          "Calgary / Edmonton",
+          "3–5 weeks"
+        ],
+        [
+          "Vancouver / Lower Mainland",
+          "2–4 weeks"
+        ],
+        [
+          "Atlantic Canada",
+          "4–6 weeks"
+        ],
+        [
+          "Prairies (rural)",
+          "4–8 weeks"
+        ],
+        [
+          "Commercial / multi-phase",
+          "Per project schedule"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How deep do you set posts for vinyl fence?",
+      "answer": "We set posts below local frost depth, which varies from 1.2 m in southern Ontario to 2.4 m in northern Saskatchewan and Manitoba. Coastal BC is typically 0.6–0.9 m. Concrete footings are 8″–12″ diameter on a 4″ gravel drainage base. We confirm depth on the site survey.",
+      "expanded": false
+    },
+    {
+      "question": "Do you handle the permit for me?",
+      "answer": "Permit application is your responsibility (it's the property owner's name on the application). However we provide a coordination service for a flat fee — we'll prepare drawings, fill the application, and submit on your behalf. Cost varies by municipality but typically $150–400.",
+      "expanded": false
+    },
+    {
+      "question": "What's covered under the 5-year workmanship warranty?",
+      "answer": "Workmanship warranty covers installation defects — posts that settle or lean, mesh that loosens from poor tensioning, hardware that fails from torque error. Material defects are covered under the manufacturer warranty (typically 10–20 years for vinyl fence). Wear, vandalism, vehicle damage, and acts of God are excluded.",
+      "expanded": false
+    },
+    {
+      "question": "How long does a typical residential vinyl fence installation take?",
+      "answer": "Most 100–200 linear-foot residential runs are 2–3 days on-site: day 1 posts set in concrete (cures overnight), day 2 mesh or panels installed, day 3 gates, hardware and walk-through. Longer runs or complex layouts (multiple gates, slope work, rock) extend proportionally. Weather delays are tracked on the schedule.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "How deep do you set posts for vinyl fence?",
+      "answer": "We set posts below local frost depth, which varies from 1.2 m in southern Ontario to 2.4 m in northern Saskatchewan and Manitoba. Coastal BC is typically 0.6–0.9 m. Concrete footings are 8″–12″ diameter on a 4″ gravel drainage base. We confirm depth on the site survey."
+    },
+    {
+      "question": "Do you handle the permit for me?",
+      "answer": "Permit application is your responsibility (it's the property owner's name on the application). However we provide a coordination service for a flat fee — we'll prepare drawings, fill the application, and submit on your behalf. Cost varies by municipality but typically $150–400."
+    },
+    {
+      "question": "What's covered under the 5-year workmanship warranty?",
+      "answer": "Workmanship warranty covers installation defects — posts that settle or lean, mesh that loosens from poor tensioning, hardware that fails from torque error. Material defects are covered under the manufacturer warranty (typically 10–20 years for vinyl fence). Wear, vandalism, vehicle damage, and acts of God are excluded."
+    },
+    {
+      "question": "How long does a typical residential vinyl fence installation take?",
+      "answer": "Most 100–200 linear-foot residential runs are 2–3 days on-site: day 1 posts set in concrete (cures overnight), day 2 mesh or panels installed, day 3 gates, hardware and walk-through. Longer runs or complex layouts (multiple gates, slope work, rock) extend proportionally. Weather delays are tracked on the schedule."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

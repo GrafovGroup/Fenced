@@ -1,0 +1,4272 @@
+[
+  {
+    "url": "https://fenced.ca/fr/clotures/acier/installation",
+    "lang": "fr",
+    "heading": "Clôture en acier — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/acier/installation.json",
+    "product": "https://fenced.ca/fr/clotures/acier",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/acier/supply",
+    "lang": "fr",
+    "heading": "Clôture en acier — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/acier/supply.json",
+    "product": "https://fenced.ca/fr/clotures/acier",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture en acier certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/agricole/installation",
+    "lang": "fr",
+    "heading": "Clôture agricole — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/agricole/installation.json",
+    "product": "https://fenced.ca/fr/clotures/agricole",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/agricole/supply",
+    "lang": "fr",
+    "heading": "Clôture agricole — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/agricole/supply.json",
+    "product": "https://fenced.ca/fr/clotures/agricole",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture agricole certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/aluminium/installation",
+    "lang": "fr",
+    "heading": "Clôture en aluminium — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/aluminium/installation.json",
+    "product": "https://fenced.ca/fr/clotures/aluminium",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/aluminium/supply",
+    "lang": "fr",
+    "heading": "Clôture en aluminium — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/aluminium/supply.json",
+    "product": "https://fenced.ca/fr/clotures/aluminium",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture en aluminium certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/bois/installation",
+    "lang": "fr",
+    "heading": "Clôture en bois — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/bois/installation.json",
+    "product": "https://fenced.ca/fr/clotures/bois",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/bois/supply",
+    "lang": "fr",
+    "heading": "Clôture en bois — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/bois/supply.json",
+    "product": "https://fenced.ca/fr/clotures/bois",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture en bois certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/chien/installation",
+    "lang": "fr",
+    "heading": "Clôture pour chien — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/chien/installation.json",
+    "product": "https://fenced.ca/fr/clotures/chien",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/chien/supply",
+    "lang": "fr",
+    "heading": "Clôture pour chien — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/chien/supply.json",
+    "product": "https://fenced.ca/fr/clotures/chien",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture pour chien certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/electrique/installation",
+    "lang": "fr",
+    "heading": "Clôture électrique — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/electrique/installation.json",
+    "product": "https://fenced.ca/fr/clotures/electrique",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/electrique/supply",
+    "lang": "fr",
+    "heading": "Clôture électrique — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/electrique/supply.json",
+    "product": "https://fenced.ca/fr/clotures/electrique",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture électrique certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/fer-forge/installation",
+    "lang": "fr",
+    "heading": "Clôture en fer forgé — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/fer-forge/installation.json",
+    "product": "https://fenced.ca/fr/clotures/fer-forge",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/fer-forge/supply",
+    "lang": "fr",
+    "heading": "Clôture en fer forgé — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/fer-forge/supply.json",
+    "product": "https://fenced.ca/fr/clotures/fer-forge",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture en fer forgé certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/gabion/installation",
+    "lang": "fr",
+    "heading": "Gabions — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/gabion/installation.json",
+    "product": "https://fenced.ca/fr/clotures/gabion",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/gabion/supply",
+    "lang": "fr",
+    "heading": "Gabions — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/gabion/supply.json",
+    "product": "https://fenced.ca/fr/clotures/gabion",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants gabions certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/intimite/installation",
+    "lang": "fr",
+    "heading": "Clôture d'intimité — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/intimite/installation.json",
+    "product": "https://fenced.ca/fr/clotures/intimite",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/intimite/supply",
+    "lang": "fr",
+    "heading": "Clôture d'intimité — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/intimite/supply.json",
+    "product": "https://fenced.ca/fr/clotures/intimite",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture d'intimité certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/jardin/supply",
+    "lang": "fr",
+    "heading": "Clôture de jardin et treillis — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/jardin/supply.json",
+    "product": "https://fenced.ca/fr/clotures/jardin",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture de jardin et treillis certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/maille-de-chaine/installation",
+    "lang": "fr",
+    "heading": "Clôture à maille de chaîne — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/maille-de-chaine/installation.json",
+    "product": "https://fenced.ca/fr/clotures/maille-de-chaine",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/maille-de-chaine/rental",
+    "lang": "fr",
+    "heading": "Clôture à maille de chaîne — Location partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/maille-de-chaine/rental.json",
+    "product": "https://fenced.ca/fr/clotures/maille-de-chaine",
+    "service": "rental",
+    "pricingBand": "Tarifs de location : 4–12 $/pi linéaire par mois selon type de panneau et durée. Rabais volume pour 6+ mois.",
+    "purpose": [
+      "La location signifie un déploiement temporaire — typiquement pour chantiers de construction, événements spéciaux, confinement d'urgence et contrôle d'accès saisonnier. Panneaux livrés sur fardier, installés par notre équipe ou la vôtre, ramassés à la fin. Tarifs quotidiens, hebdomadaires et mensuels. Renonciation aux dommages disponible. Durées typiques : 2 semaines (événement) à 18 mois (chantier multi-phase)."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Panneaux et pieds",
+        "✓",
+        "Standard 10′ × 6′ maille ou 8′ plein"
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        ""
+      ],
+      [
+        "Installation (ancrée)",
+        "✓",
+        "Optionnel — option autonome pour courts trajets"
+      ],
+      [
+        "Ramassage à la fin",
+        "✓",
+        ""
+      ],
+      [
+        "Usure normale / dommages mineurs",
+        "✓",
+        "Couvert au taux de base"
+      ],
+      [
+        "Renonciation aux dommages",
+        "—",
+        "Disponible en supplément"
+      ],
+      [
+        "Écran d'intimité / coupe-vent",
+        "—",
+        "Disponible en supplément"
+      ],
+      [
+        "Portails",
+        "—",
+        "Disponible en supplément"
+      ],
+      [
+        "Déplacements en cours de chantier",
+        "—",
+        "Tarifés séparément"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la location",
+      "01 Décrivez le site Pieds linéaires, type de panneaux (maille / plein / avec écran), durée, notes d'accès.",
+      "02 Devis de tarif Tarif journalier / hebdomadaire / mensuel plus livraison et installation. Rabais pour 3 et 6 mois.",
+      "03 Planifier la livraison Délai standard 48 h dans grandes villes, 5 jours pour sites éloignés. Le jour même disponible avec supplément.",
+      "04 Installation (vous ou nous) Panneaux ancrés installés par notre équipe, ou nous déposons les panneaux et vous gérez l'installation (tarif réduit).",
+      "05 Ramassage à la fin Un appel pour planifier. Nous démantelons, inventorions et retirons. Évaluation des dommages dans 5 jours ouvrables."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "48 heures"
+      ],
+      [
+        "Montréal / Québec",
+        "48 heures"
+      ],
+      [
+        "Calgary / Edmonton",
+        "48–72 heures"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "48 heures"
+      ],
+      [
+        "Canada atlantique",
+        "5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "5 jours ouvrables"
+      ],
+      [
+        "Le jour même (supplément)",
+        "Selon disponibilité d'équipe"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/maille-de-chaine/supply",
+    "lang": "fr",
+    "heading": "Clôture à maille de chaîne — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/maille-de-chaine/supply.json",
+    "product": "https://fenced.ca/fr/clotures/maille-de-chaine",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture à maille de chaîne certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/neige/supply",
+    "lang": "fr",
+    "heading": "Clôture à neige — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/neige/supply.json",
+    "product": "https://fenced.ca/fr/clotures/neige",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture à neige certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/perches-fendues/installation",
+    "lang": "fr",
+    "heading": "Clôture en perches fendues — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/perches-fendues/installation.json",
+    "product": "https://fenced.ca/fr/clotures/perches-fendues",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/perches-fendues/supply",
+    "lang": "fr",
+    "heading": "Clôture en perches fendues — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/perches-fendues/supply.json",
+    "product": "https://fenced.ca/fr/clotures/perches-fendues",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture en perches fendues certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/piquet/installation",
+    "lang": "fr",
+    "heading": "Clôture à piquets — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/piquet/installation.json",
+    "product": "https://fenced.ca/fr/clotures/piquet",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/piquet/supply",
+    "lang": "fr",
+    "heading": "Clôture à piquets — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/piquet/supply.json",
+    "product": "https://fenced.ca/fr/clotures/piquet",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture à piquets certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/piscine/installation",
+    "lang": "fr",
+    "heading": "Clôture de piscine — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/piscine/installation.json",
+    "product": "https://fenced.ca/fr/clotures/piscine",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/piscine/supply",
+    "lang": "fr",
+    "heading": "Clôture de piscine — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/piscine/supply.json",
+    "product": "https://fenced.ca/fr/clotures/piscine",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture de piscine certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/portails-entree/installation",
+    "lang": "fr",
+    "heading": "Portails d'entrée — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/portails-entree/installation.json",
+    "product": "https://fenced.ca/fr/clotures/portails-entree",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/portails-entree/supply",
+    "lang": "fr",
+    "heading": "Portails d'entrée — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/portails-entree/supply.json",
+    "product": "https://fenced.ca/fr/clotures/portails-entree",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants portails d'entrée certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/securite/installation",
+    "lang": "fr",
+    "heading": "Clôture de sécurité et palissade — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/securite/installation.json",
+    "product": "https://fenced.ca/fr/clotures/securite",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/securite/supply",
+    "lang": "fr",
+    "heading": "Clôture de sécurité et palissade — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/securite/supply.json",
+    "product": "https://fenced.ca/fr/clotures/securite",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture de sécurité et palissade certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/silt/installation",
+    "lang": "fr",
+    "heading": "Clôture à silt — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/silt/installation.json",
+    "product": "https://fenced.ca/fr/clotures/silt",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/silt/supply",
+    "lang": "fr",
+    "heading": "Clôture à silt — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/silt/supply.json",
+    "product": "https://fenced.ca/fr/clotures/silt",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture à silt certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/temporaire/installation",
+    "lang": "fr",
+    "heading": "Clôture temporaire — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/temporaire/installation.json",
+    "product": "https://fenced.ca/fr/clotures/temporaire",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/temporaire/rental",
+    "lang": "fr",
+    "heading": "Clôture temporaire — Location partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/temporaire/rental.json",
+    "product": "https://fenced.ca/fr/clotures/temporaire",
+    "service": "rental",
+    "pricingBand": "Tarifs de location : 4–12 $/pi linéaire par mois selon type de panneau et durée. Rabais volume pour 6+ mois.",
+    "purpose": [
+      "La location signifie un déploiement temporaire — typiquement pour chantiers de construction, événements spéciaux, confinement d'urgence et contrôle d'accès saisonnier. Panneaux livrés sur fardier, installés par notre équipe ou la vôtre, ramassés à la fin. Tarifs quotidiens, hebdomadaires et mensuels. Renonciation aux dommages disponible. Durées typiques : 2 semaines (événement) à 18 mois (chantier multi-phase)."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Panneaux et pieds",
+        "✓",
+        "Standard 10′ × 6′ maille ou 8′ plein"
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        ""
+      ],
+      [
+        "Installation (ancrée)",
+        "✓",
+        "Optionnel — option autonome pour courts trajets"
+      ],
+      [
+        "Ramassage à la fin",
+        "✓",
+        ""
+      ],
+      [
+        "Usure normale / dommages mineurs",
+        "✓",
+        "Couvert au taux de base"
+      ],
+      [
+        "Renonciation aux dommages",
+        "—",
+        "Disponible en supplément"
+      ],
+      [
+        "Écran d'intimité / coupe-vent",
+        "—",
+        "Disponible en supplément"
+      ],
+      [
+        "Portails",
+        "—",
+        "Disponible en supplément"
+      ],
+      [
+        "Déplacements en cours de chantier",
+        "—",
+        "Tarifés séparément"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la location",
+      "01 Décrivez le site Pieds linéaires, type de panneaux (maille / plein / avec écran), durée, notes d'accès.",
+      "02 Devis de tarif Tarif journalier / hebdomadaire / mensuel plus livraison et installation. Rabais pour 3 et 6 mois.",
+      "03 Planifier la livraison Délai standard 48 h dans grandes villes, 5 jours pour sites éloignés. Le jour même disponible avec supplément.",
+      "04 Installation (vous ou nous) Panneaux ancrés installés par notre équipe, ou nous déposons les panneaux et vous gérez l'installation (tarif réduit).",
+      "05 Ramassage à la fin Un appel pour planifier. Nous démantelons, inventorions et retirons. Évaluation des dommages dans 5 jours ouvrables."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "48 heures"
+      ],
+      [
+        "Montréal / Québec",
+        "48 heures"
+      ],
+      [
+        "Calgary / Edmonton",
+        "48–72 heures"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "48 heures"
+      ],
+      [
+        "Canada atlantique",
+        "5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "5 jours ouvrables"
+      ],
+      [
+        "Le jour même (supplément)",
+        "Selon disponibilité d'équipe"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/temporaire/supply",
+    "lang": "fr",
+    "heading": "Clôture temporaire — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/temporaire/supply.json",
+    "product": "https://fenced.ca/fr/clotures/temporaire",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture temporaire certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/vinyle/installation",
+    "lang": "fr",
+    "heading": "Clôture en vinyle — Installation partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/vinyle/installation.json",
+    "product": "https://fenced.ca/fr/clotures/vinyle",
+    "service": "installation",
+    "pricingBand": "Prix installé typique : 35–80 $/pi linéaire résidentiel, 50–120 $/pi commercial. Inclut matériaux + main-d'œuvre + semelles standard.",
+    "purpose": [
+      "L'installation signifie que nous fournissons l'équipe, les matériaux et l'équipement. Relevé du site, poteaux installés sous la profondeur de gel locale, maille ou panneaux tensionnés selon les spécifications, quincaillerie au couple, débris évacués, garantie enregistrée. Pour propriétaires, gestionnaires immobiliers, commissions scolaires et entrepreneurs généraux commerciaux qui veulent une soumission unique couvrant tout, du soutien aux permis jusqu'à la visite finale."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Relevé et tracé du site",
+        "✓",
+        ""
+      ],
+      [
+        "Tous matériaux et quincaillerie",
+        "✓",
+        "Selon votre projet"
+      ],
+      [
+        "Forage des trous de poteaux",
+        "✓",
+        "À la profondeur de gel locale"
+      ],
+      [
+        "Semelles en béton",
+        "✓",
+        "8″–12″ diamètre standard"
+      ],
+      [
+        "Installation de la maille/panneaux",
+        "✓",
+        ""
+      ],
+      [
+        "Quincaillerie au couple",
+        "✓",
+        ""
+      ],
+      [
+        "Nettoyage du chantier",
+        "✓",
+        ""
+      ],
+      [
+        "Garantie de main-d'œuvre (5 ans)",
+        "✓",
+        "Garantie matériau par fabricant"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Soutien à la coordination"
+      ],
+      [
+        "Service de localisation (Info-Excavation)",
+        "✓",
+        "Nous initions"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la installation",
+      "01 Visite et relevé Mesure gratuite. Nous confirmons les limites, localisons les services, identifions obstacles (roche, pente, drainage).",
+      "02 Soumission détaillée Spécifications matériau, prix installé, fenêtre de calendrier, garantie. Format CCDC-2 disponible pour commercial.",
+      "03 Permis et localisations Nous coordonnons la localisation. Vous gérez le permis municipal (ou nous aidons pour un forfait).",
+      "04 Semaine de construction Poteaux posés jour 1 (béton durcit la nuit), maille/panneaux jour 2, quincaillerie et portails jour 3 pour résidentiel standard.",
+      "05 Visite finale et garantie Visite finale, liste des déficiences, signature. Garantie de main-d'œuvre 5 ans enregistrée."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "2–4 semaines (résidentiel)"
+      ],
+      [
+        "Montréal / Québec",
+        "2–4 semaines"
+      ],
+      [
+        "Calgary / Edmonton",
+        "3–5 semaines"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "2–4 semaines"
+      ],
+      [
+        "Canada atlantique",
+        "4–6 semaines"
+      ],
+      [
+        "Prairies (rural)",
+        "4–8 semaines"
+      ],
+      [
+        "Commercial / multi-phase",
+        "Selon calendrier de projet"
+      ]
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/clotures/vinyle/supply",
+    "lang": "fr",
+    "heading": "Clôture en vinyle — Vente partout au Canada",
+    "sourceRecord": "content/fr/pages/clotures/vinyle/supply.json",
+    "product": "https://fenced.ca/fr/clotures/vinyle",
+    "service": "supply",
+    "pricingBand": "Vente résidentielle typique : 12–35 $/pi linéaire. Commercial : 20–60 $/pi. Soumission requise pour prix précis.",
+    "purpose": [
+      "La vente signifie que nous livrons les matériaux — votre équipe (ou vous) gère l'installation. Composants clôture en vinyle certifiés sur essai, regroupés avec la quincaillerie et les accessoires nécessaires pour un parcours complet, expédiés partout au Canada à votre site. Adapté aux entrepreneurs établis, aux bricoleurs équipés et aux équipes d'approvisionnement."
+    ],
+    "scope": [
+      [
+        "Élément",
+        "Inclus",
+        "Notes"
+      ],
+      [
+        "Maille / panneaux / piquets",
+        "✓",
+        "Certifiés sur essai d'usine"
+      ],
+      [
+        "Poteaux, rails, capuchons, quincaillerie",
+        "✓",
+        "Regroupés au pied linéaire"
+      ],
+      [
+        "Fil de tension et accessoires",
+        "✓",
+        ""
+      ],
+      [
+        "Livraison au site",
+        "✓",
+        "Expédition partout au Canada"
+      ],
+      [
+        "Déchargement à la livraison",
+        "—",
+        "Chariot élévateur ou palettes"
+      ],
+      [
+        "Main-d'œuvre d'installation",
+        "—",
+        "Voir /installation"
+      ],
+      [
+        "Béton pour semelles",
+        "—",
+        "Fourniture locale"
+      ],
+      [
+        "Demande de permis",
+        "—",
+        "Votre responsabilité"
+      ]
+    ],
+    "process": [
+      "Processus",
+      "Comment fonctionne la vente",
+      "01 Décrivez le parcours Pieds linéaires, hauteur, calibre, nombre de portails, code postal. Formulaire en ligne ou téléphone.",
+      "02 Soumission en 24 h Liste détaillée de fourniture avec prix au pied linéaire, transport à votre code postal, confirmation du délai.",
+      "03 Commande et acompte Acompte de 30% confirme la commande. Hauteurs custom et couleurs PVC tirées de production.",
+      "04 Expédition à votre site SKUs en stock expédiés le jour ouvrable suivant. Commandes sur mesure : 5–10 jours ouvrables. Suivi partout au Canada.",
+      "05 Décharger et installer Vous déchargez (chariot élévateur recommandé). Votre équipe installe selon les spécifications."
+    ],
+    "leadTimes": [
+      [
+        "Région",
+        "Délai"
+      ],
+      [
+        "Toronto / RGT",
+        "Jour ouvrable suivant (en stock)"
+      ],
+      [
+        "Montréal / Québec",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Calgary / Edmonton",
+        "1–2 jours ouvrables"
+      ],
+      [
+        "Vancouver / Lower Mainland",
+        "Jour ouvrable suivant"
+      ],
+      [
+        "Canada atlantique",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "Prairies (rural)",
+        "3–5 jours ouvrables"
+      ],
+      [
+        "SKUs sur mesure",
+        "5–10 jours ouvrables"
+      ]
+    ]
+  }
+]

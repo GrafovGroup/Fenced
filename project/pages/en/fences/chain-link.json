@@ -1,0 +1,224 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "label_3": "Chain-Link Fence"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between Class 1 and Class 2C galvanized chain-link?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Class 1 and Class 2C refer to the zinc coating weight on galvanized chain-link mesh under ASTM A392. Class 1 carries 1.2 oz of zinc per square foot of wire surface — the residential / light-commercial standard, expected service life 15-25 years in most Canadian climates. Class 2C carries 2.0 oz/sq ft — the industrial / heavy-commercial standard, service life 35-50 years. Class 2C is recommended for coastal installs (Halifax, Vancouver, St. John's), industrial yards with chemical exposure, road-salt-heavy sites, and any project with a 25-year warranty target. The price delta supply-only is typically 15-25%; the freight, posts, gates, and labour are identical, so the lifecycle ROI on Class 2C is strong for any install you expect to last beyond 20 years. We stock both at all our Canada-wide network.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How much does 1,000 feet of chain-link fence cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1,000 linear feet of chain-link fence in Canada in 2026 typically runs $15,000 to $35,000 supply-only and $25,000 to $60,000 turnkey, depending on height, wire gauge, and finish. A 4-foot residential Class 1 galvanized run at 11.5-gauge falls at the low end (~$15-22 per foot supply). A 6-foot commercial Class 2C run at 9-gauge with top rail, tension wire, and barbed-wire extension arms falls at the high end (~$30-35/ft supply). Add 60-100% for installed pricing depending on city, frost line, and gate count. For 1,000 feet you'll need roughly 100 line posts (10 ft spacing), 8-12 terminal posts (corners + ends + gate posts), and 3-6 gates depending on site access. Get an itemized quote — at this scope, freight and gate choice change the total more than a $1/ft mesh difference.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Are privacy slats worth it on a chain-link fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Privacy slats turn an existing chain-link fence into a 75-90% visual screen at roughly $4 to $10 per linear foot supply — a fraction of replacing the fence with a solid privacy panel. They're worth it when: you already have a structurally sound chain-link run, you need screening fast, and you're not in a high-wind site. They're not worth it when the chain-link is rusted at the bottom rail (slats hide that — they don't fix it), when wind exposure is severe (slats turn a permeable fence into a sail and can pull posts), or when you want a true privacy fence — slats still show some visibility through gaps and they fade in 5-8 years of UV. Best slats: aluminum or HDPE in 8-12 ft drop-in lockable styles; vinyl tube slats for the highest screening (90%+) but most wind load.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How do I turn my chain-link fence into a privacy fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Three practical paths to convert chain-link to privacy, in increasing cost: 1) Insert privacy slats — vertical aluminum or HDPE strips that lock into the mesh diamonds, gives 75-90% screening at $4 to $10 per linear foot supply, install in a weekend on existing fence. 2) Add a privacy screen fabric or windscreen — vinyl-coated polyester or HDPE mesh in green/black/tan, zip-tied to the fence frame, 85-95% screen at $2 to $5 per linear foot but degrades in UV at 5-7 years. 3) Build a new privacy fence inside or outside the chain-link line — wood, vinyl, or composite — using the chain-link as the legal property fence and the new fence as the screen at $30 to $70 per linear foot. Choice depends on budget, wind exposure, and how permanent the privacy needs to be.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "How do you add privacy slats to a chain-link fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Installing privacy slats is a one-day DIY job for a typical residential run. Step 1: measure fence height and order vertical slats sized 6 inches taller than the fence (you'll trim or fold the top). Step 2: starting from a terminal post, feed slats diagonally through the chain-link diamonds — most slats are designed to slide through alternating diamonds top to bottom. Step 3: secure the lockable channel or bottom locking strip across the bottom rail; this prevents slats walking up in wind. Step 4: trim tops with tin snips and cap any sharp edges. Tools: tape measure, tin snips, cordless drill if you need to attach a locking channel. For a 100-foot fence allow 4-6 hours for one person, 2-3 for two. Don't insert slats on a windy day — partial coverage flaps and walks.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What are alternatives to chain-link privacy slats?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alternatives to drop-in privacy slats for chain-link: 1) Windscreen / privacy fabric — vinyl-coated polyester mesh in 6'-12' rolls, zip-ties to the frame, 85-95% screening, $2-5/ft supply, lasts 5-7 years. 2) Bamboo or reed rolls — natural look, $3-8/ft, lasts 3-5 years, best on sheltered sides. 3) Climbing plants on a wire trellis — slow but free at year 3+, English ivy or Boston ivy in zone 5+, Virginia creeper in zone 3+. 4) A second fence inside the chain-link line — wood, vinyl, or composite — the chain-link stays as legal boundary and security, the new fence does screening. 5) Hedge — cedar or yew, plant 24 inches off the fence so roots don't crowd posts, full screen in 4-6 years. Each trades budget, install speed, longevity, and look.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Chain-Link Fence",
+        "description": "Galvanized and vinyl-coated chain-link in 3', 4', 5', 6', 8', 10', 12'. 9 to 11.5 gauge. Class 1 / Class 2C / vinyl colours black, green, brown.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "perimeter",
+        "url": "https://fenced.ca/fences/chain-link"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Chain-Link Fence",
+        "description": "Galvanized and vinyl-coated chain-link in 3', 4', 5', 6', 8', 10', 12'. 9 to 11.5 gauge. Class 1 / Class 2C / vinyl colours black, green, brown.",
+        "category": "perimeter",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fences/chain-link",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Chain-Link Fence — Supply",
+            "url": "https://fenced.ca/fences/chain-link/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Chain-Link Fence — Rental",
+            "url": "https://fenced.ca/fences/chain-link/rental",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Chain-Link Fence — Installation",
+            "url": "https://fenced.ca/fences/chain-link/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fences",
+            "item": "https://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Chain-Link Fence",
+            "item": "https://fenced.ca/fences/chain-link",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

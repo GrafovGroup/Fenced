@@ -1,0 +1,928 @@
+[
+  {
+    "url": "https://fenced.ca/fr/par-province/alberta",
+    "lang": "fr",
+    "heading": "Clôtures au Alberta",
+    "sourceRecord": "content/fr/pages/par-province/alberta.json",
+    "region": "alberta",
+    "cities": [
+      "calgary",
+      "edmonton",
+      "red-deer",
+      "lethbridge"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Alberta",
+      "Vente, location et installation partout au Alberta. 4 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Alberta",
+      "Profondeur de gel : 1.5 m (Lethbridge, southern AB) – 2.1 m (Edmonton, Fort McMurray)",
+      "L'Alberta a la plus grande profondeur de gel résidentielle au Canada du sud. Calgary : 1,5–1,8 m. Edmonton : 1,8–2,1 m. Fort McMurray et région de la Paix : 2,1 m+."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Alberta",
+      "L'Alberta exige une enceinte selon le Alberta Safety Codes Act — barrière minimum 1,2 m, portail à verrouillage automatique, pas de surface escaladable à 1,0 m. Permis municipaux requis; Calgary et Edmonton ont des processus d'inspection.",
+      "Source : Alberta Safety Codes Act; Calgary Bylaw 26M2018; Edmonton Bylaw 14600"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Alberta",
+      "Continental froid avec chinooks — Calgary 60+ jours de chinook/an, causant des cycles gel-dégel rapides (variations de 30 °C en 24 h). Soulèvement par le gel sur poteaux peu profonds : mode de défaillance réel. Charge de grêle favorise acier et aluminium sur cèdre.",
+      "Matériaux les mieux adaptés au Alberta",
+      "Clôture à maille de chaîne",
+      "Clôture en vinyle",
+      "Clôture en acier",
+      "Clôture en bois",
+      "Clôture en fer forgé",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Alberta — permis et fourchette de prix",
+      "Exigences de permis",
+      "Calgary et Edmonton exigent des permis au-dessus de 1,83 m résidentiel. Enceintes piscine toujours soumises à permis. Comtés ruraux (Strathcona, Rocky View) ont des règles variées.",
+      "Fourchette de prix",
+      "Supplément poteaux profonds : +10–15 % vs équivalent ontarien. Cèdre résidentiel 6′ : 50–70 $/pi. Maille commerciale 8′ : 55–85 $/pi. Verre piscine : 200–310 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Alberta en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Alberta",
+      "Nous livrons partout en Alberta — Calgary, Edmonton, Red Deer, Lethbridge, Medicine Hat et Fort McMurray typiquement en 48–72 heures. AB nord et région de la Paix : 5–7 jours ouvrables."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "4 villes desservies au Alberta",
+      "CalgaryAB",
+      "Profondeur de gel 240 cm · pop. 1307k",
+      "Page de la ville →",
+      "EdmontonAB",
+      "Profondeur de gel 240 cm · pop. 1011k",
+      "Page de la ville →",
+      "Red DeerAB",
+      "Profondeur de gel 240 cm · pop. 101k",
+      "Page de la ville →",
+      "LethbridgeAB",
+      "Profondeur de gel 210 cm · pop. 98k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/british-columbia",
+    "lang": "fr",
+    "heading": "Clôtures au Colombie-Britannique",
+    "sourceRecord": "content/fr/pages/par-province/british-columbia.json",
+    "region": "british-columbia",
+    "cities": [
+      "vancouver",
+      "surrey",
+      "burnaby",
+      "victoria",
+      "kelowna"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Colombie-Britannique",
+      "Vente, location et installation partout au Colombie-Britannique. 5 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Colombie-Britannique",
+      "Profondeur de gel : 0.6 m (Vancouver, Victoria coastal) – 1.5 m (Interior, Kootenays)",
+      "Le BC Building Code exige des semelles sous le gel. Lower Mainland et île de Vancouver : 0,6–0,9 m. Okanagan et Kootenays : 1,2–1,5 m. Nord de la C.-B. et région de la Paix : 1,5+ m."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Colombie-Britannique",
+      "La C.-B. délègue la réglementation aux règlements locaux. Vancouver, Surrey, Burnaby, Victoria, Kelowna exigent une enceinte d'au moins 1,2–1,5 m avec quincaillerie à fermeture et verrouillage automatiques. Vancouver exige permis et inspection. Propriétés en copropriété ont des exigences supplémentaires.",
+      "Source : Municipal bylaws (Vancouver Pool Safety Bylaw 10968)"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Colombie-Britannique",
+      "Côtier doux sur Lower Mainland et île (60–80 jours de gel). L'air salin favorise la maille plastifiée sur galvanisé pour propriétés côtières. Intérieur : continental froid (130–160 jours de gel). Forte pluie sur la côte (1 100–1 500 mm/an) favorise bois traité sous pression et aluminium sur acier non revêtu.",
+      "Matériaux les mieux adaptés au Colombie-Britannique",
+      "Clôture en aluminium",
+      "Clôture à maille de chaîne",
+      "Clôture en bois",
+      "Clôture de piscine",
+      "Clôture en vinyle",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Colombie-Britannique — permis et fourchette de prix",
+      "Exigences de permis",
+      "La plupart des municipalités exigent un permis au-dessus de 1,0 m résidentiel. Vancouver : 200–400 $. Enceintes piscine toujours soumises à permis.",
+      "Fourchette de prix",
+      "Supplément côtier pour air salin : aluminium intimité 6′ : 60–90 $/pi, maille plastifiée : 35–55 $/pi. Verre piscine Lower Mainland : 200–320 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Colombie-Britannique en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Colombie-Britannique",
+      "Nous livrons partout en Colombie-Britannique — Lower Mainland, Victoria, Nanaimo, Kelowna et Kamloops typiquement en 48–72 heures. C.-B. nord (Prince George, Fort St. John) : 5–7 jours ouvrables."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "5 villes desservies au Colombie-Britannique",
+      "VancouverBC",
+      "Profondeur de gel 45 cm · pop. 662k",
+      "Page de la ville →",
+      "SurreyBC",
+      "Profondeur de gel 45 cm · pop. 568k",
+      "Page de la ville →",
+      "BurnabyBC",
+      "Profondeur de gel 45 cm · pop. 249k",
+      "Page de la ville →",
+      "VictoriaBC",
+      "Profondeur de gel 30 cm · pop. 92k",
+      "Page de la ville →",
+      "KelownaBC",
+      "Profondeur de gel 90 cm · pop. 145k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/manitoba",
+    "lang": "fr",
+    "heading": "Clôtures au Manitoba",
+    "sourceRecord": "content/fr/pages/par-province/manitoba.json",
+    "region": "manitoba",
+    "cities": [
+      "winnipeg",
+      "brandon",
+      "thompson"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Manitoba",
+      "Vente, location et installation partout au Manitoba. 3 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Manitoba",
+      "Profondeur de gel : 1.8 m (Winnipeg, southern MB) – 2.4 m (Thompson, northern MB)",
+      "Le Manitoba partage les plus grandes profondeurs de gel au Canada avec la Saskatchewan. Winnipeg, Brandon : 1,8 m. Manitoba du nord (Thompson, Flin Flon) : 2,4 m+."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Manitoba",
+      "Le Manitoba suit le Code national du bâtiment — barrière minimum 1,2 m, portail à fermeture automatique. Winnipeg et Brandon exigent des permis et inspections.",
+      "Source : National Building Code adopted by Manitoba; Winnipeg By-law 4555/87"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Manitoba",
+      "Continental froid — Winnipeg 195 jours de gel/an (plus de toute grande ville canadienne). Charge de vent sur sites de prairies favorise maille lourde et poteaux d'angle renforcés. Charge de neige 1,5–2,0 kPa typique.",
+      "Matériaux les mieux adaptés au Manitoba",
+      "Clôture à maille de chaîne",
+      "Clôture en bois",
+      "Clôture en vinyle",
+      "Clôture en acier",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Manitoba — permis et fourchette de prix",
+      "Exigences de permis",
+      "Winnipeg exige un permis au-dessus de 1,83 m résidentiel. Municipalités rurales varient — Springfield, Tache, Headingley généralement plus légères.",
+      "Fourchette de prix",
+      "Installation poteaux profonds : cèdre résidentiel 6′ : 55–75 $/pi; maille commerciale 8′ : 60–90 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Manitoba en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Manitoba",
+      "Nous livrons partout au Manitoba — typiquement 3–4 jours ouvrables à Winnipeg par fardier, 5–7 jours aux communautés du nord. Les commandes plus volumineuses sont expédiées par la route au transit le plus rapide."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "3 villes desservies au Manitoba",
+      "WinnipegMB",
+      "Profondeur de gel 240 cm · pop. 750k",
+      "Page de la ville →",
+      "BrandonMB",
+      "Profondeur de gel 240 cm · pop. 51k",
+      "Page de la ville →",
+      "ThompsonMB",
+      "Profondeur de gel 350 cm · pop. 13k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/new-brunswick",
+    "lang": "fr",
+    "heading": "Clôtures au Nouveau-Brunswick",
+    "sourceRecord": "content/fr/pages/par-province/new-brunswick.json",
+    "region": "new-brunswick",
+    "cities": [
+      "moncton",
+      "saint-john",
+      "fredericton"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Nouveau-Brunswick",
+      "Vente, location et installation partout au Nouveau-Brunswick. 3 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Nouveau-Brunswick",
+      "Profondeur de gel : 1.2 m (Moncton, southern NB) – 1.5 m (Edmundston, northern NB)",
+      "La profondeur de gel varie de 1,2 m sur la côte sud à 1,5 m à l'intérieur et dans la vallée du fleuve Saint-Jean. N.-B. nord (Edmundston, Bathurst) : 1,5 m+."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Nouveau-Brunswick",
+      "Le Nouveau-Brunswick utilise le Code national du bâtiment (enceinte 1,2 m). Documents de permis et inspection bilingues (français/anglais) requis dans toute la province.",
+      "Source : National Building Code adopted by NB; Moncton By-law H-101"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Nouveau-Brunswick",
+      "Maritime avec influence continentale à l'intérieur. Vallée du Saint-Laurent : embruns et glaçage. Côte de Fundy : exposition au vent extrême liée aux marées. Charge de neige hivernale 1,5–2,5 kPa.",
+      "Matériaux les mieux adaptés au Nouveau-Brunswick",
+      "Clôture à maille de chaîne",
+      "Clôture en bois",
+      "Clôture en vinyle",
+      "Clôture en aluminium",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Nouveau-Brunswick — permis et fourchette de prix",
+      "Exigences de permis",
+      "La plupart des municipalités du N.-B. exigent un permis au-dessus de 2,0 m résidentiel. Enceintes piscine toujours soumises à permis. Documents bilingues standard.",
+      "Fourchette de prix",
+      "Cèdre résidentiel 6′ : 42–62 $/pi; maille plastifiée 6′ : 32–52 $/pi; commercial 8′ : 50–80 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Nouveau-Brunswick en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Nouveau-Brunswick",
+      "Nous livrons partout au Nouveau-Brunswick en 3–5 jours ouvrables. Moncton, Fredericton et Saint John ont la rotation la plus rapide; N.-B. nord et comtés ruraux ajoutent 1–2 jours."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "3 villes desservies au Nouveau-Brunswick",
+      "MonctonNB",
+      "Profondeur de gel 150 cm · pop. 79k",
+      "Page de la ville →",
+      "Saint JohnNB",
+      "Profondeur de gel 150 cm · pop. 70k",
+      "Page de la ville →",
+      "FrederictonNB",
+      "Profondeur de gel 150 cm · pop. 63k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/newfoundland-and-labrador",
+    "lang": "fr",
+    "heading": "Clôtures au Terre-Neuve-et-Labrador",
+    "sourceRecord": "content/fr/pages/par-province/newfoundland-and-labrador.json",
+    "region": "newfoundland-and-labrador",
+    "cities": [
+      "st-johns",
+      "corner-brook"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Terre-Neuve-et-Labrador",
+      "Vente, location et installation partout au Terre-Neuve-et-Labrador. 2 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Terre-Neuve-et-Labrador",
+      "Profondeur de gel : 1.5 m (St. John's coast) – 1.8 m (Labrador interior)",
+      "Terre-Neuve côtière a un gel modéré (1,5 m) en raison du climat maritime. Labrador intérieur atteint 1,8 m+. Certaines communautés du Labrador exigent des fondations cotées permafrost."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Terre-Neuve-et-Labrador",
+      "Terre-Neuve suit le Code national du bâtiment (enceinte 1,2 m). La ville de St. John's exige permis et inspection.",
+      "Source : National Building Code; St. John's Municipal Plan"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Terre-Neuve-et-Labrador",
+      "Maritime extrême — brouillard épais, embruns, tempêtes de verglas, vents de force coup de vent 80+ jours/an sur la péninsule d'Avalon. Maille galvanisée + PVC double-revêtement standard sur résidentiel côtier. Systèmes tropicaux frappent Terre-Neuve septembre–octobre.",
+      "Matériaux les mieux adaptés au Terre-Neuve-et-Labrador",
+      "Clôture à maille de chaîne",
+      "Clôture en aluminium",
+      "Clôture en vinyle",
+      "Clôture en bois",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Terre-Neuve-et-Labrador — permis et fourchette de prix",
+      "Exigences de permis",
+      "St. John's, Mount Pearl, Conception Bay South : permis au-dessus de 2,0 m résidentiel. T.-N. rural : généralement sans permis sous 2,5 m.",
+      "Fourchette de prix",
+      "Supplément spécification côtière : +15–25 %. Maille plastifiée 6′ : 42–62 $/pi; aluminium résidentiel : 60–85 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Terre-Neuve-et-Labrador en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Terre-Neuve-et-Labrador",
+      "Nous expédions à Terre-Neuve en 5–8 jours ouvrables par traversier Marine Atlantic depuis North Sydney. Accès au Labrador saisonnier — confirmer à la soumission."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "2 villes desservies au Terre-Neuve-et-Labrador",
+      "Saint-Jean (T.-N.-L.)NL",
+      "Profondeur de gel 120 cm · pop. 111k",
+      "Page de la ville →",
+      "Corner BrookNL",
+      "Profondeur de gel 150 cm · pop. 19k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/northwest-territories",
+    "lang": "fr",
+    "heading": "Clôtures au Territoires du Nord-Ouest",
+    "sourceRecord": "content/fr/pages/par-province/northwest-territories.json",
+    "region": "northwest-territories",
+    "cities": [
+      "yellowknife"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Territoires du Nord-Ouest",
+      "Vente, location et installation partout au Territoires du Nord-Ouest. 1 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Territoires du Nord-Ouest",
+      "Profondeur de gel : 1.8 m (Hay River) – permafrost (Yellowknife and north)",
+      "Les T.N.-O. se divisent en deux zones d'ingénierie. Le sud (Hay River, Fort Smith) a un gel profond mais saisonnier — semelles 1,8 m. Yellowknife et nord sur le Bouclier canadien avec pergélisol discontinu — béton cède à la couche active. Pieux vissés ou thermosiphon anchorés 5–7 m dans le pergélisol."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Territoires du Nord-Ouest",
+      "Les T.N.-O. n'ont pas de règlement sur les clôtures de piscine — piscines résidentielles extérieures sont essentiellement inexistantes. Piscines intérieures suivent NBC 9.10.",
+      "Source : NWT Building Standards Act + National Building Code 9.10"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Territoires du Nord-Ouest",
+      "Sous-arctique à arctique — hivers de −25 à −30 °C, extrêmes à −55 °C. 220+ jours de gel/an. Zones de pergélisol exigent pieux thermosiphon ou vissés.",
+      "Matériaux les mieux adaptés au Territoires du Nord-Ouest",
+      "Clôture à maille de chaîne",
+      "Clôture de sécurité et palissade",
+      "Clôture agricole",
+      "Clôture temporaire",
+      "Clôture en bois",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Territoires du Nord-Ouest — permis et fourchette de prix",
+      "Exigences de permis",
+      "Yellowknife exige un permis pour toute clôture de plus de 1,0 m. Hay River et Fort Smith suivent les normes T.N.-O. Terres autochtones (Tlicho, Akaitcho) ont une autorité distincte. Frais typiques Yellowknife : 100–220 $.",
+      "Fourchette de prix",
+      "Le fret est le facteur de coût dominant aux T.N.-O. Yellowknife à 1 500 km d'Edmonton. Prix installé 35–60 % au-dessus du sud. Maille de chaîne 1,8 m : 36–58 $/pi. Périmètre de sécurité mine : 85–160 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Territoires du Nord-Ouest en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Territoires du Nord-Ouest",
+      "Yellowknife est notre point principal aux T.N.-O. Hay River, Fort Smith et Inuvik desservis via autoroute Mackenzie ou route d'hiver (décembre–mars). Fret aérien disponible pour commandes urgentes. Délai 4 à 8 semaines."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "1 ville desservies au Territoires du Nord-Ouest",
+      "YellowknifeNT",
+      "Profondeur de gel 450 cm · pop. 20k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/nova-scotia",
+    "lang": "fr",
+    "heading": "Clôtures au Nouvelle-Écosse",
+    "sourceRecord": "content/fr/pages/par-province/nova-scotia.json",
+    "region": "nova-scotia",
+    "cities": [
+      "halifax",
+      "sydney-ns",
+      "truro"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Nouvelle-Écosse",
+      "Vente, location et installation partout au Nouvelle-Écosse. 3 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Nouvelle-Écosse",
+      "Profondeur de gel : 1.2 m (Halifax, southern NS) – 1.5 m (Cape Breton)",
+      "Le climat plus doux du Canada atlantique produit un gel moins profond. Halifax, Truro, Yarmouth : 1,2 m. Hautes terres du Cap-Breton : 1,5 m."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Nouvelle-Écosse",
+      "La Nouvelle-Écosse suit le Code national du bâtiment (1,2 m minimum). HRM (municipalité régionale d'Halifax) exige permis et inspection pré-coulée.",
+      "Source : National Building Code; HRM By-law A-300"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Nouvelle-Écosse",
+      "Maritime — brouillard épais, embruns de l'Atlantique, 1 400+ mm de précipitations/an. Maille plastifiée fortement recommandée à moins de 2 km du littoral. Vents de bande tropicale sur propriétés faisant face à l'Atlantique (rafales 120+ km/h).",
+      "Matériaux les mieux adaptés au Nouvelle-Écosse",
+      "Clôture en aluminium",
+      "Clôture à maille de chaîne",
+      "Clôture en vinyle",
+      "Clôture de piscine",
+      "Clôture en bois",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Nouvelle-Écosse — permis et fourchette de prix",
+      "Exigences de permis",
+      "HRM exige un permis au-dessus de 2,0 m. Cap-Breton similaire. Plusieurs comtés ruraux de N.-É. sans permis pour résidentiel sous 1,8 m.",
+      "Fourchette de prix",
+      "Supplément corrosion côtière : maille plastifiée 6′ : 38–58 $/pi; aluminium résidentiel : 55–80 $/pi; verre piscine : 200–290 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Nouvelle-Écosse en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Nouvelle-Écosse",
+      "Nous livrons partout en Nouvelle-Écosse en 3–5 jours ouvrables par transport interprovincial. Projets de la région d'Halifax coordonnés avec partenaires maritimes régionaux pour délais plus courts."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "3 villes desservies au Nouvelle-Écosse",
+      "HalifaxNS",
+      "Profondeur de gel 120 cm · pop. 440k",
+      "Page de la ville →",
+      "SydneyNS",
+      "Profondeur de gel 120 cm · pop. 30k",
+      "Page de la ville →",
+      "TruroNS",
+      "Profondeur de gel 120 cm · pop. 13k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/nunavut",
+    "lang": "fr",
+    "heading": "Clôtures au Nunavut",
+    "sourceRecord": "content/fr/pages/par-province/nunavut.json",
+    "region": "nunavut",
+    "cities": [
+      "iqaluit"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Nunavut",
+      "Vente, location et installation partout au Nunavut. 1 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Nunavut",
+      "Profondeur de gel : Continuous permafrost (Iqaluit and all of Nunavut)",
+      "Tout le Nunavut est en pergélisol continu. La couche active (2,5–3,5 m, dégel estival) déplace le béton conventionnel dès le deuxième cycle. Pratique standard : pieux thermosiphon (réfrigération passive) ou pieux vissés 6–9 m dans le pergélisol stable. Révision d'ingénierie obligatoire pour périmètre commercial."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Nunavut",
+      "Le Nunavut n'a pas de règlement piscine — piscines résidentielles extérieures inexistantes. Piscines intérieures suivent CNB 9.10 adapté à la construction arctique.",
+      "Source : Government of Nunavut Building Code + NBC 9.10"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Nunavut",
+      "Arctique — hivers de −30 à −40 °C, extrêmes à −60 °C, 250+ jours de gel. Fret par voie maritime seulement (une saison estivale juillet–septembre). Gouvernement, mines aviateur (Mary River, Meadowbank), et entreprises inuit alimentent la demande commerciale. Iqaluit domine.",
+      "Matériaux les mieux adaptés au Nunavut",
+      "Clôture à maille de chaîne",
+      "Clôture de sécurité et palissade",
+      "Clôture temporaire",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Nunavut — permis et fourchette de prix",
+      "Exigences de permis",
+      "Iqaluit et la plupart des hameaux du Nunavut exigent un permis de construction pour toute installation structurelle dont clôtures de plus de 1,0 m. Processus via le ministère des Services communautaires et gouvernementaux. Frais : 150–300 $; installations complexes en pergélisol exigent design estampillé par ingénieur (1 500–3 500 $ supplémentaire).",
+      "Fourchette de prix",
+      "Le Nunavut est notre marché à plus haut fret. Sealift de Montréal à Iqaluit : 0,85–1,40 $/kg sur la barge annuelle. Une course de 30 m maille porte 320 kg — fret seul 275–450 $. Prix installé 80–150 % au-dessus du sud. Maille de chaîne 1,8 m : 48–85 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Nunavut en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Nunavut",
+      "Iqaluit est notre point principal au Nunavut. Nous co-chargeons avec commandes voisines de l'île de Baffin (Pangnirtung, Cape Dorset, Pond Inlet). Supplément fret aérien : 4 à 6× le tarif standard. Chaque soumission inclut le fret."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "1 ville desservies au Nunavut",
+      "IqaluitNU",
+      "Profondeur de gel 600 cm · pop. 7k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/ontario",
+    "lang": "fr",
+    "heading": "Clôtures au Ontario",
+    "sourceRecord": "content/fr/pages/par-province/ontario.json",
+    "region": "ontario",
+    "cities": [
+      "toronto",
+      "ottawa",
+      "mississauga",
+      "brampton",
+      "hamilton",
+      "london",
+      "kitchener",
+      "windsor",
+      "oshawa",
+      "sudbury",
+      "thunder-bay",
+      "cambridge-on",
+      "barrie"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Ontario",
+      "Vente, location et installation partout au Ontario. 13 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Ontario",
+      "Profondeur de gel : 1.2 m (southern ON) – 1.5 m (northern ON)",
+      "Le Code du bâtiment de l'Ontario exige des fondations sous la pénétration du gel. Ontario du sud (Toronto, Hamilton, Niagara, Windsor) typiquement 1,2 m; centre et nord (Sudbury, Thunder Bay) 1,5 m."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Ontario",
+      "L'Ontario n'a pas de loi provinciale unique sur les clôtures de piscine — l'application est municipale. Toronto, Mississauga, Ottawa, Hamilton et la plupart des grandes villes exigent une barrière d'au moins 1,5 m (4′11″) de haut, avec quincaillerie à fermeture et verrouillage automatiques. Permis obligatoires; inspection requise avant remplissage.",
+      "Source : Municipal bylaws (Toronto Ch. 447, Mississauga By-law 0214-2008)"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Ontario",
+      "Climat continental — cycles gel-dégel endommagent les poteaux peu profonds. Ontario du sud : 100–120 jours de gel/an; nord : 160+. Glaçage lacustre le long des lacs Érié et Ontario favorise le galvanisé sur l'acier non revêtu.",
+      "Matériaux les mieux adaptés au Ontario",
+      "Clôture à maille de chaîne",
+      "Clôture en bois",
+      "Clôture en vinyle",
+      "Clôture en fer forgé",
+      "Clôture de piscine",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Ontario — permis et fourchette de prix",
+      "Exigences de permis",
+      "La plupart des municipalités ontariennes exigent un permis pour clôtures de plus de 1,0 m sur résidentiel, et toute enceinte de piscine. Frais typiques : 80–250 $. Districts patrimoniaux (Toronto Annex, Old Ottawa South) ont un examen de conception supplémentaire.",
+      "Fourchette de prix",
+      "Résidentiel intimité bois 6′ : 40–60 $/pi linéaire installé. Commercial maille 8′ : 50–80 $/pi. Verre piscine : 180–280 $/pi. Permis et localisation inclus.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Ontario en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Ontario",
+      "Nous livrons partout en Ontario — RGT, Hamilton, KW, London, Windsor et Ottawa typiquement en 48 heures suivant l'expédition. Ontario du nord (Sudbury, Thunder Bay) : 3–5 jours ouvrables."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "13 villes desservies au Ontario",
+      "TorontoON",
+      "Profondeur de gel 120 cm · pop. 2794k",
+      "Page de la ville →",
+      "OttawaON",
+      "Profondeur de gel 150 cm · pop. 1017k",
+      "Page de la ville →",
+      "MississaugaON",
+      "Profondeur de gel 120 cm · pop. 718k",
+      "Page de la ville →",
+      "BramptonON",
+      "Profondeur de gel 120 cm · pop. 656k",
+      "Page de la ville →",
+      "HamiltonON",
+      "Profondeur de gel 120 cm · pop. 569k",
+      "Page de la ville →",
+      "LondonON",
+      "Profondeur de gel 130 cm · pop. 422k",
+      "Page de la ville →",
+      "KitchenerON",
+      "Profondeur de gel 130 cm · pop. 257k",
+      "Page de la ville →",
+      "WindsorON",
+      "Profondeur de gel 100 cm · pop. 230k",
+      "Page de la ville →",
+      "OshawaON",
+      "Profondeur de gel 130 cm · pop. 175k",
+      "Page de la ville →",
+      "SudburyON",
+      "Profondeur de gel 180 cm · pop. 166k",
+      "Page de la ville →",
+      "Thunder BayON",
+      "Profondeur de gel 210 cm · pop. 109k",
+      "Page de la ville →",
+      "CambridgeON",
+      "Profondeur de gel 130 cm · pop. 138k",
+      "Page de la ville →",
+      "BarrieON",
+      "Profondeur de gel 140 cm · pop. 150k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/prince-edward-island",
+    "lang": "fr",
+    "heading": "Clôtures au Île-du-Prince-Édouard",
+    "sourceRecord": "content/fr/pages/par-province/prince-edward-island.json",
+    "region": "prince-edward-island",
+    "cities": [
+      "charlottetown"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Île-du-Prince-Édouard",
+      "Vente, location et installation partout au Île-du-Prince-Édouard. 1 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Île-du-Prince-Édouard",
+      "Profondeur de gel : 1.2 m (province-wide)",
+      "La petite taille de l'Î.-P.-É. et le climat maritime produisent une profondeur de gel uniforme de 1,2 m. Toutes les municipalités utilisent le même standard."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Île-du-Prince-Édouard",
+      "L'Î.-P.-É. suit le Code national du bâtiment (enceinte 1,2 m). Charlottetown et Summerside permettent et inspectent.",
+      "Source : National Building Code; Charlottetown Bylaw P-1"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Île-du-Prince-Édouard",
+      "Maritime — vents hivernaux forts sur le détroit de Northumberland et le golfe du Saint-Laurent, embruns importants. Sol sablonneux facilite le forage mais nécessite des semelles plus profondes près des dunes et marais salins.",
+      "Matériaux les mieux adaptés au Île-du-Prince-Édouard",
+      "Clôture à maille de chaîne",
+      "Clôture en vinyle",
+      "Clôture en aluminium",
+      "Clôture en bois",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Île-du-Prince-Édouard — permis et fourchette de prix",
+      "Exigences de permis",
+      "Charlottetown, Summerside, Stratford : permis au-dessus de 1,83 m résidentiel, toutes enceintes piscine. Î.-P.-É. rural : typiquement sans permis sous 2,0 m.",
+      "Fourchette de prix",
+      "Maille plastifiée 6′ : 35–55 $/pi; cèdre résidentiel 6′ : 42–62 $/pi; aluminium : 58–80 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Île-du-Prince-Édouard en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Île-du-Prince-Édouard",
+      "Nous livrons partout à l'Î.-P.-É. en 3–5 jours ouvrables via le pont de la Confédération. Projets de la région de Charlottetown ont la rotation la plus rapide."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "1 ville desservies au Île-du-Prince-Édouard",
+      "CharlottetownPE",
+      "Profondeur de gel 120 cm · pop. 39k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/quebec",
+    "lang": "fr",
+    "heading": "Clôtures au Québec",
+    "sourceRecord": "content/fr/pages/par-province/quebec.json",
+    "region": "quebec",
+    "cities": [
+      "montreal",
+      "quebec-city",
+      "laval",
+      "gatineau",
+      "longueuil",
+      "sherbrooke",
+      "trois-rivieres",
+      "saguenay"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Québec",
+      "Vente, location et installation partout au Québec. 8 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Québec",
+      "Profondeur de gel : 1.2 m (Montréal, southern QC) – 1.8 m (Saguenay, Abitibi)",
+      "Le Code de construction du Québec exige des semelles sous la pénétration du gel. Montréal, Laval, Longueuil typiquement 1,2 m. Québec, Trois-Rivières 1,5 m. Saguenay et Abitibi 1,8 m+."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Québec",
+      "Le Québec a la loi sur les clôtures de piscine la plus stricte au Canada — le Règlement sur la sécurité des piscines résidentielles (mis à jour 2025) exige que chaque piscine résidentielle (hors terre de plus de 60 cm, toutes les piscines creusées) soit entourée d'une barrière d'au moins 1,2 m sans surface escaladable à moins de 1,0 m, avec quincaillerie à fermeture et verrouillage automatiques, et serrure à 1,5 m. Les piscines existantes devaient se conformer avant le 30 septembre 2025.",
+      "Source : Règlement sur la sécurité des piscines résidentielles (RLRQ c. S-3.1.02, r. 1, 2025)"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Québec",
+      "Continental froid — Montréal 150+ jours de gel/an, Québec 175+. Forte charge de neige printanière (1,5–2,5 kPa). Corrosion par embruns le long du Saint-Laurent favorise la maille plastifiée sur galvanisé nu.",
+      "Matériaux les mieux adaptés au Québec",
+      "Clôture à maille de chaîne",
+      "Clôture en bois",
+      "Clôture en vinyle",
+      "Clôture de piscine",
+      "Clôture en fer forgé",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Québec — permis et fourchette de prix",
+      "Exigences de permis",
+      "Les municipalités du Québec exigent un permis pour toute clôture de plus de 1,0 m et toutes enceintes de piscine. Montréal : 50–150 $ par adresse. Québec : similaire. Soutien bilingue inclus sur toutes les soumissions du Québec.",
+      "Fourchette de prix",
+      "Cèdre intimité 6′ résidentiel : 45–65 $/pi installé. Maille commerciale 8′ : 55–85 $/pi. Verre piscine : 200–300 $/pi. Inclut localisation Info-Excavation.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Québec en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Québec",
+      "Nous livrons partout au Québec — Grand Montréal, Québec, Trois-Rivières, Sherbrooke et Gatineau typiquement en 48 heures. Saguenay, Abitibi et Côte-Nord : 5–7 jours ouvrables."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "8 villes desservies au Québec",
+      "MontréalQC",
+      "Profondeur de gel 150 cm · pop. 1763k",
+      "Page de la ville →",
+      "Ville de QuébecQC",
+      "Profondeur de gel 160 cm · pop. 549k",
+      "Page de la ville →",
+      "LavalQC",
+      "Profondeur de gel 150 cm · pop. 438k",
+      "Page de la ville →",
+      "GatineauQC",
+      "Profondeur de gel 150 cm · pop. 291k",
+      "Page de la ville →",
+      "LongueuilQC",
+      "Profondeur de gel 150 cm · pop. 254k",
+      "Page de la ville →",
+      "SherbrookeQC",
+      "Profondeur de gel 150 cm · pop. 173k",
+      "Page de la ville →",
+      "Trois-RivièresQC",
+      "Profondeur de gel 150 cm · pop. 139k",
+      "Page de la ville →",
+      "SaguenayQC",
+      "Profondeur de gel 180 cm · pop. 146k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/saskatchewan",
+    "lang": "fr",
+    "heading": "Clôtures au Saskatchewan",
+    "sourceRecord": "content/fr/pages/par-province/saskatchewan.json",
+    "region": "saskatchewan",
+    "cities": [
+      "saskatoon",
+      "regina",
+      "prince-albert"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Saskatchewan",
+      "Vente, location et installation partout au Saskatchewan. 3 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Saskatchewan",
+      "Profondeur de gel : 1.8 m (Regina, southern SK) – 2.4 m (La Ronge, northern SK)",
+      "La Saskatchewan partage avec le Manitoba la plus grande profondeur de gel au Canada. Regina, Saskatoon : 1,8 m. Nord (La Ronge, Meadow Lake) : 2,4 m+."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Saskatchewan",
+      "La Saskatchewan utilise le Code national du bâtiment — enceinte minimum 1,2 m, portail à fermeture automatique. Regina et Saskatoon permettent et inspectent.",
+      "Source : National Building Code; Regina Bylaw 2019-29"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Saskatchewan",
+      "Climat de prairie le plus froid. Vent, charge de neige, pénétration du gel tous extrêmes. Horizon ouvert = exposition au vent maximale. Maille galvanisée calibre 9 est la solution de travail.",
+      "Matériaux les mieux adaptés au Saskatchewan",
+      "Clôture à maille de chaîne",
+      "Clôture en acier",
+      "Clôture en bois",
+      "Clôture agricole",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Saskatchewan — permis et fourchette de prix",
+      "Exigences de permis",
+      "Regina et Saskatoon exigent des permis au-dessus de 1,83 m. Projets agricoles ruraux souvent exemptés sous zonage agricole.",
+      "Fourchette de prix",
+      "Maille résidentielle 6′ : 35–55 $/pi; clôture agricole 8′ : 18–32 $/pi; maille commerciale 8′ : 55–85 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Saskatchewan en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Saskatchewan",
+      "Nous livrons partout en Saskatchewan en 2–4 jours ouvrables. Projets de la région de Saskatoon coordonnés sur la route la plus rapide."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "3 villes desservies au Saskatchewan",
+      "SaskatoonSK",
+      "Profondeur de gel 240 cm · pop. 266k",
+      "Page de la ville →",
+      "ReginaSK",
+      "Profondeur de gel 240 cm · pop. 226k",
+      "Page de la ville →",
+      "Prince AlbertSK",
+      "Profondeur de gel 270 cm · pop. 38k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  },
+  {
+    "url": "https://fenced.ca/fr/par-province/yukon",
+    "lang": "fr",
+    "heading": "Clôtures au Yukon",
+    "sourceRecord": "content/fr/pages/par-province/yukon.json",
+    "region": "yukon",
+    "cities": [
+      "whitehorse"
+    ],
+    "hero": [
+      "Province",
+      "Clôtures au Yukon",
+      "Vente, location et installation partout au Yukon. 1 villes desservies, avec ingénierie résistante au gel et conformité provinciale piscine."
+    ],
+    "engineering": [
+      "Ingénierie",
+      "Profondeur de gel et ingénierie des poteaux au Yukon",
+      "Profondeur de gel : 1.5 m (south) – 2.4 m (north)",
+      "Le Code du bâtiment du Yukon exige des fondations sous la pénétration maximale du gel. Whitehorse et le sud typiquement 1,5 m; les zones de pergélisol discontinu au nord exigent 2,4 m ou des pieux vissés cotés −50 °C."
+    ],
+    "poolRules": [
+      "Règlement piscine",
+      "Loi sur les clôtures de piscine au Yukon",
+      "Le Yukon n'a pas de réglementation provinciale sur les clôtures de piscine — les piscines extérieures sont rares vu la courte saison estivale. Piscines intérieures et saisonnières suivent les règlements municipaux (Whitehorse).",
+      "Source : Yukon Building Standards Act + City of Whitehorse Building Bylaw 2009-01"
+    ],
+    "climate": [
+      "Adaptation au climat",
+      "Climat et adaptation des matériaux au Yukon",
+      "Sous-arctique continental — hivers de −18 à −25 °C avec extrêmes à −50 °C. 200+ jours de gel/an. Le soulèvement par le gel est la contrainte dominante; charge latérale de neige exige espacement de poteaux renforcé sur les courses exposées.",
+      "Matériaux les mieux adaptés au Yukon",
+      "Clôture à maille de chaîne",
+      "Clôture en bois",
+      "Clôture agricole",
+      "Clôture de sécurité et palissade",
+      "Clôture temporaire",
+      "Recommandations selon spécification régionale typique — sélection exacte dépend du site (côtier vs intérieur, exposition au vent, sol, budget). Confirmer à la soumission."
+    ],
+    "permitsAndPricing": [
+      "Permis et prix",
+      "Yukon — permis et fourchette de prix",
+      "Exigences de permis",
+      "Whitehorse exige un permis pour clôtures de plus de 1,2 m (cour avant) ou 1,8 m (arrière). Frais : 80–180 $. Hors Whitehorse, les permis suivent la Loi sur les normes du bâtiment du Yukon — les terres autochtones ont des processus distincts.",
+      "Fourchette de prix",
+      "Prix installé au Yukon 25–40 % au-dessus du sud du Canada (Whitehorse à 1 600 km d'Edmonton). Maille de chaîne 1,8 m : 32–48 $/pi. Bois intimité 1,8 m : 52–95 $/pi.",
+      "Le prix final dépend du site, du nombre de portails, de la qualité de quincaillerie et de la couleur. Soumission Yukon en 24 heures →"
+    ],
+    "coverage": [
+      "Couverture",
+      "Comment nous desservons le Yukon",
+      "Whitehorse est notre point principal au Yukon. Hors Whitehorse, soumissions avec fret inclus via l'autoroute de l'Alaska vers Watson Lake, Dawson City et communautés autochtones. Délais 3 à 6 semaines."
+    ],
+    "citiesServed": [
+      "Villes desservies",
+      "1 ville desservies au Yukon",
+      "WhitehorseYT",
+      "Profondeur de gel 300 cm · pop. 28k",
+      "Page de la ville →",
+      "→ Voir toutes les villes desservies au Canada"
+    ]
+  }
+]

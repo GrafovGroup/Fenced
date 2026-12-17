@@ -1,0 +1,1697 @@
+{
+  "url": "https://fenced.ca/by-province/yukon",
+  "path": "/by-province/yukon",
+  "lang": "en",
+  "template": "region",
+  "original": "site/by-province/yukon/index.html",
+  "originalSHA256": "9b5d477fabef981802786d879c54e77cad599d74d6fd80762f642fee830cdf86",
+  "seo": {
+    "title": "Fences in Yukon | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence supply, rental and installation across Yukon — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences in Yukon | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence supply, rental and installation across Yukon — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/by-province/yukon"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences in Yukon | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence supply, rental and installation across Yukon — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/by-province/yukon"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/by-province/yukon",
+      "fr-CA": "https://fenced.ca/fr/par-province/yukon",
+      "x-default": "https://fenced.ca/by-province/yukon"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/by-province/yukon"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/by-province/yukon"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/par-province/yukon"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/by-province/yukon"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/by-province/%5Bprovince%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fences in Yukon",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frost depth & post engineering in Yukon",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pool-fence law in Yukon",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Climate and material fit for Yukon",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Best-fit materials for Yukon",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Yukon — permits & pricing band",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Permit requirements",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pricing band",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How we serve Yukon",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "1 city we serve in Yukon",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "WhitehorseYT",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common questions about Yukon",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Get a Yukon quote in 24 hours",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What we need to quote",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What you get back",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Start the quote",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Yukon cities",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Common materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "By Province",
+              "item": "https://fenced.cahttps://fenced.ca/by-province",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Yukon",
+              "item": "https://fenced.cahttps://fenced.ca/by-province/yukon",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can you install fences in Yukon winters?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Posts can be set in frozen ground using powered augers with heated bits and concrete with calcium-chloride accelerator, but standard practice is to schedule installs between May and September. Winter installs cost 30–50% more due to ground-preparation time.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What's the freight cost to Dawson City?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Dawson City is 530 km north of Whitehorse on the Klondike Highway. Bulk freight runs $0.35–$0.55 per kilogram on a flat-bed schedule. A typical 100-ft residential chain-link run carries 320 kg of material, so freight adds roughly $110–$175 to the quote.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Province"
+        ],
+        [
+          "h1",
+          "Fences in Yukon"
+        ],
+        [
+          "p",
+          "Supply, rental, and installation across Yukon. 1 cities served, with frost-rated engineering and provincial pool-fence compliance."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Engineering"
+        ],
+        [
+          "h2",
+          "Frost depth & post engineering in Yukon"
+        ],
+        [
+          "p",
+          "Frost-depth range: 1.5 m (south) – 2.4 m (north)"
+        ],
+        [
+          "p",
+          "Yukon Building Code requires foundations below the maximum recorded frost penetration. Whitehorse and southern Yukon typically 1.5 m; discontinuous permafrost zones in the north require 2.4 m or screw-pile foundations rated to −50 °C. Active-layer thaw in summer means winter-set posts can shift if foundations stop short of stable permafrost."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Pool-fence regulation"
+        ],
+        [
+          "h2",
+          "Pool-fence law in Yukon"
+        ],
+        [
+          "p",
+          "Yukon has no province-wide pool-fence regulation — outdoor pools are rare because of the short summer season. Indoor and seasonal pools fall under municipal bylaws (Whitehorse) requiring fenced enclosure with self-latching gate. Hot-tub enclosures are more common and follow general 1.2 m residential-fence rules."
+        ],
+        [
+          "p",
+          "Source: Yukon Building Standards Act + City of Whitehorse Building Bylaw 2009-01"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Climate fit"
+        ],
+        [
+          "h2",
+          "Climate and material fit for Yukon"
+        ],
+        [
+          "p",
+          "Sub-arctic continental — winters average −18 to −25 °C with extremes to −50 °C. 200+ frost days per year. Frost-heave is the dominant material stress; lateral loading from snow accumulation requires reinforced post spacing on exposed runs. Galvanized chain-link, pressure-treated wood, and screw-pile foundations dominate."
+        ],
+        [
+          "h3",
+          "Best-fit materials for Yukon"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Farm & Agricultural Fence"
+        ],
+        [
+          "li",
+          "Security & Palisade Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "p",
+          "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Permits & pricing"
+        ],
+        [
+          "h2",
+          "Yukon — permits & pricing band"
+        ],
+        [
+          "h3",
+          "Permit requirements"
+        ],
+        [
+          "p",
+          "Whitehorse requires a permit for fences over 1.2 m (front-yard) or 1.8 m (rear-yard). Typical municipal fee: $80–$180. Outside Whitehorse, fence permits follow the Yukon Building Standards Act — First Nations land has separate planning processes."
+        ],
+        [
+          "h3",
+          "Pricing band"
+        ],
+        [
+          "p",
+          "Installed pricing in Yukon runs 25–40% above southern Canada due to freight (Whitehorse is 1,600 km from Edmonton on the Alaska Highway). Chain-link 6′ installed: $32–$48/ft. Wood privacy 6′: $52–$95/ft. Most contractor work concentrates in Whitehorse."
+        ],
+        [
+          "p",
+          "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a Yukon quote in 24 hours →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Coverage"
+        ],
+        [
+          "h2",
+          "How we serve Yukon"
+        ],
+        [
+          "p",
+          "Whitehorse is our primary dispatch point in Yukon. Outside Whitehorse, freight-inclusive quotes available via Alaska Highway shipping to Watson Lake, Dawson City, and First Nations communities. Lead times are typically 3–6 weeks for bulk orders."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Cities served"
+        ],
+        [
+          "h2",
+          "1 city we serve in Yukon"
+        ],
+        [
+          "h3",
+          "WhitehorseYT"
+        ],
+        [
+          "p",
+          "Frost depth 300 cm · pop. 28k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "p",
+          "→ See all cities we serve across Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common questions about Yukon"
+        ],
+        [
+          "summary",
+          "Can you install fences in Yukon winters?"
+        ],
+        [
+          "div",
+          "Posts can be set in frozen ground using powered augers with heated bits and concrete with calcium-chloride accelerator, but standard practice is to schedule installs between May and September. Winter installs cost 30–50% more due to ground-preparation time."
+        ],
+        [
+          "summary",
+          "What's the freight cost to Dawson City?"
+        ],
+        [
+          "div",
+          "Dawson City is 530 km north of Whitehorse on the Klondike Highway. Bulk freight runs $0.35–$0.55 per kilogram on a flat-bed schedule. A typical 100-ft residential chain-link run carries 320 kg of material, so freight adds roughly $110–$175 to the quote."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Next step"
+        ],
+        [
+          "h2",
+          "Get a Yukon quote in 24 hours"
+        ],
+        [
+          "h3",
+          "What we need to quote"
+        ],
+        [
+          "li",
+          "Linear feet and height"
+        ],
+        [
+          "li",
+          "Postal code (we confirm frost depth + local code)"
+        ],
+        [
+          "li",
+          "Material preference (or we'll spec)"
+        ],
+        [
+          "li",
+          "Gate count and type"
+        ],
+        [
+          "h3",
+          "What you get back"
+        ],
+        [
+          "li",
+          "Itemized material list"
+        ],
+        [
+          "li",
+          "Installed-price option (with warranty)"
+        ],
+        [
+          "li",
+          "Lead-time confirmation"
+        ],
+        [
+          "li",
+          "Permit-coordination cost (if needed)"
+        ],
+        [
+          "h3",
+          "Start the quote"
+        ],
+        [
+          "p",
+          "Two-minute form. Bilingual quote returned in 24 hours."
+        ],
+        [
+          "a",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Yukon cities"
+        ],
+        [
+          "li",
+          "Whitehorse"
+        ],
+        [
+          "h3",
+          "Common materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "h3",
+          "Guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/yukon",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/yukon",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/farm",
+      "text": "Farm & Agricultural Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/security",
+      "text": "Security & Palisade Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Yukon quote in 24 hours →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/whitehorse",
+      "text": "WhitehorseYT Frost depth 300 cm · pop. 28k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "→ See all cities we serve across Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/cities/whitehorse",
+      "text": "Whitehorse"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Can you install fences in Yukon winters?",
+      "answer": "Posts can be set in frozen ground using powered augers with heated bits and concrete with calcium-chloride accelerator, but standard practice is to schedule installs between May and September. Winter installs cost 30–50% more due to ground-preparation time.",
+      "expanded": false
+    },
+    {
+      "question": "What's the freight cost to Dawson City?",
+      "answer": "Dawson City is 530 km north of Whitehorse on the Klondike Highway. Bulk freight runs $0.35–$0.55 per kilogram on a flat-bed schedule. A typical 100-ft residential chain-link run carries 320 kg of material, so freight adds roughly $110–$175 to the quote.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Can you install fences in Yukon winters?",
+      "answer": "Posts can be set in frozen ground using powered augers with heated bits and concrete with calcium-chloride accelerator, but standard practice is to schedule installs between May and September. Winter installs cost 30–50% more due to ground-preparation time."
+    },
+    {
+      "question": "What's the freight cost to Dawson City?",
+      "answer": "Dawson City is 530 km north of Whitehorse on the Klondike Highway. Bulk freight runs $0.35–$0.55 per kilogram on a flat-bed schedule. A typical 100-ft residential chain-link run carries 320 kg of material, so freight adds roughly $110–$175 to the quote."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

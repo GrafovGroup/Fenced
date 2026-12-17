@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "representations": 3342,
+ "additional_reads": 6684,
+ "checks": {
+  "2": {
+   "identical": 2839,
+   "react-key": 503
+  },
+  "3": {
+   "identical": 2839,
+   "react-key": 503
+  }
+ },
+ "unresolved": []
+}

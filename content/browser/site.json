@@ -1,0 +1,117 @@
+{
+  "domain": "fenced.ca",
+  "brandName": "Fenced.ca",
+  "logoText": "Fenced",
+  "nicheEn": "Canada-wide multi-category fence supplier, renter, and installer — every fencing material, every province, residential to commercial, supply or rent or install",
+  "nicheFr": "Fournisseur canadien multi-catégories de clôtures — vente, location et installation pour tous les matériaux, toutes les provinces, du résidentiel au commercial",
+  "taglineEn": "Every fence. One source. Coast to coast.",
+  "taglineFr": "Toute clôture. Une seule source. D'un océan à l'autre.",
+  "descriptionEn": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+  "descriptionFr": "Vente, location et installation partout au Canada pour toutes les catégories de clôtures — maille de chaîne, bois, vinyle, aluminium, fer forgé, piscine, agricole, temporaire, sécurité, jardin et plus. Conçu pour le climat canadien. Service bilingue.",
+  "phone": "+1-833-362-3555",
+  "phoneRaw": "18333623555",
+  "phoneDisplay": "(833) 362 - 3555",
+  "email": "quote@fenced.ca",
+  "address": {
+    "street": "—",
+    "city": "Toronto",
+    "province": "Ontario",
+    "provinceShort": "ON",
+    "postalCode": "M5V",
+    "country": "CA"
+  },
+  "openingHours": "Mo-Fr 07:00-18:00, Sa 09:00-15:00",
+  "primaryColor": "#0E0F12",
+  "secondaryColor": "#15171B",
+  "accentColor": "#C49A5F",
+  "brandColor": "#0E0F12",
+  "pricing": {
+    "basePriceEn": "Quote in 24h",
+    "basePriceFr": "Soumission en 24 h",
+    "priceRangeEn": "Material + linear-foot pricing, contractor volume discounts, rental tiers 1-week / 1-month / 3+ months",
+    "priceRangeFr": "Prix au pied linéaire selon matériau, remises de volume pour entrepreneurs, paliers de location 1 semaine / 1 mois / 3+ mois"
+  },
+  "keywords": [
+    "fence supplier canada",
+    "fence rental canada",
+    "chain link fence",
+    "wood fence",
+    "vinyl fence",
+    "pool fence",
+    "temporary fence rental",
+    "farm fence canada",
+    "clôture canada",
+    "clôture piscine",
+    "location clôture chantier",
+    "treillis"
+  ],
+  "googleVerification": "",
+  "routes": {
+    "productsEn": "fences",
+    "productsFr": "clotures",
+    "industriesEn": "industries",
+    "industriesFr": "secteurs",
+    "citiesEn": "cities",
+    "citiesFr": "villes",
+    "blogEn": "blog",
+    "blogFr": "blogue",
+    "contactEn": "contact",
+    "contactFr": "nous-joindre",
+    "faqEn": "faq",
+    "faqFr": "faq",
+    "aboutEn": "about",
+    "aboutFr": "a-propos",
+    "privacyEn": "privacy",
+    "privacyFr": "confidentialite",
+    "termsEn": "terms",
+    "termsFr": "conditions",
+    "rentalEn": "rental",
+    "rentalFr": "location",
+    "quoteEn": "quote",
+    "quoteFr": "soumission"
+  },
+  "services": [
+    "supply",
+    "rental",
+    "installation"
+  ],
+  "social": {
+    "linkedin": "",
+    "facebook": "",
+    "twitter": "",
+    "instagram": ""
+  },
+  "yearFounded": 2026,
+  "warehouseLocations": [
+    "Toronto, ON",
+    "Montreal, QC",
+    "Calgary, AB",
+    "Vancouver, BC"
+  ],
+  "locales": [
+    "en",
+    "fr"
+  ],
+  "defaultLocale": "en",
+  "defaultCity": "toronto",
+  "port": 3070,
+  "urlPattern": "nested",
+  "geoCross": false,
+  "dataMinimums": {
+    "industries": 6
+  },
+  "wordCounts": {
+    "products": {
+      "en": 215,
+      "fr": 125
+    },
+    "industries": {
+      "en": 220,
+      "fr": 100
+    },
+    "cities": {
+      "en": 60,
+      "fr": 50
+    }
+  }
+}

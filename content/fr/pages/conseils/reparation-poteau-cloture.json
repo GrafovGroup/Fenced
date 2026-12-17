@@ -1,0 +1,1642 @@
+{
+  "url": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+  "path": "/fr/conseils/reparation-poteau-cloture",
+  "lang": "fr",
+  "template": "guide",
+  "original": "site/fr/conseils/reparation-poteau-cloture/index.html",
+  "originalSHA256": "cd4f89ba95b2637233d591e0829ea5c973c98490dc473ff4e703a3c4c3726794",
+  "seo": {
+    "title": "Réparation de poteaux de clôture au Canada",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, poteau penché par so"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Réparation de poteaux de clôture au Canada"
+      },
+      {
+        "property": "og:description",
+        "content": "La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, poteau penché par so"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/conseils/reparation-poteau-cloture"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Réparation de poteaux de clôture au Canada"
+      },
+      {
+        "name": "twitter:description",
+        "content": "La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, poteau penché par so"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/conseils/reparation-poteau-cloture"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+      "en-CA": "https://fenced.ca/guides/fence-post-repair",
+      "x-default": "https://fenced.ca/guides/fence-post-repair"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/conseils/reparation-poteau-cloture"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/reparation-poteau-cloture"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/fence-post-repair"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/fence-post-repair"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/conseils/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Réparation de poteaux de clôture au Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Trois défaillances courantes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Quand appeler un pro",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Fourchettes de prix au Canada en 2026",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pièces de réparation chez Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions fréquentes",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides reliés",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prochaine étape",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quel est le matériau de clôture le moins cher au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La maille de chaîne galvanisée est le matériau le moins cher au Canada en 2026, typiquement 8 $ à 20 $ le pied linéaire en fourniture selon le calibre (9 vs 11) et la hauteur. Suivent le cèdre piquet brut et la demi-rondin à 15 $ à 30 $ le pied. Le bois traité en lattes coûte 20 $ à 40 $, le vinyle 25 $ à 50 $, l'aluminium 35 $ à 70 $, le fer forgé 50 $ à 120 $. Le matériau le moins cher n'est pas toujours le projet le moins cher : poteaux, béton et transport pèsent autant que le matériau lui-même.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Faut-il un permis pour installer une clôture au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Les exigences de permis pour une clôture au Canada sont fixées par la municipalité, pas la province, donc cela dépend de votre adresse. La plupart des grandes villes exigent un permis pour toute clôture de plus de 2,0 m (environ 6'6\") et certaines exigent un permis pour toute clôture en cour avant. Les clôtures de piscine sont permises partout en vertu de la législation provinciale (Ontario PSWA 2015, Règlement Québec piscines 2025). Vérifiez votre règlement municipal sous « clôture » avant de commander, et appelez Info-Excavation avant de creuser — c'est gratuit et obligatoire.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "À quelle profondeur doit-on enfoncer les poteaux de clôture au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La profondeur des poteaux au Canada est dictée par la ligne de gel locale — la base du poteau doit être sous le gel, sinon le soulèvement par le gel délogera le poteau. Lignes de gel : 1,2 m (4 pi) sud de l'Ontario et Basses-Terres de la C.-B., 1,5 m (5 pi) Montréal, Ottawa, Prairies, 1,8 m (6 pi) nord Ontario et centre Alberta, jusqu'à 2,4 m (8 pi) dans le Nord. Règle de base : profondeur de trou = ligne de gel + 15 cm de gravier. Toujours appeler Info-Excavation avant de creuser.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Conseils",
+              "item": "https://fenced.ca/fr/conseils",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Réparation de poteaux de clôture au Canada",
+              "item": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Réparation de poteaux de clôture au Canada",
+          "description": "La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, poteau penché par soulèvement du gel, et poteau cassé en haut du béton. Chaque cas a une méthode et un coût distincts. Cette page couvre la réparation DIY, quan",
+          "url": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "fr-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Conseils·"
+        ],
+        [
+          "span",
+          "Réparation de poteaux de clôture au Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Réparation de poteaux de clôture au Canada"
+        ],
+        [
+          "p",
+          "Guide complet sur fence post repair pour propriétaires et entrepreneurs au Canada."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "À retenir"
+        ],
+        [
+          "li",
+          "Sujet traité: fence post repair — spécifications, options et choix typiques pour le marché canadien."
+        ],
+        [
+          "li",
+          "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet."
+        ],
+        [
+          "li",
+          "Vente, location et installation disponibles partout au Canada — devis sous 24 h."
+        ],
+        [
+          "li",
+          "Voir aussi : fence post repair, fix a fence post, fix fence post."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, poteau penché par soulèvement du gel, et poteau cassé en haut du béton. Chaque cas a une méthode et un coût distincts. Cette page couvre la réparation DIY, quand appeler un pro, et combien chaque travail coûte en 2026."
+        ],
+        [
+          "h2",
+          "Trois défaillances courantes"
+        ],
+        [
+          "p",
+          "1) Poteau en bois pourri à la ligne du sol. Les poteaux bois traité et cèdre pourrissent le plus rapidement à l'interface sol/air où l'humidité cycle. Symptômes : la clôture branle quand on pousse; pourriture visible à la base; bois mou qui s'effrite. Réparation : couper le poteau au-dessus de la pourriture et soit (a) éclisser avec une manchette d'acier post-saver enfoncée à côté de la base pourrie, 30-60 $ en fourniture par poteau, 80-150 $ installée, soit (b) excaver le poteau et le béton complets, remplacer par un nouveau 4×4 bois traité dans du béton frais, 80-150 $ en matériaux plus 2-4 h de main-d'œuvre par poteau."
+        ],
+        [
+          "p",
+          "2) Poteau penché par soulèvement du gel ou le vent. Sol argileux humide qui gèle et dégèle soulève les poteaux peu profonds chaque hiver. Le vent sur une clôture d'intimité fait pivoter les poteaux en sol mou. Réparation : redresser le poteau, combler le vide avec pierre concassée ou béton frais, installer une ancre métallique ou en T sous la cloche de béton. Coût : 40-80 $ en matériaux, 100-200 $ installé."
+        ],
+        [
+          "p",
+          "3) Poteau cassé au-dessus du béton. Impact véhicule ou arbre tombé casse le poteau au-dessus du béton tout en laissant la base intacte. Réparation : couper le tronçon à fleur, percer et époxyer une goupille d'acier dans le béton existant, glisser une manchette d'acier sur la goupille et boulonner le nouveau poteau dedans. 50-120 $ en matériaux, 150-300 $ installé."
+        ],
+        [
+          "h2",
+          "Quand appeler un pro"
+        ],
+        [
+          "p",
+          "Appeler un entrepreneur quand : la clôture dépasse 1,8 m (panneaux d'intimité lourds), le poteau est sur terrain en pente ou rocheux, des portails sont impliqués (alignement critique), ou vous avez plus de 3-4 poteaux à réparer. DIY a du sens pour un poteau isolé sur terrain plat en sol mou."
+        ],
+        [
+          "h2",
+          "Fourchettes de prix au Canada en 2026"
+        ],
+        [
+          "p",
+          "Réparation d'un poteau par entrepreneur : 150-400 $ par poteau selon la ville et l'accès. Multi-poteaux (5-10) : 100-250 $ par poteau avec rabais de volume. Remplacement complet avec nouvelle semelle béton : 200-450 $ par poteau. Poteau de portail (semelle surdimensionnée) : 400-800 $. Tarifs urgence / week-end : prime 20-40 %."
+        ],
+        [
+          "h2",
+          "Pièces de réparation chez Fenced.ca"
+        ],
+        [
+          "p",
+          "Fenced.ca tient en stock manchettes post-saver, ancres de poteau, ancres en T, manchettes d'acier, poteaux 4×4 traités et cèdre de remplacement, béton à prise rapide et quincaillerie de clôture assortie. Expédition nationale dans la semaine."
+        ],
+        [
+          "p",
+          "Voir aussi: obtenir un devis itémisé, autres guides d'achat de clôtures, ou détails complets sur la page produit liée."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Questions fréquentes"
+        ],
+        [
+          "summary",
+          "Quel est le matériau de clôture le moins cher au Canada?+"
+        ],
+        [
+          "div",
+          "La maille de chaîne galvanisée est le matériau le moins cher au Canada en 2026, typiquement 8 $ à 20 $ le pied linéaire en fourniture selon le calibre (9 vs 11) et la hauteur. Suivent le cèdre piquet brut et la demi-rondin à 15 $ à 30 $ le pied. Le bois traité en lattes coûte 20 $ à 40 $, le vinyle 25 $ à 50 $, l'aluminium 35 $ à 70 $, le fer forgé 50 $ à 120 $. Le matériau le moins cher n'est pas toujours le projet le moins cher : poteaux, béton et transport pèsent autant que le matériau lui-même."
+        ],
+        [
+          "summary",
+          "Faut-il un permis pour installer une clôture au Canada?+"
+        ],
+        [
+          "div",
+          "Les exigences de permis pour une clôture au Canada sont fixées par la municipalité, pas la province, donc cela dépend de votre adresse. La plupart des grandes villes exigent un permis pour toute clôture de plus de 2,0 m (environ 6'6\") et certaines exigent un permis pour toute clôture en cour avant. Les clôtures de piscine sont permises partout en vertu de la législation provinciale (Ontario PSWA 2015, Règlement Québec piscines 2025). Vérifiez votre règlement municipal sous « clôture » avant de commander, et appelez Info-Excavation avant de creuser — c'est gratuit et obligatoire."
+        ],
+        [
+          "summary",
+          "À quelle profondeur doit-on enfoncer les poteaux de clôture au Canada?+"
+        ],
+        [
+          "div",
+          "La profondeur des poteaux au Canada est dictée par la ligne de gel locale — la base du poteau doit être sous le gel, sinon le soulèvement par le gel délogera le poteau. Lignes de gel : 1,2 m (4 pi) sud de l'Ontario et Basses-Terres de la C.-B., 1,5 m (5 pi) Montréal, Ottawa, Prairies, 1,8 m (6 pi) nord Ontario et centre Alberta, jusqu'à 2,4 m (8 pi) dans le Nord. Règle de base : profondeur de trou = ligne de gel + 15 cm de gravier. Toujours appeler Info-Excavation avant de creuser."
+        ],
+        [
+          "summary",
+          "Fenced.ca livre-t-il des clôtures partout au Canada?+"
+        ],
+        [
+          "div",
+          "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+        ],
+        [
+          "summary",
+          "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?+"
+        ],
+        [
+          "div",
+          "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Guides reliés"
+        ],
+        [
+          "li",
+          "Prix d'une clôture en maille de chaîne au Canada"
+        ],
+        [
+          "li",
+          "Réglementations sur les clôtures de piscine au Canada"
+        ],
+        [
+          "li",
+          "Lattes d'intimité pour clôture en maille de chaîne"
+        ],
+        [
+          "li",
+          "Garde-corps en aluminium au Canada"
+        ],
+        [
+          "li",
+          "Portails de cour automatiques au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture de piscine"
+        ],
+        [
+          "h3",
+          "Prochaine étape"
+        ],
+        [
+          "li",
+          "Obtenir une soumission"
+        ],
+        [
+          "li",
+          "Parcourir par province"
+        ],
+        [
+          "li",
+          "Parcourir les villes"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/reparation-poteau-cloture",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/conseils/reparation-poteau-cloture",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "obtenir un devis itémisé"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils",
+      "text": "autres guides d'achat de clôtures"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "détails complets sur la page produit liée"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/prix-cloture-maille-de-chaine",
+      "text": "Prix d'une clôture en maille de chaîne au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/reglementations-cloture-piscine-canada",
+      "text": "Réglementations sur les clôtures de piscine au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+      "text": "Lattes d'intimité pour clôture en maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/garde-corps-aluminium",
+      "text": "Garde-corps en aluminium au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/portails-de-cour-automatiques",
+      "text": "Portails de cour automatiques au Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piscine",
+      "text": "Clôture de piscine"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/par-province",
+      "text": "Parcourir par province"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes",
+      "text": "Parcourir les villes"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quel est le matériau de clôture le moins cher au Canada?",
+      "answer": "La maille de chaîne galvanisée est le matériau le moins cher au Canada en 2026, typiquement 8 $ à 20 $ le pied linéaire en fourniture selon le calibre (9 vs 11) et la hauteur. Suivent le cèdre piquet brut et la demi-rondin à 15 $ à 30 $ le pied. Le bois traité en lattes coûte 20 $ à 40 $, le vinyle 25 $ à 50 $, l'aluminium 35 $ à 70 $, le fer forgé 50 $ à 120 $. Le matériau le moins cher n'est pas toujours le projet le moins cher : poteaux, béton et transport pèsent autant que le matériau lui-même.",
+      "expanded": false
+    },
+    {
+      "question": "Faut-il un permis pour installer une clôture au Canada?",
+      "answer": "Les exigences de permis pour une clôture au Canada sont fixées par la municipalité, pas la province, donc cela dépend de votre adresse. La plupart des grandes villes exigent un permis pour toute clôture de plus de 2,0 m (environ 6'6\") et certaines exigent un permis pour toute clôture en cour avant. Les clôtures de piscine sont permises partout en vertu de la législation provinciale (Ontario PSWA 2015, Règlement Québec piscines 2025). Vérifiez votre règlement municipal sous « clôture » avant de commander, et appelez Info-Excavation avant de creuser — c'est gratuit et obligatoire.",
+      "expanded": false
+    },
+    {
+      "question": "À quelle profondeur doit-on enfoncer les poteaux de clôture au Canada?",
+      "answer": "La profondeur des poteaux au Canada est dictée par la ligne de gel locale — la base du poteau doit être sous le gel, sinon le soulèvement par le gel délogera le poteau. Lignes de gel : 1,2 m (4 pi) sud de l'Ontario et Basses-Terres de la C.-B., 1,5 m (5 pi) Montréal, Ottawa, Prairies, 1,8 m (6 pi) nord Ontario et centre Alberta, jusqu'à 2,4 m (8 pi) dans le Nord. Règle de base : profondeur de trou = ligne de gel + 15 cm de gravier. Toujours appeler Info-Excavation avant de creuser.",
+      "expanded": false
+    },
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+      "expanded": false
+    },
+    {
+      "question": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+      "answer": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Quel est le matériau de clôture le moins cher au Canada?",
+      "answer": "La maille de chaîne galvanisée est le matériau le moins cher au Canada en 2026, typiquement 8 $ à 20 $ le pied linéaire en fourniture selon le calibre (9 vs 11) et la hauteur. Suivent le cèdre piquet brut et la demi-rondin à 15 $ à 30 $ le pied. Le bois traité en lattes coûte 20 $ à 40 $, le vinyle 25 $ à 50 $, l'aluminium 35 $ à 70 $, le fer forgé 50 $ à 120 $. Le matériau le moins cher n'est pas toujours le projet le moins cher : poteaux, béton et transport pèsent autant que le matériau lui-même."
+    },
+    {
+      "question": "Faut-il un permis pour installer une clôture au Canada?",
+      "answer": "Les exigences de permis pour une clôture au Canada sont fixées par la municipalité, pas la province, donc cela dépend de votre adresse. La plupart des grandes villes exigent un permis pour toute clôture de plus de 2,0 m (environ 6'6\") et certaines exigent un permis pour toute clôture en cour avant. Les clôtures de piscine sont permises partout en vertu de la législation provinciale (Ontario PSWA 2015, Règlement Québec piscines 2025). Vérifiez votre règlement municipal sous « clôture » avant de commander, et appelez Info-Excavation avant de creuser — c'est gratuit et obligatoire."
+    },
+    {
+      "question": "À quelle profondeur doit-on enfoncer les poteaux de clôture au Canada?",
+      "answer": "La profondeur des poteaux au Canada est dictée par la ligne de gel locale — la base du poteau doit être sous le gel, sinon le soulèvement par le gel délogera le poteau. Lignes de gel : 1,2 m (4 pi) sud de l'Ontario et Basses-Terres de la C.-B., 1,5 m (5 pi) Montréal, Ottawa, Prairies, 1,8 m (6 pi) nord Ontario et centre Alberta, jusqu'à 2,4 m (8 pi) dans le Nord. Règle de base : profondeur de trou = ligne de gel + 15 cm de gravier. Toujours appeler Info-Excavation avant de creuser."
+    },
+    {
+      "question": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+      "answer": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international."
+    },
+    {
+      "question": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+      "answer": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Sujet traité: fence post repair — spécifications, options et choix typiques pour le marché canadien.",
+    "Distinctions techniques, codes provinciaux, et données de coût pour planifier votre projet.",
+    "Vente, location et installation disponibles partout au Canada — devis sous 24 h.",
+    "Voir aussi : fence post repair, fix a fence post, fix fence post."
+  ]
+}

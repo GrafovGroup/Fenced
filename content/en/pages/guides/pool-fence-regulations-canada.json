@@ -1,0 +1,1687 @@
+{
+  "url": "https://fenced.ca/guides/pool-fence-regulations-canada",
+  "path": "/guides/pool-fence-regulations-canada",
+  "lang": "en",
+  "template": "guide",
+  "original": "site/guides/pool-fence-regulations-canada/index.html",
+  "originalSHA256": "12057b943cc6efd2915ca2335340f70f2657b1ce80db3f2196b6f8d70db1e287",
+  "seo": {
+    "title": "Pool Fence Regulations Canada — Provincial Rules",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around pools, and the rules vary by provi"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Pool Fence Regulations Canada — Provincial Rules"
+      },
+      {
+        "property": "og:description",
+        "content": "Every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around pools, and the rules vary by provi"
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/guides/pool-fence-regulations-canada"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Pool Fence Regulations Canada — Provincial Rules"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around pools, and the rules vary by provi"
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/guides/pool-fence-regulations-canada"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/guides/pool-fence-regulations-canada",
+      "fr-CA": "https://fenced.ca/fr/conseils/reglementations-cloture-piscine-canada",
+      "x-default": "https://fenced.ca/guides/pool-fence-regulations-canada"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/guides/pool-fence-regulations-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/guides/pool-fence-regulations-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/conseils/reglementations-cloture-piscine-canada"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/guides/pool-fence-regulations-canada"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/guides/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Pool Fence Regulations in Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Quebec — Règlement sur la sécurité des piscines résidentielles (2025 update)",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ontario — Pool Enclosure Act + municipal bylaws",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "British Columbia — Building Code Part 9 + municipal bylaws",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Prairies and Atlantic",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Compliant fence materials",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Permit and inspection",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Related guides",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Next step",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the Quebec pool fence regulation in 2025?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Quebec's Pool Safety Regulation, updated in 2025 (Règlement sur la sécurité des piscines résidentielles), requires that every residential pool — in-ground, above-ground over 60 cm, or semi-inground — be enclosed by a barrier at least 1.2 metres (4 feet) high. The barrier must have no horizontal members or gaps that allow climbing or that exceed 10 cm wide between vertical pickets. Gates must be self-closing and self-latching, with the latch on the pool-side at minimum 1.5 m above ground. The 2025 update extended the regulation retroactively — pools installed before 2010 must now also comply. Glass pool fence with aluminum posts, aluminum picket, and PVC are all compliant systems we supply for Quebec. The municipality issues the permit and does the inspection; fines for non-compliance start at $500 per day.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost to install a fence around a pool?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pool fence cost in Canada in 2026 ranges $30 to $150 per linear foot installed depending on material and code requirements. For a typical residential pool with 120-180 ft of perimeter you're looking at $4,000-25,000 turnkey. Aluminum picket (the most common pool fence) runs $40-80 per linear foot installed. Glass pool fence with aluminum or stainless posts runs $90-180 per foot installed — the premium look. Vinyl picket runs $35-60. Wood is allowable in some provinces but uncommon for pools because of moisture and chlorine exposure. Mandatory features that affect price: self-closing self-latching gates ($400-1,200 each), 4-inch maximum gap between pickets, no horizontal climbable members under 4 feet, and 1.2 m (Quebec, Ontario) or 1.5 m (BC, depending on municipality) minimum height. Permit and inspection are separate municipal costs typically $150-400.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Do I legally need a fence around my pool in Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around residential pools. Ontario: Pool Enclosure Act / municipal pool-fence bylaws (Toronto, Ottawa, Mississauga, etc.) — 1.2 m minimum, self-closing self-latching gates, ≤10 cm picket gaps, no climbable horizontals. Quebec: Règlement sur la sécurité des piscines résidentielles (updated 2025) — 1.2 m minimum, retroactive to all pools including pre-2010. BC: Building Code Part 9 references plus municipal bylaws — 1.5 m typical, varies by municipality. Alberta and the Prairies: most large municipalities (Calgary, Edmonton, Winnipeg) require enclosures at 1.5 m. Atlantic provinces follow building-code-plus-bylaw pattern similar to BC. Above-ground pools over 60 cm wall height are typically treated the same as in-ground. Hot tubs with locking lockable covers may be exempt. Always check your municipality.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the cheapest pool fence option that meets code?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cheapest code-compliant pool fence: black powder-coated aluminum picket at 1.2 m height, $35-50 per linear foot supply, $40-65 installed. Aluminum is the volume product for pool fence in Canada because it meets every code requirement out of the box (gap spacing, no horizontal climbables, self-closing gate compatibility, corrosion resistance) without the price tag of glass. Vinyl picket can be cheaper supply-only but adds cost in gate hardware and longevity in chlorinated humid air. Chain-link is the absolute cheapest material but does NOT meet pool code in most Canadian municipalities because the mesh diamonds are climbable. Skip wood: it works in the regulation but the chlorine + UV + freeze cycle eats it in 8-10 years. Self-closing self-latching gates add $400-900 each above the per-foot rate; budget for at least one gate per pool, sometimes two.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What are the rules for a pool fence in Ontario?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ontario pool fence rules in 2026 are set by the provincial Pool Enclosure Act framework and your municipal bylaw (Toronto, Mississauga, Ottawa, Hamilton each have specifics). Core requirements: minimum 1.2 m height above ground on the outside; no horizontal members between 100 mm and 900 mm above grade (so people can't climb the fence as a ladder); pickets or mesh openings ≤100 mm wide; bottom gap to grade ≤100 mm; gates self-closing and self-latching with the latch on the pool-side at minimum 1.5 m above grade; gates open outward (away from pool); permit and final inspection by the municipality before the pool can be filled. Chain-link is generally not accepted because the diamond mesh is climbable; if used at all the diamonds must be filled with slats or the inside face boarded. Houses can serve as one side of the enclosure if all doors leading to the pool area are self-closing with audible alarms.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the average cost of a fence around a swimming pool?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Average pool fence cost in Canada in 2026 for a typical residential 150-foot perimeter: $7,500-15,000 turnkey for aluminum picket, $13,000-27,000 for glass with aluminum or stainless posts, $5,500-9,000 for vinyl picket. Average per linear foot installed: aluminum $50-100, glass $90-180, vinyl $35-60. Self-closing self-latching gates add $400-1,200 each. Permit and inspection: $150-400 depending on municipality. Two factors push above-average: pool decks at multiple grade levels (need stepped fence sections, more gates), and architectural-spec finishes (powder-coat colour matching, frameless glass panels with stainless point fittings). Two factors push below-average: standard pool shape with single gate access, standard black aluminum picket, and combining with new pool install (the contractor can roll the fence into the package).",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Guides",
+              "item": "https://fenced.ca/guides",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pool Fence Regulations in Canada",
+              "item": "https://fenced.ca/guides/pool-fence-regulations-canada",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Pool Fence Regulations in Canada",
+          "description": "Every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around pools, and the rules vary by province and municipality. This page summarizes the 2026 requirements you need to meet before filling a pool. Quebec — Règlement sur la sécurité ",
+          "url": "https://fenced.ca/guides/pool-fence-regulations-canada",
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-01-01",
+          "inLanguage": "en-CA",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://fenced.ca/guides/pool-fence-regulations-canada",
+            "@context": "https://schema.org"
+          },
+          "image": "https://fenced.ca/og-image.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fenced.ca/og-image.jpg",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Guides·"
+        ],
+        [
+          "span",
+          "Pool Fence Regulations in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Guide"
+        ],
+        [
+          "h1",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "p",
+          "Complete guide to pool fence regulations canada for Canadian homeowners and contractors."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Covered: pool fence regulations canada — specifications, options, and typical choices for the Canadian market."
+        ],
+        [
+          "li",
+          "Technical distinctions, provincial code notes, and cost ranges so you can plan the project."
+        ],
+        [
+          "li",
+          "Supply, rental, and installation available Canada-wide — quote in 24 hours."
+        ],
+        [
+          "li",
+          "Related: pool fence, pool fence regulations, fence for pool."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "Every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around pools, and the rules vary by province and municipality. This page summarizes the 2026 requirements you need to meet before filling a pool."
+        ],
+        [
+          "h2",
+          "Quebec — Règlement sur la sécurité des piscines résidentielles (2025 update)"
+        ],
+        [
+          "p",
+          "Quebec's 2025-updated Pool Safety Regulation applies to in-ground pools, above-ground pools over 60 cm wall height, and semi-inground pools. Required: barrier minimum 1.2 m (4 ft) high; no horizontal members or gaps allowing climbing; ≤10 cm spacing between vertical pickets; self-closing self-latching gates with latch on pool-side at minimum 1.5 m above ground. The 2025 update made the regulation retroactive — pools installed before 2010 must now comply. Municipalities issue permits and inspect; fines start at $500 per day for non-compliance."
+        ],
+        [
+          "h2",
+          "Ontario — Pool Enclosure Act + municipal bylaws"
+        ],
+        [
+          "p",
+          "Ontario provincial framework plus municipal bylaws (Toronto, Mississauga, Ottawa, Hamilton each have specifics). Core: 1.2 m minimum height; no horizontal members between 100 mm and 900 mm above grade; pickets or mesh openings ≤100 mm; bottom gap to grade ≤100 mm; self-closing self-latching gates opening outward away from pool. Houses can serve as one side if all doors leading to the pool area are self-closing with audible alarms. Chain-link is generally not accepted because the diamond mesh is climbable."
+        ],
+        [
+          "h2",
+          "British Columbia — Building Code Part 9 + municipal bylaws"
+        ],
+        [
+          "p",
+          "BC follows the Building Code framework with municipal additions. Most municipalities require 1.5 m minimum height (some 1.2 m, check locally). Same gate, gap, and climbability requirements as Quebec and Ontario. Vancouver, Surrey, Burnaby, and Victoria each publish detailed pool fence bylaws."
+        ],
+        [
+          "h2",
+          "Prairies and Atlantic"
+        ],
+        [
+          "p",
+          "Calgary, Edmonton, Winnipeg, Regina, Saskatoon typically require 1.5 m enclosures. Halifax, Moncton, St. John's, Charlottetown follow building-code-plus-bylaw pattern similar to BC. Above-ground pools over 60 cm depth are typically treated the same as in-ground pools."
+        ],
+        [
+          "h2",
+          "Compliant fence materials"
+        ],
+        [
+          "p",
+          "Aluminum picket, glass with aluminum or stainless posts, vinyl picket, and wrought-iron / tubular steel all meet code if specified at the correct height with proper gate hardware. Wood is allowable in some provinces but uncommon for pools because of moisture and chlorine exposure. Chain-link almost never qualifies because the diamond mesh is climbable; if used at all, slats or boarded inside face are required. Hot tubs with locking lockable covers may be exempt."
+        ],
+        [
+          "h2",
+          "Permit and inspection"
+        ],
+        [
+          "p",
+          "Municipal permits typically cost $150-400 and require submitted fence plans plus a final inspection before the pool can be filled. Always check your municipality — provincial law sets the floor; municipal bylaws add or tighten. Fenced.ca supplies code-compliant aluminum, glass, vinyl, and wrought-iron pool fences nationally and can quote installed pricing through our regional installer network."
+        ],
+        [
+          "p",
+          "Related: see get an itemized quote, other fence buying guides, or full commercial details on the linked product page."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "What is the Quebec pool fence regulation in 2025?+"
+        ],
+        [
+          "div",
+          "Quebec's Pool Safety Regulation, updated in 2025 (Règlement sur la sécurité des piscines résidentielles), requires that every residential pool — in-ground, above-ground over 60 cm, or semi-inground — be enclosed by a barrier at least 1.2 metres (4 feet) high. The barrier must have no horizontal members or gaps that allow climbing or that exceed 10 cm wide between vertical pickets. Gates must be self-closing and self-latching, with the latch on the pool-side at minimum 1.5 m above ground. The 2025 update extended the regulation retroactively — pools installed before 2010 must now also comply. Glass pool fence with aluminum posts, aluminum picket, and PVC are all compliant systems we supply for Quebec. The municipality issues the permit and does the inspection; fines for non-compliance start at $500 per day."
+        ],
+        [
+          "summary",
+          "How much does it cost to install a fence around a pool?+"
+        ],
+        [
+          "div",
+          "Pool fence cost in Canada in 2026 ranges $30 to $150 per linear foot installed depending on material and code requirements. For a typical residential pool with 120-180 ft of perimeter you're looking at $4,000-25,000 turnkey. Aluminum picket (the most common pool fence) runs $40-80 per linear foot installed. Glass pool fence with aluminum or stainless posts runs $90-180 per foot installed — the premium look. Vinyl picket runs $35-60. Wood is allowable in some provinces but uncommon for pools because of moisture and chlorine exposure. Mandatory features that affect price: self-closing self-latching gates ($400-1,200 each), 4-inch maximum gap between pickets, no horizontal climbable members under 4 feet, and 1.2 m (Quebec, Ontario) or 1.5 m (BC, depending on municipality) minimum height. Permit and inspection are separate municipal costs typically $150-400."
+        ],
+        [
+          "summary",
+          "Do I legally need a fence around my pool in Canada?+"
+        ],
+        [
+          "div",
+          "Yes — every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around residential pools. Ontario: Pool Enclosure Act / municipal pool-fence bylaws (Toronto, Ottawa, Mississauga, etc.) — 1.2 m minimum, self-closing self-latching gates, ≤10 cm picket gaps, no climbable horizontals. Quebec: Règlement sur la sécurité des piscines résidentielles (updated 2025) — 1.2 m minimum, retroactive to all pools including pre-2010. BC: Building Code Part 9 references plus municipal bylaws — 1.5 m typical, varies by municipality. Alberta and the Prairies: most large municipalities (Calgary, Edmonton, Winnipeg) require enclosures at 1.5 m. Atlantic provinces follow building-code-plus-bylaw pattern similar to BC. Above-ground pools over 60 cm wall height are typically treated the same as in-ground. Hot tubs with locking lockable covers may be exempt. Always check your municipality."
+        ],
+        [
+          "summary",
+          "What is the cheapest pool fence option that meets code?+"
+        ],
+        [
+          "div",
+          "Cheapest code-compliant pool fence: black powder-coated aluminum picket at 1.2 m height, $35-50 per linear foot supply, $40-65 installed. Aluminum is the volume product for pool fence in Canada because it meets every code requirement out of the box (gap spacing, no horizontal climbables, self-closing gate compatibility, corrosion resistance) without the price tag of glass. Vinyl picket can be cheaper supply-only but adds cost in gate hardware and longevity in chlorinated humid air. Chain-link is the absolute cheapest material but does NOT meet pool code in most Canadian municipalities because the mesh diamonds are climbable. Skip wood: it works in the regulation but the chlorine + UV + freeze cycle eats it in 8-10 years. Self-closing self-latching gates add $400-900 each above the per-foot rate; budget for at least one gate per pool, sometimes two."
+        ],
+        [
+          "summary",
+          "What are the rules for a pool fence in Ontario?+"
+        ],
+        [
+          "div",
+          "Ontario pool fence rules in 2026 are set by the provincial Pool Enclosure Act framework and your municipal bylaw (Toronto, Mississauga, Ottawa, Hamilton each have specifics). Core requirements: minimum 1.2 m height above ground on the outside; no horizontal members between 100 mm and 900 mm above grade (so people can't climb the fence as a ladder); pickets or mesh openings ≤100 mm wide; bottom gap to grade ≤100 mm; gates self-closing and self-latching with the latch on the pool-side at minimum 1.5 m above grade; gates open outward (away from pool); permit and final inspection by the municipality before the pool can be filled. Chain-link is generally not accepted because the diamond mesh is climbable; if used at all the diamonds must be filled with slats or the inside face boarded. Houses can serve as one side of the enclosure if all doors leading to the pool area are self-closing with audible alarms."
+        ],
+        [
+          "summary",
+          "What is the average cost of a fence around a swimming pool?+"
+        ],
+        [
+          "div",
+          "Average pool fence cost in Canada in 2026 for a typical residential 150-foot perimeter: $7,500-15,000 turnkey for aluminum picket, $13,000-27,000 for glass with aluminum or stainless posts, $5,500-9,000 for vinyl picket. Average per linear foot installed: aluminum $50-100, glass $90-180, vinyl $35-60. Self-closing self-latching gates add $400-1,200 each. Permit and inspection: $150-400 depending on municipality. Two factors push above-average: pool decks at multiple grade levels (need stepped fence sections, more gates), and architectural-spec finishes (powder-coat colour matching, frameless glass panels with stainless point fittings). Two factors push below-average: standard pool shape with single gate access, standard black aluminum picket, and combining with new pool install (the contractor can roll the fence into the package)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Related guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ],
+        [
+          "li",
+          "Aluminum Deck Railing in Canada"
+        ],
+        [
+          "li",
+          "Automatic Driveway Gates in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "h3",
+          "Next step"
+        ],
+        [
+          "li",
+          "Get a quote"
+        ],
+        [
+          "li",
+          "Browse by province"
+        ],
+        [
+          "li",
+          "Browse cities"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/pool-fence-regulations-canada",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/guides/pool-fence-regulations-canada",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "get an itemized quote"
+    },
+    {
+      "area": "main",
+      "href": "/guides",
+      "text": "other fence buying guides"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "full commercial details on the linked product page"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/aluminum-deck-railing",
+      "text": "Aluminum Deck Railing in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/automatic-driveway-gates",
+      "text": "Automatic Driveway Gates in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum)"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/by-province",
+      "text": "Browse by province"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "Browse cities"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the Quebec pool fence regulation in 2025?",
+      "answer": "Quebec's Pool Safety Regulation, updated in 2025 (Règlement sur la sécurité des piscines résidentielles), requires that every residential pool — in-ground, above-ground over 60 cm, or semi-inground — be enclosed by a barrier at least 1.2 metres (4 feet) high. The barrier must have no horizontal members or gaps that allow climbing or that exceed 10 cm wide between vertical pickets. Gates must be self-closing and self-latching, with the latch on the pool-side at minimum 1.5 m above ground. The 2025 update extended the regulation retroactively — pools installed before 2010 must now also comply. Glass pool fence with aluminum posts, aluminum picket, and PVC are all compliant systems we supply for Quebec. The municipality issues the permit and does the inspection; fines for non-compliance start at $500 per day.",
+      "expanded": false
+    },
+    {
+      "question": "How much does it cost to install a fence around a pool?",
+      "answer": "Pool fence cost in Canada in 2026 ranges $30 to $150 per linear foot installed depending on material and code requirements. For a typical residential pool with 120-180 ft of perimeter you're looking at $4,000-25,000 turnkey. Aluminum picket (the most common pool fence) runs $40-80 per linear foot installed. Glass pool fence with aluminum or stainless posts runs $90-180 per foot installed — the premium look. Vinyl picket runs $35-60. Wood is allowable in some provinces but uncommon for pools because of moisture and chlorine exposure. Mandatory features that affect price: self-closing self-latching gates ($400-1,200 each), 4-inch maximum gap between pickets, no horizontal climbable members under 4 feet, and 1.2 m (Quebec, Ontario) or 1.5 m (BC, depending on municipality) minimum height. Permit and inspection are separate municipal costs typically $150-400.",
+      "expanded": false
+    },
+    {
+      "question": "Do I legally need a fence around my pool in Canada?",
+      "answer": "Yes — every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around residential pools. Ontario: Pool Enclosure Act / municipal pool-fence bylaws (Toronto, Ottawa, Mississauga, etc.) — 1.2 m minimum, self-closing self-latching gates, ≤10 cm picket gaps, no climbable horizontals. Quebec: Règlement sur la sécurité des piscines résidentielles (updated 2025) — 1.2 m minimum, retroactive to all pools including pre-2010. BC: Building Code Part 9 references plus municipal bylaws — 1.5 m typical, varies by municipality. Alberta and the Prairies: most large municipalities (Calgary, Edmonton, Winnipeg) require enclosures at 1.5 m. Atlantic provinces follow building-code-plus-bylaw pattern similar to BC. Above-ground pools over 60 cm wall height are typically treated the same as in-ground. Hot tubs with locking lockable covers may be exempt. Always check your municipality.",
+      "expanded": false
+    },
+    {
+      "question": "What is the cheapest pool fence option that meets code?",
+      "answer": "Cheapest code-compliant pool fence: black powder-coated aluminum picket at 1.2 m height, $35-50 per linear foot supply, $40-65 installed. Aluminum is the volume product for pool fence in Canada because it meets every code requirement out of the box (gap spacing, no horizontal climbables, self-closing gate compatibility, corrosion resistance) without the price tag of glass. Vinyl picket can be cheaper supply-only but adds cost in gate hardware and longevity in chlorinated humid air. Chain-link is the absolute cheapest material but does NOT meet pool code in most Canadian municipalities because the mesh diamonds are climbable. Skip wood: it works in the regulation but the chlorine + UV + freeze cycle eats it in 8-10 years. Self-closing self-latching gates add $400-900 each above the per-foot rate; budget for at least one gate per pool, sometimes two.",
+      "expanded": false
+    },
+    {
+      "question": "What are the rules for a pool fence in Ontario?",
+      "answer": "Ontario pool fence rules in 2026 are set by the provincial Pool Enclosure Act framework and your municipal bylaw (Toronto, Mississauga, Ottawa, Hamilton each have specifics). Core requirements: minimum 1.2 m height above ground on the outside; no horizontal members between 100 mm and 900 mm above grade (so people can't climb the fence as a ladder); pickets or mesh openings ≤100 mm wide; bottom gap to grade ≤100 mm; gates self-closing and self-latching with the latch on the pool-side at minimum 1.5 m above grade; gates open outward (away from pool); permit and final inspection by the municipality before the pool can be filled. Chain-link is generally not accepted because the diamond mesh is climbable; if used at all the diamonds must be filled with slats or the inside face boarded. Houses can serve as one side of the enclosure if all doors leading to the pool area are self-closing with audible alarms.",
+      "expanded": false
+    },
+    {
+      "question": "What is the average cost of a fence around a swimming pool?",
+      "answer": "Average pool fence cost in Canada in 2026 for a typical residential 150-foot perimeter: $7,500-15,000 turnkey for aluminum picket, $13,000-27,000 for glass with aluminum or stainless posts, $5,500-9,000 for vinyl picket. Average per linear foot installed: aluminum $50-100, glass $90-180, vinyl $35-60. Self-closing self-latching gates add $400-1,200 each. Permit and inspection: $150-400 depending on municipality. Two factors push above-average: pool decks at multiple grade levels (need stepped fence sections, more gates), and architectural-spec finishes (powder-coat colour matching, frameless glass panels with stainless point fittings). Two factors push below-average: standard pool shape with single gate access, standard black aluminum picket, and combining with new pool install (the contractor can roll the fence into the package).",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "What is the Quebec pool fence regulation in 2025?",
+      "answer": "Quebec's Pool Safety Regulation, updated in 2025 (Règlement sur la sécurité des piscines résidentielles), requires that every residential pool — in-ground, above-ground over 60 cm, or semi-inground — be enclosed by a barrier at least 1.2 metres (4 feet) high. The barrier must have no horizontal members or gaps that allow climbing or that exceed 10 cm wide between vertical pickets. Gates must be self-closing and self-latching, with the latch on the pool-side at minimum 1.5 m above ground. The 2025 update extended the regulation retroactively — pools installed before 2010 must now also comply. Glass pool fence with aluminum posts, aluminum picket, and PVC are all compliant systems we supply for Quebec. The municipality issues the permit and does the inspection; fines for non-compliance start at $500 per day."
+    },
+    {
+      "question": "How much does it cost to install a fence around a pool?",
+      "answer": "Pool fence cost in Canada in 2026 ranges $30 to $150 per linear foot installed depending on material and code requirements. For a typical residential pool with 120-180 ft of perimeter you're looking at $4,000-25,000 turnkey. Aluminum picket (the most common pool fence) runs $40-80 per linear foot installed. Glass pool fence with aluminum or stainless posts runs $90-180 per foot installed — the premium look. Vinyl picket runs $35-60. Wood is allowable in some provinces but uncommon for pools because of moisture and chlorine exposure. Mandatory features that affect price: self-closing self-latching gates ($400-1,200 each), 4-inch maximum gap between pickets, no horizontal climbable members under 4 feet, and 1.2 m (Quebec, Ontario) or 1.5 m (BC, depending on municipality) minimum height. Permit and inspection are separate municipal costs typically $150-400."
+    },
+    {
+      "question": "Do I legally need a fence around my pool in Canada?",
+      "answer": "Yes — every Canadian province with significant residential pool inventory has pool-enclosure legislation requiring a barrier around residential pools. Ontario: Pool Enclosure Act / municipal pool-fence bylaws (Toronto, Ottawa, Mississauga, etc.) — 1.2 m minimum, self-closing self-latching gates, ≤10 cm picket gaps, no climbable horizontals. Quebec: Règlement sur la sécurité des piscines résidentielles (updated 2025) — 1.2 m minimum, retroactive to all pools including pre-2010. BC: Building Code Part 9 references plus municipal bylaws — 1.5 m typical, varies by municipality. Alberta and the Prairies: most large municipalities (Calgary, Edmonton, Winnipeg) require enclosures at 1.5 m. Atlantic provinces follow building-code-plus-bylaw pattern similar to BC. Above-ground pools over 60 cm wall height are typically treated the same as in-ground. Hot tubs with locking lockable covers may be exempt. Always check your municipality."
+    },
+    {
+      "question": "What is the cheapest pool fence option that meets code?",
+      "answer": "Cheapest code-compliant pool fence: black powder-coated aluminum picket at 1.2 m height, $35-50 per linear foot supply, $40-65 installed. Aluminum is the volume product for pool fence in Canada because it meets every code requirement out of the box (gap spacing, no horizontal climbables, self-closing gate compatibility, corrosion resistance) without the price tag of glass. Vinyl picket can be cheaper supply-only but adds cost in gate hardware and longevity in chlorinated humid air. Chain-link is the absolute cheapest material but does NOT meet pool code in most Canadian municipalities because the mesh diamonds are climbable. Skip wood: it works in the regulation but the chlorine + UV + freeze cycle eats it in 8-10 years. Self-closing self-latching gates add $400-900 each above the per-foot rate; budget for at least one gate per pool, sometimes two."
+    },
+    {
+      "question": "What are the rules for a pool fence in Ontario?",
+      "answer": "Ontario pool fence rules in 2026 are set by the provincial Pool Enclosure Act framework and your municipal bylaw (Toronto, Mississauga, Ottawa, Hamilton each have specifics). Core requirements: minimum 1.2 m height above ground on the outside; no horizontal members between 100 mm and 900 mm above grade (so people can't climb the fence as a ladder); pickets or mesh openings ≤100 mm wide; bottom gap to grade ≤100 mm; gates self-closing and self-latching with the latch on the pool-side at minimum 1.5 m above grade; gates open outward (away from pool); permit and final inspection by the municipality before the pool can be filled. Chain-link is generally not accepted because the diamond mesh is climbable; if used at all the diamonds must be filled with slats or the inside face boarded. Houses can serve as one side of the enclosure if all doors leading to the pool area are self-closing with audible alarms."
+    },
+    {
+      "question": "What is the average cost of a fence around a swimming pool?",
+      "answer": "Average pool fence cost in Canada in 2026 for a typical residential 150-foot perimeter: $7,500-15,000 turnkey for aluminum picket, $13,000-27,000 for glass with aluminum or stainless posts, $5,500-9,000 for vinyl picket. Average per linear foot installed: aluminum $50-100, glass $90-180, vinyl $35-60. Self-closing self-latching gates add $400-1,200 each. Permit and inspection: $150-400 depending on municipality. Two factors push above-average: pool decks at multiple grade levels (need stepped fence sections, more gates), and architectural-spec finishes (powder-coat colour matching, frameless glass panels with stainless point fittings). Two factors push below-average: standard pool shape with single gate access, standard black aluminum picket, and combining with new pool install (the contractor can roll the fence into the package)."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": [
+    "Covered: pool fence regulations canada — specifications, options, and typical choices for the Canadian market.",
+    "Technical distinctions, provincial code notes, and cost ranges so you can plan the project.",
+    "Supply, rental, and installation available Canada-wide — quote in 24 hours.",
+    "Related: pool fence, pool fence regulations, fence for pool."
+  ]
+}

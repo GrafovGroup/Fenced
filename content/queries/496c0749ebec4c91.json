@@ -1,0 +1,1951 @@
+{
+  "url": "https://fenced.ca/quote?service=not-sure",
+  "path": "/quote",
+  "lang": "en",
+  "template": "quote",
+  "original": "archive/query/496c0749ebec4c914dbd7d36.html",
+  "originalSHA256": "d4f7902d6045e93945ff5eabaa3eb4bbd8145d5b9bbfcee28678d75af465d56d",
+  "seo": {
+    "title": "Get a quote in 24 hours | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Material, project size, postal code, contact. We come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Get a quote in 24 hours | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Material, project size, postal code, contact. We come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/quote"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Get a quote in 24 hours | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Material, project size, postal code, contact. We come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/quote"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/quote",
+      "fr-CA": "https://fenced.ca/fr/soumission",
+      "x-default": "https://fenced.ca/quote"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/quote"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/quote"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/soumission"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/quote"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "/_next/static/chunks/9412-24518db64486bf39.js",
+      "/_next/static/chunks/app/(en)/quote/page-077911b16d3594d2.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/app/not-found-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Get a quote in 24 hours",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What makes a fast quote",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What's in our quote",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Itemized material list",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installed-price option",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Lead-time window",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Permit & locate coordination",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "24-hour quote turnaround",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Get a Quote",
+              "item": "https://fenced.ca/quote",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Get a Quote"
+        ],
+        [
+          "h1",
+          "Get a quote in 24 hours"
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact. We come back with pricing, lead time, and local install or delivery slot."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "label",
+          "Full name *"
+        ],
+        [
+          "label",
+          "Email *"
+        ],
+        [
+          "label",
+          "Phone *"
+        ],
+        [
+          "label",
+          "Company / Property (optional)"
+        ],
+        [
+          "label",
+          "City *"
+        ],
+        [
+          "label",
+          "Postal code *"
+        ],
+        [
+          "label",
+          "Fence material / category *"
+        ],
+        [
+          "option",
+          "—"
+        ],
+        [
+          "option",
+          "Chain-Link Fence"
+        ],
+        [
+          "option",
+          "Wood Fence"
+        ],
+        [
+          "option",
+          "Vinyl Fence"
+        ],
+        [
+          "option",
+          "Aluminum Fence"
+        ],
+        [
+          "option",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "option",
+          "Steel Fence"
+        ],
+        [
+          "option",
+          "Privacy Fence"
+        ],
+        [
+          "option",
+          "Picket Fence"
+        ],
+        [
+          "option",
+          "Split-Rail Fence"
+        ],
+        [
+          "option",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "option",
+          "Temporary Fence"
+        ],
+        [
+          "option",
+          "Security & Palisade Fence"
+        ],
+        [
+          "option",
+          "Farm & Agricultural Fence"
+        ],
+        [
+          "option",
+          "Dog Fence"
+        ],
+        [
+          "option",
+          "Electric Fence"
+        ],
+        [
+          "option",
+          "Garden Fence & Trellis"
+        ],
+        [
+          "option",
+          "Gabion Baskets & Walls"
+        ],
+        [
+          "option",
+          "Snow Fence"
+        ],
+        [
+          "option",
+          "Silt Fence"
+        ],
+        [
+          "option",
+          "Driveway Gates"
+        ],
+        [
+          "label",
+          "Service needed *"
+        ],
+        [
+          "label",
+          "Supply only"
+        ],
+        [
+          "label",
+          "Rental"
+        ],
+        [
+          "label",
+          "Supply + installation"
+        ],
+        [
+          "label",
+          "Not sure — help me decide"
+        ],
+        [
+          "label",
+          "Project size *"
+        ],
+        [
+          "option",
+          "—"
+        ],
+        [
+          "option",
+          "Under 50 linear feet"
+        ],
+        [
+          "option",
+          "50 to 200 linear feet"
+        ],
+        [
+          "option",
+          "200 to 1,000 linear feet"
+        ],
+        [
+          "option",
+          "Over 1,000 linear feet"
+        ],
+        [
+          "label",
+          "Timeline *"
+        ],
+        [
+          "label",
+          "Urgent — within 2 weeks"
+        ],
+        [
+          "label",
+          "Within 1 month"
+        ],
+        [
+          "label",
+          "This season"
+        ],
+        [
+          "label",
+          "Just planning / quoting"
+        ],
+        [
+          "label",
+          "Project details *"
+        ],
+        [
+          "button",
+          "Submit quote request"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "What we need"
+        ],
+        [
+          "h2",
+          "What makes a fast quote"
+        ],
+        [
+          "p",
+          "The more specific the input, the tighter the quote. Five pieces of information get us 90% of the way to a fixed-price proposal: linear feet of perimeter, target height, material preference (or 'spec for me'), gate count and type, and postal code (we use it to confirm frost depth, freight cost, and local code requirements)."
+        ],
+        [
+          "p",
+          "Don't have all five? Send what you have. We'll reply with clarifying questions or a range quote based on typical assumptions for your area."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "What you get back"
+        ],
+        [
+          "h2",
+          "What's in our quote"
+        ],
+        [
+          "h3",
+          "Itemized material list"
+        ],
+        [
+          "p",
+          "Linear-foot price, hardware bundle, post count, gate package. You see exactly what you're paying for."
+        ],
+        [
+          "h3",
+          "Installed-price option"
+        ],
+        [
+          "p",
+          "Materials + labor + 5-year workmanship warranty. Compare against the DIY supply-only number on the same quote."
+        ],
+        [
+          "h3",
+          "Lead-time window"
+        ],
+        [
+          "p",
+          "Confirmed material availability and a realistic install-week range. No 'call us back' on whether stock exists."
+        ],
+        [
+          "h3",
+          "Permit & locate coordination"
+        ],
+        [
+          "p",
+          "Where applicable, the cost to handle the municipal permit plus the call-before-dig locate (we initiate either way)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Response time"
+        ],
+        [
+          "h2",
+          "24-hour quote turnaround"
+        ],
+        [
+          "p",
+          "Residential and light-commercial quotes come back within one business day for projects in metro areas with standard material spec. Custom heights, non-standard colours, commercial CCDC-2 documentation, and rural/remote sites can take 2–3 business days for the site visit. We don't disappear after the first reply — you get a named project contact who answers email within 4 business hours through to install completion."
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    },
+    {
+      "kind": "form",
+      "text": "Full name * Email * Phone * Company / Property (optional) City * Postal code * Fence material / category * — Chain-Link Fence Wood Fence Vinyl Fence Aluminum Fence Wrought-Iron Fence Steel Fence Privacy Fence Picket Fence Split-Rail Fence Pool Fence (Glass + Aluminum) Temporary Fence Security & Palisade Fence Farm & Agricultural Fence Dog Fence Electric Fence Garden Fence & Trellis Gabion Baskets & Walls Snow Fence Silt Fence Driveway Gates Service needed * Supply only Rental Supply + installation Not sure — help me decide Project size * — Under 50 linear feet 50 to 200 linear feet 200 to 1,000 linear feet Over 1,000 linear feet Timeline * Urgent — within 2 weeks Within 1 month This season Just planning / quoting Project details * Submit quote request",
+      "area": "main",
+      "attrs": {
+        "novalidate": ""
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "text",
+        "aria-label": "Website",
+        "tabindex": "-1",
+        "autocomplete": "off",
+        "aria-hidden": "true",
+        "name": "website"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Full name *",
+      "area": "main",
+      "attrs": {
+        "for": "f-name"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-name",
+        "type": "text",
+        "autocomplete": "name",
+        "name": "name"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Email *",
+      "area": "main",
+      "attrs": {
+        "for": "f-email"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-email",
+        "type": "email",
+        "autocomplete": "email",
+        "inputmode": "email",
+        "name": "email"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Phone *",
+      "area": "main",
+      "attrs": {
+        "for": "f-phone"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-phone",
+        "type": "tel",
+        "autocomplete": "tel",
+        "inputmode": "tel",
+        "name": "phone"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Company / Property (optional)",
+      "area": "main",
+      "attrs": {
+        "for": "f-company"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-company",
+        "type": "text",
+        "autocomplete": "organization",
+        "name": "company"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "City *",
+      "area": "main",
+      "attrs": {
+        "for": "f-city"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-city",
+        "type": "text",
+        "autocomplete": "address-level2",
+        "name": "city"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Postal code *",
+      "area": "main",
+      "attrs": {
+        "for": "f-postalCode"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-postalCode",
+        "type": "text",
+        "autocomplete": "postal-code",
+        "name": "postalCode"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Fence material / category *",
+      "area": "main",
+      "attrs": {
+        "for": "f-material"
+      }
+    },
+    {
+      "kind": "select",
+      "text": "— Chain-Link Fence Wood Fence Vinyl Fence Aluminum Fence Wrought-Iron Fence Steel Fence Privacy Fence Picket Fence Split-Rail Fence Pool Fence (Glass + Aluminum) Temporary Fence Security & Palisade Fence Farm & Agricultural Fence Dog Fence Electric Fence Garden Fence & Trellis Gabion Baskets & Walls Snow Fence Silt Fence Driveway Gates",
+      "area": "main",
+      "attrs": {
+        "id": "f-material",
+        "name": "material"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "—",
+      "area": "main",
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Chain-Link Fence",
+      "area": "main",
+      "attrs": {
+        "value": "chain-link"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Wood Fence",
+      "area": "main",
+      "attrs": {
+        "value": "wood"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Vinyl Fence",
+      "area": "main",
+      "attrs": {
+        "value": "vinyl"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Aluminum Fence",
+      "area": "main",
+      "attrs": {
+        "value": "aluminum"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Wrought-Iron Fence",
+      "area": "main",
+      "attrs": {
+        "value": "wrought-iron"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Steel Fence",
+      "area": "main",
+      "attrs": {
+        "value": "steel"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Privacy Fence",
+      "area": "main",
+      "attrs": {
+        "value": "privacy"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Picket Fence",
+      "area": "main",
+      "attrs": {
+        "value": "picket"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Split-Rail Fence",
+      "area": "main",
+      "attrs": {
+        "value": "split-rail"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Pool Fence (Glass + Aluminum)",
+      "area": "main",
+      "attrs": {
+        "value": "pool-glass"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Temporary Fence",
+      "area": "main",
+      "attrs": {
+        "value": "temporary"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Security & Palisade Fence",
+      "area": "main",
+      "attrs": {
+        "value": "security"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Farm & Agricultural Fence",
+      "area": "main",
+      "attrs": {
+        "value": "farm"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Dog Fence",
+      "area": "main",
+      "attrs": {
+        "value": "dog"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Electric Fence",
+      "area": "main",
+      "attrs": {
+        "value": "electric"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Garden Fence & Trellis",
+      "area": "main",
+      "attrs": {
+        "value": "garden"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Gabion Baskets & Walls",
+      "area": "main",
+      "attrs": {
+        "value": "gabion"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Snow Fence",
+      "area": "main",
+      "attrs": {
+        "value": "snow"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Silt Fence",
+      "area": "main",
+      "attrs": {
+        "value": "silt"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Driveway Gates",
+      "area": "main",
+      "attrs": {
+        "value": "driveway-gates"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Service needed *",
+      "area": "main",
+      "attrs": {
+        "for": "f-service"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Supply only",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "supply"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Rental",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "rental"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Supply + installation",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "installation"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Not sure — help me decide",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "not-sure"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Project size *",
+      "area": "main",
+      "attrs": {
+        "for": "f-projectSize"
+      }
+    },
+    {
+      "kind": "select",
+      "text": "— Under 50 linear feet 50 to 200 linear feet 200 to 1,000 linear feet Over 1,000 linear feet",
+      "area": "main",
+      "attrs": {
+        "id": "f-projectSize",
+        "name": "projectSize"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "—",
+      "area": "main",
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Under 50 linear feet",
+      "area": "main",
+      "attrs": {
+        "value": "under-50ft"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "50 to 200 linear feet",
+      "area": "main",
+      "attrs": {
+        "value": "50-200ft"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "200 to 1,000 linear feet",
+      "area": "main",
+      "attrs": {
+        "value": "200-1000ft"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Over 1,000 linear feet",
+      "area": "main",
+      "attrs": {
+        "value": "over-1000ft"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Timeline *",
+      "area": "main",
+      "attrs": {
+        "for": "f-timeline"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Urgent — within 2 weeks",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "urgent"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Within 1 month",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "month"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "This season",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "season"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Just planning / quoting",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "planning"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Project details *",
+      "area": "main",
+      "attrs": {
+        "for": "f-details"
+      }
+    },
+    {
+      "kind": "textarea",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-details",
+        "name": "details",
+        "rows": "4"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Submit quote request",
+      "area": "main",
+      "attrs": {
+        "type": "submit"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "input",
+      "aria-label": "Website"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

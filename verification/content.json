@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "checkedFiles": 1072,
+  "formats": {
+    ".json": 540,
+    ".md": 494,
+    ".csv": 37,
+    ".html": 1
+  },
+  "csvRows": 74157,
+  "pages": 492,
+  "anchors": 42976,
+  "headings": 12754,
+  "media": 300,
+  "tables": 676,
+  "jsonLDScripts": 1160,
+  "visibleFAQ": 1700,
+  "translations": 178,
+  "searchRecords": 492,
+  "queryVariants": 11,
+  "notFoundResponses": 424,
+  "browserData": 21
+}

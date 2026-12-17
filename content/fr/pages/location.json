@@ -1,0 +1,1471 @@
+{
+  "url": "https://fenced.ca/fr/location",
+  "path": "/fr/location",
+  "lang": "fr",
+  "template": "rental",
+  "original": "site/fr/location/index.html",
+  "originalSHA256": "d35f1eb29b2de856497bb0cc764ed411f6a1db269ecd9c441654b46771086ad5",
+  "seo": {
+    "title": "Location de clôture au Canada | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Panneaux temporaires, barricades, palissade, clôture à silt. Paliers 1 semaine / 1 mois / 3+ mois. Voie rapide B2B NET-30."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Location de clôture au Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Panneaux temporaires, barricades, palissade, clôture à silt. Paliers 1 semaine / 1 mois / 3+ mois. Voie rapide B2B NET-30."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/location"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Location de clôture au Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Panneaux temporaires, barricades, palissade, clôture à silt. Paliers 1 semaine / 1 mois / 3+ mois. Voie rapide B2B NET-30."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/location"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/location",
+      "en-CA": "https://fenced.ca/rental",
+      "x-default": "https://fenced.ca/rental"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/location"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/location"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/rental"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/rental"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/location/page-f307d0bdd58480fb.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Louez le périmètre. Évitez l'investissement.",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Paliers de location",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "1 semaine ou moins",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "1 mois",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "3+ mois",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce que nous louons",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Panneaux temporaires",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Panneaux de palissade en treillis",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Barricades de foule",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Comment fonctionne la tarification",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Applications de location courantes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Construction",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Événements",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Urgence et saisonnier",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Comment réserver une location",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Décrivez le site",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Devis en 24 heures",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Planifier la livraison",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Installation et déploiement",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ramassage en fin de terme",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Questions courantes sur la location",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Location",
+              "item": "https://fenced.ca/fr/location",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero tint-security",
+      "blocks": [
+        [
+          "span",
+          "Location"
+        ],
+        [
+          "h1",
+          "Louez le périmètre. Évitez l'investissement."
+        ],
+        [
+          "p",
+          "Panneaux de clôture temporaire, barricades de foule, palissade, clôture à silt — à la semaine, au mois, ou au projet. Voie rapide B2B NET-30 pour entrepreneurs généraux et opérateurs d'événements. Livraison partout au Canada."
+        ],
+        [
+          "p",
+          "★ Voie rapide B2B NET-30"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Paliers de location"
+        ],
+        [
+          "h3",
+          "1 semaine ou moins"
+        ],
+        [
+          "p",
+          "Événements, festivals, palissade au détail courte durée, urgences."
+        ],
+        [
+          "h3",
+          "1 mois"
+        ],
+        [
+          "p",
+          "Chantiers standards, rénovations multi-semaines, opérations à durée moyenne."
+        ],
+        [
+          "h3",
+          "3+ mois"
+        ],
+        [
+          "p",
+          "Grands projets capitaux, développements multiphases, opérations longue durée. Rabais de volume."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Ce que nous louons"
+        ],
+        [
+          "h3",
+          "Panneaux temporaires"
+        ],
+        [
+          "p",
+          "Panneaux maille de chaîne 6′ × 10′ ou 6′ × 12′ avec pieds en blocs de béton — standard de chantier."
+        ],
+        [
+          "h3",
+          "Panneaux de palissade en treillis"
+        ],
+        [
+          "p",
+          "6′ ou 8′ avec voile noir solide — palissade au détail et domaine public."
+        ],
+        [
+          "h3",
+          "Barricades de foule"
+        ],
+        [
+          "p",
+          "3′ × 8′ acier soudé — festivals, foires, courses, fermetures de rue."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Modèle de tarification"
+        ],
+        [
+          "h2",
+          "Comment fonctionne la tarification"
+        ],
+        [
+          "p",
+          "Trois composantes : tarif de base des panneaux/barricades (au pied linéaire par mois), livraison et installation uniques (selon distance du plus proche de nos quatre entrepôts), et options (coupe-vent, portails, ancrage, renonciation aux dommages). Tous les tarifs incluent l'usure normale et le ramassage en fin de terme."
+        ],
+        [
+          "p",
+          "Tarifs typiques : location panneaux maille 4–7 $/pi linéaire par mois pour standard 10′ × 6′. Barricades de foule 0,80–1,40 $ chacune par jour. Palissade pleine 7–11 $/pi linéaire par mois. Rabais volume pour engagements de 3 et 6 mois — typiquement 10–18 % sur prix de liste."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Où la location s'applique"
+        ],
+        [
+          "h2",
+          "Applications de location courantes"
+        ],
+        [
+          "h3",
+          "Construction"
+        ],
+        [
+          "p",
+          "Périmètre pour constructions neuves, additions, projets d'infrastructure. Durée typique : 6–18 mois. Équipes conformes WSIB/CCQ gèrent le reséquencement multi-phase."
+        ],
+        [
+          "h3",
+          "Événements"
+        ],
+        [
+          "p",
+          "Festivals, foires, marathons, concerts extérieurs, tournages. Durée typique : 1–4 semaines. Barricades plus coupe-vent imprimé optionnel."
+        ],
+        [
+          "h3",
+          "Urgence et saisonnier"
+        ],
+        [
+          "p",
+          "Sécurité post-incendie/tempête, contrôle d'accès saisonnier (patinoires, sentiers de glace, stations de ski), confinement exigé par assureurs. Livraison le jour même disponible en grandes villes avec supplément."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Processus"
+        ],
+        [
+          "h2",
+          "Comment réserver une location"
+        ],
+        [
+          "li",
+          "01 Décrivez le site Pieds linéaires, type de panneau, durée, notes d'accès, code postal."
+        ],
+        [
+          "li",
+          "02 Devis en 24 heures Détaillé : tarif de base, livraison, installation, options. Conditions NET-30 disponibles pour comptes B2B avec référence de crédit."
+        ],
+        [
+          "li",
+          "03 Planifier la livraison 48 h standard dans les grandes villes. 3–5 jours pour Atlantique et Prairies rurales. Jour même avec supplément selon disponibilité."
+        ],
+        [
+          "li",
+          "04 Installation et déploiement Installation ancrée par notre équipe, ou livraison seule (vous installez — tarif réduit). Renonciation aux dommages activée à la signature."
+        ],
+        [
+          "li",
+          "05 Ramassage en fin de terme Un appel pour planifier. Évaluation des dommages dans 5 jours ouvrables. Prolongations automatiques au même tarif avec préavis de 5 jours."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Questions courantes sur la location"
+        ],
+        [
+          "summary",
+          "Quelle est la durée minimale ?"
+        ],
+        [
+          "div",
+          "Tarifs journaliers avec facturation minimum 1 semaine pour événements. Chantiers réservent par tranches de 4 semaines. Engagements 3+ mois admissibles à rabais."
+        ],
+        [
+          "summary",
+          "Fournissez-vous coupe-vent ou toile imprimée ?"
+        ],
+        [
+          "div",
+          "Oui — coupe-vent 9 oz vert/noir 1,50–2,50 $/pi linéaire par mois. Toile imprimée selon graphisme. Délai 4 semaines pour imprimé."
+        ],
+        [
+          "summary",
+          "Pouvez-vous installer sur asphalte, gravier, gazon ?"
+        ],
+        [
+          "div",
+          "Pieds en blocs de béton standards fonctionnent sur asphalte, gravier, sol compacté. Pour gazon ou tourbe molle, lestage par sacs de sable ou pieds à ancrage — confirmé au relevé."
+        ],
+        [
+          "summary",
+          "Que se passe-t-il si un panneau est endommagé ?"
+        ],
+        [
+          "div",
+          "Usure normale couverte. Dommages importants à votre charge sauf si renonciation ajoutée (8–12 % du loyer). Évaluation au ramassage, facturé dans 5 jours."
+        ],
+        [
+          "summary",
+          "Desservez-vous tout le Canada ?"
+        ],
+        [
+          "div",
+          "Location d'un océan à l'autre, rotation la plus rapide dans les grandes villes (Toronto, Montréal, Calgary, Edmonton, Vancouver). Régions éloignées et Atlantique : 3–7 jours ouvrables."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quelle est la durée minimale ?",
+      "answer": "Tarifs journaliers avec facturation minimum 1 semaine pour événements. Chantiers réservent par tranches de 4 semaines. Engagements 3+ mois admissibles à rabais.",
+      "expanded": false
+    },
+    {
+      "question": "Fournissez-vous coupe-vent ou toile imprimée ?",
+      "answer": "Oui — coupe-vent 9 oz vert/noir 1,50–2,50 $/pi linéaire par mois. Toile imprimée selon graphisme. Délai 4 semaines pour imprimé.",
+      "expanded": false
+    },
+    {
+      "question": "Pouvez-vous installer sur asphalte, gravier, gazon ?",
+      "answer": "Pieds en blocs de béton standards fonctionnent sur asphalte, gravier, sol compacté. Pour gazon ou tourbe molle, lestage par sacs de sable ou pieds à ancrage — confirmé au relevé.",
+      "expanded": false
+    },
+    {
+      "question": "Que se passe-t-il si un panneau est endommagé ?",
+      "answer": "Usure normale couverte. Dommages importants à votre charge sauf si renonciation ajoutée (8–12 % du loyer). Évaluation au ramassage, facturé dans 5 jours.",
+      "expanded": false
+    },
+    {
+      "question": "Desservez-vous tout le Canada ?",
+      "answer": "Location d'un océan à l'autre, rotation la plus rapide dans les grandes villes (Toronto, Montréal, Calgary, Edmonton, Vancouver). Régions éloignées et Atlantique : 3–7 jours ouvrables.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

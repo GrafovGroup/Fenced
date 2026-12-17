@@ -1,0 +1,1876 @@
+{
+  "url": "https://fenced.ca/fr/villes/corner-brook",
+  "path": "/fr/villes/corner-brook",
+  "lang": "fr",
+  "template": "city",
+  "original": "site/fr/villes/corner-brook/index.html",
+  "originalSHA256": "242abf4bbd5f6d2f294330424d3bd1fc48e163f91f5ae9b25ab2e8d8c1b34a37",
+  "seo": {
+    "title": "Clôtures à Corner Brook, NL | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Vente, location et installation de clôtures à Corner Brook, Newfoundland and Labrador. Profondeur de gel 150 cm, conformité piscine Pool Code. Soumission en 24 h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Clôtures à Corner Brook, NL | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Vente, location et installation de clôtures à Corner Brook, Newfoundland and Labrador. Profondeur de gel 150 cm, conformité piscine Pool Code. Soumission en 24 h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/villes/corner-brook"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Clôtures à Corner Brook, NL | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Vente, location et installation de clôtures à Corner Brook, Newfoundland and Labrador. Profondeur de gel 150 cm, conformité piscine Pool Code. Soumission en 24 h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/villes/corner-brook"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/villes/corner-brook",
+      "en-CA": "https://fenced.ca/cities/corner-brook",
+      "x-default": "https://fenced.ca/cities/corner-brook"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=3840&q=75 3840w",
+        "imagesizes": "100vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/villes/corner-brook"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/villes/corner-brook"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/cities/corner-brook"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/cities/corner-brook"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/fr/villes/%5Bcity%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Clôtures à Corner Brook",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Vente, location et installation de clôtures à Corner Brook",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Conformité piscine",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Installer des clôtures à Corner Brook",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Matériaux populaires à Corner Brook",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture à maille de chaîne",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en bois",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en vinyle",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en aluminium",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en fer forgé",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture en acier",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture d'intimité",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Clôture à piquets",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Villes connexes",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SydneyNS",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Saint-Jean (T.-N.-L.)NL",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "CharlottetownPE",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "TruroNS",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pages reliées",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Autres villes Terre-Neuve-et-Labrador",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux populaires",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ressources Terre-Neuve-et-Labrador",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Une soumission. Tous les matériaux. Toutes les provinces.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Villes",
+              "item": "https://fenced.ca/fr/villes",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Corner Brook",
+              "item": "https://fenced.ca/fr/villes/corner-brook",
+              "@context": "https://schema.org"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Vente, location et installation de clôtures",
+          "name": "Fenced.ca — clôtures à Corner Brook",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Corner Brook",
+            "containedInPlace": {
+              "@type": "AdministrativeArea",
+              "name": "Newfoundland and Labrador",
+              "containedInPlace": {
+                "@type": "Country",
+                "name": "Canada",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "url": "https://fenced.ca/fr/villes/corner-brook"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "City",
+          "name": "Corner Brook",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "Newfoundland and Labrador",
+            "containedInPlace": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 48.9499,
+            "longitude": -57.9522,
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Accueil·"
+        ],
+        [
+          "span",
+          "Villes·"
+        ],
+        [
+          "span",
+          "Corner Brook"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero  has-image",
+      "blocks": [
+        [
+          "span",
+          "Newfoundland and Labrador · NL"
+        ],
+        [
+          "h1",
+          "Clôtures à Corner Brook"
+        ],
+        [
+          "p",
+          "À Corner Brook, chaque clôture est conçue pour 150 cm de profondeur de gel et 425 cm de neige annuelle. Les poteaux respectent la saison de construction locale; les portails ont des charnières renforcées."
+        ],
+        [
+          "p",
+          "★ Pool Code"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "p",
+          "À retenir"
+        ],
+        [
+          "li",
+          "Profondeur de gel à Corner Brook: 150 cm — fondations de poteaux conçues pour le climat Zone 6."
+        ],
+        [
+          "li",
+          "Chute de neige annuelle 425 cm; température hivernale moyenne -5.4 °C — matériaux notés pour les hivers canadiens."
+        ],
+        [
+          "li",
+          "Conformité piscine: Pool Code."
+        ],
+        [
+          "li",
+          "Matériaux populaires à Corner Brook: chain-link, wood board, vinyl."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Profondeur de gel"
+        ],
+        [
+          "span",
+          "150 cm"
+        ],
+        [
+          "span",
+          "Population"
+        ],
+        [
+          "span",
+          "19k"
+        ],
+        [
+          "span",
+          "Mises en chantier / an"
+        ],
+        [
+          "span",
+          "100"
+        ],
+        [
+          "span",
+          "labels.province"
+        ],
+        [
+          "span",
+          "NL"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "NL · zone desservie"
+        ],
+        [
+          "h2",
+          "Vente, location et installation de clôtures à Corner Brook"
+        ],
+        [
+          "p",
+          "Corner Brook — la plus grande ville de la côte ouest de Terre-Neuve et porte d'entrée vers Gros Morne — accueille la station de ski Marble Mountain et l'usine de pâtes et papiers Corner Brook. Avec une population de 19,316 habitants et environ 100 mises en chantier annuelles, le marché des clôtures couvre les cours arrière résidentielles à les quartiers du fjord Bay of Islands, les périmètres commerciaux et les enclos de piscine de toute la région. Les installations locales font face à 150 cm de profondeur de gel et 425 cm de neige annuelle moyenne en zone climatique Zone 6 — les poteaux sont calculés pour des semelles sous la ligne de gel locale. Les frais de permis varient de $80-280, avec la main-d'œuvre à $50-75/hr. Fenced.ca expédie matériaux, location et équipes d'installation vers Corner Brook depuis l'point de dispatch le plus proche avec soumission en 24 heures."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Conformité piscine"
+        ],
+        [
+          "p",
+          "Exigence de clôture de piscine selon le minimum du Code du bâtiment provincial : 1,2 m, portail auto-fermant. Vérifier le règlement municipal avant l'installation."
+        ],
+        [
+          "p",
+          "★ Pool Code"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Spécifications d’installation locales"
+        ],
+        [
+          "h2",
+          "Installer des clôtures à Corner Brook"
+        ],
+        [
+          "span",
+          "Taux de main-d’œuvre"
+        ],
+        [
+          "span",
+          "$50-75/hr"
+        ],
+        [
+          "span",
+          "Frais de permis"
+        ],
+        [
+          "span",
+          "$80-280"
+        ],
+        [
+          "span",
+          "Saison de construction"
+        ],
+        [
+          "span",
+          "April-November (frozen ground Dec-Mar)"
+        ],
+        [
+          "span",
+          "Cycles gel–dégel"
+        ],
+        [
+          "span",
+          "80-140/year (frequent shoulder-season cycling)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Matériaux populaires à Corner Brook"
+        ],
+        [
+          "h3",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "p",
+          "Specé pour 150 cm de gel à Corner Brook; finis tolérants au sel hivernal local."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en bois"
+        ],
+        [
+          "p",
+          "Adapté au climat Zone 6 de Corner Brook; cycles gel-dégel pris en compte."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en vinyle"
+        ],
+        [
+          "p",
+          "Specé pour 150 cm de gel à Corner Brook; conforme Pool Code."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en aluminium"
+        ],
+        [
+          "p",
+          "Specé pour 150 cm de gel à Corner Brook; conforme Pool Code."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en fer forgé"
+        ],
+        [
+          "p",
+          "Specé pour 150 cm de gel à Corner Brook; finis tolérants au sel hivernal local."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture en acier"
+        ],
+        [
+          "p",
+          "Specé pour 150 cm de gel à Corner Brook; finis tolérants au sel hivernal local."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture d'intimité"
+        ],
+        [
+          "p",
+          "Adapté au climat Zone 6 de Corner Brook; cycles gel-dégel pris en compte."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Clôture à piquets"
+        ],
+        [
+          "p",
+          "Specé pour 150 cm de gel à Corner Brook; conforme Pool Code."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Villes connexes"
+        ],
+        [
+          "h3",
+          "SydneyNS"
+        ],
+        [
+          "p",
+          "Pop. 30k · NS"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Saint-Jean (T.-N.-L.)NL"
+        ],
+        [
+          "p",
+          "Pop. 111k · NL"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "CharlottetownPE"
+        ],
+        [
+          "p",
+          "Pop. 39k · PE"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "TruroNS"
+        ],
+        [
+          "p",
+          "Pop. 13k · NS"
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Aller plus loin"
+        ],
+        [
+          "h2",
+          "Pages reliées"
+        ],
+        [
+          "h3",
+          "Autres villes Terre-Neuve-et-Labrador"
+        ],
+        [
+          "li",
+          "Saint-Jean (T.-N.-L.)"
+        ],
+        [
+          "h3",
+          "Matériaux populaires"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture de piscine"
+        ],
+        [
+          "h3",
+          "Ressources Terre-Neuve-et-Labrador"
+        ],
+        [
+          "li",
+          "Terre-Neuve-et-Labrador — gel, code, climat"
+        ],
+        [
+          "li",
+          "Estimateur de prix"
+        ],
+        [
+          "li",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "h2",
+          "Une soumission. Tous les matériaux. Toutes les provinces."
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées — nous revenons en 24 heures avec prix, délais et créneau local d'installation ou de livraison."
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/corner-brook",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/corner-brook",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr",
+      "text": "Accueil"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne Specé pour 150 cm de gel à Corner Brook; finis tolérants au sel hivernal local. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois Adapté au climat Zone 6 de Corner Brook; cycles gel-dégel pris en compte. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle Specé pour 150 cm de gel à Corner Brook; conforme Pool Code. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium Specé pour 150 cm de gel à Corner Brook; conforme Pool Code. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé Specé pour 150 cm de gel à Corner Brook; finis tolérants au sel hivernal local. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier Specé pour 150 cm de gel à Corner Brook; finis tolérants au sel hivernal local. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/intimite",
+      "text": "Clôture d'intimité Adapté au climat Zone 6 de Corner Brook; cycles gel-dégel pris en compte. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piquet",
+      "text": "Clôture à piquets Specé pour 150 cm de gel à Corner Brook; conforme Pool Code. →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/sydney-ns",
+      "text": "SydneyNS Pop. 30k · NS →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/st-johns",
+      "text": "Saint-Jean (T.-N.-L.)NL Pop. 111k · NL →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/charlottetown",
+      "text": "CharlottetownPE Pop. 39k · PE →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/truro",
+      "text": "TruroNS Pop. 13k · NS →"
+    },
+    {
+      "area": "main",
+      "href": "/fr/villes/st-johns",
+      "text": "Saint-Jean (T.-N.-L.)"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "main",
+      "href": "/fr/clotures/piscine",
+      "text": "Clôture de piscine"
+    },
+    {
+      "area": "main",
+      "href": "/fr/par-province/newfoundland-and-labrador",
+      "text": "Terre-Neuve-et-Labrador — gel, code, climat"
+    },
+    {
+      "area": "main",
+      "href": "/fr/conseils/estimateur-prix-cloture-canada",
+      "text": "Estimateur de prix"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Vue de Corner Brook, Newfoundland and Labrador, Canada — vente, location et installation de clôtures par Fenced.ca",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;z-index:0",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Fcities%2Fcorner-brook.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Vue de Corner Brook, Newfoundland and Labrador, Canada — vente, location et installation de clôtures par Fenced.ca"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "trust-grid",
+      "class": "trust-grid",
+      "label": "",
+      "rows": [
+        [
+          "Profondeur de gel",
+          "150 cm"
+        ],
+        [
+          "Population",
+          "19k"
+        ],
+        [
+          "Mises en chantier / an",
+          "100"
+        ],
+        [
+          "labels.province",
+          "NL"
+        ]
+      ]
+    },
+    {
+      "kind": "trust-grid",
+      "class": "trust-grid",
+      "label": "",
+      "rows": [
+        [
+          "Taux de main-d’œuvre",
+          "$50-75/hr"
+        ],
+        [
+          "Frais de permis",
+          "$80-280"
+        ],
+        [
+          "Saison de construction",
+          "April-November (frozen ground Dec-Mar)"
+        ],
+        [
+          "Cycles gel–dégel",
+          "80-140/year (frequent shoulder-season cycling)"
+        ]
+      ]
+    }
+  ],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": [
+    "Profondeur de gel à Corner Brook: 150 cm — fondations de poteaux conçues pour le climat Zone 6.",
+    "Chute de neige annuelle 425 cm; température hivernale moyenne -5.4 °C — matériaux notés pour les hivers canadiens.",
+    "Conformité piscine: Pool Code.",
+    "Matériaux populaires à Corner Brook: chain-link, wood board, vinyl."
+  ]
+}

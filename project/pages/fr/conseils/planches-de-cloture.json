@@ -1,0 +1,152 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/conseils",
+      "link_2": "Conseils",
+      "label_2": "·",
+      "label_3": "Planches de clôture au Canada"
+    },
+    "hero": {
+      "label_1": "Guide",
+      "h1_1": "Planches de clôture au Canada",
+      "paragraph_1": "Guide complet sur fence boards pour propriétaires et entrepreneurs au Canada."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Combien coûte 10 mètres de clôture en bois?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "10 mètres (environ 33 pi linéaires) de clôture en bois au Canada en 2026 reviennent typiquement à 800 $ - 1 800 $ en fourniture et 1 400 $ - 3 500 $ installé, selon la hauteur, le bois et le fini. Bois traité lattes 1,8 m : 25-40 $/pi fourniture (~830-1 320 $ pour 33 pi), 40-60 $/pi installé (~1 320-1 980 $ clé en main). Cèdre lattes 1,8 m : 30-50 $/pi fourniture, 50-75 $/pi installé (~1 650-2 475 $). Cèdre piquet 1,2 m : 20-35 $/pi fourniture, 30-50 $/pi installé. Pour 10 m, comptez 6-7 poteaux à entraxe 1,8 m plus un terminal. Portillon : 300-700 $ en fourniture.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le bois le moins cher pour une clôture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bois le moins cher pour une clôture au Canada en 2026 : pin jaune du sud traité ou SPF (épinette-pin-sapin) à 25-40 $/pi linéaire en fourniture pour une clôture lattes 1,8 m. Le bois traité est le standard budget : produit en masse, traité au séchoir à la cote contact-sol (UC4A pour poteaux), résistant à la pourriture en sol humide. Compromis : plus lourd que le cèdre, teinte verdâtre/jaune qui vieillit gris argenté, parfois nœuds visibles, contient des préservatifs au cuivre qui peuvent corroder l'aluminium nu (utiliser isolants plastique en mélange). Suivants : cèdre scié brut de scierie locale (souvent moins cher que cèdre dimensionné en quincaillerie à 25-35 $/pi), pin blanc 20-35 $/pi mais durée plus courte. Évitez le pin non traité pour les poteaux.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Combien coûte 300 pi de clôture en bois?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "300 pi linéaires (90 m) de clôture en bois au Canada en 2026 reviennent typiquement à 7 500 $ - 15 000 $ en fourniture et 13 000 $ - 25 000 $ installé, mise à l'échelle directe du prix au pied. Bois traité lattes 1,8 m : 7 500-12 000 $ fourniture, 12 000-18 000 $ installé. Cèdre lattes 1,8 m : 9 000-15 000 $ fourniture, 15 000-22 500 $ installé. Cèdre piquet 1,2 m : 6 000-10 500 $ fourniture, 9 000-15 000 $ installé. Pour 300 pi, comptez environ 50 poteaux à entraxe 1,8 m plus 4-6 terminaux et 1-3 portails. À 300 pi, le transport devient une ligne significative — achat dans un rayon de 100 km économise 200-800 $ vs livraison transcontinentale.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est le coût moyen d'une clôture en bois de 1,8 m au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coût moyen d'une clôture en bois de 1,8 m au Canada en 2026 : 40-65 $/pi linéaire installé clé en main, le bois traité au bas et le cèdre clair au haut. Moyennes fourniture seule : bois traité lattes 25-40 $/pi, cèdre lattes 30-50 $/pi, cèdre rainure-languette ou planche-sur-planche 40-60 $/pi. Installé ajoute 15-25 $/pi pour main-d'œuvre, béton et quincaillerie. Une cour résidentielle typique de 45 m au taux médian (bois traité lattes, 50 $/pi installé) revient à environ 7 500 $ clé en main. Facteurs à la hausse : cèdre clair ou scié brut premium, planche-sur-planche, RGT/Vancouver/Calgary, terrain en pente ou rocheux, plusieurs portails.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la clôture la moins chère que je peux installer avec un budget serré?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clôture la moins chère par budget croissant : 1) Treillis soudé utilitaire sur piquets en T enfoncés — 4-10 $/pi fourniture, installation DIY en week-end, durée 8-15 ans. 2) Maille de chaîne galvanisée 1,2 m résidentielle — 12-20 $/pi fourniture, 25-40 $/pi installée, la clôture budget de volume au Canada. 3) Cèdre demi-rondin 2 lattes — 8-15 $/pi fourniture, 20-35 $/pi installée, marqueur visuel seulement. 4) Bois traité piquet 1,2 m — 15-25 $/pi fourniture, 25-40 $/pi installé. 5) Bois traité lattes 1,8 m — 25-40 $/pi fourniture, 40-60 $/pi installé. Le projet le moins cher dépend de la fonction : marqueur = demi-rondin, confinement = maille, intimité = bois traité.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Conseils",
+            "item": "https://fenced.ca/fr/conseils",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Planches de clôture au Canada",
+            "item": "https://fenced.ca/fr/conseils/planches-de-cloture",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Planches de clôture au Canada",
+        "description": "Les planches de clôture sont l'unité de base des clôtures de bois construites sur place — 1×6 ou 5/4×6 de 1,5 à 2,4 m de long, clouées ou vissées verticalement (ou horizontalement pour design moderne) sur des rails entre poteaux. Ce guide couvre les essences, dimensions, choix d'attaches, et coûts i",
+        "url": "https://fenced.ca/fr/conseils/planches-de-cloture",
+        "datePublished": "2026-01-01",
+        "dateModified": "2026-01-01",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/conseils/planches-de-cloture",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

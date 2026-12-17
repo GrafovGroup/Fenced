@@ -1,0 +1,200 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/clotures",
+      "link_2": "Clôtures",
+      "label_2": "·",
+      "label_3": "Clôture pour chien"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Les clôtures sans creuser fonctionnent-elles pour garder les chiens?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les clôtures sans creuser — celles à panneaux sur pieux ou ancrages enfoncés — fonctionnent pour petits à moyens chiens en faible pression : non-fugueurs, chiens entraînés, races de moins de 25 kg. Elles échouent avec : grands chiens (l'ancrage cède en sol mou), chiens qui creusent, sauteurs (les panneaux dépassent rarement 100 cm) et chiens à anxiété de séparation. Réalité : un beagle vainc une clôture sans creuser en moins d'une semaine. Pour un confinement fiable, privilégiez la maille de chaîne ou un treillis soudé sur poteaux bétonnés, avec rail inférieur ou un tablier enterré de 30 cm.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la clôture la moins chère pour garder un chien?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Du moins cher au plus cher pour le confinement canin : 1) Clôture invisible (fil enterré + collier) — 300-800 $ en fourniture pour un terrain typique, mais demande dressage. 2) Treillis soudé sur piquets en T, 1,2-1,5 m — 8-15 $/pi, installation rapide, idéal en milieu rural. 3) Maille de chaîne galvanisée résidentielle, 1,2-1,5 m — 12-20 $/pi, le standard au Canada. 4) Bois piquet ou lattes, 1,2-1,5 m — 20-40 $/pi. Ajoutez un tablier enterré (30-45 cm de maille à plat vers l'extérieur, agrafée) pour les chiens qui creusent — +2-4 $/pi.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la meilleure clôture pour un chien?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La meilleure clôture pour un chien dépend de sa taille, son comportement et la cour. Par défaut, ce qui fonctionne dans la majorité des cas : maille de chaîne galvanisée 1,5-1,8 m avec tablier enterré — visible, durable, abordable, convient à 90 % des chiens. Pour les races visuelles (huskies, bergers allemands), préférez vinyle ou bois lattes 1,8 m pour retirer le déclencheur visuel. Pour les fouisseurs (terriers, teckels), le bas est le détail critique — tablier de treillis soudé 30-45 cm enfoui. Pour les sauteurs, ajoutez une extension 45° vers l'intérieur ou des rouleaux anti-grimpe.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la façon la moins chère de faire soi-même une clôture pour chien?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clôture pour chien DIY la moins chère : treillis soudé agricole sur piquets en T enfoncés. Matériaux pour 30 m de 1,2 m de haut : un rouleau de 100 m de treillis 10×10 cm (150-250 $), 12-15 piquets en T (8-12 $ chacun), un enfonceur de piquet en location (40-60 $), attaches métalliques (20 $). Total : ~300-500 $ pour 30 m, installation en un long week-end. Ajoutez un contreventement de 2,4 m aux coins et un poteau d'angle bétonné — la course gardera sa tension 8-12 ans. Tablier enterré de 45 cm pour les fouisseurs.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Les clôtures invisibles ou électroniques fonctionnent-elles vraiment pour les chiens?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La clôture invisible (fil enterré + collier récepteur) fonctionne pour les chiens dressés de la plupart des races, avec deux nuances : 1) elle exige 2-4 semaines d'entraînement constant aux fanions et en laisse — un chien non dressé traverse une fois et apprend que le système ne le retient pas vraiment; 2) elle contient votre chien mais n'empêche pas les autres chiens ou la faune d'entrer. Elle convient bien aux chiens moyens à grands, propriétés de plus de 0,2 ha, et en couche secondaire dans une cour clôturée. Elle convient mal aux chiens anxieux, aux chiens de moins de 5 kg et aux limites à fort dérangement.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle clôture pour un berger allemand ou une grande race active?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pour les bergers allemands, malinois, huskies et autres grandes races actives — chiens visuels, athlétiques, capables de sauter 1,5 m — la bonne clôture mesure 1,8 m, pleine (pas ajourée), en maille avec lattes d'intimité, vinyle lattes ou bois lattes. Trois détails importants : 1) Ligne visuelle pleine — ces races s'excitent à ce qu'elles voient, retirer le déclencheur baisse 60-80 % des sauts. 2) Extension supérieure 45° vers l'intérieur ou rouleaux anti-grimpe. 3) Tablier enterré ou bande de béton au bas. Évitez le 1,2 m, le piquet ajouré sans lattes et le confinement électrique seul.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Clôture pour chien",
+        "description": "Enclos en maille de chaîne, panneaux soudés pour chenil, clôture à piquets, kits invisibles enterrés. Hauteurs sécuritaires + protection anti-creusement.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "pet",
+        "url": "https://fenced.ca/fr/clotures/chien"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Clôture pour chien",
+        "description": "Enclos en maille de chaîne, panneaux soudés pour chenil, clôture à piquets, kits invisibles enterrés. Hauteurs sécuritaires + protection anti-creusement.",
+        "category": "pet",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fr/clotures/chien",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Clôture pour chien — Vente",
+            "url": "https://fenced.ca/fr/clotures/chien/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "name": "Clôture pour chien — Installation",
+            "url": "https://fenced.ca/fr/clotures/chien/installation",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Clôtures",
+            "item": "https://fenced.ca/fr/clotures",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clôture pour chien",
+            "item": "https://fenced.ca/fr/clotures/chien",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

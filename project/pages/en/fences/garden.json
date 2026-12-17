@@ -1,0 +1,176 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "label_3": "Garden Fence & Trellis"
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best fence for a backyard garden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Best fence for a backyard garden depends on what you're protecting against. Visual screening and rabbit/raccoon deterrent — cedar picket at 4 ft, or vinyl picket if you want zero maintenance, $25-50 per linear foot supply. Deer pressure — minimum 7 ft tall, ideally 8 ft, woven wire or polypropylene deer mesh on T-posts; under 7 ft and deer just jump it. Small wildlife (rabbits, groundhogs) — 3-4 ft tall welded wire or chicken-wire with a 12-inch bottom apron buried outward, $5-12 per foot supply. Pure decorative — wrought-iron or aluminum picket, see-through but defines the garden edge, $35-70 per foot supply. The most common mistake is buying a 4-foot fence and discovering deer or large dogs ignore it. Diagnose the threat first, then pick the fence — going too low or too open wastes the install.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is the cheapest option for a backyard fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cheapest backyard fence by supply cost: 1) Welded-wire utility mesh (sometimes sold as \"garden fence\") on driven steel T-posts — $4-10 per linear foot supply, install in a weekend, lasts 8-15 years. 2) Galvanized chain-link 4-ft residential — $12-20 per linear foot supply, lasts 15-25 years, the most common cheap fence in Canada. 3) Cedar split-rail 2- or 3-rail — $15-25 per linear foot, looks better than wire, marginal containment value. 4) Pressure-treated wood picket — $20-30 per linear foot, solid look, decent maintenance interval. For pure containment-of-pets or rough boundary marking, welded-wire wins on cost. For a fence you'll look at every day, picket or chain-link with privacy slats give more value per dollar. Skip plastic snow-fence as a permanent option — it sun-bleaches and tears in one season.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What is the cheapest way to fence a vegetable garden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cheapest vegetable garden fence: 4-foot welded-wire utility mesh (2x4 inch grid) on 6-foot driven steel T-posts, with a 12-inch apron of the same mesh laid flat outward at grade and pinned with landscape staples. Materials for 100 linear feet: $80-150 for 100 ft of welded wire roll, $100-180 for 10-12 T-posts, $30 for staples and ties, $40 rental for a T-post driver. Total $250-400 supply for 100 ft, install in 4-6 hours one person. The apron is the critical detail — it stops rabbits, groundhogs, and skunks from digging under. Add a single strand of electric wire at the top 6 inches if you have raccoon or deer pressure. For deer-only pressure, upgrade to 7-foot poly deer mesh on the same T-post spacing at $0.50-1.20 per foot supply. Skip ornamental fence on a budget vegetable plot — it's 5-10× the cost.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What's the color trend for fences in 2026?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The dominant fence colour trend in Canada in 2026 is matte black — black aluminum picket, black powder-coated chain-link, black-stained cedar board, black vinyl. It reads architectural, hides road grime in winter, and pairs with both modern and traditional houses. Second trend is warm natural cedar tones (clear stains on cedar, cedar-toned vinyl printed grain) — a reaction to the all-grey decade. Third is bronze and dark green, especially on aluminum estate fence and security palisade where pure black feels too stark. Out of favour: bright white vinyl (looks dated), unfinished pressure-treated wood (turns grey in 2 years), and ranch-tan stains. For pool enclosure code compliance the colour doesn't matter — only height and gap spacing. For HOAs and condo boards check covenants before committing — some still require white or natural finishes.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What can you use instead of a fence for a garden boundary?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Garden boundary alternatives to a fence: 1) Hedge — cedar (Thuja occidentalis) in zones 3-7, yew (Taxus) in zones 5+, privet in zones 5+; gives 6-foot screen in 3-5 years, no maintenance after establishment except an annual trim. 2) Mixed shrub border — dogwoods, ninebark, viburnum, serviceberry — naturalistic, supports pollinators, 4-foot screening in 2-3 years. 3) Trellis with climbers — cedar lattice or steel tension cable + clematis, climbing hydrangea, or Virginia creeper; full screen in 3 years. 4) Raised planter wall — 24-36 inch cedar or steel planter, defines boundary without enclosing. 5) Stone or timber bollards with gravel path — defines edge without screening. 6) Landform — a low berm planted with grasses. The fence still wins when you need pet containment, security, or pool code compliance.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What's the cheapest fence I can put up myself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cheapest DIY fence: 4-foot welded-wire utility mesh on driven steel T-posts. Materials for 100 linear feet: roll of 4x4 welded wire $80-150, 10-12 T-posts at $8-12 each, T-post driver rental $40 day, wire ties $10. Total: $250-400 supply, install in 4-6 hours one person. Next step up: 4-ft galvanized chain-link DIY kit (roll of mesh, top rail, line posts, tension wire, fittings) at $400-700 for 100 ft, install in a long weekend two people. Cheaper than both for pure visual marking: cedar split-rail 2-rail, $5-10 per foot supply if you buy raw rails from a local mill. The traps to avoid: orange plastic snow fence (1-season), chicken wire on garden stakes (deer and dogs ignore it), and \"no-dig\" kits sold at big-box stores — those work on flat lawn for a few weeks then lean.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Garden Fence & Trellis",
+        "description": "Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer guards. Wood, vinyl, powder-coat steel.",
+        "serviceType": "Fence supply, rental, and installation",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada",
+          "@context": "https://schema.org"
+        },
+        "category": "decorative",
+        "url": "https://fenced.ca/fences/garden"
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Garden Fence & Trellis",
+        "description": "Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer guards. Wood, vinyl, powder-coat steel.",
+        "category": "decorative",
+        "brand": {
+          "@type": "Brand",
+          "name": "Fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "url": "https://fenced.ca/fences/garden",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Garden Fence & Trellis — Supply",
+            "url": "https://fenced.ca/fences/garden/supply",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            "seller": {
+              "@type": "Organization",
+              "name": "Fenced.ca",
+              "url": "https://fenced.ca",
+              "@context": "https://schema.org"
+            },
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "priceCurrency": "CAD",
+              "description": "Per-project quote in 24 hours",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Fences",
+            "item": "https://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Garden Fence & Trellis",
+            "item": "https://fenced.ca/fences/garden",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

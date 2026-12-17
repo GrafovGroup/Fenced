@@ -1,0 +1,232 @@
+{
+  "blocks": {
+    "breadcrumb-4": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/fences",
+      "link_2": "Fences",
+      "label_2": "·",
+      "href_3": "/fences/temporary",
+      "link_3": "Temporary Fence",
+      "label_3": "·",
+      "label_4": "Rental"
+    },
+    "hero": {
+      "label_1": "Temporary Fence · Rental",
+      "h1_1": "Temporary Fence — Rental across Canada",
+      "paragraph_1": "Mill-test-certified temporary fence, rental shipped Canada-wide. Quote in 24 hours."
+    },
+    "service-intent": {
+      "label_1": "What this means",
+      "h2_1": "What rental of temporary fence means with Fenced.ca",
+      "paragraph_1": "Rental means temporary deployment — typically for construction sites, special events, emergency containment, and seasonal access control. Panels delivered on flatbed, set up by our crew or yours, picked up when you're done. Daily, weekly, and monthly rates. Damage waiver available. Common rental terms run 2 weeks (event) to 18 months (multi-phase construction)."
+    },
+    "service-pricing": {
+      "label_1": "Pricing & lead time",
+      "h2_1": "Temporary Fence rental — pricing & lead time",
+      "h3_1": "Pricing band",
+      "paragraph_1": "Rental rates run $4–12 per linear foot per month depending on panel type and term length. Volume discounts on 6+ month commitments.",
+      "paragraph_2": "Final pricing is project-specific — terrain, gate count, hardware grade, and material colour all move the number. ",
+      "href_1": "/quote",
+      "link_1": "Get an itemized quote in 24 hours →",
+      "h3_2": "Lead time by region",
+      "column_1": "Region",
+      "column_2": "Lead time",
+      "cell_1": "Toronto / GTA",
+      "cell_2": "48 hours",
+      "cell_3": "Montreal / Quebec",
+      "cell_4": "48 hours",
+      "cell_5": "Calgary / Edmonton",
+      "cell_6": "48–72 hours",
+      "cell_7": "Vancouver / Lower Mainland",
+      "cell_8": "48 hours",
+      "cell_9": "Atlantic Canada",
+      "cell_10": "5 business days",
+      "cell_11": "Prairies (rural)",
+      "cell_12": "5 business days",
+      "cell_13": "Same-day (surcharge)",
+      "cell_14": "Where crew availability allows"
+    },
+    "service-faq": {
+      "label_1": "FAQ",
+      "h2_1": "Common questions — Temporary Fence rental",
+      "question_1": "What's the minimum rental term?",
+      "answer_1": "Daily rental is available with a 1-week minimum billing for events. Construction sites typically book in 4-week increments. Long-term commitments (3+ months) qualify for discounted rates and priority scheduling.",
+      "question_2": "Do you provide privacy screening or windscreen?",
+      "answer_2": "Yes — mesh windscreen and printed event scrim are available as add-ons. Standard 9 oz green or black windscreen runs $1.50–2.50 per linear foot per month. Branded printed scrim quoted by graphics.",
+      "question_3": "Can I extend the rental mid-term?",
+      "answer_3": "Yes — extensions are billed at the current daily/weekly rate from the original end date. Notify us 5 business days before end of term to lock the rate. Otherwise we may need to schedule pick-up around incoming deliveries.",
+      "question_4": "Who's responsible if the fence is damaged on site?",
+      "answer_4": "Normal wear (bent feet, surface scratches, minor mesh distortion) is covered in the base rate. Significant damage (panels destroyed, hardware lost, theft) is your responsibility unless you've added the damage waiver (typically 8–12% of rental). We assess on pick-up and bill within 5 business days."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Fences",
+            "item": "https://fenced.cahttps://fenced.ca/fences",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Temporary Fence",
+            "item": "https://fenced.cahttps://fenced.ca/fences/temporary",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Rental",
+            "item": "https://fenced.cahttps://fenced.ca/fences/temporary/rental",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What's the minimum rental term?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Daily rental is available with a 1-week minimum billing for events. Construction sites typically book in 4-week increments. Long-term commitments (3+ months) qualify for discounted rates and priority scheduling.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide privacy screening or windscreen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — mesh windscreen and printed event scrim are available as add-ons. Standard 9 oz green or black windscreen runs $1.50–2.50 per linear foot per month. Branded printed scrim quoted by graphics.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Can I extend the rental mid-term?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — extensions are billed at the current daily/weekly rate from the original end date. Notify us 5 business days before end of term to lock the rate. Otherwise we may need to schedule pick-up around incoming deliveries.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Who's responsible if the fence is damaged on site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Normal wear (bent feet, surface scratches, minor mesh distortion) is covered in the base rate. Significant damage (panels destroyed, hardware lost, theft) is your responsibility unless you've added the damage waiver (typically 8–12% of rental). We assess on pick-up and bill within 5 business days.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Temporary Fence — Rental",
+        "description": "Free-standing chain-link panels with concrete blocks, mesh hoarding, crowd-control barricades. 6' or 8' height. Buy or rent — 1-week / 1-month / 3+ month tiers.",
+        "serviceType": "Fence rental",
+        "provider": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "areaServed": [
+          {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Ontario",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Quebec",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "British Columbia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Manitoba",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Saskatchewan",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Nova Scotia",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "New Brunswick",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Newfoundland and Labrador",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Prince Edward Island",
+            "@context": "https://schema.org"
+          }
+        ],
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Homeowners, contractors, commercial, municipal",
+          "@context": "https://schema.org"
+        },
+        "category": "temporary",
+        "url": "https://fenced.ca/fences/temporary/rental",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://fenced.ca/quote",
+          "servicePhone": "+1-833-362-3555",
+          "availableLanguage": [
+            "en",
+            "fr"
+          ],
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

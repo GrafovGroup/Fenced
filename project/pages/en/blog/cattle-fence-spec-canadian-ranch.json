@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/",
+      "link_1": "Home",
+      "label_1": "·",
+      "href_2": "/blog",
+      "link_2": "Blog",
+      "label_2": "·",
+      "label_3": "Cattle fence spec for Canadian ranches: 4 wire systems"
+    },
+    "city-hero": {
+      "alt_1": "Cattle fence spec for Canadian ranches: 4 wire systems — Fenced.ca Canada-wide fence supplier",
+      "srcSet_1": "/responsive/products/farm-640-q75.webp 640w, /responsive/products/farm-750-q75.webp 750w, /responsive/products/farm-828-q75.webp 828w, /responsive/products/farm-1080-q75.webp 1080w, /responsive/products/farm-1200-q75.webp 1200w, /responsive/products/farm-1920-q75.webp 1920w, /responsive/products/farm-2048-q75.webp 2048w, /responsive/products/farm-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/farm-3840-q75.webp",
+      "label_1": "agricultural-guide",
+      "h1_1": "Cattle fence spec for Canadian ranches: 4 wire systems",
+      "paragraph_1": "Cattle fence specification for Canadian cow-calf, feedlot, and dairy operations. Woven wire (page wire) for permanent perimeter, barbed for cross-fencing, high-tensile electric for rotational grazing, board fence for handling pens. Class 3 galvanizing is the agricultural standard — Class 1 corrodes in pasture conditions inside 5-7 years. Post spacing 8-12 feet on permanent runs; corner bracing every 660 ft of straight run. Related: [browse farm fence](/fences/farm), [start a quote](/quote), [more buying guides](/guides)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Cattle fence spec for Canadian ranches: 4 wire systems",
+        "description": "Cattle fence specification for Canadian cow-calf, feedlot, and dairy operations. Woven wire (page wire) for permanent perimeter, barbed for cross-fencing, high-tensile electric for rotational grazing, board fence for handling pens. Class 3 galvanizing is the agricultural standard — Class 1 corrodes ",
+        "url": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+        "datePublished": "2026-04-15",
+        "dateModified": "2026-04-15",
+        "inLanguage": "en-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/farm.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fenced.ca/",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://fenced.ca/blog",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cattle fence spec for Canadian ranches: 4 wire systems",
+            "item": "https://fenced.ca/blog/cattle-fence-spec-canadian-ranch",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What's the most common cattle fence in Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "4-strand barbed wire on T-posts at 16 ft centres is still the cost baseline for perimeter pasture. Modern operations increasingly switch to 6-strand high-tensile smooth wire energized to 4–6 J, which has comparable hold-pressure at lower long-term cost and less injury risk to livestock.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Is Class 1 galvanizing enough for ranch fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No — Class 1 (0.30 oz/ft² zinc) is residential-grade and shows rust within 5–8 years in livestock-contact conditions. Class 3 (0.80 oz/ft² minimum) is the agricultural standard, with 20+ years of service life under ranch conditions. Confirm Class 3 via mill-test certificate, not seller claim.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "What's the right post spacing for cattle fence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "16-ft (4.9 m) centres for standard cattle on flat pasture; 12-ft (3.7 m) for high-density feedlots or sloped sites. Corner and end bracing is critical regardless of spacing: H-brace (two posts plus horizontal rail and diagonal tension wire) is the universal Canadian standard.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

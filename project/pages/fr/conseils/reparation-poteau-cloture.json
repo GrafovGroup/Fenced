@@ -1,0 +1,142 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/conseils",
+      "link_2": "Conseils",
+      "label_2": "·",
+      "label_3": "Réparation de poteaux de clôture au Canada"
+    },
+    "hero": {
+      "label_1": "Guide",
+      "h1_1": "Réparation de poteaux de clôture au Canada",
+      "paragraph_1": "Guide complet sur fence post repair pour propriétaires et entrepreneurs au Canada."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quel est le matériau de clôture le moins cher au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La maille de chaîne galvanisée est le matériau le moins cher au Canada en 2026, typiquement 8 $ à 20 $ le pied linéaire en fourniture selon le calibre (9 vs 11) et la hauteur. Suivent le cèdre piquet brut et la demi-rondin à 15 $ à 30 $ le pied. Le bois traité en lattes coûte 20 $ à 40 $, le vinyle 25 $ à 50 $, l'aluminium 35 $ à 70 $, le fer forgé 50 $ à 120 $. Le matériau le moins cher n'est pas toujours le projet le moins cher : poteaux, béton et transport pèsent autant que le matériau lui-même.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Faut-il un permis pour installer une clôture au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les exigences de permis pour une clôture au Canada sont fixées par la municipalité, pas la province, donc cela dépend de votre adresse. La plupart des grandes villes exigent un permis pour toute clôture de plus de 2,0 m (environ 6'6\") et certaines exigent un permis pour toute clôture en cour avant. Les clôtures de piscine sont permises partout en vertu de la législation provinciale (Ontario PSWA 2015, Règlement Québec piscines 2025). Vérifiez votre règlement municipal sous « clôture » avant de commander, et appelez Info-Excavation avant de creuser — c'est gratuit et obligatoire.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "À quelle profondeur doit-on enfoncer les poteaux de clôture au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La profondeur des poteaux au Canada est dictée par la ligne de gel locale — la base du poteau doit être sous le gel, sinon le soulèvement par le gel délogera le poteau. Lignes de gel : 1,2 m (4 pi) sud de l'Ontario et Basses-Terres de la C.-B., 1,5 m (5 pi) Montréal, Ottawa, Prairies, 1,8 m (6 pi) nord Ontario et centre Alberta, jusqu'à 2,4 m (8 pi) dans le Nord. Règle de base : profondeur de trou = ligne de gel + 15 cm de gravier. Toujours appeler Info-Excavation avant de creuser.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Fenced.ca livre-t-il des clôtures partout au Canada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui — Fenced.ca est un fournisseur de clôtures multi-catégories desservant l'ensemble du Canada, avec réseau national à Toronto, Montréal, Calgary et Vancouver. Nous expédions toutes nos catégories — maille de chaîne, bois, vinyle, aluminium, fer forgé, acier, intimité, piquet, demi-rondins, piscine en verre, temporaire, sécurité, agricole, chien, électrique, jardin, gabion, neige, silt et portails de cour — dans les 10 provinces. Les trois Territoires sont sur devis parce que le transport représente la part dominante du coût; nous fournissons un prix pour Whitehorse, Yellowknife et Iqaluit après confirmation du transport. Nous n'expédions pas à l'international.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quelle est la différence entre fourniture, location et installation chez Fenced.ca?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fourniture signifie que nous expédions les matériaux — panneaux, poteaux, quincaillerie, portails — sur votre chantier ou cour, et vous (ou votre entrepreneur) installez. C'est notre activité principale et elle couvre nos 20 catégories de clôtures à l'échelle nationale. Location s'applique à la clôture temporaire (chantier, événement, barrière de contrôle de foule), à la clôture silt et à la clôture à neige — catégories où la clôture est retirée après le projet. La location inclut livraison, ramassage et facturation hebdomadaire. Installation est offerte par notre réseau régional d'installateurs dans les grandes villes (RGT, Montréal, Calgary, Vancouver, Ottawa, Edmonton) et sur devis ailleurs.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Conseils",
+            "item": "https://fenced.ca/fr/conseils",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Réparation de poteaux de clôture au Canada",
+            "item": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Réparation de poteaux de clôture au Canada",
+        "description": "La réparation de poteau de clôture corrige les trois défaillances canadiennes les plus courantes : poteau de bois pourri à la ligne du sol, poteau penché par soulèvement du gel, et poteau cassé en haut du béton. Chaque cas a une méthode et un coût distincts. Cette page couvre la réparation DIY, quan",
+        "url": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+        "datePublished": "2026-01-01",
+        "dateModified": "2026-01-01",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/og-image.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      }
+    ]
+  ]
+}

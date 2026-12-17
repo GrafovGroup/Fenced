@@ -1,0 +1,144 @@
+{
+  "blocks": {
+    "breadcrumb-2": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "label_2": "Conseils"
+    },
+    "hero": {
+      "label_1": "Base de connaissances",
+      "h1_1": "Guides d'achat de clôtures",
+      "paragraph_1": "Prix au pied linéaire, conformité aux codes, tutoriels d'installation et guides par catégorie — rédigés pour le climat canadien, les lignes de gel et les règlements provinciaux."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Guides d’achat de clôtures",
+        "url": "https://fenced.ca/fr/conseils",
+        "description": "Prix au pied linéaire, code, réparation de poteaux et guides de matériaux pour les acheteurs canadiens — conscient du gel, mis à jour pour 2026.",
+        "inLanguage": "fr-CA",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": 12,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Prix d'une clôture en maille de chaîne au Canada",
+              "url": "https://fenced.ca/fr/conseils/prix-cloture-maille-de-chaine",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Règlements clôture de piscine au Canada — Provinces",
+              "url": "https://fenced.ca/fr/conseils/reglementations-cloture-piscine-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Lattes d'intimité pour maille de chaîne — rétrofit",
+              "url": "https://fenced.ca/fr/conseils/lattes-intimite-pour-maille-de-chaine",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Réparation de poteaux de clôture au Canada",
+              "url": "https://fenced.ca/fr/conseils/reparation-poteau-cloture",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Garde-corps en aluminium au Canada — Thermolaqué",
+              "url": "https://fenced.ca/fr/conseils/garde-corps-aluminium",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "Portails de cour automatiques Canada — battant, coulissant",
+              "url": "https://fenced.ca/fr/conseils/portails-de-cour-automatiques",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "Clôture piscine hors-terre Canada — terrasse ou sol",
+              "url": "https://fenced.ca/fr/conseils/cloture-piscine-hors-terre",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "Clôture Frost au Canada — définition et achat",
+              "url": "https://fenced.ca/fr/conseils/cloture-frost-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "Location clôture temporaire Canada — chantier, événement",
+              "url": "https://fenced.ca/fr/conseils/location-cloture-temporaire-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "Estimateur coût clôture Canada 2026 — matériau, longueur",
+              "url": "https://fenced.ca/fr/conseils/estimateur-cout-cloture-canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "Panneaux de clôture Canada — bois, vinyle, métal, composite",
+              "url": "https://fenced.ca/fr/conseils/panneaux-de-cloture",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "Planches de clôture Canada — cèdre, traité, composite",
+              "url": "https://fenced.ca/fr/conseils/planches-de-cloture",
+              "@context": "https://schema.org"
+            }
+          ],
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Conseils",
+            "item": "https://fenced.ca/fr/conseils",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

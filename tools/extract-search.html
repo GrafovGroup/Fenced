@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Fenced.ca public content catalogue</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6f0;color:#1d2422;font:16px/1.5 system-ui,sans-serif}
+header{background:#1c2424;color:white;border-top:5px solid #d87a37}
+.wrap{max-width:1140px;margin:auto;padding:28px 32px}
+.brand{font:600 .86rem ui-monospace,monospace;letter-spacing:.075em;color:#ffc290}
+h1{font-size:clamp(1.9rem,5vw,3rem);letter-spacing:-.035em;line-height:1.12;margin:.4em 0}
+header p{color:#e1e7df;max-width:53em;margin:8px 0}
+a{color:#165851;text-decoration-thickness:1px;text-underline-offset:3px}
+header a{color:#ffc290}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:14px;padding-bottom:18px;border-bottom:1px solid #bcbfb6}
+label{display:block;font-size:.9rem;font-weight:600}
+input,select,button{font:inherit;font-weight:400;padding:10px 12px;border-radius:4px;border:1px solid #83938e;background:white;color:inherit}
+input,select{display:block;width:100%;min-height:46px;margin-top:6px}
+button{cursor:pointer;background:#264c44;color:white;border:0}
+button:disabled{background:#5e6967;color:#f4f6f4;cursor:auto}
+:focus-visible{outline:3px solid #cd6827;outline-offset:2px}
+.summary{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 0}
+.summary div{display:flex;align-items:center;gap:8px}
+#list{display:grid;gap:12px}
+article{background:white;border:1px solid #d8dbd4;border-radius:5px;padding:20px;overflow-wrap:anywhere}
+article small{display:block;font:500 .79rem/1.5 ui-monospace,monospace;color:#4c5f57}
+h2{margin:6px 0;font-size:1.16rem;line-height:1.3}
+article p{margin:8px 0}
+article nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
+mark{background:#ffdda3}
+@media(max-width:850px){.filters{grid-template-columns:1fr 1fr}.wrap{padding:22px 18px}}
+@media(max-width:550px){.filters{grid-template-columns:1fr}.summary{display:grid}article{padding:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">FENCED.CA / PUBLIC ARCHIVE</div>
+<h1>Content catalogue</h1>
+<p>Find a page in English or French. Search its path, title, description, copy, structured answers or catalogue terms. Accents are optional. Open the Markdown and JSON files directly from disk.</p>
+<p><a href="pages.csv">All pages</a> · <a href="questions.csv">FAQ inventory</a> · <a href="../seo/language-pairs.csv">Translations</a> · <a href="../seo/migration.csv">URL plan</a> · <a href="../docs/SEO-AEO.md">Search audit</a></p>
+</div></header>
+<main class="wrap">
+<div class="filters">
+<label>Find text<input id="term" type="search" placeholder="Try frost depth or clôture" autocomplete="off"></label>
+<label>Language<select id="locale"><option value="">Both languages</option><option value="en">English</option><option value="fr">Français</option></select></label>
+<label>Page type<select id="kind"><option value="">All types</option></select></label>
+<label>Scope<select id="scope"><option value="">All paths</option><option value="canonical">Canonical pages</option><option value="alias">Alias paths</option><option value="unreachable">Unreachable from home</option><option value="broken">Broken switches</option></select></label>
+</div>
+<div class="summary"><span id="status" aria-live="polite"></span><div><button id="prev">Previous</button><button id="next">Next</button><button id="clear">Reset</button></div></div>
+<section id="list" aria-label="Search results"></section>
+<p>Preview links use the local server on port 8877. The catalogue works without that server.</p>
+</main>
+<script type="application/json" id="data">__CATALOGUE__</script>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const data=JSON.parse(by("data").textContent);
+for(const item of data) item.key=fold([item.path,item.title,item.copy,item.extra].join(" "));
+for(const name of [...new Set(data.map(x=>x.kind))].sort()) by("kind").add(new Option(name.replaceAll("-"," "),name));
+let offset=0, matches=[], term="";
+const size=24;
+function create(tag, text, parent){
+ const el=document.createElement(tag);
+ el.textContent=text;
+ parent.append(el);
+ return el;
+}
+function display(){
+ by("prev").disabled=offset===0;
+ by("next").disabled=offset+size>=matches.length;
+ by("status").textContent=matches.length?(offset+1)+"–"+Math.min(offset+size,matches.length)+" of "+matches.length+" paths":"No matches. Try fewer words or reset the filters.";
+ by("list").replaceChildren();
+ for(const item of matches.slice(offset,offset+size)){
+   const card=create("article","",by("list"));
+   card.lang=item.lang;
+   create("small",item.lang.toUpperCase()+" · "+item.kind.replaceAll("-"," ")+" · "+item.path+(item.alias?" · alias":""),card);
+   create("h2",item.title,card);
+   const pos=fold(item.copy).indexOf(term);
+   if(term && pos>=0){
+     const p=create("p",(pos>90?"…":"")+item.copy.slice(Math.max(0,pos-90),pos),card);
+     create("mark",item.copy.slice(pos,pos+term.length),p);
+     p.append(item.copy.slice(pos+term.length,pos+term.length+170)+(item.copy.length>pos+term.length+170?"…":""));
+   }else create("p",item.description,card);
+   const nav=create("nav","",card);
+   for(const [label,href] of [["Markdown",item.base+".md"],["JSON",item.base+".json"],["Preview","http://127.0.0.1:8877"+item.path],["Translation JSON",item.pair+".json"]]){
+     const a=create("a",label,nav);
+     a.href=href;
+   }
+ }
+}
+function filter(){
+ offset=0; term=fold(by("term").value.trim());
+ const scope=by("scope").value, lang=by("locale").value, kind=by("kind").value;
+ matches=data.filter(x=>(!lang||x.lang===lang)&&(!kind||x.kind===kind)&&(!scope||(scope==="canonical"?!x.alias:x[scope]))&&x.key.includes(term));
+ display();
+}
+for(const id of ["term","scope","locale","kind"])by(id).addEventListener("input",filter);
+by("prev").onclick=()=>{offset=Math.max(0,offset-size);display()};
+by("next").onclick=()=>{offset+=size;display()};
+by("clear").onclick=()=>{for(const id of ["term","scope","locale","kind"])by(id).value="";filter()};
+filter();
+</script>
+</body>
+</html>

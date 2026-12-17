@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/blogue",
+      "link_2": "Blogue",
+      "label_2": "·",
+      "label_3": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec"
+    },
+    "city-hero": {
+      "alt_1": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec — Fenced.ca fournisseur canadien de clôtures",
+      "srcSet_1": "/responsive/products/chain-link-640-q75.webp 640w, /responsive/products/chain-link-750-q75.webp 750w, /responsive/products/chain-link-828-q75.webp 828w, /responsive/products/chain-link-1080-q75.webp 1080w, /responsive/products/chain-link-1200-q75.webp 1200w, /responsive/products/chain-link-1920-q75.webp 1920w, /responsive/products/chain-link-2048-q75.webp 2048w, /responsive/products/chain-link-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/chain-link-3840-q75.webp",
+      "label_1": "specification-guide",
+      "h1_1": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec",
+      "paragraph_1": "Classe 1 (1,2 oz/pi² zinc) vs Classe 2C (2,0 oz/pi²) maille de chaîne galvanisée : durée de vie 10-15 vs 25-40 ans, délais de corrosion différents, exigences commerciales différentes. La Classe 2C est le standard commercial canadien; la Classe 1 est acceptable seulement en périmètre résidentiel. Voir aussi : [aperçu maille de chaîne](/fr/clotures/maille-de-chaine), [demander un devis](/fr/soumission), [prix maille de chaîne](/fr/conseils/prix-cloture-maille-de-chaine)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec",
+        "description": "Classe 1 (1,2 oz/pi² zinc) vs Classe 2C (2,0 oz/pi²) maille de chaîne galvanisée : durée de vie 10-15 vs 25-40 ans, délais de corrosion différents, exigences commerciales différentes. La Classe 2C est le standard commercial canadien; la Classe 1 est acceptable seulement en périmètre résidentiel. Voi",
+        "url": "https://fenced.ca/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise",
+        "datePublished": "2026-05-08",
+        "dateModified": "2026-05-08",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/chain-link.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blogue",
+            "item": "https://fenced.ca/fr/blogue",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Maille de chaîne Classe 1 vs 2C galvanisé : guide spec",
+            "item": "https://fenced.ca/fr/blogue/maille-chaine-classe-1-vs-2c-galvanise",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quelle est la différence entre la maille de chaîne Classe 1 et Classe 2C galvanisée?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La Classe 1 est un revêtement de zinc plus mince (~0,30 oz/pi²) dimensionné pour usage résidentiel en climat doux. La Classe 2C est un bain chaud de zinc plus épais (~0,80 oz/pi²) avec scellant organique — 2,5–3× la durée de vie anticorrosion. Les acheteurs commerciaux, agricoles et côtiers doivent spécifier Classe 2C; la fourniture résidentielle utilise souvent Classe 1 par défaut sauf demande contraire.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Est-ce important pour usage résidentiel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En Atlantique, sur la côte de la Colombie-Britannique, et dans toute exposition au sel (à moins de 30 km de l'eau salée ou sur routes salées en hiver), oui — la Classe 1 montrera de la rouille dans 5–8 ans; la Classe 2C dure 20–25 ans. Pour le résidentiel intérieur en zones 4–6, la Classe 1 convient pour 10–15 ans de service.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Comment vérifier la spec à la livraison?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Demandez le certificat d'essai du fabricant (MTC) avec chaque expédition. Le MTC indique le poids de zinc au pied carré. La Classe 1 doit indiquer ≥0,30 oz/pi²; la Classe 2C doit indiquer ≥0,80 oz/pi². Si le vendeur ne peut produire un MTC, traitez le matériau comme Classe 1 peu importe les allégations marketing.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

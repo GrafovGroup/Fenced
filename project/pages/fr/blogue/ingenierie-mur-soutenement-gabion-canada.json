@@ -1,0 +1,123 @@
+{
+  "blocks": {
+    "breadcrumb-3": {
+      "href_1": "/fr",
+      "link_1": "Accueil",
+      "label_1": "·",
+      "href_2": "/fr/blogue",
+      "link_2": "Blogue",
+      "label_2": "·",
+      "label_3": "Mur de soutènement gabion Canada : dessins estampillés"
+    },
+    "city-hero": {
+      "alt_1": "Mur de soutènement gabion Canada : dessins estampillés — Fenced.ca fournisseur canadien de clôtures",
+      "srcSet_1": "/responsive/products/gabion-640-q75.webp 640w, /responsive/products/gabion-750-q75.webp 750w, /responsive/products/gabion-828-q75.webp 828w, /responsive/products/gabion-1080-q75.webp 1080w, /responsive/products/gabion-1200-q75.webp 1200w, /responsive/products/gabion-1920-q75.webp 1920w, /responsive/products/gabion-2048-q75.webp 2048w, /responsive/products/gabion-3840-q75.webp 3840w",
+      "src_1": "/responsive/products/gabion-3840-q75.webp",
+      "label_1": "engineering-guide",
+      "h1_1": "Mur de soutènement gabion Canada : dessins estampillés",
+      "paragraph_1": "Ingénierie de mur de soutènement en gabion : dessins estampillés requis quand la hauteur ≥1,2 m dans la plupart des municipalités canadiennes. La préparation de base inclut sous-base granulaire compactée, géotextile de drainage, drain perforé en arrière, et un angle de fruit de 6-10° sur murs hauts. Voir aussi : [parcourir paniers gabion](/fr/clotures/gabion), [demander un devis](/fr/soumission), [autres guides](/fr/conseils)."
+    }
+  },
+  "schemas": [
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Mur de soutènement gabion Canada : dessins estampillés",
+        "description": "Ingénierie de mur de soutènement en gabion : dessins estampillés requis quand la hauteur ≥1,2 m dans la plupart des municipalités canadiennes. La préparation de base inclut sous-base granulaire compactée, géotextile de drainage, drain perforé en arrière, et un angle de fruit de 6-10° sur murs hauts.",
+        "url": "https://fenced.ca/fr/blogue/ingenierie-mur-soutenement-gabion-canada",
+        "datePublished": "2026-04-10",
+        "dateModified": "2026-04-10",
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://fenced.ca/fr/blogue/ingenierie-mur-soutenement-gabion-canada",
+          "@context": "https://schema.org"
+        },
+        "image": "https://fenced.ca/images/products/gabion.webp",
+        "author": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "@context": "https://schema.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://fenced.ca/og-image.jpg",
+            "@context": "https://schema.org"
+          },
+          "@context": "https://schema.org"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://fenced.ca/fr",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blogue",
+            "item": "https://fenced.ca/fr/blogue",
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Mur de soutènement gabion Canada : dessins estampillés",
+            "item": "https://fenced.ca/fr/blogue/ingenierie-mur-soutenement-gabion-canada",
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quand a-t-on besoin d'un sceau d'ingénieur pour un mur de gabion?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Murs ≥1,2 m de hauteur dans la plupart des juridictions canadiennes, plus tout mur supportant des structures, des charges (véhicules, équipement, bâtiments), ou tout mur sur propriété publique. Les murs sous 1,2 m pour bordure paysagère ou retenue basse ne nécessitent typiquement pas d'ingénierie.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Quel est l'angle de fruit correct pour un mur de gabion?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "L'inclinaison arrière de 6° est le défaut d'ingénierie typique pour les conditions canadiennes — offre la stabilité géotechnique contre la pression active du sol et les cycles de gel-dégel, tout en gardant le mur visuellement vertical. Fruit plus prononcé (8–10°) pour murs hauts ou sites à sol faible; moins de fruit pour murs architecturaux courts.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          },
+          {
+            "@type": "Question",
+            "name": "Mailles soudées ou hexagonales torsadées pour un gabion?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Le gabion à mailles soudées plastifié est le choix architectural visible — arêtes nettes, présentation de pierre plus propre, durée de vie plus longue en exposition au sel. L'hexagonal torsadé galvanisé est le choix de retenue utilitaire — moins cher, plus tolérant au remplissage irrégulier, assemblage sur site plus facile. Les deux respectent les normes d'ingénierie canadiennes correctement spécifiés.",
+              "@context": "https://schema.org"
+            },
+            "@context": "https://schema.org"
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,2006 @@
+{
+  "url": "https://fenced.ca/fences/temporary/supply",
+  "path": "/fences/temporary/supply",
+  "lang": "en",
+  "template": "service",
+  "original": "site/fences/temporary/supply/index.html",
+  "originalSHA256": "0848748099b49c5d3814a62448088245e973007e4c4591edbb896a6ce1183403",
+  "seo": {
+    "title": "Temporary Fence supply in Canada | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Supply for Temporary Fence across Canada. Free-standing chain-link panels with concrete blocks, mesh hoarding, crowd-control barricades. Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Temporary Fence supply in Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Supply for Temporary Fence across Canada. Free-standing chain-link panels with concrete blocks, mesh hoarding, crowd-control barricades. Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/temporary/supply"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Temporary Fence supply in Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Supply for Temporary Fence across Canada. Free-standing chain-link panels with concrete blocks, mesh hoarding, crowd-control barricades. Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/temporary/supply"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/temporary/supply",
+      "fr-CA": "https://fenced.ca/fr/clotures/temporaire/supply",
+      "x-default": "https://fenced.ca/fences/temporary/supply"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/temporary/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/temporary/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/temporaire/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/temporary/supply"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/%5Bservice%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Temporary Fence — Supply across Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What supply of temporary fence means with Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What's included in Temporary Fence supply",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Temporary Fence — what we stock",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Common applications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How supply works",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tell us the run",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quote in 24 h",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Order & deposit",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ship to your site",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Off-load & install",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Temporary Fence supply — pricing & lead time",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pricing band",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Lead time by region",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common questions — Temporary Fence supply",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Next steps & related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Other Temporary Fence services",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Parent guide",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ready to start?",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Fences",
+              "item": "https://fenced.cahttps://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Temporary Fence",
+              "item": "https://fenced.cahttps://fenced.ca/fences/temporary",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Supply",
+              "item": "https://fenced.cahttps://fenced.ca/fences/temporary/supply",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need to pay for delivery on temporary fence supply?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Can I order partial bundles or do I have to buy full rolls?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For temporary fence, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What's the difference between supply and installed pricing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Do you supply across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Temporary Fence — Supply",
+          "description": "Free-standing chain-link panels with concrete blocks, mesh hoarding, crowd-control barricades. 6' or 8' height. Buy or rent — 1-week / 1-month / 3+ month tiers.",
+          "serviceType": "Fence supply",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Ontario",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Quebec",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "British Columbia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Alberta",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Manitoba",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Saskatchewan",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Nova Scotia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "New Brunswick",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Newfoundland and Labrador",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Prince Edward Island",
+              "@context": "https://schema.org"
+            }
+          ],
+          "audience": {
+            "@type": "Audience",
+            "audienceType": "Homeowners, contractors, commercial, municipal",
+            "@context": "https://schema.org"
+          },
+          "category": "temporary",
+          "url": "https://fenced.ca/fences/temporary/supply",
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Temporary Fence·"
+        ],
+        [
+          "span",
+          "Supply"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Temporary Fence · Supply"
+        ],
+        [
+          "h1",
+          "Temporary Fence — Supply across Canada"
+        ],
+        [
+          "p",
+          "Mill-test-certified temporary fence, supply shipped Canada-wide. Quote in 24 hours."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--intent",
+      "blocks": [
+        [
+          "span",
+          "What this means"
+        ],
+        [
+          "h2",
+          "What supply of temporary fence means with Fenced.ca"
+        ],
+        [
+          "p",
+          "Supply means we deliver the materials — your crew (or you) handles installation. Mill-test-certified temporary fence components, bundled with the hardware and accessories needed for a complete run, shipped Canada-wide to your site. Suitable for established contractors, DIYers with the right tools, and procurement teams sourcing for in-house build crews."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Scope"
+        ],
+        [
+          "h2",
+          "What's included in Temporary Fence supply"
+        ],
+        [
+          "p",
+          "A clear scope cuts surprises. Here's what every temporary fence supply quote covers and what it doesn't."
+        ],
+        [
+          "th",
+          "Item"
+        ],
+        [
+          "th",
+          "Included"
+        ],
+        [
+          "th",
+          "Notes"
+        ],
+        [
+          "td",
+          "Mesh / panels / pickets"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Mill-test-certified"
+        ],
+        [
+          "td",
+          "Posts, rails, caps, hardware"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Bundled per linear-foot calc"
+        ],
+        [
+          "td",
+          "Tension wire & accessories"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Delivery to your site"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Canada-wide shipping"
+        ],
+        [
+          "td",
+          "Off-loading at delivery"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Forklift on-site or palletized"
+        ],
+        [
+          "td",
+          "Installation labor"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Switch to /installation"
+        ],
+        [
+          "td",
+          "Concrete for footings"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Local supply"
+        ],
+        [
+          "td",
+          "Permit application"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Your responsibility"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--specs",
+      "blocks": [
+        [
+          "span",
+          "Specs at a glance"
+        ],
+        [
+          "h2",
+          "Temporary Fence — what we stock"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Free-standing chain-link panels with concrete-block feet — the construction-site standard across Canada."
+        ],
+        [
+          "li",
+          "Mesh hoarding panels (6′ or 8′ height with solid black scrim) for retail and public-realm hoarding."
+        ],
+        [
+          "li",
+          "Crowd-control barricades for events, festivals, street closures."
+        ],
+        [
+          "li",
+          "Buy or rent — rental tiers 1-week / 1-month / 3+ months with B2B NET-30 fast-track for GCs and event operators."
+        ],
+        [
+          "p",
+          "Temporary fence is both the highest-velocity product in our catalog and the only category where rental rivals supply for revenue. The construction industry, event operations, public-realm hoarding, and emergency damage perimeters all consume temporary fence on a project basis — measured in weeks or months, not the 20–30 year service life of permanent perimeter. Fenced.ca operates a dedicated rental division with these substrates: chain-link panels (6′ × 10′ or 6′ × 12′ in 1-3/8″ frame with chain-link mesh, on concrete-block feet), mesh hoarding panels (6′ or 8′ × 8′ wide solid panels with black mesh scrim, for retail-storefront protection and urban hoarding), and crowd-control barricades (3′ × 8′ welded steel panels with feet, the festival-perimeter standard)."
+        ],
+        [
+          "p",
+          "Rental economics: weekly tier suits short-duration events and emergency perimeters; monthly tier suits construction sites and seasonal applications; 3+ month tier (with significant volume discount) suits major capital projects. Delivery and pickup are scheduled from any of our our Canada-wide network; trucks haul 50 to 80 panels per load. B2B NET-30 accounts are standard for general contractors and event-operations companies — application requires WSIB/CNESST/WorkSafe clearance and 12 months of trade-supplier statements."
+        ],
+        [
+          "p",
+          "Purchase: same panels also available for purchase for ongoing construction-ops, fleet rental subsidiaries, and field-operations companies who consume enough panels annually that owning beats renting."
+        ],
+        [
+          "p",
+          "Rental tiers: 1 week or less (events, short retail hoarding), 1 month (standard construction sites), 3+ months (capital projects, multi-phase developments). Volume discounts apply at the 3-month tier and on multi-site rentals."
+        ],
+        [
+          "p",
+          "Panel types: Chain-link on portable base (most common — 2.0 m × 3.5 m panels, 30 kg each, 2-person carry). Plywood-hoarding (event privacy + advertising surface). Mesh windscreen (high-wind sites). Crowd-control barricades (steel-framed, interlocking) for events and concerts."
+        ],
+        [
+          "p",
+          "Site logistics: Delivery within 48–72 hours to major Canadian cities. Bases are concrete blocks or water-fillable plastic depending on local wind code and seasonal weather. Setup crew available for 30+ panel orders; smaller orders self-install in <1 hour."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Temporary fence pricing — rental: $15–25 per panel per month (1-week minimum, $40 single-week), $10–15 per panel month at 3+ month tier. Purchase: $120–180 per panel new, $60–100 used. Delivery within 48 hours to major Canadian cities; setup crew available for orders 30+ panels."
+        ],
+        [
+          "h3",
+          "Common applications"
+        ],
+        [
+          "li",
+          "construction site"
+        ],
+        [
+          "li",
+          "event perimeter"
+        ],
+        [
+          "li",
+          "festival crowd control"
+        ],
+        [
+          "li",
+          "hoarding"
+        ],
+        [
+          "p",
+          "→ See the full Temporary Fence guide (specs, gauges, finishes, full description)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--process",
+      "blocks": [
+        [
+          "span",
+          "Process"
+        ],
+        [
+          "h2",
+          "How supply works"
+        ],
+        [
+          "li",
+          "01 Tell us the run Linear feet, height, material grade, gate count, postal code. Online form or call."
+        ],
+        [
+          "li",
+          "02 Quote in 24 h Itemized supply list with linear-foot price, freight to your postal code, lead time confirmation."
+        ],
+        [
+          "li",
+          "03 Order & deposit 30% deposit confirms the order. Custom heights and PVC colours pulled from production."
+        ],
+        [
+          "li",
+          "04 Ship to your site In-stock SKUs ship next business day. Custom orders take 5–10 business days. Tracked Canada-wide."
+        ],
+        [
+          "li",
+          "05 Off-load & install You off-load (forklift recommended for full pallets). Your crew installs to spec."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Pricing & lead time"
+        ],
+        [
+          "h2",
+          "Temporary Fence supply — pricing & lead time"
+        ],
+        [
+          "h3",
+          "Pricing band"
+        ],
+        [
+          "p",
+          "Most residential supply runs $12–35 per linear foot. Commercial supply runs $20–60 LF. Quote required for accurate per-project pricing."
+        ],
+        [
+          "p",
+          "Final pricing is project-specific — terrain, gate count, hardware grade, and material colour all move the number. Get an itemized quote in 24 hours →"
+        ],
+        [
+          "h3",
+          "Lead time by region"
+        ],
+        [
+          "th",
+          "Region"
+        ],
+        [
+          "th",
+          "Lead time"
+        ],
+        [
+          "td",
+          "Toronto / GTA"
+        ],
+        [
+          "td",
+          "Next business day (in-stock)"
+        ],
+        [
+          "td",
+          "Montreal / Quebec"
+        ],
+        [
+          "td",
+          "Next business day"
+        ],
+        [
+          "td",
+          "Calgary / Edmonton"
+        ],
+        [
+          "td",
+          "1–2 business days"
+        ],
+        [
+          "td",
+          "Vancouver / Lower Mainland"
+        ],
+        [
+          "td",
+          "Next business day"
+        ],
+        [
+          "td",
+          "Atlantic Canada"
+        ],
+        [
+          "td",
+          "3–5 business days"
+        ],
+        [
+          "td",
+          "Prairies (rural)"
+        ],
+        [
+          "td",
+          "3–5 business days"
+        ],
+        [
+          "td",
+          "Custom SKUs"
+        ],
+        [
+          "td",
+          "5–10 business days"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--faq",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common questions — Temporary Fence supply"
+        ],
+        [
+          "summary",
+          "Do I need to pay for delivery on temporary fence supply?"
+        ],
+        [
+          "div",
+          "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders."
+        ],
+        [
+          "summary",
+          "Can I order partial bundles or do I have to buy full rolls?"
+        ],
+        [
+          "div",
+          "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For temporary fence, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories."
+        ],
+        [
+          "summary",
+          "What's the difference between supply and installed pricing?"
+        ],
+        [
+          "div",
+          "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work."
+        ],
+        [
+          "summary",
+          "Do you supply across all of Canada?"
+        ],
+        [
+          "div",
+          "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Related"
+        ],
+        [
+          "h2",
+          "Next steps & related pages"
+        ],
+        [
+          "h3",
+          "Other Temporary Fence services"
+        ],
+        [
+          "li",
+          "Temporary Fence · Rental"
+        ],
+        [
+          "li",
+          "Temporary Fence · Installation"
+        ],
+        [
+          "h3",
+          "Parent guide"
+        ],
+        [
+          "li",
+          "Temporary Fence — full guide"
+        ],
+        [
+          "h3",
+          "Ready to start?"
+        ],
+        [
+          "p",
+          "Send us your project details — postal code, linear feet, height. We respond with an itemized quote in 24 hours."
+        ],
+        [
+          "a",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporary/supply",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporary/supply",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "→ See the full Temporary Fence guide (specs, gauges, finishes, full description)"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get an itemized quote in 24 hours →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary/rental",
+      "text": "Temporary Fence · Rental"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary/installation",
+      "text": "Temporary Fence · Installation"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence — full guide"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "table",
+      "class": "msp-table",
+      "label": "",
+      "rows": [
+        [
+          "Item",
+          "Included",
+          "Notes"
+        ],
+        [
+          "Mesh / panels / pickets",
+          "✓",
+          "Mill-test-certified"
+        ],
+        [
+          "Posts, rails, caps, hardware",
+          "✓",
+          "Bundled per linear-foot calc"
+        ],
+        [
+          "Tension wire & accessories",
+          "✓",
+          ""
+        ],
+        [
+          "Delivery to your site",
+          "✓",
+          "Canada-wide shipping"
+        ],
+        [
+          "Off-loading at delivery",
+          "—",
+          "Forklift on-site or palletized"
+        ],
+        [
+          "Installation labor",
+          "—",
+          "Switch to /installation"
+        ],
+        [
+          "Concrete for footings",
+          "—",
+          "Local supply"
+        ],
+        [
+          "Permit application",
+          "—",
+          "Your responsibility"
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "class": "msp-table msp-table--lead",
+      "label": "",
+      "rows": [
+        [
+          "Region",
+          "Lead time"
+        ],
+        [
+          "Toronto / GTA",
+          "Next business day (in-stock)"
+        ],
+        [
+          "Montreal / Quebec",
+          "Next business day"
+        ],
+        [
+          "Calgary / Edmonton",
+          "1–2 business days"
+        ],
+        [
+          "Vancouver / Lower Mainland",
+          "Next business day"
+        ],
+        [
+          "Atlantic Canada",
+          "3–5 business days"
+        ],
+        [
+          "Prairies (rural)",
+          "3–5 business days"
+        ],
+        [
+          "Custom SKUs",
+          "5–10 business days"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to pay for delivery on temporary fence supply?",
+      "answer": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders.",
+      "expanded": false
+    },
+    {
+      "question": "Can I order partial bundles or do I have to buy full rolls?",
+      "answer": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For temporary fence, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories.",
+      "expanded": false
+    },
+    {
+      "question": "What's the difference between supply and installed pricing?",
+      "answer": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work.",
+      "expanded": false
+    },
+    {
+      "question": "Do you supply across all of Canada?",
+      "answer": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Do I need to pay for delivery on temporary fence supply?",
+      "answer": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders."
+    },
+    {
+      "question": "Can I order partial bundles or do I have to buy full rolls?",
+      "answer": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For temporary fence, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories."
+    },
+    {
+      "question": "What's the difference between supply and installed pricing?",
+      "answer": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work."
+    },
+    {
+      "question": "Do you supply across all of Canada?",
+      "answer": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

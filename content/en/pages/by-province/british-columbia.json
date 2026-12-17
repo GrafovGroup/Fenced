@@ -1,0 +1,1848 @@
+{
+  "url": "https://fenced.ca/by-province/british-columbia",
+  "path": "/by-province/british-columbia",
+  "lang": "en",
+  "template": "region",
+  "original": "site/by-province/british-columbia/index.html",
+  "originalSHA256": "64b67ef2e583092fa412e76ae1d859f6150b1ae5ffa7c101c20b1d1f089bbaa1",
+  "seo": {
+    "title": "Fences in British Columbia | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence supply, rental and installation across British Columbia — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences in British Columbia | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence supply, rental and installation across British Columbia — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/by-province/british-columbia"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences in British Columbia | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence supply, rental and installation across British Columbia — chain-link, wood, vinyl, aluminum, pool and farm. Frost-rated engineering, code-compliant, 24-hour quote."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/by-province/british-columbia"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/by-province/british-columbia",
+      "fr-CA": "https://fenced.ca/fr/par-province/british-columbia",
+      "x-default": "https://fenced.ca/by-province/british-columbia"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/by-province/british-columbia"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/by-province/british-columbia"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/par-province/british-columbia"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/by-province/british-columbia"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/by-province/%5Bprovince%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fences in British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frost depth & post engineering in British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Pool-fence law in British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Climate and material fit for British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Best-fit materials for British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "British Columbia — permits & pricing band",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Permit requirements",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pricing band",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How we serve British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "5 cities we serve in British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "VancouverBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SurreyBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "BurnabyBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "VictoriaBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "KelownaBC",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common questions about British Columbia",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Get a British Columbia quote in 24 hours",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What we need to quote",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "What you get back",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Start the quote",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "British Columbia cities",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Common materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "By Province",
+              "item": "https://fenced.cahttps://fenced.ca/by-province",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "British Columbia",
+              "item": "https://fenced.cahttps://fenced.ca/by-province/british-columbia",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does coastal salt air really damage fences in BC?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — uncoated galvanized chain-link within 5 km of the ocean shows surface rust within 2–3 years. Class 2C galvanized lasts longer but PVC-coating doubles service life on coastal properties. We default to PVC-coated for all BC coastal quotes.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Are there special permit rules in the Lower Mainland?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vancouver, Burnaby, and Richmond each have distinct pool-fence inspection processes — Vancouver requires pre-pour and final inspections; Richmond integrates with the building permit. North Shore municipalities (West Vancouver, North Vancouver District) have additional setbacks in environmentally-sensitive areas.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What about wildfire-prone interior BC?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In the BC Interior wildfire interface zones (Okanagan, Cariboo), we recommend non-combustible fencing — aluminum, chain-link, or steel — within 10 m of the structure. Cedar and pressure-treated wood are common but contribute to ember-cast risk. FireSmart guidelines are now municipal requirements in many Kelowna-area communities.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Province"
+        ],
+        [
+          "h1",
+          "Fences in British Columbia"
+        ],
+        [
+          "p",
+          "Supply, rental, and installation across British Columbia. 5 cities served, with frost-rated engineering and provincial pool-fence compliance."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Engineering"
+        ],
+        [
+          "h2",
+          "Frost depth & post engineering in British Columbia"
+        ],
+        [
+          "p",
+          "Frost-depth range: 0.6 m (Vancouver, Victoria coastal) – 1.5 m (Interior, Kootenays)"
+        ],
+        [
+          "p",
+          "BC Building Code calls for footings below frost. Lower Mainland and Vancouver Island: 0.6–0.9 m. Okanagan and Kootenays: 1.2–1.5 m. Northern BC and Peace Region: 1.5+ m."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Pool-fence regulation"
+        ],
+        [
+          "h2",
+          "Pool-fence law in British Columbia"
+        ],
+        [
+          "p",
+          "BC delegates pool-fence regulation to local bylaws. Vancouver, Surrey, Burnaby, Victoria, Kelowna require enclosure of at least 1.2–1.5 m with self-closing/self-latching gate hardware. Vancouver requires permit and inspection. Strata properties have additional requirements."
+        ],
+        [
+          "p",
+          "Source: Municipal bylaws (Vancouver Pool Safety Bylaw 10968)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Climate fit"
+        ],
+        [
+          "h2",
+          "Climate and material fit for British Columbia"
+        ],
+        [
+          "p",
+          "Mild coastal on Lower Mainland and Island (60–80 frost days). Salt air drives PVC-coated chain-link over galvanized for coastal properties. Interior is cold continental (130–160 frost days). Heavy rain on the coast (1,100–1,500 mm/yr) favours pressure-treated wood and aluminum over uncoated steel."
+        ],
+        [
+          "h3",
+          "Best-fit materials for British Columbia"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "p",
+          "Recommendations reflect typical regional spec — exact material selection depends on site (coastal vs inland, wind exposure, soil, budget). Confirm at quote."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Permits & pricing"
+        ],
+        [
+          "h2",
+          "British Columbia — permits & pricing band"
+        ],
+        [
+          "h3",
+          "Permit requirements"
+        ],
+        [
+          "p",
+          "Most BC municipalities require permit over 1.0 m residential. Vancouver: $200–$400. Pool enclosures always permit-required."
+        ],
+        [
+          "h3",
+          "Pricing band"
+        ],
+        [
+          "p",
+          "Coastal premium for salt-air spec: 6′ aluminum privacy $60–90 LF, PVC-coated chain-link $35–55 LF. Pool-glass on Lower Mainland: $200–320 LF."
+        ],
+        [
+          "p",
+          "Final pricing depends on the site, gate count, hardware grade, and material colour. Get a British Columbia quote in 24 hours →"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Coverage"
+        ],
+        [
+          "h2",
+          "How we serve British Columbia"
+        ],
+        [
+          "p",
+          "We deliver across British Columbia — Lower Mainland, Victoria, Nanaimo, Kelowna, and Kamloops typically within 48–72 hours. Northern BC (Prince George, Fort St. John) runs 5–7 business days."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Cities served"
+        ],
+        [
+          "h2",
+          "5 cities we serve in British Columbia"
+        ],
+        [
+          "h3",
+          "VancouverBC"
+        ],
+        [
+          "p",
+          "Frost depth 45 cm · pop. 662k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "SurreyBC"
+        ],
+        [
+          "p",
+          "Frost depth 45 cm · pop. 568k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "BurnabyBC"
+        ],
+        [
+          "p",
+          "Frost depth 45 cm · pop. 249k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "VictoriaBC"
+        ],
+        [
+          "p",
+          "Frost depth 30 cm · pop. 92k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "h3",
+          "KelownaBC"
+        ],
+        [
+          "p",
+          "Frost depth 90 cm · pop. 145k"
+        ],
+        [
+          "span",
+          "View city page →"
+        ],
+        [
+          "p",
+          "→ See all cities we serve across Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common questions about British Columbia"
+        ],
+        [
+          "summary",
+          "Does coastal salt air really damage fences in BC?"
+        ],
+        [
+          "div",
+          "Yes — uncoated galvanized chain-link within 5 km of the ocean shows surface rust within 2–3 years. Class 2C galvanized lasts longer but PVC-coating doubles service life on coastal properties. We default to PVC-coated for all BC coastal quotes."
+        ],
+        [
+          "summary",
+          "Are there special permit rules in the Lower Mainland?"
+        ],
+        [
+          "div",
+          "Vancouver, Burnaby, and Richmond each have distinct pool-fence inspection processes — Vancouver requires pre-pour and final inspections; Richmond integrates with the building permit. North Shore municipalities (West Vancouver, North Vancouver District) have additional setbacks in environmentally-sensitive areas."
+        ],
+        [
+          "summary",
+          "What about wildfire-prone interior BC?"
+        ],
+        [
+          "div",
+          "In the BC Interior wildfire interface zones (Okanagan, Cariboo), we recommend non-combustible fencing — aluminum, chain-link, or steel — within 10 m of the structure. Cedar and pressure-treated wood are common but contribute to ember-cast risk. FireSmart guidelines are now municipal requirements in many Kelowna-area communities."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Next step"
+        ],
+        [
+          "h2",
+          "Get a British Columbia quote in 24 hours"
+        ],
+        [
+          "h3",
+          "What we need to quote"
+        ],
+        [
+          "li",
+          "Linear feet and height"
+        ],
+        [
+          "li",
+          "Postal code (we confirm frost depth + local code)"
+        ],
+        [
+          "li",
+          "Material preference (or we'll spec)"
+        ],
+        [
+          "li",
+          "Gate count and type"
+        ],
+        [
+          "h3",
+          "What you get back"
+        ],
+        [
+          "li",
+          "Itemized material list"
+        ],
+        [
+          "li",
+          "Installed-price option (with warranty)"
+        ],
+        [
+          "li",
+          "Lead-time confirmation"
+        ],
+        [
+          "li",
+          "Permit-coordination cost (if needed)"
+        ],
+        [
+          "h3",
+          "Start the quote"
+        ],
+        [
+          "p",
+          "Two-minute form. Bilingual quote returned in 24 hours."
+        ],
+        [
+          "a",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "British Columbia cities"
+        ],
+        [
+          "li",
+          "Vancouver"
+        ],
+        [
+          "li",
+          "Surrey"
+        ],
+        [
+          "li",
+          "Burnaby"
+        ],
+        [
+          "li",
+          "Victoria"
+        ],
+        [
+          "li",
+          "Kelowna"
+        ],
+        [
+          "h3",
+          "Common materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "h3",
+          "Guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/british-columbia",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province/british-columbia",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum)"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a British Columbia quote in 24 hours →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/vancouver",
+      "text": "VancouverBC Frost depth 45 cm · pop. 662k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/surrey",
+      "text": "SurreyBC Frost depth 45 cm · pop. 568k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/burnaby",
+      "text": "BurnabyBC Frost depth 45 cm · pop. 249k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/victoria",
+      "text": "VictoriaBC Frost depth 30 cm · pop. 92k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities/kelowna",
+      "text": "KelownaBC Frost depth 90 cm · pop. 145k View city page →"
+    },
+    {
+      "area": "main",
+      "href": "/cities",
+      "text": "→ See all cities we serve across Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/cities/vancouver",
+      "text": "Vancouver"
+    },
+    {
+      "area": "main",
+      "href": "/cities/surrey",
+      "text": "Surrey"
+    },
+    {
+      "area": "main",
+      "href": "/cities/burnaby",
+      "text": "Burnaby"
+    },
+    {
+      "area": "main",
+      "href": "/cities/victoria",
+      "text": "Victoria"
+    },
+    {
+      "area": "main",
+      "href": "/cities/kelowna",
+      "text": "Kelowna"
+    },
+    {
+      "area": "main",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Does coastal salt air really damage fences in BC?",
+      "answer": "Yes — uncoated galvanized chain-link within 5 km of the ocean shows surface rust within 2–3 years. Class 2C galvanized lasts longer but PVC-coating doubles service life on coastal properties. We default to PVC-coated for all BC coastal quotes.",
+      "expanded": false
+    },
+    {
+      "question": "Are there special permit rules in the Lower Mainland?",
+      "answer": "Vancouver, Burnaby, and Richmond each have distinct pool-fence inspection processes — Vancouver requires pre-pour and final inspections; Richmond integrates with the building permit. North Shore municipalities (West Vancouver, North Vancouver District) have additional setbacks in environmentally-sensitive areas.",
+      "expanded": false
+    },
+    {
+      "question": "What about wildfire-prone interior BC?",
+      "answer": "In the BC Interior wildfire interface zones (Okanagan, Cariboo), we recommend non-combustible fencing — aluminum, chain-link, or steel — within 10 m of the structure. Cedar and pressure-treated wood are common but contribute to ember-cast risk. FireSmart guidelines are now municipal requirements in many Kelowna-area communities.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Does coastal salt air really damage fences in BC?",
+      "answer": "Yes — uncoated galvanized chain-link within 5 km of the ocean shows surface rust within 2–3 years. Class 2C galvanized lasts longer but PVC-coating doubles service life on coastal properties. We default to PVC-coated for all BC coastal quotes."
+    },
+    {
+      "question": "Are there special permit rules in the Lower Mainland?",
+      "answer": "Vancouver, Burnaby, and Richmond each have distinct pool-fence inspection processes — Vancouver requires pre-pour and final inspections; Richmond integrates with the building permit. North Shore municipalities (West Vancouver, North Vancouver District) have additional setbacks in environmentally-sensitive areas."
+    },
+    {
+      "question": "What about wildfire-prone interior BC?",
+      "answer": "In the BC Interior wildfire interface zones (Okanagan, Cariboo), we recommend non-combustible fencing — aluminum, chain-link, or steel — within 10 m of the structure. Cedar and pressure-treated wood are common but contribute to ember-cast risk. FireSmart guidelines are now municipal requirements in many Kelowna-area communities."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

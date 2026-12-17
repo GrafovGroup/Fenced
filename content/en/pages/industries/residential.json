@@ -1,0 +1,2104 @@
+{
+  "url": "https://fenced.ca/industries/residential",
+  "path": "/industries/residential",
+  "lang": "en",
+  "template": "industry",
+  "original": "site/industries/residential/index.html",
+  "originalSHA256": "462da12472af62c3442757e2ba9e93a560c09ec59c713b390621b8b47d16570f",
+  "seo": {
+    "title": "Fences for Residential in Canada | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Privacy, pool, garden, picket, ornamental — every fence type for homeowners across Canada. Free quote in 24h, local crew dispatch."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences for Residential in Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Privacy, pool, garden, picket, ornamental — every fence type for homeowners across Canada. Free quote in 24h, local crew dispatch."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/industries/residential"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences for Residential in Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Privacy, pool, garden, picket, ornamental — every fence type for homeowners across Canada. Free quote in 24h, local crew dispatch."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/industries/residential",
+      "https://fenced.ca/industries/residential"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/industries/residential",
+      "fr-CA": "https://fenced.ca/fr/secteurs/residentiel",
+      "x-default": "https://fenced.ca/industries/residential"
+    },
+    "linkTags": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "imagesrcset": "/_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=3840&q=75 3840w",
+        "imagesizes": "100vw"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/industries/residential"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/industries/residential"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/industries/residential"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/secteurs/residentiel"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/industries/residential"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/industries/%5Bslug%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Residential",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Fencing for residential",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Primary materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Wood Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vinyl Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Aluminum Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Privacy Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Picket Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pool Fence (Glass + Aluminum)",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Garden Fence & Trellis",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Dog Fence",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related fences",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Vinyl Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Privacy Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Picket Fence",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Split-Rail Fence",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Frequently asked questions",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Best-fit materials",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Cities we serve",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Guides",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Fenced.ca supply fences across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between supply, rental, and installation through Fenced.ca?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a fence cost in Canada in 2026?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Fenced.ca",
+          "url": "https://fenced.ca",
+          "logo": "https://fenced.ca/og-image.jpg",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Toronto",
+            "addressRegion": "ON",
+            "postalCode": "M5V",
+            "addressCountry": "CA",
+            "@context": "https://schema.org"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-833-362-3555",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          },
+          "sameAs": []
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Fence supply, rental, and installation",
+          "name": "Fenced.ca — Canada-wide fence supplier",
+          "description": "Canada-wide supply, rental, and installation for every fence category — chain-link, wood, vinyl, aluminum, wrought-iron, pool, farm, temporary, security, garden and more. Engineered for Canadian climates. Bilingual support.",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Canada",
+            "@context": "https://schema.org"
+          },
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "@context": "https://schema.org"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Fence categories",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "position": 1,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Chain-link fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 2,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wood fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 3,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Vinyl fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 4,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Aluminum fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 5,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wrought-iron fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 6,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Steel fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 7,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Privacy fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 8,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Picket fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 9,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Split-rail fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 10,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Pool fence (glass + aluminum)",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 11,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Temporary fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 12,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Security fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 13,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Farm fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 14,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Dog fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 15,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Electric fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 16,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Garden fence and trellis",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 17,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Gabion baskets",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 18,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Snow fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 19,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Silt fence",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "Offer",
+                "position": 20,
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Driveway gates",
+                  "@context": "https://schema.org"
+                },
+                "@context": "https://schema.org"
+              }
+            ],
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Industries",
+              "item": "https://fenced.ca/industries",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Residential",
+              "item": "https://fenced.ca/industries/residential",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Industries·"
+        ],
+        [
+          "span",
+          "Residential"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero tint-prairie has-image",
+      "blocks": [
+        [
+          "span",
+          "Industries"
+        ],
+        [
+          "h1",
+          "Residential"
+        ],
+        [
+          "p",
+          "Privacy, pool, garden, picket, ornamental — every fence type for homeowners across Canada. Free quote in 24h, local crew dispatch."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "Industries"
+        ],
+        [
+          "h2",
+          "Fencing for residential"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Every fence category serves residential — privacy, pool, garden, picket, ornamental, dog runs."
+        ],
+        [
+          "li",
+          "Free quote in 24 hours, locally dispatched install crews, bilingual (FR-native in Quebec, EN in rest of Canada)."
+        ],
+        [
+          "li",
+          "Pool-fence compliance is the most common regulated-residential workflow — Quebec Règlement piscine 2025 plus provincial parallels."
+        ],
+        [
+          "li",
+          "Front-yard fences typically capped at 1.2 m / 4′; rear and side yards permit up to 1.8 m / 6′ without permit in most cities."
+        ],
+        [
+          "p",
+          "The residential market is Fenced.ca's volume base. Privacy fence (wood, vinyl, composite, steel-look), pool fence (frameless glass, aluminum), picket and ornamental front-yard fence, dog-run enclosures, garden trellis and decorative — every fence category we carry serves a residential application. Our typical residential workflow: quote request via web form or phone (1–24 hour response), measurement appointment within the week, written quote with fixed pricing and lead time, install scheduling within 2–6 weeks depending on season and material."
+        ],
+        [
+          "p",
+          "Pool fence is the most regulated residential workflow. Quebec's Règlement sur la sécurité des piscines résidentielles (2025) is the strictest pool-enclosure standard in Canada — 1.2 m minimum height, no climbable surface within 1 m, self-closing self-latching gates with 1.5 m latch height. Ontario, BC, and Alberta have parallel municipal-bylaw or building-code requirements. Our Montreal, Toronto, Vancouver, and Calgary crews handle pool-fence permits, inspector handoff, and code-compliant gate hardware as standard."
+        ],
+        [
+          "p",
+          "Front-yard restrictions: most Canadian municipalities cap front-yard fence height at 1.2 m / 4′ to preserve corner-lot daylight triangles. Side and rear yards generally permit 1.8 m / 6′ without permit (Toronto, Vancouver, Calgary, Edmonton, Ottawa); over 1.8 m typically requires a variance or special use permit. Heritage districts (Westmount, Old Town Toronto, Victoria's Beacon Hill) have additional design-review requirements which our heritage-pattern catalogues address."
+        ],
+        [
+          "p",
+          "Per-province residential market notes:"
+        ],
+        [
+          "p",
+          "Ontario suburban (Mississauga, Brampton, Vaughan, Markham): board-on-board PT pine and vinyl privacy dominate. Lot lines typically 9–12 m wide, fencing runs 30–70 LF per yard. Pool fence demand rising sharply since the 2018 OBC update."
+        ],
+        [
+          "p",
+          "Quebec residential (Montreal, Laval, Longueuil): cedar tongue-and-groove and aluminum + glass pool combos. Quebec's Loi 322 drove a 3× increase in pool-fence retrofits since 2020."
+        ],
+        [
+          "p",
+          "BC residential (Vancouver, Burnaby, Surrey): horizontal cedar slat fences for modern infill, glass pool fence for high-end. Coastal salt requires PVC-coated or marine-grade hardware."
+        ],
+        [
+          "p",
+          "Prairie residential (Calgary, Edmonton, Saskatoon): wood and vinyl dominate, with 2.4 m frost-depth footings standard. Strong wind requires heavier post spec — 6×6 cedar at 1.8 m centres."
+        ],
+        [
+          "p",
+          "Atlantic residential (Halifax, Moncton, St. John's): chain-link is the price leader; cedar for premium properties. Salt-air protection critical within 5 km of coast."
+        ],
+        [
+          "p",
+          "Fenced.ca quotes residential projects in 24 hours with bilingual support for Quebec and New Brunswick homeowners. Average residential install completes in 2–4 days from material arrival."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Primary materials"
+        ],
+        [
+          "h3",
+          "Wood Fence"
+        ],
+        [
+          "p",
+          "Pressure-treated pine, western red cedar, and spruce. Board-on-board, dog-ear, lattice-top, horizontal modern, shadowbox. Pre-stained or unfinished."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Vinyl Fence"
+        ],
+        [
+          "p",
+          "PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Aluminum Fence"
+        ],
+        [
+          "p",
+          "Powder-coated aluminum in 3', 4', 5', 6'. Black, bronze, white. Ornamental, pool-code (self-closing gates), commercial. Rust-proof, low-maintenance."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Privacy Fence"
+        ],
+        [
+          "p",
+          "6' and 8' privacy in wood, vinyl, composite, and steel-look louvered panels. Wind-rated, snow-load-rated for Canadian climates. Pre-built panel or build-on-site."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Picket Fence"
+        ],
+        [
+          "p",
+          "Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Pool Fence (Glass + Aluminum)"
+        ],
+        [
+          "p",
+          "Frameless glass, semi-frameless glass, and aluminum pool fences. Code-compliant for every Canadian province. Self-closing self-latching gates. 4' minimum height."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Garden Fence & Trellis"
+        ],
+        [
+          "p",
+          "Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer guards. Wood, vinyl, powder-coat steel."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Dog Fence"
+        ],
+        [
+          "p",
+          "Chain-link runs, welded-wire kennel panels, picket-style yard fence, in-ground invisible fence kits. Pet-safe height + dig-guard options."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Related fences"
+        ],
+        [
+          "h3",
+          "Vinyl Fence"
+        ],
+        [
+          "p",
+          "PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Privacy Fence"
+        ],
+        [
+          "p",
+          "6' and 8' privacy in wood, vinyl, composite, and steel-look louvered panels. Wind-rated, snow-load-rated for Canadian climates. Pre-built panel or build-on-site."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Picket Fence"
+        ],
+        [
+          "p",
+          "Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour."
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Split-Rail Fence"
+        ],
+        [
+          "p",
+          "Cedar and locust split-rail. 2-rail and 3-rail. Rural property lines, farm aesthetics, large-acreage perimeters. Optional wire-mesh backing for livestock."
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h2",
+          "Frequently asked questions"
+        ],
+        [
+          "summary",
+          "Does Fenced.ca supply fences across all of Canada?+"
+        ],
+        [
+          "div",
+          "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+        ],
+        [
+          "summary",
+          "What is the difference between supply, rental, and installation through Fenced.ca?+"
+        ],
+        [
+          "div",
+          "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+        ],
+        [
+          "summary",
+          "How much does a fence cost in Canada in 2026?+"
+        ],
+        [
+          "div",
+          "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Explore further"
+        ],
+        [
+          "h2",
+          "Related pages"
+        ],
+        [
+          "h3",
+          "Best-fit materials"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Privacy Fence"
+        ],
+        [
+          "li",
+          "Picket Fence"
+        ],
+        [
+          "h3",
+          "Cities we serve"
+        ],
+        [
+          "li",
+          "TorontoON"
+        ],
+        [
+          "li",
+          "OttawaON"
+        ],
+        [
+          "li",
+          "MississaugaON"
+        ],
+        [
+          "li",
+          "BramptonON"
+        ],
+        [
+          "li",
+          "HamiltonON"
+        ],
+        [
+          "h3",
+          "Guides"
+        ],
+        [
+          "li",
+          "Chain-Link Fence Cost in Canada"
+        ],
+        [
+          "li",
+          "Pool Fence Regulations in Canada"
+        ],
+        [
+          "li",
+          "Privacy Slats for Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Fence Post Repair in Canada"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residential",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residential",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence Pressure-treated pine, western red cedar, and spruce. Board-on-board, dog-ear, lattice-top, horizontal modern, shadowbox. Pre-stained or unfinished. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence Powder-coated aluminum in 3', 4', 5', 6'. Black, bronze, white. Ornamental, pool-code (self-closing gates), commercial. Rust-proof, low-maintenance. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/privacy",
+      "text": "Privacy Fence 6' and 8' privacy in wood, vinyl, composite, and steel-look louvered panels. Wind-rated, snow-load-rated for Canadian climates. Pre-built panel or build-on-site. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/picket",
+      "text": "Picket Fence Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/pool-glass",
+      "text": "Pool Fence (Glass + Aluminum) Frameless glass, semi-frameless glass, and aluminum pool fences. Code-compliant for every Canadian province. Self-closing self-latching gates. 4' minimum height. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/garden",
+      "text": "Garden Fence & Trellis Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer guards. Wood, vinyl, powder-coat steel. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/dog",
+      "text": "Dog Fence Chain-link runs, welded-wire kennel panels, picket-style yard fence, in-ground invisible fence kits. Pet-safe height + dig-guard options. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence PVC fence in white, almond, khaki, grey. Privacy, semi-privacy, picket, ranch-rail. UV-stable, low-maintenance, 25-year warranty options. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/privacy",
+      "text": "Privacy Fence 6' and 8' privacy in wood, vinyl, composite, and steel-look louvered panels. Wind-rated, snow-load-rated for Canadian climates. Pre-built panel or build-on-site. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/picket",
+      "text": "Picket Fence Classic 3' and 4' picket in wood, vinyl, aluminum. Gothic, French Gothic, dog-ear, flat-top profiles. White, natural, custom colour. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/split-rail",
+      "text": "Split-Rail Fence Cedar and locust split-rail. 2-rail and 3-rail. Rural property lines, farm aesthetics, large-acreage perimeters. Optional wire-mesh backing for livestock. →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/privacy",
+      "text": "Privacy Fence"
+    },
+    {
+      "area": "main",
+      "href": "/fences/picket",
+      "text": "Picket Fence"
+    },
+    {
+      "area": "main",
+      "href": "/cities/toronto",
+      "text": "TorontoON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/ottawa",
+      "text": "OttawaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/mississauga",
+      "text": "MississaugaON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/brampton",
+      "text": "BramptonON"
+    },
+    {
+      "area": "main",
+      "href": "/cities/hamilton",
+      "text": "HamiltonON"
+    },
+    {
+      "area": "main",
+      "href": "/guides/chain-link-fence-cost",
+      "text": "Chain-Link Fence Cost in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/pool-fence-regulations-canada",
+      "text": "Pool Fence Regulations in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/guides/privacy-slats-for-chain-link",
+      "text": "Privacy Slats for Chain-Link Fence"
+    },
+    {
+      "area": "main",
+      "href": "/guides/fence-post-repair",
+      "text": "Fence Post Repair in Canada"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [
+    {
+      "tag": "img",
+      "attrs": {
+        "alt": "Residential backyard fence installation — wood, vinyl, aluminum and pool fence supply and install by Fenced.ca for Canadian homeowners",
+        "width": "1280",
+        "height": "854",
+        "decoding": "async",
+        "data-nimg": "1",
+        "style": "color:transparent;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;z-index:0",
+        "sizes": "100vw",
+        "srcset": "/_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=640&q=75 640w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=750&q=75 750w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=828&q=75 828w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=1080&q=75 1080w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=1200&q=75 1200w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=1920&q=75 1920w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=2048&q=75 2048w, /_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=3840&q=75 3840w",
+        "src": "/_next/image?url=%2Fimages%2Findustries%2Fresidential.webp&w=3840&q=75"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "img",
+      "alt": "Residential backyard fence installation — wood, vinyl, aluminum and pool fence supply and install by Fenced.ca for Canadian homeowners"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else.",
+      "expanded": false
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package.",
+      "expanded": false
+    },
+    {
+      "question": "How much does a fence cost in Canada in 2026?",
+      "answer": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Does Fenced.ca supply fences across all of Canada?",
+      "answer": "Yes — Fenced.ca operates as a Canada-wide multi-category fence supplier, with our Canada-wide network in Toronto, Montreal, Calgary, and Vancouver. We ship every fence category we carry — chain-link, wood, vinyl, aluminum, wrought-iron, steel, privacy, picket, split-rail, glass pool, temporary, security, farm, dog, electric, garden, gabion, snow, silt, and driveway gates — to all 10 provinces. The three Territories are quote-on-request because freight is the dominant cost line; we will quote Whitehorse, Yellowknife, and Iqaluit, but a flatbed lane has to be confirmed first. We do not ship internationally. Installation is offered nationally through our vetted installer network where coverage exists, and supply-only for everything else."
+    },
+    {
+      "question": "What is the difference between supply, rental, and installation through Fenced.ca?",
+      "answer": "Supply means we ship materials — panels, posts, hardware, gates — to your jobsite or yard, and you (or your contractor) install. This is our primary business and covers all 20 fence categories nationally. Rental is offered for temporary fence (construction site fence, event fence, crowd-control barrier), silt fence, and snow fence — categories where the fence comes down after a defined project window. Rental includes delivery, pick-up, and weekly billing; minimum rental is typically one week, with multi-month and multi-site rates available. Installation is offered through our regional installer network in major metros (GTA, Montreal, Calgary, Vancouver, Ottawa, Edmonton) and quoted per-project elsewhere. You can mix and match: supply only, rental only, or supply + install as a turnkey package."
+    },
+    {
+      "question": "How much does a fence cost in Canada in 2026?",
+      "answer": "Fence pricing in Canada in 2026 ranges from roughly $15 per linear foot for basic chain-link to $120+ per linear foot for high-end aluminum or wrought-iron with custom gates. Mid-range materials — pressure-treated wood, vinyl, standard aluminum — typically run $30 to $70 per linear foot installed. The biggest cost drivers after material are: post depth (a 4-foot frost line vs. an 8-foot Prairie frost line changes the post count and concrete volume), gate count, terrain (slope, rock, root cuts), and labour market — the GTA, Vancouver, and Calgary command higher install rates than smaller centres. Supply-only costs (no labour) typically run 40-60% of the turnkey figure. We provide itemized quotes that separate materials, hardware, freight, gates, and installation so you can see exactly what scales with project size."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

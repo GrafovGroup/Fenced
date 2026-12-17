@@ -1,0 +1,1627 @@
+{
+  "url": "https://fenced.ca/by-province",
+  "path": "/by-province",
+  "lang": "en",
+  "template": "region-directory",
+  "original": "site/by-province/index.html",
+  "originalSHA256": "3fea42f0fa939f0642ce2788de304111b88ad2c5f2deefd06c76580e36818688",
+  "seo": {
+    "title": "Fences by province — Canada-wide supplier | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Fence supply, rental and installation by Canadian province — frost depth, pool-fence code, climate-fit materials and pricing for all 10 provinces."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Fences by province — Canada-wide supplier | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Fence supply, rental and installation by Canadian province — frost depth, pool-fence code, climate-fit materials and pricing for all 10 provinces."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/by-province"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Fences by province — Canada-wide supplier | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Fence supply, rental and installation by Canadian province — frost depth, pool-fence code, climate-fit materials and pricing for all 10 provinces."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/by-province"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/by-province",
+      "fr-CA": "https://fenced.ca/fr/par-province",
+      "x-default": "https://fenced.ca/by-province"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/by-province"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/by-province"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/par-province"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/by-province"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/by-province/page-f307d0bdd58480fb.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Fences across every province",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "OntarioON",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "QuebecQC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "British ColumbiaBC",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "AlbertaAB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "ManitobaMB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "SaskatchewanSK",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Nova ScotiaNS",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "New BrunswickNB",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Newfoundland and LabradorNL",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prince Edward IslandPE",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "YukonYT",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Northwest TerritoriesNT",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "NunavutNU",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Province-specific engineering and regulation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Four climate zones, four spec defaults",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pacific coastal (BC)",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Prairie continental (AB, SK, MB)",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Central freeze-thaw (ON, QC)",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Atlantic maritime (NS, NB, NL, PE)",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Fences by province",
+          "url": "https://fenced.ca/by-province",
+          "description": "Climate, code, frost depth, and pool-fence regulation by Canadian province. Choose yours for local engineering and pricing.",
+          "inLanguage": "en-CA",
+          "isPartOf": {
+            "@type": "WebSite",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 13,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Ontario",
+                "url": "https://fenced.ca/by-province/ontario",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Quebec",
+                "url": "https://fenced.ca/by-province/quebec",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "British Columbia",
+                "url": "https://fenced.ca/by-province/british-columbia",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Alberta",
+                "url": "https://fenced.ca/by-province/alberta",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Manitoba",
+                "url": "https://fenced.ca/by-province/manitoba",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Saskatchewan",
+                "url": "https://fenced.ca/by-province/saskatchewan",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Nova Scotia",
+                "url": "https://fenced.ca/by-province/nova-scotia",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "New Brunswick",
+                "url": "https://fenced.ca/by-province/new-brunswick",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Newfoundland and Labrador",
+                "url": "https://fenced.ca/by-province/newfoundland-and-labrador",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Prince Edward Island",
+                "url": "https://fenced.ca/by-province/prince-edward-island",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "name": "Yukon",
+                "url": "https://fenced.ca/by-province/yukon",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "name": "Northwest Territories",
+                "url": "https://fenced.ca/by-province/northwest-territories",
+                "@context": "https://schema.org"
+              },
+              {
+                "@type": "ListItem",
+                "position": 13,
+                "name": "Nunavut",
+                "url": "https://fenced.ca/by-province/nunavut",
+                "@context": "https://schema.org"
+              }
+            ],
+            "@context": "https://schema.org"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://fenced.ca/",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "By province",
+              "item": "https://fenced.ca/by-province",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "By province"
+        ],
+        [
+          "h1",
+          "Fences across every province"
+        ],
+        [
+          "p",
+          "Climate, code, frost depth, and pool-fence regulation vary by province. Pick yours."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "h3",
+          "OntarioON"
+        ],
+        [
+          "p",
+          "13 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "QuebecQC"
+        ],
+        [
+          "p",
+          "8 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "British ColumbiaBC"
+        ],
+        [
+          "p",
+          "5 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "AlbertaAB"
+        ],
+        [
+          "p",
+          "4 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "ManitobaMB"
+        ],
+        [
+          "p",
+          "3 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "SaskatchewanSK"
+        ],
+        [
+          "p",
+          "3 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Nova ScotiaNS"
+        ],
+        [
+          "p",
+          "3 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "New BrunswickNB"
+        ],
+        [
+          "p",
+          "3 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Newfoundland and LabradorNL"
+        ],
+        [
+          "p",
+          "2 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Prince Edward IslandPE"
+        ],
+        [
+          "p",
+          "1 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "YukonYT"
+        ],
+        [
+          "p",
+          "1 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "Northwest TerritoriesNT"
+        ],
+        [
+          "p",
+          "1 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ],
+        [
+          "h3",
+          "NunavutNU"
+        ],
+        [
+          "p",
+          "1 cities served"
+        ],
+        [
+          "span",
+          "→"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Why province matters"
+        ],
+        [
+          "h2",
+          "Province-specific engineering and regulation"
+        ],
+        [
+          "p",
+          "Frost depth varies by a factor of four across Canada — from 0.6 m on the BC coast to 2.4 m in northern Saskatchewan and Manitoba. A correctly-spec'd fence in Vancouver would heave out of the ground in Winnipeg by the third winter. Pool-fence regulations vary even more sharply: Quebec's 2025 Pool Safety Regulation is the strictest in Canada, while many Ontario municipalities defer to local bylaws with significant differences between Toronto, Mississauga, and Ottawa."
+        ],
+        [
+          "p",
+          "Each province page below surfaces the local frost depth, pool-fence law (with citation), climate-fit material recommendations, permit requirements, pricing band, and realistic delivery lead times."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Climate zones"
+        ],
+        [
+          "h2",
+          "Four climate zones, four spec defaults"
+        ],
+        [
+          "h3",
+          "Pacific coastal (BC)"
+        ],
+        [
+          "p",
+          "Mild but salt-laden and very wet. PVC-coated mesh, aluminum, pressure-treated wood. 0.6–1.5 m frost depth."
+        ],
+        [
+          "h3",
+          "Prairie continental (AB, SK, MB)"
+        ],
+        [
+          "p",
+          "Deepest frost in Canada (1.5–2.4 m), extreme cold, chinooks, prairie wind. Heavy-gauge chain-link, braced corner posts, cold-rated steel."
+        ],
+        [
+          "h3",
+          "Central freeze-thaw (ON, QC)"
+        ],
+        [
+          "p",
+          "Frost-heave from repeated freeze-thaw, heavy snow load, lake-effect ice. 1.2–1.8 m frost depth. Cedar, vinyl, galvanized chain-link."
+        ],
+        [
+          "h3",
+          "Atlantic maritime (NS, NB, NL, PE)"
+        ],
+        [
+          "p",
+          "Heavy salt-spray, hurricane-band winds, ice storms. PVC double-coat, stainless hardware, hurricane-rated post spacing. 1.2–1.5 m frost depth."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/ontario",
+      "text": "OntarioON 13 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/quebec",
+      "text": "QuebecQC 8 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/british-columbia",
+      "text": "British ColumbiaBC 5 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/alberta",
+      "text": "AlbertaAB 4 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/manitoba",
+      "text": "ManitobaMB 3 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/saskatchewan",
+      "text": "SaskatchewanSK 3 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/nova-scotia",
+      "text": "Nova ScotiaNS 3 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/new-brunswick",
+      "text": "New BrunswickNB 3 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/newfoundland-and-labrador",
+      "text": "Newfoundland and LabradorNL 2 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/prince-edward-island",
+      "text": "Prince Edward IslandPE 1 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/yukon",
+      "text": "YukonYT 1 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/northwest-territories",
+      "text": "Northwest TerritoriesNT 1 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/by-province/nunavut",
+      "text": "NunavutNU 1 cities served →"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}

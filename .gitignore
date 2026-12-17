@@ -1,0 +1,9 @@
+private/
+recovery-checks/
+*.zip
+*.local
+.DS_Store
+__pycache__/
+node_modules/
+dist/
+.venv/

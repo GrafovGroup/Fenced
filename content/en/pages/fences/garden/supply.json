@@ -1,0 +1,1975 @@
+{
+  "url": "https://fenced.ca/fences/garden/supply",
+  "path": "/fences/garden/supply",
+  "lang": "en",
+  "template": "service",
+  "original": "site/fences/garden/supply/index.html",
+  "originalSHA256": "cc905383fe6ead36ad852e8ea3e33d05eade33c832c26f55330fbc0f8feb8bd2",
+  "seo": {
+    "title": "Garden Fence & Trellis supply in Canada | Fenced.ca",
+    "htmlLang": "en-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Supply for Garden Fence & Trellis across Canada. Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer… Quote in 24h."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Garden Fence & Trellis supply in Canada | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Supply for Garden Fence & Trellis across Canada. Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer… Quote in 24h."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fences/garden/supply"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Garden Fence & Trellis supply in Canada | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Supply for Garden Fence & Trellis across Canada. Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer… Quote in 24h."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fences/garden/supply"
+    ],
+    "alternates": {
+      "en-CA": "https://fenced.ca/fences/garden/supply",
+      "fr-CA": "https://fenced.ca/fr/clotures/jardin/supply",
+      "x-default": "https://fenced.ca/fences/garden/supply"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fences/garden/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/fences/garden/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/clotures/jardin/supply"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/fences/garden/supply"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/app/(en)/fences/%5Bslug%5D/%5Bservice%5D/page-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Garden Fence & Trellis — Supply across Canada",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What supply of garden fence & trellis means with Fenced.ca",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "What's included in Garden Fence & Trellis supply",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Garden Fence & Trellis — what we stock",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Common applications",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "How supply works",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Tell us the run",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Quote in 24 h",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Order & deposit",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ship to your site",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Off-load & install",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Garden Fence & Trellis supply — pricing & lead time",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Pricing band",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Lead time by region",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Common questions — Garden Fence & Trellis supply",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Next steps & related pages",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Parent guide",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Ready to start?",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "One quote. Every material. Every province.",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Materials",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Industries",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Company",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Resources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Legal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Fences",
+              "item": "https://fenced.cahttps://fenced.ca/fences",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Garden Fence & Trellis",
+              "item": "https://fenced.cahttps://fenced.ca/fences/garden",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Supply",
+              "item": "https://fenced.cahttps://fenced.ca/fences/garden/supply",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need to pay for delivery on garden fence & trellis supply?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Can I order partial bundles or do I have to buy full rolls?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For garden fence & trellis, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "What's the difference between supply and installed pricing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "Question",
+              "name": "Do you supply across all of Canada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight.",
+                "@context": "https://schema.org"
+              },
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Garden Fence & Trellis — Supply",
+          "description": "Decorative garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit & deer guards. Wood, vinyl, powder-coat steel.",
+          "serviceType": "Fence supply",
+          "provider": {
+            "@type": "Organization",
+            "name": "Fenced.ca",
+            "url": "https://fenced.ca",
+            "@context": "https://schema.org"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "Canada",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Ontario",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Quebec",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "British Columbia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Alberta",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Manitoba",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Saskatchewan",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Nova Scotia",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "New Brunswick",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Newfoundland and Labrador",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Prince Edward Island",
+              "@context": "https://schema.org"
+            }
+          ],
+          "audience": {
+            "@type": "Audience",
+            "audienceType": "Homeowners, contractors, commercial, municipal",
+            "@context": "https://schema.org"
+          },
+          "category": "decorative",
+          "url": "https://fenced.ca/fences/garden/supply",
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://fenced.ca/quote",
+            "servicePhone": "+1-833-362-3555",
+            "availableLanguage": [
+              "en",
+              "fr"
+            ],
+            "@context": "https://schema.org"
+          }
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Fences"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Temporary Fence"
+        ],
+        [
+          "a",
+          "View all 20 materials →"
+        ],
+        [
+          "a",
+          "Rental"
+        ],
+        [
+          "a",
+          "Industries"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "a",
+          "View all 8 industries →"
+        ],
+        [
+          "a",
+          "Cities"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montreal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "View all 48 cities →"
+        ],
+        [
+          "a",
+          "Resources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogLong-form guides"
+        ],
+        [
+          "li",
+          "GuidesPricing, regulation, engineering"
+        ],
+        [
+          "li",
+          "FAQFrequently asked questions"
+        ],
+        [
+          "li",
+          "By provinceProvince-by-province coverage"
+        ],
+        [
+          "a",
+          "About"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "FR"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "",
+      "blocks": [
+        [
+          "span",
+          "Home·"
+        ],
+        [
+          "span",
+          "Fences·"
+        ],
+        [
+          "span",
+          "Garden Fence & Trellis·"
+        ],
+        [
+          "span",
+          "Supply"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Garden Fence & Trellis · Supply"
+        ],
+        [
+          "h1",
+          "Garden Fence & Trellis — Supply across Canada"
+        ],
+        [
+          "p",
+          "Mill-test-certified garden fence & trellis, supply shipped Canada-wide. Quote in 24 hours."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--intent",
+      "blocks": [
+        [
+          "span",
+          "What this means"
+        ],
+        [
+          "h2",
+          "What supply of garden fence & trellis means with Fenced.ca"
+        ],
+        [
+          "p",
+          "Supply means we deliver the materials — your crew (or you) handles installation. Mill-test-certified garden fence & trellis components, bundled with the hardware and accessories needed for a complete run, shipped Canada-wide to your site. Suitable for established contractors, DIYers with the right tools, and procurement teams sourcing for in-house build crews."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Scope"
+        ],
+        [
+          "h2",
+          "What's included in Garden Fence & Trellis supply"
+        ],
+        [
+          "p",
+          "A clear scope cuts surprises. Here's what every garden fence & trellis supply quote covers and what it doesn't."
+        ],
+        [
+          "th",
+          "Item"
+        ],
+        [
+          "th",
+          "Included"
+        ],
+        [
+          "th",
+          "Notes"
+        ],
+        [
+          "td",
+          "Mesh / panels / pickets"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Mill-test-certified"
+        ],
+        [
+          "td",
+          "Posts, rails, caps, hardware"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Bundled per linear-foot calc"
+        ],
+        [
+          "td",
+          "Tension wire & accessories"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Delivery to your site"
+        ],
+        [
+          "td",
+          "✓"
+        ],
+        [
+          "td",
+          "Canada-wide shipping"
+        ],
+        [
+          "td",
+          "Off-loading at delivery"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Forklift on-site or palletized"
+        ],
+        [
+          "td",
+          "Installation labor"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Switch to /installation"
+        ],
+        [
+          "td",
+          "Concrete for footings"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Local supply"
+        ],
+        [
+          "td",
+          "Permit application"
+        ],
+        [
+          "td",
+          "—"
+        ],
+        [
+          "td",
+          "Your responsibility"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--specs",
+      "blocks": [
+        [
+          "span",
+          "Specs at a glance"
+        ],
+        [
+          "h2",
+          "Garden Fence & Trellis — what we stock"
+        ],
+        [
+          "p",
+          "Key takeaways"
+        ],
+        [
+          "li",
+          "Garden fence, raised-bed perimeters, wire trellis panels, lattice screens, rabbit/deer guards — the decorative garden range."
+        ],
+        [
+          "li",
+          "Wood (cedar lattice), powder-coat steel (modern garden), and plant-supportive wire mesh."
+        ],
+        [
+          "li",
+          "1′ to 4′ heights — decorative perimeter, not structural enclosure."
+        ],
+        [
+          "li",
+          "Designed for installation by homeowners — no heavy footings, often hand-set posts."
+        ],
+        [
+          "p",
+          "Garden fence is the decorative-and-functional micro-perimeter. The 1′ to 4′ heights, the lightweight materials, the visual integration with planted beds — this category exists for the gardener whose fence is part of the garden, not a barrier surrounding it. Fenced.ca's garden range: decorative panels (cedar lattice, powder-coat steel arches, copper-tone wire mesh), raised-bed kits (perimeter rails sized to standard raised-bed dimensions), wire trellis panels (12-ga galvanized welded mesh on a steel frame — vines and runner beans grow up the mesh), lattice screens (privacy/decoration in 4′ × 8′ pre-built panels), and rabbit and deer guards (24″ height welded mesh skirt for vegetable garden perimeter against rabbits; 8′ deer fence for orchard and vegetable garden against deer)."
+        ],
+        [
+          "p",
+          "Trellis specifically — the FR keyword \"treillis\" has 44K monthly volume in Quebec and is one of the top FR-market opportunities. The lattice-panel and wire-trellis substrates are the FR-buyer focus; cedar lattice with diagonal weave is the traditional Quebec garden material. Garden fence is supply-only for most products (DIY install dominates); the larger 8′ deer-fence applications can include installation as needed."
+        ],
+        [
+          "p",
+          "Decorative options: Trellis panels (cedar lattice) for climbing plants. Wattle hurdles (woven willow) for English-cottage look. Wrought-iron mini-fence (300 mm tall) as decorative border. Picket sections (600 mm) for vegetable plot perimeters."
+        ],
+        [
+          "p",
+          "Deer exclusion: 2.4 m mesh fencing (deer can clear lower fences) with 70 mm × 100 mm openings to block fawns. Slanted fencing (45° outward lean) at 1.5 m visually deters deer with depth-perception confusion. Critical for orchards and ornamental gardens near forested suburbs."
+        ],
+        [
+          "p",
+          "Raised bed enclosures: Cedar 4×4 corners with 2×6 horizontals forming a fenced raised bed. Often paired with welded-wire animal guards on the lower 600 mm to keep rabbits, groundhogs, and small dogs out of vegetable patches."
+        ],
+        [
+          "p",
+          "Pricing & lead time: Garden fence pricing: cedar trellis panel 1.8 m at $80–150 each, wattle hurdle 1.2 m at $60–110 each, wrought-iron decorative border at $15–30 LF, deer-exclusion 2.4 m at $15–25 LF. Quick shipping on standard items; custom trellis takes 2–3 weeks."
+        ],
+        [
+          "h3",
+          "Common applications"
+        ],
+        [
+          "li",
+          "raised garden bed"
+        ],
+        [
+          "li",
+          "vegetable garden"
+        ],
+        [
+          "li",
+          "ornamental screen"
+        ],
+        [
+          "li",
+          "patio privacy"
+        ],
+        [
+          "p",
+          "→ See the full Garden Fence & Trellis guide (specs, gauges, finishes, full description)"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--process",
+      "blocks": [
+        [
+          "span",
+          "Process"
+        ],
+        [
+          "h2",
+          "How supply works"
+        ],
+        [
+          "li",
+          "01 Tell us the run Linear feet, height, material grade, gate count, postal code. Online form or call."
+        ],
+        [
+          "li",
+          "02 Quote in 24 h Itemized supply list with linear-foot price, freight to your postal code, lead time confirmation."
+        ],
+        [
+          "li",
+          "03 Order & deposit 30% deposit confirms the order. Custom heights and PVC colours pulled from production."
+        ],
+        [
+          "li",
+          "04 Ship to your site In-stock SKUs ship next business day. Custom orders take 5–10 business days. Tracked Canada-wide."
+        ],
+        [
+          "li",
+          "05 Off-load & install You off-load (forklift recommended for full pallets). Your crew installs to spec."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--pricing",
+      "blocks": [
+        [
+          "span",
+          "Pricing & lead time"
+        ],
+        [
+          "h2",
+          "Garden Fence & Trellis supply — pricing & lead time"
+        ],
+        [
+          "h3",
+          "Pricing band"
+        ],
+        [
+          "p",
+          "Most residential supply runs $12–35 per linear foot. Commercial supply runs $20–60 LF. Quote required for accurate per-project pricing."
+        ],
+        [
+          "p",
+          "Final pricing is project-specific — terrain, gate count, hardware grade, and material colour all move the number. Get an itemized quote in 24 hours →"
+        ],
+        [
+          "h3",
+          "Lead time by region"
+        ],
+        [
+          "th",
+          "Region"
+        ],
+        [
+          "th",
+          "Lead time"
+        ],
+        [
+          "td",
+          "Toronto / GTA"
+        ],
+        [
+          "td",
+          "Next business day (in-stock)"
+        ],
+        [
+          "td",
+          "Montreal / Quebec"
+        ],
+        [
+          "td",
+          "Next business day"
+        ],
+        [
+          "td",
+          "Calgary / Edmonton"
+        ],
+        [
+          "td",
+          "1–2 business days"
+        ],
+        [
+          "td",
+          "Vancouver / Lower Mainland"
+        ],
+        [
+          "td",
+          "Next business day"
+        ],
+        [
+          "td",
+          "Atlantic Canada"
+        ],
+        [
+          "td",
+          "3–5 business days"
+        ],
+        [
+          "td",
+          "Prairies (rural)"
+        ],
+        [
+          "td",
+          "3–5 business days"
+        ],
+        [
+          "td",
+          "Custom SKUs"
+        ],
+        [
+          "td",
+          "5–10 business days"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--faq",
+      "blocks": [
+        [
+          "span",
+          "FAQ"
+        ],
+        [
+          "h2",
+          "Common questions — Garden Fence & Trellis supply"
+        ],
+        [
+          "summary",
+          "Do I need to pay for delivery on garden fence & trellis supply?"
+        ],
+        [
+          "div",
+          "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders."
+        ],
+        [
+          "summary",
+          "Can I order partial bundles or do I have to buy full rolls?"
+        ],
+        [
+          "div",
+          "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For garden fence & trellis, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories."
+        ],
+        [
+          "summary",
+          "What's the difference between supply and installed pricing?"
+        ],
+        [
+          "div",
+          "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work."
+        ],
+        [
+          "summary",
+          "Do you supply across all of Canada?"
+        ],
+        [
+          "div",
+          "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--related",
+      "blocks": [
+        [
+          "span",
+          "Related"
+        ],
+        [
+          "h2",
+          "Next steps & related pages"
+        ],
+        [
+          "h3",
+          "Parent guide"
+        ],
+        [
+          "li",
+          "Garden Fence & Trellis — full guide"
+        ],
+        [
+          "h3",
+          "Ready to start?"
+        ],
+        [
+          "p",
+          "Send us your project details — postal code, linear feet, height. We respond with an itemized quote in 24 hours."
+        ],
+        [
+          "a",
+          "Get a quote"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "span",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "h2",
+          "One quote. Every material. Every province."
+        ],
+        [
+          "p",
+          "Tell us material, project size, postal code, and contact — we come back within 24 hours with pricing, lead time, and a local install or delivery slot."
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Canada-wide supply, rental, and installation for every fence category. Quote in 24 hours."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Made in Canada"
+        ],
+        [
+          "h3",
+          "Materials"
+        ],
+        [
+          "li",
+          "Chain-Link Fence"
+        ],
+        [
+          "li",
+          "Wood Fence"
+        ],
+        [
+          "li",
+          "Vinyl Fence"
+        ],
+        [
+          "li",
+          "Aluminum Fence"
+        ],
+        [
+          "li",
+          "Wrought-Iron Fence"
+        ],
+        [
+          "li",
+          "Steel Fence"
+        ],
+        [
+          "li",
+          "All materials →"
+        ],
+        [
+          "h3",
+          "Industries"
+        ],
+        [
+          "li",
+          "Residential"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricultural"
+        ],
+        [
+          "li",
+          "Municipal & Government"
+        ],
+        [
+          "li",
+          "Events & Construction Ops"
+        ],
+        [
+          "li",
+          "Pool Owners — Quebec"
+        ],
+        [
+          "li",
+          "All industries →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Supply"
+        ],
+        [
+          "li",
+          "Rental"
+        ],
+        [
+          "li",
+          "Quote"
+        ],
+        [
+          "h3",
+          "Company"
+        ],
+        [
+          "li",
+          "About"
+        ],
+        [
+          "li",
+          "Contact"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Resources"
+        ],
+        [
+          "li",
+          "Blog"
+        ],
+        [
+          "li",
+          "Guides"
+        ],
+        [
+          "li",
+          "Cities"
+        ],
+        [
+          "li",
+          "By province"
+        ],
+        [
+          "h3",
+          "Legal"
+        ],
+        [
+          "li",
+          "Privacy"
+        ],
+        [
+          "li",
+          "Terms"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Call"
+        ],
+        [
+          "a",
+          "Get a Quote"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/garden/supply",
+      "text": "FR",
+      "aria-label": "Switch to French"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences/temporary",
+      "text": "Temporary Fence"
+    },
+    {
+      "area": "navigation",
+      "href": "/fences",
+      "text": "View all 20 materials →"
+    },
+    {
+      "area": "navigation",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "Industries"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "navigation",
+      "href": "/industries",
+      "text": "View all 8 industries →"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/montreal",
+      "text": "Montreal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/cities",
+      "text": "View all 48 cities →"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "Resources"
+    },
+    {
+      "area": "navigation",
+      "href": "/blog",
+      "text": "BlogLong-form guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/guides",
+      "text": "GuidesPricing, regulation, engineering"
+    },
+    {
+      "area": "navigation",
+      "href": "/faq",
+      "text": "FAQFrequently asked questions"
+    },
+    {
+      "area": "navigation",
+      "href": "/by-province",
+      "text": "By provinceProvince-by-province coverage"
+    },
+    {
+      "area": "navigation",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/garden/supply",
+      "text": "FR"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "area": "main",
+      "href": "/fences",
+      "text": "Fences"
+    },
+    {
+      "area": "main",
+      "href": "/fences/garden",
+      "text": "Garden Fence & Trellis"
+    },
+    {
+      "area": "main",
+      "href": "/fences/garden",
+      "text": "→ See the full Garden Fence & Trellis guide (specs, gauges, finishes, full description)"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get an itemized quote in 24 hours →"
+    },
+    {
+      "area": "main",
+      "href": "/fences/garden",
+      "text": "Garden Fence & Trellis — full guide"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a quote"
+    },
+    {
+      "area": "main",
+      "href": "/quote",
+      "text": "Get a Quote"
+    },
+    {
+      "area": "main",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "/",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/chain-link",
+      "text": "Chain-Link Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wood",
+      "text": "Wood Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/vinyl",
+      "text": "Vinyl Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/aluminum",
+      "text": "Aluminum Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/wrought-iron",
+      "text": "Wrought-Iron Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences/steel",
+      "text": "Steel Fence"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "All materials →"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/residential",
+      "text": "Residential"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/agricultural",
+      "text": "Agricultural"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/municipal",
+      "text": "Municipal & Government"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/event-construction-ops",
+      "text": "Events & Construction Ops"
+    },
+    {
+      "area": "footer",
+      "href": "/industries/pool-owner-qc",
+      "text": "Pool Owners — Quebec"
+    },
+    {
+      "area": "footer",
+      "href": "/industries",
+      "text": "All industries →"
+    },
+    {
+      "area": "footer",
+      "href": "/fences",
+      "text": "Supply"
+    },
+    {
+      "area": "footer",
+      "href": "/rental",
+      "text": "Rental"
+    },
+    {
+      "area": "footer",
+      "href": "/quote",
+      "text": "Quote"
+    },
+    {
+      "area": "footer",
+      "href": "/about",
+      "text": "About"
+    },
+    {
+      "area": "footer",
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "area": "footer",
+      "href": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/blog",
+      "text": "Blog"
+    },
+    {
+      "area": "footer",
+      "href": "/guides",
+      "text": "Guides"
+    },
+    {
+      "area": "footer",
+      "href": "/cities",
+      "text": "Cities"
+    },
+    {
+      "area": "footer",
+      "href": "/by-province",
+      "text": "By province"
+    },
+    {
+      "area": "footer",
+      "href": "/privacy",
+      "text": "Privacy"
+    },
+    {
+      "area": "footer",
+      "href": "/terms",
+      "text": "Terms"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Call",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/quote",
+      "text": "Get a Quote"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Open menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Fences menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Industries menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Cities menu"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Resources menu"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Switch to French"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Open menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Fences menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Fences"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Industries menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Industries"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Cities menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Cities"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Resources menu"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Resources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Breadcrumb"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Quick actions"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Call (833) 362 - 3555"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "table",
+      "class": "msp-table",
+      "label": "",
+      "rows": [
+        [
+          "Item",
+          "Included",
+          "Notes"
+        ],
+        [
+          "Mesh / panels / pickets",
+          "✓",
+          "Mill-test-certified"
+        ],
+        [
+          "Posts, rails, caps, hardware",
+          "✓",
+          "Bundled per linear-foot calc"
+        ],
+        [
+          "Tension wire & accessories",
+          "✓",
+          ""
+        ],
+        [
+          "Delivery to your site",
+          "✓",
+          "Canada-wide shipping"
+        ],
+        [
+          "Off-loading at delivery",
+          "—",
+          "Forklift on-site or palletized"
+        ],
+        [
+          "Installation labor",
+          "—",
+          "Switch to /installation"
+        ],
+        [
+          "Concrete for footings",
+          "—",
+          "Local supply"
+        ],
+        [
+          "Permit application",
+          "—",
+          "Your responsibility"
+        ]
+      ]
+    },
+    {
+      "kind": "table",
+      "class": "msp-table msp-table--lead",
+      "label": "",
+      "rows": [
+        [
+          "Region",
+          "Lead time"
+        ],
+        [
+          "Toronto / GTA",
+          "Next business day (in-stock)"
+        ],
+        [
+          "Montreal / Quebec",
+          "Next business day"
+        ],
+        [
+          "Calgary / Edmonton",
+          "1–2 business days"
+        ],
+        [
+          "Vancouver / Lower Mainland",
+          "Next business day"
+        ],
+        [
+          "Atlantic Canada",
+          "3–5 business days"
+        ],
+        [
+          "Prairies (rural)",
+          "3–5 business days"
+        ],
+        [
+          "Custom SKUs",
+          "5–10 business days"
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to pay for delivery on garden fence & trellis supply?",
+      "answer": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders.",
+      "expanded": false
+    },
+    {
+      "question": "Can I order partial bundles or do I have to buy full rolls?",
+      "answer": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For garden fence & trellis, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories.",
+      "expanded": false
+    },
+    {
+      "question": "What's the difference between supply and installed pricing?",
+      "answer": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work.",
+      "expanded": false
+    },
+    {
+      "question": "Do you supply across all of Canada?",
+      "answer": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight.",
+      "expanded": false
+    }
+  ],
+  "structuredFAQ": [
+    {
+      "question": "Do I need to pay for delivery on garden fence & trellis supply?",
+      "answer": "Standard delivery is included in supply quotes for orders over $2,000 in major metros (Greater Toronto, Greater Montreal, Calgary, Edmonton, Greater Vancouver). Outside metros, freight is quoted with the order based on distance and route. Off-loading is your responsibility — forklift recommended for full-pallet orders."
+    },
+    {
+      "question": "Can I order partial bundles or do I have to buy full rolls?",
+      "answer": "We sell by linear foot and bundle the hardware to match. You don't pay for excess. For garden fence & trellis, we round to the nearest stock length (typically 50′ or 100′ rolls) and credit any unused returnable accessories."
+    },
+    {
+      "question": "What's the difference between supply and installed pricing?",
+      "answer": "Supply is materials only — delivered to your site, you (or your crew) install. Installed pricing includes site survey, post-hole augering, concrete footings, mesh/panel installation, hardware torqued to spec, clean-up, and a 5-year workmanship warranty. Installed typically adds $25–40 per linear foot on residential work."
+    },
+    {
+      "question": "Do you supply across all of Canada?",
+      "answer": "Coast-to-coast supply, Halifax to Victoria, including Yukon and Northwest Territories. Lead time scales with distance from major-metro dispatch points — 1–2 days in major metros, 3–5 days for the Maritimes and Prairie rural, 7–14 days for far-north freight."
+    }
+  ],
+  "testimonials": [],
+  "keyPoints": []
+}

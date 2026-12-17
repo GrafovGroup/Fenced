@@ -1,0 +1,175 @@
+[
+  {
+    "url": "https://fenced.ca/fr/secteurs/residentiel",
+    "lang": "fr",
+    "id": "residential",
+    "localSlug": "residentiel",
+    "name": "Résidentiel",
+    "sceneTint": "prairie",
+    "short": "Intimité, piscine, jardin, piquet, ornemental — toutes les clôtures pour propriétaires partout au Canada. Soumission gratuite en 24 h, équipe locale.",
+    "primaryMaterials": [
+      "wood",
+      "vinyl",
+      "aluminum",
+      "privacy",
+      "picket",
+      "pool-glass",
+      "garden",
+      "dog"
+    ],
+    "audience": "homeowner",
+    "intent": [
+      "aesthetic",
+      "privacy",
+      "pet containment",
+      "code compliance"
+    ],
+    "description": "Points clés\n- Toutes les catégories de clôtures servent le résidentiel — intimité, piscine, jardin, piquet, ornemental, enclos pour chien.\n- Soumission gratuite en **24 h**, équipes locales, service bilingue (FR natif au Québec, EN ailleurs).\n- Conformité piscine est le flux de travail réglementé le plus courant — Règlement piscine QC 2025 et parallèles provinciaux.\n- Clôtures d'avant-cour habituellement limitées à **1,2 m** / 4′; arrière et côtés permettent jusqu'à **1,8 m** / 6′ sans permis dans la plupart des villes.\n\nVous voulez une clôture pour votre cour ou votre piscine au Québec ? Fenced.ca fournit et installe des clôtures résidentielles en bois, en vinyle et en aluminium, des clôtures d'intimité, de piscine et pour chien, et vous envoie une soumission en 24 heures. Clôture d'intimité, clôture de piscine, piquet et ornemental d'avant-cour, enclos pour chien, treillis de jardin — toutes les catégories servent une application résidentielle. La clôture de piscine est le flux de travail le plus réglementé, avec le Règlement québécois 2025 comme standard le plus strict (**1,2 m** min, aucune surface escaladable à **1 m**, portails **auto-fermants** **auto-verrouillants** à **1,5 m**). Nos équipes de Montréal, Toronto, Vancouver et Calgary gèrent permis, inspecteur et quincaillerie conforme.\n\n**Notes du marché résidentiel par province :**\n\n**Banlieue ontarienne** (Mississauga, Brampton, Vaughan, Markham) : la planche-sur-planche en pin traité et l'intimité vinyle dominent. Lignes de lot typiquement **9–12 m de large**, clôtures courent **30–70 pi** par cour. Demande de clôture piscine en forte hausse depuis l'OBC 2018.\n\n**Résidentiel québécois** (Montréal, Laval, Longueuil) : cèdre rainure-languette et combinaisons aluminium + verre pour piscine. La **Loi 322** a entraîné une augmentation de 3× des rénovations de clôtures de piscine depuis 2020.\n\n**Résidentiel C.-B.** (Vancouver, Burnaby, Surrey) : clôtures à lattes horizontales en cèdre pour infill moderne, clôture piscine en verre pour haut de gamme. Le sel côtier exige la quincaillerie plastifiée ou de qualité marine.\n\n**Résidentiel des Prairies** (Calgary, Edmonton, Saskatoon) : le bois et le vinyle dominent, avec **semelles 2,4 m profondeur de gel** standard. Vents forts exigent poteaux plus robustes — cèdre 6×6 aux centres 1,8 m.\n\n**Résidentiel atlantique** (Halifax, Moncton, St. John's) : maille de chaîne est le meneur de prix; cèdre pour propriétés premium. Protection contre l'air salin essentielle dans les 5 km de la côte.\n\nFenced.ca soumissionne projets résidentiels en **24 heures** avec soutien bilingue pour propriétaires québécois et néo-brunswickois. Installation résidentielle moyenne se complète en **2–4 jours** depuis l'arrivée des matériaux."
+  },
+  {
+    "url": "https://fenced.ca/fr/secteurs/commercial",
+    "lang": "fr",
+    "id": "commercial",
+    "localSlug": "commercial",
+    "name": "Commercial",
+    "sceneTint": "security",
+    "short": "Périmètres de propriété, enclos de stationnement, cours commerciales, terrains scolaires. Conçu, estampillé, prêt pour contrats CCDC.",
+    "primaryMaterials": [
+      "chain-link",
+      "steel",
+      "aluminum",
+      "wrought-iron",
+      "privacy"
+    ],
+    "audience": "facility manager, GC, procurement",
+    "intent": [
+      "perimeter security",
+      "asset protection",
+      "aesthetics"
+    ],
+    "description": "Points clés\n- Périmètres de propriété, enclos de stationnement, cours commerciales, périmètres scolaires, hôpitaux et campus.\n- Expérience **CCDC 2** / **CCDC 5**B, ingénierie estampillée **CSA **par province, équipes d'installation au taux courant.\n- Responsabilité civile **5 M**$, attestations CNESST/WSIB/WorkSafe, cautionnement fédéral SPAC, CDC, MDN.\n- Bureau de soumission répond aux appels d'offres municipaux en 5–**10 jours** ouvrables incluant dessins estampillés et cautionnement.\n\nLe marché commercial est entraîné par les approvisionnements. Notre bureau de soumission répond aux contrats **CCDC 2** à prix forfaitaire, **CCDC 5**B en gestion de construction et formats d'approvisionnement provinciaux (SEAO Québec, MERX national, BC Bid, SaskTenders, AchatsCanada.gc.ca fédéral). Délai typique municipal 5–**10 jours** ouvrables. Applications commerciales courantes : périmètre scolaire (**maille** 6′ ou treillis soudé 8′), enclos de stationnement (**aluminium** ornemental ou **maille** commerciale), cours commerciales (**maille** 8′ avec lattes d'intimité), hôpitaux et campus.\n\n**Segments commerciaux courants :**\n\n**Parcs d'affaires et campus** : spécifient **mesh fil soudé** ou **palissade** pour sécurité périmétrique, avec **aluminium ornemental** pour bords de stationnement face au bâtiment. Hauteurs typiques **1,8–2,4 m**.\n\n**Centres commerciaux** : utilisent **maille de chaîne** plus légère pour cours arrière et **aluminium décoratif** pour patios face clients. Périmètres de centres d'achats et stationnements de boîtes à grande surface courent souvent **300+ pi** de clôture continue.\n\n**Cours industrielles** (fabrication, entreposage, logistique) : exigent **maille de chaîne 2,4–3,0 m** avec **embouts en fil barbelé** ou **palissade**. CCDC-2 stipulé pour projets 250 000 $+.\n\n**Santé** (hôpitaux, cliniques) : spécifie **aluminium ou acier ornemental** pour séparation des baies d'ambulance et **maille de chaîne avec brise-vue** pour enclos CVCA. Charnières de qualité médicale respectent les normes **CSA Z8000** de contrôle des infections.\n\nFenced.ca gère les **contrats CCDC-2**, dessins P.Eng estampillés, et **documentation bilingue de projet** dans toutes les provinces. Nous avons complété 200+ projets commerciaux en 2024–2026."
+  },
+  {
+    "url": "https://fenced.ca/fr/secteurs/agricole",
+    "lang": "fr",
+    "id": "agricultural",
+    "localSlug": "agricole",
+    "name": "Agricole",
+    "sceneTint": "farm",
+    "short": "Bovin, équin, mouton, chèvre, chevreuil, exclusion de prédateurs. Rouleaux de treillis tissé en gros, piquets en T, énergisants électriques. Prix à la palette.",
+    "primaryMaterials": [
+      "farm",
+      "electric",
+      "split-rail",
+      "chain-link"
+    ],
+    "audience": "farmer, rancher, orchardist",
+    "intent": [
+      "livestock containment",
+      "predator exclusion",
+      "field boundary"
+    ],
+    "description": "Points clés\n- Bovin, équin, mouton, chèvre, chevreuil, exclusion de prédateurs — dimensionné pour chaque troupeau et espèce.\n- Prix à la palette pour treillis tissé, barbelé, piquets en T, haute tension, énergisants électriques — rabais de volume 8–**22 %**.\n- **Galvanisé** Classe 3 est le standard agricole (vs **Classe 1** résidentiel / **Classe 2C** commercial).\n- Camionnage complet et LTL directement au ranch ou ligne de section; livra**iso**n rurale normale.\n\nLe marché agricole est le marché à la palette. Ranchs et vergers achètent la clôture à la palette. Substrats : treillis tissé (bovin, mouton, chèvre, chevreuil, exclusion de prédateurs); barbelé 2-points et 4-points; panneaux à bovins (16′); fil lisse haute tension; perches à chevaux en **vinyle**; piquets en T. Tous les produits de fil spécifiés en zinc Classe 3 (**0,80 oz**/pi²).\n\n**Applications clôture pour élevage :**\n\n**Bovins** (boucherie et laitiers) : **fil barbelé 3 brins** pour limite, **5 brins haute tension électrique** pour pâturage tournant, **clôture en planches 4 lisses** pour zones de manutention. Hauteur standard **1,2–1,4 m**.\n\n**Chevaux** : **clôture en planches 4 lisses** (1,4 m) est le standard de sécurité — pas de fil qui peut empêtrer. Haute tension lisse électrique acceptable pour paddocks tournants. Évitez le fil barbelé à tout prix.\n\n**Moutons et chèvres** : **page wire 1,2 m** avec **mesh gradué** (plus petit en bas pour agneaux/chevreaux). Résistant aux prédateurs — anti-coyote exige mesh enterré + embout électrique.\n\n**Porcs** : **fil tissé** ou **multifil électrique**. Les porcs creusent et exigent **base enterrée ou tranchée bétonnée** à la ligne de clôture.\n\n**Cultures** (vergers, vignobles, marchés maraîchers) : **mesh exclusion cerfs 2,4 m** prévient dommage de broutage. **Filet pour oiseaux** sur rangs de petits fruits. **Anti-lapins** 600 mm mesh enterré aux parcelles de légumes.\n\n**Réseaux régionaux :** Ranches des Prairies commandent en runs **5 000–50 000 pi** livrés au siège du ranch. Fermes laitières québécoises utilisent patrons page wire de style européen."
+  },
+  {
+    "url": "https://fenced.ca/fr/secteurs/municipal",
+    "lang": "fr",
+    "id": "municipal",
+    "localSlug": "municipal",
+    "name": "Municipal et gouvernemental",
+    "sceneTint": "security",
+    "short": "Parcs, écoles, cours de transport, services d'eau, infrastructure publique. CCDC 2 / CCDC 5B, installation au taux courant, ingénierie certifiée CSA par province.",
+    "primaryMaterials": [
+      "chain-link",
+      "steel",
+      "security",
+      "aluminum",
+      "temporary"
+    ],
+    "audience": "procurement officer, city engineer",
+    "intent": [
+      "RFP submission",
+      "code compliance",
+      "public safety"
+    ],
+    "description": "Points clés\n- Parcs, écoles, cours de transport, services d'eau, infrastructure publique — standard d'approvisionnement municipal canadien.\n- **CCDC 2** à prix forfaitaire, **CCDC 5**B en gestion de construction, plus formats d'approvisionnement publics provinciaux.\n- Équipes d'installation au taux courant, attestations CNESST/WSIB/WorkSafe, ingénierie estampillée **CSA **par province.\n- Réponse d'urgence sous la semaine pour périmètre municipal endommagé (parcs, transport, écoles).\n\nLe municipal est le marché d'approvisionnement public. Villes, commissions scolaires, sociétés de transport, services publics achètent la clôture par processus formels. Applications typiques : périmètre scolaire (**maille** 6′ avec revêtement **vinyle** ou treillis 358 anti-escalade), parc municipal (**aluminium** ornemental 4′), cour de transport (**maille** commerciale 8′), poste d'eau (treillis 358 ou **palissade** anti-escalade).\n\n**Applications municipales :**\n\n**Parcs et loisirs** : **maille de chaîne plastifiée vert forêt** pour champs extérieurs de baseball (filet 3,6 m standard), **aluminium ornemental** pour pavillons d'entrée, **piquet** pour parcelles de jardin communautaire. Périmètres de terrains de jeu CSA Z614 à 1,8 m minimum avec mesh max 38 mm.\n\n**Édifices civiques** (hôtel de ville, bibliothèques, centres communautaires) : **fer forgé ornemental** pour propriétés patrimoniales, **piquet aluminium noir** pour campus modernes. Traversées piétonnières utilisent **garde-corps de style 1,1 m**.\n\n**Cours de travaux publics** (déneigement, stockage sel, flotte) : **maille de chaîne 2,4 m avec anti-escalade** standard. Portails coulissants porte-à-faux robustes pour accès camion.\n\n**Installations sportives** (arénas, piscines, terrains) : **enclos de courts de tennis** à 3,65 m maille plastifiée avec brise-vue 80 % d'opacité. **Périmètres de piscines extérieures** au code piscine provincial.\n\n**Cimetières** : **fer forgé ou acier ornemental** avec portails d'entrée formels.\n\n**Approvisionnement :** La plupart des projets municipaux soumissionnés via **MERX** (fédéral/provincial) ou **bidsandtenders.ca** (municipal). Fenced.ca détient comptes fournisseurs actifs avec municipalités canadiennes majeures.\n\n**Pour les projets institutionnels et publics :** Fenced.ca soutient les **appels d'offres provinciaux et fédéraux** au Canada (MERX, bidsandtenders.ca, SEAO Québec) et les conventions collectives avec syndicats du secteur (FTQ, CTQ, ETIBC). Notre équipe bilingue accompagne tous les projets de la **soumission à l'inspection finale**, avec documentation en français pour les marchés publics québécois et soutien anglophone pour le reste du Canada. Délai standard de soumission : **48 heures pour résidentiel**, **5–10 jours ouvrables pour projets institutionnels** avec exigences détaillées."
+  },
+  {
+    "url": "https://fenced.ca/fr/secteurs/evenements-chantiers",
+    "lang": "fr",
+    "id": "event-construction-ops",
+    "localSlug": "evenements-chantiers",
+    "name": "Événements et chantiers",
+    "sceneTint": "security",
+    "short": "Division axée sur la location — panneaux temporaires, barricades, palissade, clôture silt. Paliers 1 semaine / 1 mois / 3+ mois. Voie rapide B2B NET-30.",
+    "primaryMaterials": [
+      "temporary",
+      "silt",
+      "security",
+      "snow"
+    ],
+    "audience": "GC, event ops, site superintendent",
+    "intent": [
+      "rental",
+      "fast turnaround",
+      "bulk quantities"
+    ],
+    "description": "Points clés\n- Division axée location — panneaux temporaires, barricades, **palissade**, clôture à silt.\n- Paliers **1 semaine** / **1 mois** / 3+ mois avec voie rapide B2B NET-30 pour entrepreneurs et opérateurs d'événements.\n- Livra**iso**n 24–**48 h** depuis nos réseau national pour articles en stock.\n- Répartition d'urgence le jour même dans rayon de **100 km** d'centre de dispatch pour périmètres de dommages, **palissade** soudaine.\n\nLe marché événementiel et opérations de chantier est dominé par la location — la plus haute vélocité de revenu dans notre catalogue, captant 5 900 recherches EN par mois à 4–11 $ CPC. Notre division location opère séparément de la vente : ligne téléphonique dédiée, SLA de soumission 4 heures ouvrables (vs **24 h** pour la vente), programme B2B NET-30 avec souscription accélérée. Commandes typiques : chantier (300–**800 pi** linéaires de panneaux 6–**18 mois**), **palissade** au détail (50–**200 pi** linéaires de **palissade**, 2–**8 semaines**), périmètre d'événement (1–**4 km** de barricades de foule, 1–**14 jours**), périmètre d'urgence (1–**4 jours**).\n\n**Applications événementielles :**\n\n**Festivals et concerts** : **barrières contrôle de foule en acier** (entrelocking, 1,1 m × 2,5 m, 16 kg chacune) pour zones VIP, **maille de chaîne temporaire avec mesh d'intimité** pour coulisses. Équipes d'installation disponibles **avis 48 heures** pour événements 50+ panneaux.\n\n**Événements sportifs** (marathons, courses, défilés) : **barrières plastiques remplissables d'eau** pour direction de foule non sécurisée. **Barrières métalliques réutilisables** pour événements à grande affluence. Signalisation bilingue disponible.\n\n**Détail pop-up et marchés extérieurs** : **panneaux de clôture légers** avec **systèmes de bases modulaires** pour démontage rapide.\n\n**Applications de chantier :**\n\n**Chantiers actifs** : **panneaux maille de chaîne 2,0 m × 3,5 m** avec **bases blocs de béton** (zones venteuses) ou **bases eau** (climats doux). **Lattes d'intimité** pour constructions commerciales adjacentes résidentielles.\n\n**Zones de démolition** : **palissade contreplaqué 2,4 m** pour protection piétonnière complète.\n\n**Projets capitaux multiphases** : location au tarif **niveau 3+ mois** avec **relocalisation sur site** entre phases. **Gestionnaire de compte** dédié pour projets valeur de location 50 000 $+.\n\nFenced.ca opère flottes de location depuis centre de dispatch régionaux à travers le Canada, avec **réponse d'urgence 24/7**."
+  },
+  {
+    "url": "https://fenced.ca/fr/secteurs/proprietaire-piscine-qc",
+    "lang": "fr",
+    "id": "pool-owner-qc",
+    "localSlug": "proprietaire-piscine-qc",
+    "name": "Propriétaires de piscine — Québec",
+    "sceneTint": "pool",
+    "short": "Conformité piscine spécifique au Québec. Règlement piscine résidentielle 2025 : hauteur min 1,2 m, portail auto-fermant auto-verrouillant, aucune surface escaladable à moins de 1,2 m.",
+    "primaryMaterials": [
+      "pool-glass",
+      "aluminum"
+    ],
+    "audience": "QC pool owner",
+    "intent": [
+      "code compliance",
+      "QC règlement piscine 2025"
+    ],
+    "complianceBadge": "QC Règlement piscine 2025",
+    "description": "Points clés\n- Le Règlement sur la sécurité des piscines résidentielles (2025) est le standard d'enceinte de piscine le plus strict au Canada.\n- Hauteur min **1,2 m** · portail **auto-fermant** **auto-verrouillant** avec loquet à **1,5 m** · aucune surface escaladable à moins de **1 m** de l'extérieur · espace vertical max entre piquets **10 cm**.\n- S'applique à toute piscine résidentielle incluant les piscines hors terre de **60 cm** de profondeur ou plus, et les piscines gonflables.\n- L'équipe de Montréal de Fenced.ca fournit des enceintes en verre **sans cadre** et **aluminium** conformes avec documentation d'ingénierie pour l'inspecteur.\n\nLes propriétaires de piscine au Québec sont la cohorte d'acheteurs la plus réglementée. La modification 2025 du Règlement a resserré un standard déjà strict et déclenché une application municipale active — les propriétés avec enceintes non conformes reçoivent des ordres municipaux, avec amendes débutant à 500 $. Le règlement s'applique largement : toute piscine creusée, toute piscine hors terre de **60 cm** de profondeur ou plus, et (modification 2025) toute piscine gonflable répondant au même critère de profondeur.\n\nSpec de conformité : enceinte min **1,2 m** sans surface escaladable à moins de **1 m** de l'extérieur; portail **auto-fermant** ET **auto-verrouillant** avec loquet ≥**1,5 m** ou installé du côté piscine; espaces verticaux entre piquets ≤**10 cm**; aucun membre horizontal extérieur escaladable. Nos équipes de Montréal connaissent le langage du règlement et le flux d'inspecteur — chaque ensemble que nous expédions au Québec est accompagné de documentation référençant le règlement, la spécification de quincaillerie de portail et l'ingénierie pour la remise à l'inspecteur.\n\n**Détails conformité Loi 322 + RBQ B-1.1 :**\n\n**Hauteur de barrière** : minimum **1,2 m** depuis le sol extérieur jusqu'au haut de la barrière. Ne peut excéder hauteurs permises sans retraits.\n\n**Membres verticaux** : écart maximum **100 mm** entre piquets verticaux ou ouvertures de mesh. **Aucun membre horizontal à moins de 1,2 m du sol** qui pourrait servir d'appui d'escalade.\n\n**Portails** : doivent être **auto-fermants ET auto-verrouillants**. Hauteur de loquet **minimum 1,5 m** du sol (doit être **hors d'atteinte des enfants de moins de 5 ans**). Loquet du côté piscine.\n\n**Couvertures de piscine** : n'exemptent pas de l'exigence de clôture. **Spas et bains à remous** : exemptés si couverts avec couverture verrouillable respectant **ASTM F1346**.\n\n**Distance de la maison** : le mur de la maison peut servir d'un côté de la barrière SI **les fenêtres sont à >1,5 m du sol** OU **fixes (non ouvrantes)** OU **avec contacts d'alarme**.\n\n**Processus d'inspection** : les propriétaires doivent soumettre l'application au service du bâtiment municipal AVANT l'installation. Inspecteur municipal vérifie la conformité dans les **30 jours post-installation**.\n\n**Notre rôle :** Les gestionnaires de projet québécois de Fenced.ca gèrent la documentation du **certificat de conformité**, travaillent directement avec les inspecteurs municipaux, et fournissent les **dessins tels que construits** en français. Nous avons complété 1 000+ rénovations Loi 322 depuis 2019."
+  },
+  {
+    "url": "https://fenced.ca/fr/secteurs/education",
+    "lang": "fr",
+    "id": "education",
+    "localSlug": "education",
+    "name": "Éducation et campus",
+    "sceneTint": "security",
+    "short": "Écoles, universités, collèges, garderies — clôtures de périmètre, terrains de jeu, sports et contrôle piétonnier partout au Canada.",
+    "primaryMaterials": [
+      "chain-link",
+      "ornamental-steel",
+      "wrought-iron",
+      "temporary"
+    ],
+    "audience": "K-12 school boards, post-secondary facilities groups, daycare operators, college campus managers",
+    "intent": "transactional",
+    "description": "Les établissements éducatifs au Canada exigent des clôtures spécialisées qui équilibrent **sécurité**, **protection des enfants** et **transparence visuelle** pour la supervision. Fenced.ca fournit des **enclos de terrain de jeu conformes CSA Z614** avec **1,8 m de hauteur minimum**, des **panneaux à mailles anti-escalade** pour les périmètres scolaires, de l'**acier ornemental** pour les limites visibles et des **clôtures à palissade** pour les zones restreintes comme les cours d'entretien.\n\nPour les **écoles primaires et secondaires**, les spécifications approuvées par les conseils scolaires exigent généralement de la **maille de chaîne plastifiée** aux couleurs scolaires (vert forêt, noir ou brun), un **diamètre de fil de 3,0 mm** minimum, et des poteaux **galvanisés puis plastifiés** pour une durée de service de 20+ ans. Les **portails piétonniers** avec charnières auto-fermantes et barres anti-panique répondent aux normes des **ministères provinciaux de l'éducation**.\n\nLes **campus postsecondaires** mélangent besoins architecturaux et fonctionnels : **clôtures ornementales en fer forgé** pour le quadrilatère historique et **palissades anti-escalade** pour le centre de données et les laboratoires. Les installations sportives utilisent des **filets de 3,7 m en maille de chaîne** pour les terrains de baseball.\n\nLes **garderies et centres de la petite enfance** exigent la conformité **CSA Z614:20** : **ouverture de maille maximale de 38 mm**, **capuchons de poteaux arrondis lisses**, et **loquets de portail à 1,5 m** hors d'atteinte des tout-petits. Toute la quincaillerie est en **acier zingué sans plomb** selon la réglementation fédérale sur la sécurité des produits pour enfants.\n\nNous expédions dans toutes les provinces, avec **soumission en 48 heures** pour les projets en appel d'offres et expérience des **contrats CCDC-2**. Soutien bilingue au Québec et au Nouveau-Brunswick.\n\n**Pour les projets institutionnels et publics :** Fenced.ca soutient les **appels d'offres provinciaux et fédéraux** au Canada (MERX, bidsandtenders.ca, SEAO Québec) et les conventions collectives avec syndicats du secteur (FTQ, CTQ, ETIBC). Notre équipe bilingue accompagne tous les projets de la **soumission à l'inspection finale**, avec documentation en français pour les marchés publics québécois et soutien anglophone pour le reste du Canada. Délai standard de soumission : **48 heures pour résidentiel**, **5–10 jours ouvrables pour projets institutionnels** avec exigences détaillées."
+  },
+  {
+    "url": "https://fenced.ca/fr/secteurs/hotellerie",
+    "lang": "fr",
+    "id": "hospitality",
+    "localSlug": "hotellerie",
+    "name": "Hôtellerie et complexes touristiques",
+    "sceneTint": "pool",
+    "short": "Hôtels, complexes, restaurants, clubs de campagne — enclos de piscine, écrans de terrasse, périmètres décoratifs et barrières d'aires d'événements.",
+    "primaryMaterials": [
+      "pool-glass",
+      "ornamental-aluminum",
+      "wrought-iron",
+      "wood"
+    ],
+    "audience": "Hotel operations managers, resort facilities directors, restaurant owners, country club groundskeepers",
+    "intent": "transactional",
+    "description": "Les propriétés hôtelières exigent des clôtures qui protègent les clients, définissent les zones de service extérieures et rehaussent l'expérience visuelle. Fenced.ca fournit des **enclos de piscine en verre sans cadre** conformes à la **Loi 322 du Québec**, au **CNB 9.10 de l'Ontario**, au **Pool Safety Bylaw de la C.-B.** et aux **Alberta Pool Standards** — tous avec **portails auto-fermants auto-verrouillants** à **hauteur de loquet de 1,5 m** et **hauteur de barrière minimum de 1,2 m**.\n\nLes **terrasses de piscine de complexes** utilisent généralement des **panneaux de verre trempé de 12 mm** avec **supports en acier inoxydable** pour une vue dégagée, ou de l'**aluminium ornemental noir** avec **espacement de piquets de 100 mm** pour un look classique. Les deux options résistent à la **corrosion de l'air marin** aux propriétés côtières et à la **vapeur de chlore** aux piscines intérieures chauffées.\n\nLes **limites de terrasse et de patio** utilisent du **fer forgé décoratif** ou des **écrans de cèdre horizontaux** pour délimiter les aires de restauration sans bloquer la vue. Des **panneaux brise-vent** en verre ou polycarbonate protègent le service extérieur en mi-saison.\n\nLes **clubs de campagne et terrains de golf** spécifient des **portails d'entrée en fer forgé** avec ouvre-portes motorisés, des **clôtures à poteaux et lisses** pour les sentiers de voiturettes, et des **filets en maille de chaîne** derrière les départs et verts. Les **enclos de courts de tennis** utilisent de la **maille plastifiée de 3,65 m** avec **mailles classées brise-vent** à 80 % d'opacité.\n\nNous gérons les **contrats CCDC** pour les rénovations de chaînes hôtelières, les soumissions de propriété unique en **24 heures**, et le **soutien au permis municipal** dans toutes les provinces. Gestion de projet bilingue pour les propriétés du Québec et du Canada atlantique."
+  }
+]

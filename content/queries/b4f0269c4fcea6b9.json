@@ -1,0 +1,1951 @@
+{
+  "url": "https://fenced.ca/fr/soumission?service=installation",
+  "path": "/fr/soumission",
+  "lang": "fr",
+  "template": "quote",
+  "original": "archive/query/b4f0269c4fcea6b932e1759f.html",
+  "originalSHA256": "ac89c3844fb9b31496ba33489f0987edd361cabb7cec5d54616f8770f14710bf",
+  "seo": {
+    "title": "Obtenir une soumission en 24 heures | Fenced.ca",
+    "htmlLang": "fr-CA",
+    "xRobotsTag": "",
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "content": "Matériau, taille du projet, code postal, coordonnées. Nous revenons en 24 heures avec prix, délais et créneau local."
+      },
+      {
+        "name": "google-site-verification",
+        "content": "sk3A-IHdEHoaFnU0K-XKrosxaQ4CAUJM_PicOgptzoY"
+      },
+      {
+        "property": "og:title",
+        "content": "Obtenir une soumission en 24 heures | Fenced.ca"
+      },
+      {
+        "property": "og:description",
+        "content": "Matériau, taille du projet, code postal, coordonnées. Nous revenons en 24 heures avec prix, délais et créneau local."
+      },
+      {
+        "property": "og:url",
+        "content": "https://fenced.ca/fr/soumission"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Fenced.ca"
+      },
+      {
+        "property": "og:locale",
+        "content": "fr_CA"
+      },
+      {
+        "property": "og:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Obtenir une soumission en 24 heures | Fenced.ca"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Matériau, taille du projet, code postal, coordonnées. Nous revenons en 24 heures avec prix, délais et créneau local."
+      },
+      {
+        "name": "twitter:image",
+        "content": "https://fenced.ca/og-image.jpg"
+      }
+    ],
+    "canonical": [
+      "https://fenced.ca/fr/soumission"
+    ],
+    "alternates": {
+      "fr-CA": "https://fenced.ca/fr/soumission",
+      "en-CA": "https://fenced.ca/quote",
+      "x-default": "https://fenced.ca/quote"
+    },
+    "linkTags": [
+      {
+        "rel": "stylesheet",
+        "href": "/_next/static/css/babd18ecd74a7b68.css",
+        "data-precedence": "next"
+      },
+      {
+        "rel": "preload",
+        "as": "script",
+        "fetchpriority": "low",
+        "href": "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/tokens.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/styles.css?v=2026-11-21"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/dark-industrial.css"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/css/extra.css"
+      },
+      {
+        "rel": "manifest",
+        "href": "/manifest.webmanifest"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://fenced.ca/fr/soumission"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "fr-CA",
+        "href": "https://fenced.ca/fr/soumission"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en-CA",
+        "href": "https://fenced.ca/quote"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "x-default",
+        "href": "https://fenced.ca/quote"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.svg?0235fbf87e2e308d",
+        "type": "image/svg+xml",
+        "sizes": "any"
+      }
+    ],
+    "scripts": [
+      "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "/_next/static/chunks/1255-b28ea36bf0cdbd65.js",
+      "/_next/static/chunks/main-app-b967f017264494a9.js",
+      "/_next/static/chunks/456-437e74115564550e.js",
+      "/_next/static/chunks/3944-70ce1fa6b4d1ede4.js",
+      "/_next/static/chunks/2133-d2437ccc01e03e5b.js",
+      "/_next/static/chunks/9412-24518db64486bf39.js",
+      "/_next/static/chunks/app/fr/soumission/page-e69b10afb041af80.js",
+      "/_next/static/chunks/app/layout-ed805af1676d55aa.js",
+      "/_next/static/chunks/app/not-found-f307d0bdd58480fb.js",
+      "https://app.wtf.ca/hm.js?p=fenced",
+      "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://app.wtf.ca/xp.js",
+      "/_next/static/chunks/webpack-b8e1e74fcc0052ca.js"
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "text": "Obtenez une soumission en 24 heures",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce qui rend une soumission rapide",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Ce qu'inclut notre soumission",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Liste détaillée",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Option prix installé",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Fenêtre de délai",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Coordination permis et localisation",
+        "area": "main"
+      },
+      {
+        "level": 2,
+        "text": "Soumission en 24 heures",
+        "area": "main"
+      },
+      {
+        "level": 3,
+        "text": "Matériaux",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Secteurs",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Services",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Entreprise",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Ressources",
+        "area": "footer"
+      },
+      {
+        "level": 3,
+        "text": "Légal",
+        "area": "footer"
+      }
+    ],
+    "jsonLD": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://fenced.ca/fr",
+              "@context": "https://schema.org"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Obtenir une soumission",
+              "item": "https://fenced.ca/fr/soumission",
+              "@context": "https://schema.org"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "area": "other",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Skip to content"
+        ]
+      ]
+    },
+    {
+      "area": "navigation",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "enced.ca"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Clôtures"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture temporaire"
+        ],
+        [
+          "a",
+          "Voir les 20 matériaux →"
+        ],
+        [
+          "a",
+          "Location"
+        ],
+        [
+          "a",
+          "Secteurs"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "a",
+          "Voir les 8 secteurs →"
+        ],
+        [
+          "a",
+          "Villes"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "Toronto, ON"
+        ],
+        [
+          "li",
+          "Montréal, QC"
+        ],
+        [
+          "li",
+          "Vancouver, BC"
+        ],
+        [
+          "li",
+          "Calgary, AB"
+        ],
+        [
+          "li",
+          "Ottawa, ON"
+        ],
+        [
+          "li",
+          "Edmonton, AB"
+        ],
+        [
+          "a",
+          "Voir les 48 villes →"
+        ],
+        [
+          "a",
+          "Ressources"
+        ],
+        [
+          "button",
+          "▾"
+        ],
+        [
+          "li",
+          "BlogueArticles longs et guides"
+        ],
+        [
+          "li",
+          "ConseilsRégulation, prix, ingénierie"
+        ],
+        [
+          "li",
+          "FAQQuestions fréquentes"
+        ],
+        [
+          "li",
+          "Par provinceVue par juridiction"
+        ],
+        [
+          "a",
+          "À propos"
+        ],
+        [
+          "a",
+          "(833) 362 - 3555"
+        ],
+        [
+          "a",
+          "EN"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "page-hero",
+      "blocks": [
+        [
+          "span",
+          "Obtenir une soumission"
+        ],
+        [
+          "h1",
+          "Obtenez une soumission en 24 heures"
+        ],
+        [
+          "p",
+          "Indiquez matériau, taille du projet, code postal et coordonnées. Nous revenons avec prix, délais et créneau local."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "section",
+      "blocks": [
+        [
+          "label",
+          "Nom complet *"
+        ],
+        [
+          "label",
+          "Courriel *"
+        ],
+        [
+          "label",
+          "Téléphone *"
+        ],
+        [
+          "label",
+          "Entreprise / propriété (optionnel)"
+        ],
+        [
+          "label",
+          "Ville *"
+        ],
+        [
+          "label",
+          "Code postal *"
+        ],
+        [
+          "label",
+          "Matériau / catégorie de clôture *"
+        ],
+        [
+          "option",
+          "—"
+        ],
+        [
+          "option",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "option",
+          "Clôture en bois"
+        ],
+        [
+          "option",
+          "Clôture en vinyle"
+        ],
+        [
+          "option",
+          "Clôture en aluminium"
+        ],
+        [
+          "option",
+          "Clôture en fer forgé"
+        ],
+        [
+          "option",
+          "Clôture en acier"
+        ],
+        [
+          "option",
+          "Clôture d'intimité"
+        ],
+        [
+          "option",
+          "Clôture à piquets"
+        ],
+        [
+          "option",
+          "Clôture en perches fendues"
+        ],
+        [
+          "option",
+          "Clôture de piscine"
+        ],
+        [
+          "option",
+          "Clôture temporaire"
+        ],
+        [
+          "option",
+          "Clôture de sécurité et palissade"
+        ],
+        [
+          "option",
+          "Clôture agricole"
+        ],
+        [
+          "option",
+          "Clôture pour chien"
+        ],
+        [
+          "option",
+          "Clôture électrique"
+        ],
+        [
+          "option",
+          "Clôture de jardin et treillis"
+        ],
+        [
+          "option",
+          "Gabions"
+        ],
+        [
+          "option",
+          "Clôture à neige"
+        ],
+        [
+          "option",
+          "Clôture à silt"
+        ],
+        [
+          "option",
+          "Portails d'entrée"
+        ],
+        [
+          "label",
+          "Service requis *"
+        ],
+        [
+          "label",
+          "Vente seulement"
+        ],
+        [
+          "label",
+          "Location"
+        ],
+        [
+          "label",
+          "Vente + installation"
+        ],
+        [
+          "label",
+          "Incertain — aidez-moi à décider"
+        ],
+        [
+          "label",
+          "Taille du projet *"
+        ],
+        [
+          "option",
+          "—"
+        ],
+        [
+          "option",
+          "Moins de 50 pieds linéaires"
+        ],
+        [
+          "option",
+          "50 à 200 pieds linéaires"
+        ],
+        [
+          "option",
+          "200 à 1 000 pieds linéaires"
+        ],
+        [
+          "option",
+          "Plus de 1 000 pieds linéaires"
+        ],
+        [
+          "label",
+          "Échéancier *"
+        ],
+        [
+          "label",
+          "Urgent — sous 2 semaines"
+        ],
+        [
+          "label",
+          "Sous 1 mois"
+        ],
+        [
+          "label",
+          "Cette saison"
+        ],
+        [
+          "label",
+          "Planification / soumission seulement"
+        ],
+        [
+          "label",
+          "Détails du projet *"
+        ],
+        [
+          "button",
+          "Envoyer la demande"
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Ce dont nous avons besoin"
+        ],
+        [
+          "h2",
+          "Ce qui rend une soumission rapide"
+        ],
+        [
+          "p",
+          "Plus l'entrée est précise, plus la soumission est serrée. Cinq éléments nous mènent à 90 % d'une proposition à prix fixe : pieds linéaires de périmètre, hauteur cible, préférence de matériau (ou « spécifiez pour moi »), nombre et type de portails, et code postal (nous l'utilisons pour confirmer la profondeur de gel, le coût de transport et les exigences de code locales)."
+        ],
+        [
+          "p",
+          "Vous n'avez pas les cinq ? Envoyez ce que vous avez. Nous répondrons avec des questions ou une fourchette basée sur les hypothèses typiques pour votre région."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section msp-section--inclusions",
+      "blocks": [
+        [
+          "span",
+          "Ce que vous recevez"
+        ],
+        [
+          "h2",
+          "Ce qu'inclut notre soumission"
+        ],
+        [
+          "h3",
+          "Liste détaillée"
+        ],
+        [
+          "p",
+          "Prix au pied linéaire, paquet de quincaillerie, nombre de poteaux, ensemble portail. Vous voyez exactement ce que vous payez."
+        ],
+        [
+          "h3",
+          "Option prix installé"
+        ],
+        [
+          "p",
+          "Matériaux + main-d'œuvre + garantie 5 ans. Comparable contre le numéro fourniture-seule sur la même soumission."
+        ],
+        [
+          "h3",
+          "Fenêtre de délai"
+        ],
+        [
+          "p",
+          "Disponibilité confirmée et fenêtre réaliste d'installation. Pas de « rappelez-nous » sur l'existence du stock."
+        ],
+        [
+          "h3",
+          "Coordination permis et localisation"
+        ],
+        [
+          "p",
+          "Le cas échéant, le coût pour gérer le permis municipal et la localisation Info-Excavation (nous initions dans tous les cas)."
+        ]
+      ]
+    },
+    {
+      "area": "main",
+      "section": "msp-section",
+      "blocks": [
+        [
+          "span",
+          "Délai de réponse"
+        ],
+        [
+          "h2",
+          "Soumission en 24 heures"
+        ],
+        [
+          "p",
+          "Soumissions résidentielles et commerciales légères reviennent dans un jour ouvrable pour les projets en zones urbaines avec spécification standard. Hauteurs sur mesure, couleurs non standard, documentation commerciale CCDC-2 et sites ruraux/éloignés peuvent prendre 2–3 jours ouvrables pour la visite. Nous ne disparaissons pas après la première réponse — vous avez un contact de projet nommé qui répond aux courriels dans les 4 heures ouvrables jusqu'à l'installation."
+        ]
+      ]
+    },
+    {
+      "area": "footer",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Fenced.ca"
+        ],
+        [
+          "p",
+          "Vente, location et installation partout au Canada pour toutes les catégories de clôtures. Soumission en 24 heures."
+        ],
+        [
+          "p",
+          "(833) 362 - 3555 quote@fenced.ca"
+        ],
+        [
+          "p",
+          "★ Fait au Canada"
+        ],
+        [
+          "h3",
+          "Matériaux"
+        ],
+        [
+          "li",
+          "Clôture à maille de chaîne"
+        ],
+        [
+          "li",
+          "Clôture en bois"
+        ],
+        [
+          "li",
+          "Clôture en vinyle"
+        ],
+        [
+          "li",
+          "Clôture en aluminium"
+        ],
+        [
+          "li",
+          "Clôture en fer forgé"
+        ],
+        [
+          "li",
+          "Clôture en acier"
+        ],
+        [
+          "li",
+          "Tous les matériaux →"
+        ],
+        [
+          "h3",
+          "Secteurs"
+        ],
+        [
+          "li",
+          "Résidentiel"
+        ],
+        [
+          "li",
+          "Commercial"
+        ],
+        [
+          "li",
+          "Agricole"
+        ],
+        [
+          "li",
+          "Municipal et gouvernemental"
+        ],
+        [
+          "li",
+          "Événements et chantiers"
+        ],
+        [
+          "li",
+          "Propriétaires de piscine — Québec"
+        ],
+        [
+          "li",
+          "Tous les secteurs →"
+        ],
+        [
+          "h3",
+          "Services"
+        ],
+        [
+          "li",
+          "Vente"
+        ],
+        [
+          "li",
+          "Location"
+        ],
+        [
+          "li",
+          "Soumission"
+        ],
+        [
+          "h3",
+          "Entreprise"
+        ],
+        [
+          "li",
+          "À propos"
+        ],
+        [
+          "li",
+          "Nous joindre"
+        ],
+        [
+          "li",
+          "FAQ"
+        ],
+        [
+          "h3",
+          "Ressources"
+        ],
+        [
+          "li",
+          "Blogue"
+        ],
+        [
+          "li",
+          "Conseils"
+        ],
+        [
+          "li",
+          "Villes"
+        ],
+        [
+          "li",
+          "Par province"
+        ],
+        [
+          "h3",
+          "Légal"
+        ],
+        [
+          "li",
+          "Confidentialité"
+        ],
+        [
+          "li",
+          "Conditions"
+        ],
+        [
+          "span",
+          "© 2026 Fenced.ca"
+        ],
+        [
+          "span",
+          "(833) 362 - 3555 · quote@fenced.ca"
+        ]
+      ]
+    },
+    {
+      "area": "mobile",
+      "section": "",
+      "blocks": [
+        [
+          "a",
+          "Appeler"
+        ],
+        [
+          "a",
+          "Obtenir une soumission"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "area": "other",
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr",
+      "text": "enced.ca",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "EN",
+      "aria-label": "Passer au français"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Clôtures"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures/temporaire",
+      "text": "Clôture temporaire"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/clotures",
+      "text": "Voir les 20 matériaux →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Secteurs"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/secteurs",
+      "text": "Voir les 8 secteurs →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/toronto",
+      "text": "Toronto, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/montreal",
+      "text": "Montréal, QC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/vancouver",
+      "text": "Vancouver, BC"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/calgary",
+      "text": "Calgary, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/ottawa",
+      "text": "Ottawa, ON"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes/edmonton",
+      "text": "Edmonton, AB"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/villes",
+      "text": "Voir les 48 villes →"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "Ressources"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/blogue",
+      "text": "BlogueArticles longs et guides"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/conseils",
+      "text": "ConseilsRégulation, prix, ingénierie"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/faq",
+      "text": "FAQQuestions fréquentes"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/par-province",
+      "text": "Par provinceVue par juridiction"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "navigation",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "navigation",
+      "href": "/quote",
+      "text": "EN"
+    },
+    {
+      "area": "navigation",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr",
+      "text": "Fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/maille-de-chaine",
+      "text": "Clôture à maille de chaîne"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/bois",
+      "text": "Clôture en bois"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/vinyle",
+      "text": "Clôture en vinyle"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/aluminium",
+      "text": "Clôture en aluminium"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/fer-forge",
+      "text": "Clôture en fer forgé"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures/acier",
+      "text": "Clôture en acier"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Tous les matériaux →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/residentiel",
+      "text": "Résidentiel"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/commercial",
+      "text": "Commercial"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/agricole",
+      "text": "Agricole"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/municipal",
+      "text": "Municipal et gouvernemental"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/evenements-chantiers",
+      "text": "Événements et chantiers"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs/proprietaire-piscine-qc",
+      "text": "Propriétaires de piscine — Québec"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/secteurs",
+      "text": "Tous les secteurs →"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/clotures",
+      "text": "Vente"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/location",
+      "text": "Location"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/soumission",
+      "text": "Soumission"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/a-propos",
+      "text": "À propos"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/nous-joindre",
+      "text": "Nous joindre"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/faq",
+      "text": "FAQ"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/blogue",
+      "text": "Blogue"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conseils",
+      "text": "Conseils"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/villes",
+      "text": "Villes"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/par-province",
+      "text": "Par province"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/confidentialite",
+      "text": "Confidentialité"
+    },
+    {
+      "area": "footer",
+      "href": "/fr/conditions",
+      "text": "Conditions"
+    },
+    {
+      "area": "footer",
+      "href": "tel:18333623555",
+      "text": "(833) 362 - 3555"
+    },
+    {
+      "area": "footer",
+      "href": "mailto:quote@fenced.ca",
+      "text": "quote@fenced.ca"
+    },
+    {
+      "area": "mobile",
+      "href": "tel:18333623555",
+      "text": "Appeler",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "area": "mobile",
+      "href": "/fr/soumission",
+      "text": "Obtenir une soumission"
+    }
+  ],
+  "media": [],
+  "controls": [
+    {
+      "kind": "button",
+      "text": "",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-label": "Ouvrir le menu",
+        "aria-haspopup": "dialog",
+        "aria-controls": "mobile-drawer"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-0",
+        "aria-label": "Menu Clôtures"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-2",
+        "aria-label": "Menu Secteurs"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-3",
+        "aria-label": "Menu Villes"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "▾",
+      "area": "navigation",
+      "attrs": {
+        "type": "button",
+        "aria-expanded": "false",
+        "aria-controls": "site-nav-dd-4",
+        "aria-label": "Menu Ressources"
+      }
+    },
+    {
+      "kind": "form",
+      "text": "Nom complet * Courriel * Téléphone * Entreprise / propriété (optionnel) Ville * Code postal * Matériau / catégorie de clôture * — Clôture à maille de chaîne Clôture en bois Clôture en vinyle Clôture en aluminium Clôture en fer forgé Clôture en acier Clôture d'intimité Clôture à piquets Clôture en perches fendues Clôture de piscine Clôture temporaire Clôture de sécurité et palissade Clôture agricole Clôture pour chien Clôture électrique Clôture de jardin et treillis Gabions Clôture à neige Clôture à silt Portails d'entrée Service requis * Vente seulement Location Vente + installation Incertain — aidez-moi à décider Taille du projet * — Moins de 50 pieds linéaires 50 à 200 pieds linéaires 200 à 1 000 pieds linéaires Plus de 1 000 pieds linéaires Échéancier * Urgent — sous 2 semaines Sous 1 mois Cette saison Planification / soumission seulement Détails du projet * Envoyer la demande",
+      "area": "main",
+      "attrs": {
+        "novalidate": ""
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "text",
+        "aria-label": "Website",
+        "tabindex": "-1",
+        "autocomplete": "off",
+        "aria-hidden": "true",
+        "name": "website"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Nom complet *",
+      "area": "main",
+      "attrs": {
+        "for": "f-name"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-name",
+        "type": "text",
+        "autocomplete": "name",
+        "name": "name"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Courriel *",
+      "area": "main",
+      "attrs": {
+        "for": "f-email"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-email",
+        "type": "email",
+        "autocomplete": "email",
+        "inputmode": "email",
+        "name": "email"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Téléphone *",
+      "area": "main",
+      "attrs": {
+        "for": "f-phone"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-phone",
+        "type": "tel",
+        "autocomplete": "tel",
+        "inputmode": "tel",
+        "name": "phone"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Entreprise / propriété (optionnel)",
+      "area": "main",
+      "attrs": {
+        "for": "f-company"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-company",
+        "type": "text",
+        "autocomplete": "organization",
+        "name": "company"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Ville *",
+      "area": "main",
+      "attrs": {
+        "for": "f-city"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-city",
+        "type": "text",
+        "autocomplete": "address-level2",
+        "name": "city"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Code postal *",
+      "area": "main",
+      "attrs": {
+        "for": "f-postalCode"
+      }
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-postalCode",
+        "type": "text",
+        "autocomplete": "postal-code",
+        "name": "postalCode"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Matériau / catégorie de clôture *",
+      "area": "main",
+      "attrs": {
+        "for": "f-material"
+      }
+    },
+    {
+      "kind": "select",
+      "text": "— Clôture à maille de chaîne Clôture en bois Clôture en vinyle Clôture en aluminium Clôture en fer forgé Clôture en acier Clôture d'intimité Clôture à piquets Clôture en perches fendues Clôture de piscine Clôture temporaire Clôture de sécurité et palissade Clôture agricole Clôture pour chien Clôture électrique Clôture de jardin et treillis Gabions Clôture à neige Clôture à silt Portails d'entrée",
+      "area": "main",
+      "attrs": {
+        "id": "f-material",
+        "name": "material"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "—",
+      "area": "main",
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture à maille de chaîne",
+      "area": "main",
+      "attrs": {
+        "value": "chain-link"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture en bois",
+      "area": "main",
+      "attrs": {
+        "value": "wood"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture en vinyle",
+      "area": "main",
+      "attrs": {
+        "value": "vinyl"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture en aluminium",
+      "area": "main",
+      "attrs": {
+        "value": "aluminum"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture en fer forgé",
+      "area": "main",
+      "attrs": {
+        "value": "wrought-iron"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture en acier",
+      "area": "main",
+      "attrs": {
+        "value": "steel"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture d'intimité",
+      "area": "main",
+      "attrs": {
+        "value": "privacy"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture à piquets",
+      "area": "main",
+      "attrs": {
+        "value": "picket"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture en perches fendues",
+      "area": "main",
+      "attrs": {
+        "value": "split-rail"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture de piscine",
+      "area": "main",
+      "attrs": {
+        "value": "pool-glass"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture temporaire",
+      "area": "main",
+      "attrs": {
+        "value": "temporary"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture de sécurité et palissade",
+      "area": "main",
+      "attrs": {
+        "value": "security"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture agricole",
+      "area": "main",
+      "attrs": {
+        "value": "farm"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture pour chien",
+      "area": "main",
+      "attrs": {
+        "value": "dog"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture électrique",
+      "area": "main",
+      "attrs": {
+        "value": "electric"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture de jardin et treillis",
+      "area": "main",
+      "attrs": {
+        "value": "garden"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Gabions",
+      "area": "main",
+      "attrs": {
+        "value": "gabion"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture à neige",
+      "area": "main",
+      "attrs": {
+        "value": "snow"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Clôture à silt",
+      "area": "main",
+      "attrs": {
+        "value": "silt"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Portails d'entrée",
+      "area": "main",
+      "attrs": {
+        "value": "driveway-gates"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Service requis *",
+      "area": "main",
+      "attrs": {
+        "for": "f-service"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Vente seulement",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "supply"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Location",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "rental"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Vente + installation",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "installation"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Incertain — aidez-moi à décider",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "service",
+        "value": "not-sure"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Taille du projet *",
+      "area": "main",
+      "attrs": {
+        "for": "f-projectSize"
+      }
+    },
+    {
+      "kind": "select",
+      "text": "— Moins de 50 pieds linéaires 50 à 200 pieds linéaires 200 à 1 000 pieds linéaires Plus de 1 000 pieds linéaires",
+      "area": "main",
+      "attrs": {
+        "id": "f-projectSize",
+        "name": "projectSize"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "—",
+      "area": "main",
+      "attrs": {
+        "value": ""
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Moins de 50 pieds linéaires",
+      "area": "main",
+      "attrs": {
+        "value": "under-50ft"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "50 à 200 pieds linéaires",
+      "area": "main",
+      "attrs": {
+        "value": "50-200ft"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "200 à 1 000 pieds linéaires",
+      "area": "main",
+      "attrs": {
+        "value": "200-1000ft"
+      }
+    },
+    {
+      "kind": "option",
+      "text": "Plus de 1 000 pieds linéaires",
+      "area": "main",
+      "attrs": {
+        "value": "over-1000ft"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Échéancier *",
+      "area": "main",
+      "attrs": {
+        "for": "f-timeline"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Urgent — sous 2 semaines",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "urgent"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Sous 1 mois",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "month"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Cette saison",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "season"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Planification / soumission seulement",
+      "area": "main",
+      "attrs": {}
+    },
+    {
+      "kind": "input",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "type": "radio",
+        "name": "timeline",
+        "value": "planning"
+      }
+    },
+    {
+      "kind": "label",
+      "text": "Détails du projet *",
+      "area": "main",
+      "attrs": {
+        "for": "f-details"
+      }
+    },
+    {
+      "kind": "textarea",
+      "text": "",
+      "area": "main",
+      "attrs": {
+        "id": "f-details",
+        "name": "details",
+        "rows": "4"
+      }
+    },
+    {
+      "kind": "button",
+      "text": "Envoyer la demande",
+      "area": "main",
+      "attrs": {
+        "type": "submit"
+      }
+    }
+  ],
+  "accessibility": [
+    {
+      "tag": "a",
+      "aria-label": "Fenced.ca — home"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Passer au français"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Ouvrir le menu"
+    },
+    {
+      "tag": "nav",
+      "aria-label": "Primary"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Clôtures"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Clôtures"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Secteurs"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Secteurs"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Villes"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Villes"
+    },
+    {
+      "tag": "button",
+      "aria-label": "Menu Ressources"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Ressources"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    },
+    {
+      "tag": "input",
+      "aria-label": "Website"
+    },
+    {
+      "tag": "div",
+      "aria-label": "Actions rapides"
+    },
+    {
+      "tag": "a",
+      "aria-label": "Appeler (833) 362 - 3555"
+    }
+  ],
+  "tables": [],
+  "faq": [],
+  "structuredFAQ": [],
+  "testimonials": [],
+  "keyPoints": []
+}
